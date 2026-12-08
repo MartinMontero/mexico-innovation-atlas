@@ -270,7 +270,7 @@ wording cover this. See m3 for the audit tag.
 | m1 | Ensenada and Los Mochis carry a note naming the territory lost to a successor outside them and its 2020 population (582; 6,332). |
 | m2 | The note says "counted in every figure after 2020"; CONAPO-based records of a metro with a successor say "sum of member municipalities and post-2020 successors". |
 | m3 | Layer `audit` keys and the visible "independently audited" caveat name report 3 for economy_gdp, business_density, digital_access, terrain and science. |
-| m4 | Not fixed; MISSING_WORK E17. |
+| m4 | Fixed after this report (MISSING_WORK E17): a metro with no hex centre takes the nearest hex outside every metro, disclosed in the grid meta and tooltip. Atitalaquia now owns hex (-22, 103) in 13005; 92 of 92 metros own a national hex. Not re-audited. |
 
 Re-run on the rebuilt bundle: `c02_successor_metrics.py` "mismatches: none"; `c03_hex_labels.py` 0 label mismatches
 (national and four insets; 91 of 92 metros own a national hex, m4); `c04_endutih.py` 32 values, notes and hashes match.

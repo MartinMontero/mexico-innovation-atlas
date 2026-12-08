@@ -102,9 +102,24 @@ def test_hex_metro_labels_follow_the_crosswalk(national, crosswalk):
     """A hex labelled with a metro sits in one of that metro's member municipalities."""
     succ = {f["properties"]["metro_id"]: f["properties"].get("successors", [])
             for f in load(os.path.join(PROC, "boundaries", "metro.geojson"))["features"]}
+    given = {(v["q"], v["r"]): uid for uid, v in national["meta"].get("metro_nearest_hex", {}).items()}
     bad = [h for h in national["hexes"]
-           if h["cma"] and h["cd"] not in crosswalk[h["cma"]]["members"] + succ[h["cma"]]]
+           if h["cma"] and h["cd"] not in crosswalk[h["cma"]]["members"] + succ[h["cma"]]
+           and given.get((h["q"], h["r"])) != h["cma"]]
     assert not bad, bad[:5]
+
+
+def test_every_metro_owns_a_national_hex(national, crosswalk):
+    """E17: a metro with no hex centre in its municipalities gets the nearest hex outside every metro, disclosed."""
+    owners = {h["cma"] for h in national["hexes"] if h["cma"]}
+    assert owners == set(crosswalk), sorted(set(crosswalk) - owners)
+    by_q = {(h["q"], h["r"]): h for h in national["hexes"]}
+    for uid, v in national["meta"].get("metro_nearest_hex", {}).items():
+        h = by_q[(v["q"], v["r"])]
+        assert h["cma"] == uid and h["cd"] == v["cd"], uid
+        assert h["cd"] not in crosswalk[uid]["members"], uid  # only listed when no member has a centre
+        assert v["dist_km"] <= national["meta"]["spacing_m"] / 1000, uid
+        assert sum(1 for x in national["hexes"] if x["cma"] == uid) == 1, uid
 
 
 @pytest.mark.parametrize("city", GOLDEN["canary_metros"], ids=lambda c: c["name"])

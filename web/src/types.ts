@@ -70,6 +70,8 @@ export interface Grid {
     biome_order?: string[];
     members?: string[];
     area_check?: { max_rel_dev_pct: number };
+    /** E17: metros with no hex centre in their municipalities, given the nearest hex outside every metro. */
+    metro_nearest_hex?: Record<string, { q: number; r: number; cd: string; dist_km: number; rule: string }>;
   };
   columns: GridColumns;
 }

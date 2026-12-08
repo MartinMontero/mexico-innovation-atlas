@@ -60,6 +60,12 @@ func _shape(b: Dictionary) -> void:
 	var g: HexGrid = b["grid"]
 	_check("grid count matches meta", g.count == int(g.meta.get("count", -1)), [g.count, g.meta.get("count")])
 	_check("grid has biome_order", g.meta.get("biome_order", []).size() == 9)
+	var mnh: Dictionary = g.meta.get("metro_nearest_hex", {})
+	var mnh_ok := true
+	for uid in mnh:
+		var row: int = g.index.get(Vector2i(int(mnh[uid]["q"]), int(mnh[uid]["r"])), -1)
+		mnh_ok = mnh_ok and row >= 0 and g.cma[row] == uid
+	_check("E17: every nearest-hex metro labels its hex", mnh_ok and I18n.t("nearestHex", "es") != "nearestHex", mnh)
 	_check("hex geometry: centre of (0,0) is origin", HexGeo.center(0, 0, g.d) == Vector2.ZERO)
 	var ok_round := true
 	for i in range(0, g.count, 97):

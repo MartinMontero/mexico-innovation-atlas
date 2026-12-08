@@ -457,7 +457,9 @@ export function HexMap({ bundle, lens, lang, selection, highlight, inset, fitReq
     if (lens.metric && lens.level === "cma" && cma) value = formatMetric(lens.metric, cma.metrics[lens.metric], lang);
     // State lenses read the er record, which carries every state metric (pr holds the macro subset).
     if (lens.metric && lens.level === "pr" && er) value = formatMetric(lens.metric, er.metrics[lens.metric], lang);
-    return { name, prName, value };
+    const given = cma ? grid.meta.metro_nearest_hex?.[cma.id] : undefined;
+    const note = given && given.q === cols.q[i] && given.r === cols.r[i] ? t("nearestHex", lang) : "";
+    return { name, prName, value, note };
   })();
 
   return (
@@ -484,6 +486,7 @@ export function HexMap({ bundle, lens, lang, selection, highlight, inset, fitReq
           <strong>{tip.name}</strong>
           <span>{tip.prName}</span>
           {tip.value && <span className="map-tip-value">{tip.value}</span>}
+          {tip.note && <span>{tip.note}</span>}
         </div>
       )}
     </div>

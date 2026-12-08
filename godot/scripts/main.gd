@@ -416,6 +416,9 @@ func _hex_tooltip(g: HexGrid, i: int) -> String:
 	elif er != null:
 		lines.append(I18n.region_name(str(er["name"]), lang))
 	lines.append(I18n.province_name(pr, lang))
+	var given: Variant = g.meta.get("metro_nearest_hex", {}).get(cma_id) if cma_id != "" else null
+	if given != null and int(given["q"]) == g.q[i] and int(given["r"]) == g.r[i]:
+		lines.append(I18n.t("nearestHex", lang))
 	if lens.metric != "" and lens.level == "cma" and cma != null:
 		lines.append(I18n.pick(I18n.METRIC_LABELS, lens.metric, lang) + I18n.colon(lang) + " " + I18n.format_metric(lens.metric, cma["metrics"].get(lens.metric), lang))
 	elif lens.metric != "" and lens.level == "pr":

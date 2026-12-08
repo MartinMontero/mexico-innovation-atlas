@@ -90,7 +90,9 @@ Nothing is ever substituted. Workers append entries automatically through `pipel
   and Campeche successors separately; it still counts 24059, 25019 and 25020 in their parents. Audit 3 re-derived it.
 
 - **2026-12-08 · Atitalaquia (13.3.03) has no national hex** (audit 3 m4): no 10 km hex centre falls in its two
-  municipalities; it shows in the Centre 5 km inset. Open as MISSING_WORK E17.
+  municipalities; it shows in the Centre 5 km inset. Resolved the same day (MISSING_WORK E17): it now takes the
+  nearest hex outside every metro, hex (-22, 103) in 13005, 4.76 km away, listed in the grid meta and marked
+  "nearest hex" in the tooltip.
 
 ## Notes on sources that work
 

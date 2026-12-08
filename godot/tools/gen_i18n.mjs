@@ -80,7 +80,7 @@ const GODOT_UI = {
 };
 
 // Keys the Godot client reads (the current i18n.gd UI keys), in this order.
-const KEYS = ("title subtitle4x lens language view2d close loading loadError selectHint zoomIn zoomOut home detail10 hiddenLens " +
+const KEYS = ("title subtitle4x lens language view2d close loading loadError selectHint zoomIn zoomOut home detail10 hiddenLens nearestHex " +
   "estimated notAvailable na pending cma ca er pr economy business science chain unavailableData stageScores outcome " +
   "notComputable patentsFunding wonders beacons beaconNote govHq govHqRegion coverage aiCompute aiComputeCredit checked " +
   "precisionCentroid sourceShow sourceTitle fetched openSource vintage noProvenance sources sourcesIntro builtAt knownGaps " +

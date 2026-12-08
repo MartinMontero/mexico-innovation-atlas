@@ -20,6 +20,7 @@ const UI := {
 	"home": {"es": "Ver todo México", "en": "Fit Mexico"},
 	"detail10": {"es": "Detalle a 5 km", "en": "5 km detail"},
 	"hiddenLens": {"es": "Aún no se muestra", "en": "Not shown yet"},
+	"nearestHex": {"es": "Hexágono más cercano: ningún centro de la malla de 10 km cae en sus municipios", "en": "Nearest hex: no 10 km grid centre falls in its municipalities"},
 	"estimated": {"es": "estimación", "en": "estimated"},
 	"notAvailable": {"es": "No disponible", "en": "Not available"},
 	"na": {"es": "N/D", "en": "N/A"},

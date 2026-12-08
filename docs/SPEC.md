@@ -74,6 +74,10 @@ listed, disabled and with its reason, never with substitute numbers.
   (15); barren (16, 19); urban (17); water (18). 30 coastal hexes (0.13%) whose every sample falls on the raster's
   no-data area have no class and render as no data (`biome_missing: -1`), never a guessed class.
 - **Every metro gets a city hex**, so metros smaller than a hex still appear.
+- **Every metro owns at least one national hex (E17).** A metro whose member municipalities contain no 10 km hex
+  centre takes the hex nearest its representative point among the hexes outside every metro; no other metro loses a
+  hex. The hex keeps its true municipality, the grid meta lists it (`metro_nearest_hex`), and its tooltip says
+  "nearest hex". Today this is one metro: Atitalaquia (13.3.03), on a hex in 13005, 4.76 km from its point.
 
 ### 4.1 Web app
 

@@ -338,6 +338,39 @@ def city_hexes(hexes, d):
     return out
 
 
+def give_hexless_metros_a_hex(hexes):
+    """A metro whose member municipalities contain no hex centre takes the nearest hex outside every metro.
+
+    The hex keeps its true municipality (cd); only its metro label changes, and the change is listed in the grid
+    meta so the map and the data say so. A hex already labelled with another metro is never taken.
+    """
+    _, geoms, feats = load_layer("metro", "metro_id")
+    by_uid = {}
+    for g, f in zip(geoms, feats):
+        by_uid.setdefault(f["properties"]["metro_id"], []).append(g)
+    owners = {h["cma"] for h in hexes if h["cma"]}
+    xs = np.array([h["x"] for h in hexes])
+    ys = np.array([h["y"] for h in hexes])
+    free = np.array([h["cma"] is None for h in hexes])
+    given = {}
+    for uid in sorted(by_uid):
+        if uid in owners:
+            continue
+        g = shapely.union_all(by_uid[uid])
+        largest = max(getattr(g, "geoms", [g]), key=lambda p: p.area)
+        pt = largest.representative_point()
+        d2 = np.where(free, (xs - pt.x) ** 2 + (ys - pt.y) ** 2, np.inf)
+        i = int(np.argmin(d2))
+        hexes[i]["cma"] = uid
+        free[i] = False
+        given[uid] = {"q": hexes[i]["q"], "r": hexes[i]["r"], "cd": hexes[i]["cd"],
+                      "dist_km": round(math.sqrt(float(d2[i])) / 1000, 2),
+                      "rule": "no hex centre falls in the metro's municipalities; nearest hex outside every metro"}
+        print(f"  national: metro {uid} has no hex centre; gave it hex ({hexes[i]['q']},{hexes[i]['r']}) "
+              f"in {hexes[i]['cd']}, {given[uid]['dist_km']} km from its point")
+    return given
+
+
 def corridor_clip(names):
     _, geoms, feats = load_layer("metro", "metro_id")
     wanted = set(names)
@@ -366,6 +399,9 @@ def main() -> int:
             "area_check": area_check(x, y, d), "biomes": BIOMES,
             "biome_source": "CEC NALCMS 2020 v2 legend (data/raw/cec/nalcms2020/)",
             "land_rule": "hex centre inside an INEGI MG 2024 state polygon"}
+    given = give_hexless_metros_a_hex(hexes)
+    if given:
+        meta["metro_nearest_hex"] = given
     cities = city_hexes(hexes, d)
     write("hex_national.json", {"meta": meta, "cities": cities, "hexes": hexes})
 
