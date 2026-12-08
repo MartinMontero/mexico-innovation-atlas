@@ -17,8 +17,8 @@
    "en": "GDP per person"
   },
   "text": {
-   "es": "Campeche tiene el PIB por persona más alto (497,197 pesos de 2018 en 2024), 7.7 veces el de Chiapas (64,278).",
-   "en": "Campeche has the highest GDP per person (497,197 2018 pesos in 2024), 7.7× that of Chiapas (64,278)."
+   "es": "Campeche tiene el PIB por persona más alto (497,197 pesos de 2018 en 2024 (cifras revisadas)), 7.7 veces el de Chiapas (64,278).",
+   "en": "Campeche has the highest GDP per person (497,197 2018 pesos in 2024 (revised figures)), 7.7× that of Chiapas (64,278)."
   },
   "caveat": {
    "es": "Pesos constantes de 2018; población de CONAPO del mismo año. En Campeche la minería, incluida la extracción de petróleo, aporta 61.3 % del valor agregado.",
@@ -33,22 +33,22 @@
    "level": "cma",
    "ids": [
     "20.1.01",
-    "30.1.03"
+    "23.2.03"
    ]
   },
-  "year": "2023 (CE 2024) / pop 2020",
+  "year": "2023 (CE 2024) / pop 2023",
   "source": "INEGI Censos Económicos 2024, SCIAN 51 + 54 + 334",
   "title": {
    "es": "Unidades intensivas en conocimiento",
    "en": "Knowledge-intensive businesses"
   },
   "text": {
-   "es": "Oaxaca tiene 2.03 unidades económicas de información, servicios profesionales, científicos y técnicos, y fabricación de equipo de cómputo por cada 1,000 habitantes, 3.8 veces la tasa de Minatitlán (0.54).",
-   "en": "Oaxaca has 2.03 information, professional, scientific and technical, and computer manufacturing establishments per 1,000 people, 3.8× the rate in Minatitlán (0.54)."
+   "es": "La metrópoli de Oaxaca tiene 1.93 unidades económicas de información, servicios profesionales, científicos y técnicos, y fabricación de equipo de cómputo, comunicación y electrónico por cada 1,000 habitantes, 3.9 veces la tasa de la metrópoli de Playa del Carmen (0.50).",
+   "en": "The Oaxaca metropolis has 1.93 information, professional, scientific and technical, and computer and electronic product manufacturing establishments per 1,000 people, 3.9× the rate in the Playa del Carmen metropolis (0.50)."
   },
   "caveat": {
-   "es": "Cuenta establecimientos (unidades económicas), no empresas; población del Censo 2020.",
-   "en": "Counts establishments (economic units), not firms; 2020 Census population."
+   "es": "Cuenta establecimientos (unidades económicas), no empresas; metrópolis puntuadas; población de 2023.",
+   "en": "Counts establishments (economic units), not firms; scored metropolises; 2023 population."
   }
  },
  {
@@ -73,8 +73,8 @@
    "en": "Institutions in Ciudad de México produced 1,440 distinct works per 100,000 people in 2021-2025; those in Chiapas, 60."
   },
   "caveat": {
-   "es": "Los organismos de gobierno con sede en una capital se reportan como totales de gobierno; las redes nacionales se cuentan por sus planteles.",
-   "en": "Government bodies based in a capital are reported as government totals; national networks are counted through their campuses."
+   "es": "Los organismos de gobierno con sede en una metrópoli con capital estatal se reportan como totales de gobierno, no se acreditan al estado; los sistemas con varios planteles se acreditan a la ciudad de su sede; en los estados más grandes solo se cuentan las 100 instituciones más activas, así que su total es un mínimo.",
+   "en": "Government bodies located in a metropolis with a state capital are reported as government totals, not credited to the state; multi-campus systems are credited to their head office's city; in the largest states only the 100 most active institutions are counted, so their totals are lower bounds."
   }
  },
  {

@@ -1,6 +1,6 @@
 # Missing work, unreachable sources and owner requests
 
-The complete open list for the Mexico Innovation Atlas (Atlas de la Innovación en México), as of 2026-12-07.
+The complete open list for the Mexico Innovation Atlas (Atlas de la Innovación en México), as of 2026-12-08.
 Nothing is left off this list: every source that failed, every layer that is switched off, every record or file the
 build leaves out, every check not yet run and everything the owner must provide is here, with direct links.
 Nothing blocked was ever replaced with substitute or estimated numbers.
@@ -22,9 +22,9 @@ or developer, from this repository. **Retry** = try again later.
 | 4X view | https://mexico-innovation-atlas.these3remain.workers.dev/godot/ |
 | Ask API | `POST /api/ask`, switched on (`ASK_ENABLED=true` at deploy) |
 | Cloudflare resources (own, not shared with the Canadian atlas) | Vectorize `atlas-mx-ask` (1024, cosine); D1 `atlas-mx-ask` `bf3df9a9-5032-4a96-b528-9caeee8b6906`; KV `atlas-mx-ask` `6db69b88edd3475b97bfffbc753864bd`; rate limiter 6/60 s |
-| Ask index | 3,838 corpus entries (rebuilt after this report changed); Vectorize applies updates in the background |
-| Gates | pytest 96 passed; vitest 598 passed; web build clean; Godot checks 106 passed |
-| Phase | `docs/PHASE.txt` = 4. **Phase 2 (independent audit) and Phase 5 (browser audit) have not run.** |
+| Ask index | Corpus 4,771 entries (with REGPAT and SNII cards), embedded 2026-12-08 by `npm run chat:index` (2,241 changed); Vectorize was still applying the mutations when this was written ([E7](#2-engineering-work-still-open)) |
+| Gates (2026-12-08) | pytest 100 passed; vitest 598 passed; web build clean; Godot checks 108 passed; preservation 97/97 fixity |
+| Phase | `docs/PHASE.txt` = 4. **Phase 2 independent audit: done twice** ([qa/VERIFICATION_REPORT.md](../qa/VERIFICATION_REPORT.md), [qa/VERIFICATION_REPORT_2.md](../qa/VERIFICATION_REPORT_2.md)): 0 critical findings; every data layer carries its audit verdict. **Phase 5 (browser audit) has not run.** |
 
 ---
 
@@ -34,19 +34,22 @@ or developer, from this repository. **Retry** = try again later.
 |---|---|---|---|---|
 | O1 | **Cesium ion token** for the 3D globe | https://ion.cesium.com/tokens | Create a read-only token restricted to `https://mexico-innovation-atlas.these3remain.workers.dev`. Put it in git-ignored `web/.env.local` as in [CESIUM.md](CESIUM.md); then redeploy. The Canadian token cannot be reused: it is restricted to the Canadian site's URL. | The "3D globe" view; today it says it is not configured |
 | O2 | **Feedback target** (C10) | — | Give a mailto address or form URL for `FEEDBACK_URL` in `web/src/config.ts`. | "Send a suggestion" on How to read |
-| O3 | **SNII register** (SECIHTI S191), latest semester | https://repodatos.atdt.gob.mx/api_update/secretaria_ciencia_tecnologia/sistema_nacional_investigadoras_investigadores_snii_s191/s191_snii_01s_2026.csv<br>Dataset page: https://www.datos.gob.mx/dataset/sistema_nacional_investigadoras_investigadores_snii_s191 | Download in a browser; register with `.venv\Scripts\python -m pipeline.sources.owner_files <file>`. Earlier semesters on the same page: `s191_snii_2s_2025.csv`, `s191_snii_1s_2025.csv`. | `research_chairs` lens; SNII indicator in Science |
-| O4 | **SNII annual beneficiaries 2025** (S191 programme file) | https://repodatos.atdt.gob.mx/api_update/secretaria_ciencia_tecnologia/programas_presupuestarios/base_snii-s191_2025.csv<br>Dataset page: https://www.datos.gob.mx/dataset/programas_presupuestarios | Same as O3 (cross-check of O3; 2019–2024 files are on https://www.datos.gob.mx/dataset/programas_presupuestarios_conahcyt). | Audit of O3 |
-| O5 | **CONAPO population projections** (`pobproy_quinq1.csv`) | https://www.datos.gob.mx/dataset/f2b9b220-3ef7-4e3a-bde6-87e1dac78c6a/resource/3c3092be-583e-4490-8c23-67ef9a64b198/download/pobproy_quinq1.csv (redirects to repodatos)<br>Dataset page: https://www.datos.gob.mx/dataset/proyecciones-de-poblacion | Download and register. **Open question:** the catalog search did not show which file holds CONAPO's municipal series ("Reconstrucción y proyecciones de la población de los municipios de México 1990-2040"); if `pobproy_quinq1` is not municipal, the municipal file still has to be located. | Metro per-100k science; 2021–2025 and 2024+ metro populations |
-| O6 | **Metrópolis de México 2020** open files (CSV + SHP) | Dataset page: https://www.datos.gob.mx/dataset/metropolis_mexico_2020<br>https://www.datos.gob.mx/dataset/da65ccd9-888c-4ce8-b3b5-6bd867be344d/resource/6f57ab97-d1df-4768-beb8-c929c2449923/download/municipios_poblacion.csv<br>https://www.datos.gob.mx/dataset/da65ccd9-888c-4ce8-b3b5-6bd867be344d/resource/e7284215-f596-4025-9b5d-67c12eb84a4f/download/municipios_tipologia.csv<br>https://www.datos.gob.mx/dataset/da65ccd9-888c-4ce8-b3b5-6bd867be344d/resource/a345dcac-4e9c-461f-a8cf-1abb2e4d6567/download/metropolis_poblacion.csv<br>https://www.datos.gob.mx/dataset/da65ccd9-888c-4ce8-b3b5-6bd867be344d/resource/622497d1-7a92-43e1-8279-e8c286889509/download/metropolis_caracteristicas.csv<br>https://repodatos.atdt.gob.mx/CONAPO/metropolis_mexico/metropolis_2020.zip | Download and register. The crosswalk is parsed from the official PDF today; these files let an auditor check it independently. | Phase 2 check of the 92-metro crosswalk |
+| O3 | **SNII register** (SECIHTI S191), latest semester | https://repodatos.atdt.gob.mx/api_update/secretaria_ciencia_tecnologia/sistema_nacional_investigadoras_investigadores_snii_s191/s191_snii_01s_2026.csv<br>Dataset page: https://www.datos.gob.mx/dataset/sistema_nacional_investigadoras_investigadores_snii_s191 | **Done 2026-12-07.** Downloaded in the owner's own Chrome by Claude in Chrome at the owner's request; registered with `owner_files --agent`. Built by state (`pipeline/builders/owner_inputs.py`): 45,323 of 47,999 members placed; 2,676 with no institution. Earlier semesters (`s191_snii_2s_2025.csv`, `s191_snii_1s_2025.csv`) not downloaded. | `research_chairs` lens by state (display after the audit verdict) |
+| O4 | **SNII annual beneficiaries 2025** (S191 programme file) | https://repodatos.atdt.gob.mx/api_update/secretaria_ciencia_tecnologia/programas_presupuestarios/base_snii-s191_2025.csv<br>Dataset page: https://www.datos.gob.mx/dataset/programas_presupuestarios | **Done 2026-12-07.** Downloaded in the owner's own Chrome by Claude in Chrome at the owner's request; registered with `owner_files --agent`. Weak cross-check: 40,730 of 44,835 rows have no state. 2019–2024 files (https://www.datos.gob.mx/dataset/programas_presupuestarios_conahcyt) not downloaded. | Audit of O3 |
+| O5 | **CONAPO population projections** (`pobproy_quinq1.csv`) | https://www.datos.gob.mx/dataset/f2b9b220-3ef7-4e3a-bde6-87e1dac78c6a/resource/3c3092be-583e-4490-8c23-67ef9a64b198/download/pobproy_quinq1.csv (redirects to repodatos)<br>Dataset page: https://www.datos.gob.mx/dataset/proyecciones-de-poblacion | **Done 2026-12-07.** Downloaded in the owner's own Chrome by Claude in Chrome at the owner's request; registered with `owner_files --agent`. It is the municipal series (2,475 municipalities, 1990–2040) and sums exactly to the state projections. | Metro per-100k science; metro rates on CONAPO population (built) |
+| O6 | **Metrópolis de México 2020** open files (CSV + SHP) | Dataset page: https://www.datos.gob.mx/dataset/metropolis_mexico_2020<br>https://www.datos.gob.mx/dataset/da65ccd9-888c-4ce8-b3b5-6bd867be344d/resource/6f57ab97-d1df-4768-beb8-c929c2449923/download/municipios_poblacion.csv<br>https://www.datos.gob.mx/dataset/da65ccd9-888c-4ce8-b3b5-6bd867be344d/resource/e7284215-f596-4025-9b5d-67c12eb84a4f/download/municipios_tipologia.csv<br>https://www.datos.gob.mx/dataset/da65ccd9-888c-4ce8-b3b5-6bd867be344d/resource/a345dcac-4e9c-461f-a8cf-1abb2e4d6567/download/metropolis_poblacion.csv<br>https://www.datos.gob.mx/dataset/da65ccd9-888c-4ce8-b3b5-6bd867be344d/resource/622497d1-7a92-43e1-8279-e8c286889509/download/metropolis_caracteristicas.csv<br>https://repodatos.atdt.gob.mx/CONAPO/metropolis_mexico/metropolis_2020.zip | **Done 2026-12-07.** Downloaded in the owner's own Chrome by Claude in Chrome at the owner's request; registered with `owner_files --agent`. The crosswalk is still parsed from the PDF; the audit matched all 92 memberships. A builder check against these CSVs is not written (E14). | Phase 2 check of the 92-metro crosswalk |
 | O7 | **SECIHTI project funding (F002, F003)** | No F002/F003 dataset found in the datos.gob.mx catalog (searched 2026-12-07). SECIHTI publishes F003 project lists as PDFs: https://secihti.mx/wp-content/uploads/tecnologias_e_innovacion/proy-sin-mediar-conv/2024/Proyectos_CRIP_2022-2024.pdf, https://secihti.mx/wp-content/uploads/convocatorias/proyectos_sin_mediar_convocatoria/2025/Proyectos_DGSNIC_2025.pdf, https://secihti.mx/wp-content/uploads/tecnologias_e_innovacion/proy-sin-mediar-conv/2026/Proyectos_DGSNIC_2026.pdf | **Decide** whether these PDF lists are an acceptable source (they need institution → place matching, and their amounts and coverage must be checked), or name the dataset you meant. | `research_funding_per_capita`; part of the chain's Science stage |
-| O8 | **OECD REGPAT archives** (.7z) | https://webfs-sti.oecd.org/files/STI-PIE/IP_DATA/2026_2/ | The server answers scripts with HTTP 403 and a "Just a moment…" bot challenge (re-checked 2026-12-07). Download in a browser; register with `pipeline.sources.oecd_files`. | `intl_patents` by state (after E4) |
+| O8 | **OECD REGPAT archives** (.7z) | https://webfs-sti.oecd.org/files/STI-PIE/IP_DATA/2026_2/ | **Done 2026-12-07.** The owner's 2026-12-06 browser download (same August 2026 edition, made for the Canadian atlas) was registered with `pipeline.sources.oecd_files`. The server still answers scripts with 403. | `intl_patents` by state (built; display after the audit verdict) |
 | O9 | **SECIHTI context files** (optional) | https://www.datos.gob.mx/dataset/personas_beneficiarias_becas_s190 · https://www.datos.gob.mx/dataset/investigadoras_investigadores_mexico_iixm | Download only if you want scholarships (S190) or IIxM researchers as context; nothing displays them today. | Context only |
 | O10 | **Ruling: what may stay out of git** (see §5) | — | Today `data/raw/` (1.54 GB), the large processed caches, secrets and build output are not in the repository, as CLAUDE.md requires. Confirm, or say what you want stored and where (for example Git LFS or an R2 bucket for `data/raw/`). | Reproducible clone |
 | O11 | **Ruling: government science rule** | — | National institutes based in state capitals (in Cuernavaca, Hermosillo, Ciudad de México and others) are reported as government totals, not credited to the city: 67 records, 57,354 own works. Confirm or change. | Science counts |
 | O12 | **Ruling: multi-campus systems** | — | Tecnológico de Monterrey, TecNM and UNAM campuses recorded under one OpenAlex institution are credited to the head office's city. Confirm the disclosure, or ask for a campus-level crosswalk. | Science counts |
 | O13 | **Ruling: Ask policy documents** | Candidates: [CHAT.md](CHAT.md#policy-documents) | Approve or reject each. The approved list in `pipeline/sources/policy_docs.py` is empty, so Ask answers from atlas data and method pages only. | Policy answers in Ask |
-| O14 | **Ruling: Ask stays on before its evaluation?** | — | Ask was switched on at the first deploy for parity with the Canadian site. Its 40-question evaluation (E6) has not run. Every answer passes the number/place/vintage checker or shows sources only. Say whether to keep it on or redeploy with `ASK_ENABLED=false` until E6 passes. | Release gate in [CHAT.md](CHAT.md) |
+| O14 | **Ruling recorded 2026-12-07: Ask stays on** before its evaluation | — | The owner decided to keep Ask switched on (`ASK_ENABLED=true`) while the 40-question evaluation (E6) and the Phase 2 audit (E1) are outstanding. Every answer still passes the number/place/vintage checker or shows sources only. No action left. | — |
 | O15 | **Wrangler login refresh** (optional) | — | `npx wrangler login` warns that the token lacks `k2.read`, `k2.write` and `billing:write`. None is used by this project; deploys work. | — |
+| O16 | **A person's read of the Ask evaluation** | [qa/ask_eval_2026-12.md](../qa/ask_eval_2026-12.md), raw `qa/ask_eval_*.json` | README step 6 asks a person to compare every figure in every shown answer with its cited entry. Claude did this (0 wrong figures, both models); a person has not. | Sign-off of E6 |
+| O17 | **Ruling: PCT in the chain's Patents stage** | — | The chain's Patents stage uses domestic (IMPI) applications, as Canada uses CIPO; IMPI has no table by place (E3), so the chain stays hidden. REGPAT PCT applications by state now exist. Decide whether PCT may stand in at state level (a method change; metros would still have no Patents value). | `innovation_chain` at state level |
+| O18 | **Ruling: audit finding M1 (government rule)** | [qa/VERIFICATION_REPORT.md](../qa/VERIFICATION_REPORT.md) M1 | The audit measured O11's effect: CIAD (Hermosillo), INSP (Cuernavaca), CIATEJ (Guadalajara) and others are removed even from their own state; Sonora could move from 14th to 6th on works per 100k. Answer O11 with this in view. | Science counts |
 
 ---
 
@@ -54,17 +57,22 @@ or developer, from this repository. **Retry** = try again later.
 
 | # | Item | Direct link | Next step | Done when |
 |---|---|---|---|---|
-| E1 | **Independent audit (Phase 2).** Every displayed layer says "independent re-audit pending". | — | A reviewer who did not write the builders re-derives the 16 canary metros and 10 hand-picked metros from `data/raw/`, writes `qa/VERIFICATION_REPORT.md`, adds an `"audit"` key per passing layer. | 0 critical findings |
-| E2 | **Business births (EDN).** The docs pointed to `/programas/edn/`, which answers 403; the programme is at `/programas/dn/`. Latest edition: EDN 2019-2023 (May 2019 vs May 2023), with "Indicadores demográficos" tables. | https://www.inegi.org.mx/programas/dn/2023/#tabulados | The table links are drawn by the page's script; find the file addresses, check the geography (state or national), fetch in `mx_economy.py`, build `business_opening_rate` labelled "births". | Startups stage has two indicators, or the geography gap is recorded |
+| E1 | **Independent audit (Phase 2). Done 2026-12-08**, twice, by agents that did not write the builders: audit 1 (0 critical, 2 major, 13 minor) and audit 2 on the rebuilt bundle (0 critical, 3 major, 9 minor). MJ1 (3-decimal display) and MJ2 (gating of hidden layers in the inspector and scores) are fixed; M1 waits on O11/O18; open minors are E15 and E16. Changes made after audit 2 are listed in its §9. | [qa/VERIFICATION_REPORT_2.md](../qa/VERIFICATION_REPORT_2.md) | A person may re-run the audit on the final bundle (the agents audited a bundle that later changed in labels, notes and display code, not in displayed values). | Done |
+| E2 | **Business births (EDN).** **Checked 2026-12-08:** the nine EDN 2019–2023 tables (for example https://www.inegi.org.mx/contenidos/programas/dn/2023/tabulados/edn2023_establecimientos_totales.xlsx) are for Mexico as a whole, by size and sector; none is by state or metropolis. `business_opening_rate` is N/A with that reason. | https://www.inegi.org.mx/programas/dn/2023/#tabulados | Only if INEGI publishes a regional edition (or earlier EDN editions prove to have state tables: not checked). | Geography gap recorded |
 | E3 | **IMPI patents by state.** The "IMPI en cifras" page today holds one PDF (an IP Key impact study). Government indicator sheets cite an IMPI series "Solicitudes de invenciones de mexicanos por entidad federativa, 1993–2T 2021", so a state series existed. | https://www.gob.mx/impi/documentos/instituto-mexicano-de-la-propiedad-industrial-en-cifras-impi-en-cifras | Locate the current file (IMPI statistics, SIGA, a transparency request). Use it only from IMPI itself, never from press or secondary sites; state its address basis and its last period. | `patents_ip` displays, or the absence is confirmed with IMPI |
-| E4 | **REGPAT region builder for Mexico.** | — | After O8: port the Canadian `regpat.py` to Mexican TL2 regions (states). Metros stay N/A unless REGPAT has a finer key. | `intl_patents` by state |
-| E5 | **ENDUTIH 2024.** The programme page answers 200; on 2026-12-07 its open data were listed as pending. | https://www.inegi.org.mx/programas/endutih/2024/ | Retry; it gives state estimates only, so it adds a state series and does not replace the census values. | State series added or still pending |
-| E6 | **Ask evaluation** (40 questions, 20 Spanish, 20 English). | [web/worker/eval/README.md](../web/worker/eval/README.md) | Run once (it spends the account's daily Workers AI allowance), read every answer against its cited source, set `MIN_SCORE` for this corpus (0.45 is the Canadian value). Save results under `qa/`. Two live spot checks on 2026-12-07 (Nuevo León GDP per person; Monterrey distinct works) returned the bundle's exact values with citations; that is not the evaluation. | Results in `qa/`; O14 answered |
-| E7 | **Vectorize catch-up check.** | — | `npx wrangler vectorize info atlas-mx-ask` should report 3,838 vectors. | vectorCount = 3,838 |
+| E4 | **REGPAT region builder for Mexico.** **Done 2026-12-07** (`pipeline/builders/regpat.py`): PCT 2019–2023 (91% of Mexican inventor shares placed), EPO 2018–2022 (95%). REGPAT's sub-state regions are not metros, so metros are N/A. | — | — | Done |
+| E5 | **ENDUTIH 2024.** **Checked 2026-12-08:** state tables exist, for example households with ICT by state https://www.inegi.org.mx/contenidos/programas/endutih/2024/tabulados/2024_h2ed110.xlsx and households with internet by connection type, by state, `.../2024_h2ed220.xlsx` (survey estimates with CVs). Not built. | https://www.inegi.org.mx/programas/endutih/2024/ | Fetch in a source worker, add a state series beside (not replacing) the 2020 census share, with its precision; needs its own audit. | State series added |
+| E6 | **Ask evaluation.** **Done 2026-12-08** ([qa/ask_eval_2026-12.md](../qa/ask_eval_2026-12.md)): 0 wrong figures for both models; Gemma 32/40, GLM 29/40; `GEN_MODEL` Gemma and `MIN_SCORE` 0.45 kept. Open: a person's read (O16) and a re-run once the new layers' cards are indexed (E13). | [web/worker/eval/README.md](../web/worker/eval/README.md) | — | Done (person's read open) |
+| E7 | **Vectorize catch-up check.** After the 2026-12-08 re-index (corpus 4,771, 2,241 changed) `wrangler vectorize info atlas-mx-ask` read 4,458 vectors, still processing. | — | Re-run `npx wrangler vectorize info atlas-mx-ask` until `vectorCount` is 4,771. | 4,771 vectors |
 | E8 | **Browser audit (Phase 5).** The live 4X view was not checked by eye: the test browser pane received no animation frames, so Godot could not advance past loading. Its engine started and fetched its first data file from the live site. The same build rendered fully on the local preview. | https://mexico-innovation-atlas.these3remain.workers.dev/godot/ | Port the Canadian Playwright checks to the Mexican presets, lenses and ids; run them against the live site; save screenshots in `qa/screenshots/`. | 0 console errors, 0 JSON 404s, 4X view renders |
 | E9 | **Godot Web export** after any change in `godot/`. | — | Export, then `godot/tests/run_checks.gd`. | `web/public/godot/` matches `godot/` |
-| E10 | **Workers AI data retention** for the Ask models. | https://developers.cloudflare.com/workers-ai/platform/privacy/ | Confirmed for the Canadian atlas on 2026-12-06; re-check before public announcement. | Confirmed for this account |
-| E11 | **Locate CONAPO's municipal projections file** (see O5). | https://www.datos.gob.mx/dataset/proyecciones-de-poblacion | Check the dataset's file list and CONAPO's site for the municipal 1990-2040 series. | Exact file named for the owner |
+| E10 | **Workers AI data retention.** **Re-checked 2026-12-08:** https://developers.cloudflare.com/workers-ai/platform/data-usage/ (modified 2026-10-16): no training on customer content; plain inference keeps no content. | — | Re-check if Ask adds AI Gateway or logging. | Done |
+| E11 | **Locate CONAPO's municipal projections file.** **Done:** `pobproy_quinq1.csv` (O5). | — | — | Done |
+| E12 | **SNII members by metropolis.** The register gives each member's accrediting institution and its state, not a municipality; UNAM, IPN and TecNM span many cities. | — | Build a campus/dependency → municipality register from official sources, then place members; until then metros are N/A. | `research_chairs` at metro level |
+| E13 | **Ask re-run after the new layers.** The evaluation ran on the corpus before REGPAT, SNII and the new metro denominators. Live spot check 2026-12-08 (index still filling): PCT for Nuevo León (es) answered 0.322 (2019-2023), correct; SNII for Querétaro (es) 47.9 (2026), correct; the same SNII question in English answered "not available", citing other metros' N/A cards (no wrong figure, wrong answer). | [web/worker/eval/README.md](../web/worker/eval/README.md) | After the layers display and `npm run chat:index`, add a few REGPAT/SNII questions and re-run Gemma. | Results in `qa/` |
+| E14 | **Crosswalk check against the SEDATU CSVs** (O6 files). | — | Add a pipeline test comparing `metro/crosswalk.json` with `municipios_tipologia.csv`. | Test passes |
+| E15 | **Audit minors left open** ([qa/VERIFICATION_REPORT.md](../qa/VERIFICATION_REPORT.md)): m10 (the state population shown is 2025, not each ratio's denominator; every value states its year), m11 (29 hexes, 0.13%, carry a neighbouring municipality label from simplified boundaries). | — | m10: show the denominator's year beside ratios; m11: label hexes on unsimplified MG 2024 polygons. | Fixed or ruled acceptable |
+| E16 | **Municipalities created after 2020** (audit 2, m4; [data/ISSUES.md](../data/ISSUES.md)): 02007 San Felipe, 04013, 12082-12085, 24059 Villa de Pozos, 25019 Eldorado, 25020 Juan José Ríos are not in the 2020 metro member lists; CONAPO lists six of them separately. | INEGI Marco Geoestadístico change notes: https://www.inegi.org.mx/temas/mg/ | Take each new municipality's parent from an official register, then add it to the parent's metro for CONAPO, CE and DENUE sums. | Metro sums cover post-2020 territory |
 
 ---
 
@@ -74,12 +82,12 @@ The project's client sends its own descriptive User-Agent and is never disguised
 
 | Source | Direct link tried | What came back | State |
 |---|---|---|---|
-| datos.gob.mx file host | https://repodatos.atdt.gob.mx/ (every file in O3–O6, O9; `www.datos.gob.mx/.../download/...` links redirect here) | HTTP 403 "Access Denied" | **Owner download** |
-| OECD REGPAT | https://webfs-sti.oecd.org/files/STI-PIE/IP_DATA/2026_2/ | HTTP 403, bot challenge page | **Owner download** |
+| datos.gob.mx file host | https://repodatos.atdt.gob.mx/ (every file in O3–O6, O9; `www.datos.gob.mx/.../download/...` links redirect here) | HTTP 403 "Access Denied" to scripts | **Done** via the owner's browser (2026-12-07) |
+| OECD REGPAT | https://webfs-sti.oecd.org/files/STI-PIE/IP_DATA/2026_2/ | HTTP 403, bot challenge page | **Done** (owner's browser download) |
 | INEGI EDN (wrong path in earlier docs) | https://www.inegi.org.mx/programas/edn/ | HTTP 403 | Use https://www.inegi.org.mx/programas/dn/ (200) |
-| INEGI EDN tables | https://www.inegi.org.mx/programas/dn/2023/#tabulados | Page 200; file links are built by script and were not extracted | **Engineer (E2)** |
+| INEGI EDN tables | https://www.inegi.org.mx/programas/dn/2023/#tabulados | Page 200; files found through INEGI's download API: national only | **Gap recorded (E2)** |
 | IMPI statistics | https://www.gob.mx/impi/documentos/instituto-mexicano-de-la-propiedad-industrial-en-cifras-impi-en-cifras | Page 200; no table by state on it | **Engineer (E3)** |
-| INEGI ENDUTIH 2024 | https://www.inegi.org.mx/programas/endutih/2024/ | Page 200; open data listed as pending | **Retry (E5)** |
+| INEGI ENDUTIH 2024 | https://www.inegi.org.mx/programas/endutih/2024/ | Page 200; state tables now published | **Engineer (E5)** |
 | SECIHTI F002/F003 open data | https://www.datos.gob.mx/api/3/action/package_search?q=F003 | No such dataset in the catalog | **Owner ruling (O7)** |
 
 ### Data that does not exist at the needed geography (not access failures)
@@ -87,12 +95,14 @@ The project's client sends its own descriptive User-Agent and is never disguised
 | Gap | Effect |
 |---|---|
 | GDP below the state (INEGI PIBE is by state only) | Metros show census gross value added instead, never mixed with GDP |
-| Venture capital by state or city (AMEXCAP and LAVCA publish national totals) | `venture_capital` lens off; `vc_per_capita` N/A |
+| Venture capital by state or city (AMEXCAP and LAVCA publish national totals) | `venture_capital` lens off; `vc_per_capita` "Not available" (blocked) |
 | Federal innovation programme recipients with locations | Track 2, `federal_reach` and `tech_funding` off |
 | High-growth enterprises (no open longitudinal register) | Not shown |
 | Innovation clusters, AI compute sites (no official list with verified locations) | `cluster_beacons`, `ai_compute` off |
 | STEM workforce (field of study only in census sample microdata) | `stem_workforce` off |
 | Patent ownership by inventor region | IP leakage warning "not assessable" |
+| Business births below the national level (EDN 2019–2023 is national only) | `business_opening_rate` N/A |
+| REGPAT and SNII below the state | `intl_patents`, `research_chairs` by state only; metros N/A |
 
 ---
 
@@ -102,11 +112,10 @@ Every feature of the Canadian atlas exists. These layers are listed in the app, 
 
 | Layer | Reason | Unblocked by |
 |---|---|---|
-| `innovation_chain` (Track 1) | Patents stage has no source; every metro and state is "not computable" | E3 or O8+E4, plus O3, O7 |
+| `intl_patents`, `research_chairs` at metro level | Displayed by state since 2026-12-08 (audit 2 verdict "by state only"); REGPAT places inventors in states, and SNII gives each member's institution state, not a municipality | E12 (SNII) |
+| `innovation_chain` (Track 1) | Patents stage has no source; every metro and state is "not computable" | E3 or O17; plus O7 |
 | Track 2 (deep tech and federal reach) | No geocoded federal recipients | — (source does not exist) |
 | `patents_ip` | IMPI table by place not found | E3 |
-| `intl_patents` | REGPAT not downloaded; builder not written | O8, E4 |
-| `research_chairs` | SNII register not downloaded | O3 |
 | `federal_reach`, `tech_funding` | No geocoded register | — |
 | `stem_workforce` | Microdata only | — |
 | `venture_capital` | No public series by place | — |
@@ -129,7 +138,9 @@ Every feature of the Canadian atlas exists. These layers are listed in the app, 
 | Establishments in education (SCIAN 61), health (62), public administration (93) | all in those sectors | Left out of the 101+ people measure (M7) | Measure note |
 | Zonas conurbadas | 22 metros | Shown, not ranked | Rankings, How to read |
 | Top-10% and AI shares on fewer than 500 works | every place under 500 works | N/A (M2) | Value notes |
-| Metro per-100k science | all 70 ranked metros | N/A until O5 (no 2021–2025 metro population) | Value notes |
+| SNII members with no institution ("Sin Institucion") | 2,676 of 47,999 | Counted, not placed | `research_chairs` caveat |
+| REGPAT inventor shares not regionalised in Mexico (MEZZZ) | 9% PCT, 5% EPO (in-window fractions) | Not placed | `intl_patents` caveat |
+| SNII and REGPAT at metro level | all 92 metros | N/A: both place people by state only | Value notes |
 
 ### 5.2 Files not in the GitHub repository
 
@@ -141,7 +152,7 @@ None of these is hidden: each is listed here with its size and how to recreate i
 | `data/raw/` | 84 files, 1,538,808,747 bytes; two files over GitHub's 100 MB limit (`mg_2024_integrado.zip` 272 MB, NALCMS `.tif` 253 MB) | CLAUDE.md git rule; GitHub file limit | Run the `pipeline.sources.*` workers and register the owner downloads. Every file, its hash and its direct link are in `data/manifest.json` (committed) and in §6 below |
 | `data/processed/boundaries/` | 19 MB | Derived from `data/raw/` | `run_phase3` |
 | `data/processed/hex/` | 3.6 MB | Full-precision grids; compact copies are committed in `web/public/data/` | `run_phase3` |
-| `data/processed/regpat/` | not created yet | REGPAT extract cache (git-ignored) | E4 |
+| `data/processed/regpat/` | 0.8 MB | REGPAT extract cache: Mexican inventor rows without names or addresses (git-ignored) | `python -m pipeline.builders.regpat` |
 | `.env`, `web/.env.local` | — | Secrets (OpenAlex key, Cesium token). No `.env` is present in this checkout today | Owner |
 | `.claude/state/` | — | Local hook state | — |
 | `web/node_modules/`, `web/dist/`, `web/public/cesium/`, `.venv/`, `.wrangler/` | — | Installed or built | `npm ci`, `npm run build`, `python -m venv` |
@@ -228,15 +239,28 @@ Generated from `data/manifest.json`. Each file's SHA-256 is in the manifest; `pr
 | 72 | DENUE-30 | current release | 36679031 | `data/raw/inegi/denue/denue_30_csv.zip` | https://www.inegi.org.mx/contenidos/masiva/denue/denue_30_csv.zip |
 | 73 | DENUE-31 | current release | 11748382 | `data/raw/inegi/denue/denue_31_csv.zip` | https://www.inegi.org.mx/contenidos/masiva/denue/denue_31_csv.zip |
 | 74 | DENUE-32 | current release | 7235592 | `data/raw/inegi/denue/denue_32_csv.zip` | https://www.inegi.org.mx/contenidos/masiva/denue/denue_32_csv.zip |
-| 75 | PIBE 2018 | 2003-2024 | 5108106 | `data/raw/inegi/pibe/conjunto_de_datos_pibe_csv.zip` | https://www.inegi.org.mx/contenidos/programas/pibent/2018/datosabiertos/conjunto_de_datos_pibe_csv.zip |
-| 76 | OpenAlex | snapshot | 25166768 | `data/raw/openalex/institutions_mx.json` | https://api.openalex.org/institutions?filter=country_code:MX |
-| 77 | OpenAlex | 2021-2025 | 55203 | `data/raw/openalex/metro_distinct_works_2021_2025.json` | https://api.openalex.org/works?filter=authorships.institutions.id:...,publication_year:2021-2025 |
-| 78 | OpenAlex | 2021-2025 | 45011 | `data/raw/openalex/state_distinct_works_2021_2025.json` | https://api.openalex.org/works?filter=authorships.institutions.id:...,publication_year:2021-2025 |
-| 79 | GB.XPD.RSDV.GD.ZS | 2010-2025 | 3769 | `data/raw/worldbank/GB.XPD.RSDV.GD.ZS.json` | https://api.worldbank.org/v2/country/MX/indicator/GB.XPD.RSDV.GD.ZS?format=json&per_page=100&date=2010:2025 |
-| 80 | IT.NET.USER.ZS | 2010-2025 | 3814 | `data/raw/worldbank/IT.NET.USER.ZS.json` | https://api.worldbank.org/v2/country/MX/indicator/IT.NET.USER.ZS?format=json&per_page=100&date=2010:2025 |
-| 81 | NY.GDP.MKTP.CD | 2010-2025 | 3386 | `data/raw/worldbank/NY.GDP.MKTP.CD.json` | https://api.worldbank.org/v2/country/MX/indicator/NY.GDP.MKTP.CD?format=json&per_page=100&date=2010:2025 |
-| 82 | SP.POP.SCIE.RD.P6 | 2010-2025 | 3670 | `data/raw/worldbank/SP.POP.SCIE.RD.P6.json` | https://api.worldbank.org/v2/country/MX/indicator/SP.POP.SCIE.RD.P6?format=json&per_page=100&date=2010:2025 |
-| 83 | SP.POP.TOTL | 2010-2025 | 3228 | `data/raw/worldbank/SP.POP.TOTL.json` | https://api.worldbank.org/v2/country/MX/indicator/SP.POP.TOTL?format=json&per_page=100&date=2010:2025 |
-| 84 | TX.VAL.TECH.MF.ZS | 2010-2025 | 3968 | `data/raw/worldbank/TX.VAL.TECH.MF.ZS.json` | https://api.worldbank.org/v2/country/MX/indicator/TX.VAL.TECH.MF.ZS?format=json&per_page=100&date=2010:2025 |
+| 75 | PIBE 2018 | 2003-2025 (2025 preliminary; 2024 latest revised) | 5108106 | `data/raw/inegi/pibe/conjunto_de_datos_pibe_csv.zip` | https://www.inegi.org.mx/contenidos/programas/pibent/2018/datosabiertos/conjunto_de_datos_pibe_csv.zip |
+| 76 | OECD_REGPAT_202608 | 2026-08 | 59183835 | `data/raw/oecd/OECD_REGPAT_202608/202608_EPO_IPC.7z` | https://webfs-sti.oecd.org/files/STI-PIE/IP_DATA/2026_2/OECD_REGPAT_202608/202608_EPO_IPC.7z |
+| 77 | OECD_REGPAT_202608 | 2026-08 | 288826337 | `data/raw/oecd/OECD_REGPAT_202608/202608_EPO_Inv_reg.7z` | https://webfs-sti.oecd.org/files/STI-PIE/IP_DATA/2026_2/OECD_REGPAT_202608/202608_EPO_Inv_reg.7z |
+| 78 | OECD_REGPAT_202608 | 2026-08 | 76645366 | `data/raw/oecd/OECD_REGPAT_202608/202608_PCT_IPC.7z` | https://webfs-sti.oecd.org/files/STI-PIE/IP_DATA/2026_2/OECD_REGPAT_202608/202608_PCT_IPC.7z |
+| 79 | OECD_REGPAT_202608 | 2026-08 | 209825673 | `data/raw/oecd/OECD_REGPAT_202608/202608_PCT_Inv_reg.7z` | https://webfs-sti.oecd.org/files/STI-PIE/IP_DATA/2026_2/OECD_REGPAT_202608/202608_PCT_Inv_reg.7z |
+| 80 | OECD_REGPAT_202608 | 2026-08 | 309905 | `data/raw/oecd/OECD_REGPAT_202608/REGPAT_REGIONS.txt` | https://webfs-sti.oecd.org/files/STI-PIE/IP_DATA/2026_2/OECD_REGPAT_202608/REGPAT_REGIONS.txt |
+| 81 | OpenAlex /institutions (country_code:mx) | snapshot | 25166768 | `data/raw/openalex/institutions_mx.json` | https://api.openalex.org/institutions?filter=country_code:MX |
+| 82 | OpenAlex /works (distinct, institution groups by metropolis) | 2021-2025 | 55203 | `data/raw/openalex/metro_distinct_works_2021_2025.json` | https://api.openalex.org/works?filter=authorships.institutions.id:...,publication_year:2021-2025 |
+| 83 | OpenAlex /works (distinct, institution groups by state) | 2021-2025 | 45011 | `data/raw/openalex/state_distinct_works_2021_2025.json` | https://api.openalex.org/works?filter=authorships.institutions.id:...,publication_year:2021-2025 |
+| 84 | GB.XPD.RSDV.GD.ZS | 2010-2025 | 3769 | `data/raw/worldbank/GB.XPD.RSDV.GD.ZS.json` | https://api.worldbank.org/v2/country/MX/indicator/GB.XPD.RSDV.GD.ZS?format=json&per_page=100&date=2010:2025 |
+| 85 | IT.NET.USER.ZS | 2010-2025 | 3814 | `data/raw/worldbank/IT.NET.USER.ZS.json` | https://api.worldbank.org/v2/country/MX/indicator/IT.NET.USER.ZS?format=json&per_page=100&date=2010:2025 |
+| 86 | NY.GDP.MKTP.CD | 2010-2025 | 3386 | `data/raw/worldbank/NY.GDP.MKTP.CD.json` | https://api.worldbank.org/v2/country/MX/indicator/NY.GDP.MKTP.CD?format=json&per_page=100&date=2010:2025 |
+| 87 | SP.POP.SCIE.RD.P6 | 2010-2025 | 3670 | `data/raw/worldbank/SP.POP.SCIE.RD.P6.json` | https://api.worldbank.org/v2/country/MX/indicator/SP.POP.SCIE.RD.P6?format=json&per_page=100&date=2010:2025 |
+| 88 | SP.POP.TOTL | 2010-2025 | 3228 | `data/raw/worldbank/SP.POP.TOTL.json` | https://api.worldbank.org/v2/country/MX/indicator/SP.POP.TOTL?format=json&per_page=100&date=2010:2025 |
+| 89 | TX.VAL.TECH.MF.ZS | 2010-2025 | 3968 | `data/raw/worldbank/TX.VAL.TECH.MF.ZS.json` | https://api.worldbank.org/v2/country/MX/indicator/TX.VAL.TECH.MF.ZS?format=json&per_page=100&date=2010:2025 |
+| 90 | pobproy_quinq1 | 2020-2040 | 36658654 | `data/raw/conapo/municipal/pobproy_quinq1.csv` | https://repodatos.atdt.gob.mx/api_update/conapo/proyecciones-de-poblacion/pobproy_quinq1.csv |
+| 91 | SNII-S191 | 2025 | 9616357 | `data/raw/secihti/snii/base_snii-s191_2025.csv` | https://repodatos.atdt.gob.mx/api_update/secretaria_ciencia_tecnologia/programas_presupuestarios/base_snii-s191_2025.csv |
+| 92 | SNII | 2026 (first semester) | 54840527 | `data/raw/secihti/snii/s191_snii_01s_2026.csv` | https://repodatos.atdt.gob.mx/api_update/secretaria_ciencia_tecnologia/sistema_nacional_investigadoras_investigadores_snii_s191/s191_snii_01s_2026.csv |
+| 93 | MM2020 | 2020 | 7531884 | `data/raw/sedatu/metropolis2020/metropolis_2020.zip` | https://repodatos.atdt.gob.mx/CONAPO/metropolis_mexico/metropolis_2020.zip |
+| 94 | MM2020 | 2020 | 15282 | `data/raw/sedatu/metropolis2020/metropolis_caracteristicas.csv` | https://repodatos.atdt.gob.mx/api_update/conapo/metropolis_mexico_2020/metropolis_caracteristicas.csv |
+| 95 | MM2020 | 2020 | 9531 | `data/raw/sedatu/metropolis2020/metropolis_poblacion.csv` | https://repodatos.atdt.gob.mx/api_update/conapo/metropolis_mexico_2020/metropolis_poblacion.csv |
+| 96 | MM2020 | 2020 | 57820 | `data/raw/sedatu/metropolis2020/municipios_poblacion.csv` | https://repodatos.atdt.gob.mx/api_update/conapo/metropolis_mexico_2020/municipios_poblacion.csv |
+| 97 | MM2020 | 2020 | 54768 | `data/raw/sedatu/metropolis2020/municipios_tipologia.csv` | https://repodatos.atdt.gob.mx/api_update/conapo/metropolis_mexico_2020/municipios_tipologia.csv |
 
-84 distinct files; 1,538,808,747 bytes.
+97 distinct files; 2,282,384,686 bytes.

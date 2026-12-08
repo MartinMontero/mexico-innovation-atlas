@@ -95,7 +95,7 @@ Godot 4.7 "4X view" in `godot/`, exported to `web/public/godot/`.
 
 | Stage | Indicators | State of the build |
 |---|---|---|
-| Science | OpenAlex distinct works per 100k (2021–2025); top-10% cited share; SECIHTI project funding per person; SNII members per 100k | works and share built; metro per-100k waits on CONAPO municipal projections; SECIHTI and SNII wait on owner downloads |
+| Science | OpenAlex distinct works per 100k (2021–2025); top-10% cited share; SECIHTI project funding per person; SNII members per 100k | works, per-100k and share built; SNII members per 100k built by state (no municipality in the register); SECIHTI funding has no open dataset (O7) |
 | Patents & IP | IMPI invention applications per 100k | blocked: no machine-readable table by place |
 | Startups | knowledge-intensive economic units per 1,000 (SCIAN 51, 54, subsector 334); EDN business births | units built; EDN not fetched |
 | Scale-up | VC per person; DENUE establishments with 101+ people per 10k, excluding SCIAN 61, 62, 93 | DENUE built; VC has no public series by place |
@@ -144,26 +144,26 @@ no value carries ≈. If a future layer imputes, it must carry `is_estimated: tr
 | F1, F2 | Metro and state science counts come only from `openalex/*_distinct_works_2021_2025.json` (distinct works with an author affiliated in the place). Never sum per-institution counts. |
 | N1 | Government bodies that are a jurisdiction root or are located in a metro with a state capital are reported as government totals, not credited to a place. In this build: 67 records, 57,354 own works. National institutes based in capitals are covered by this rule; the owner is asked to confirm it (MISSING_WORK O11). |
 | N3 | A metro with no located research institution shows "no research institutions located here" (N/A), never 0. |
-| N6 | 5-year flows divide by the mean 2021–2025 population. CONAPO publishes it by state; metro per-100k values stay blocked until the CONAPO municipal projections are registered, rather than using a 2020 base. |
+| N6 | 5-year flows divide by the mean 2021–2025 population: CONAPO state projections, and CONAPO municipal projections summed over members for metros (never a 2020 base). |
 | M2 | No top-10% or AI share on fewer than 500 works. |
 | M3 | Institutions located only to a state or country centroid are never placed (15 records). |
 | M7 | The scale-up measure excludes education (61), health (62) and public administration (93). |
 | F11 | Economic units are establishments ("locations"), not firms. |
-| F12 | Per-capita ratios use population of the numerator's year where it exists (state GDP per person: PIBE year ÷ CONAPO same year, checked by a test). Metro ratios use the 2020 Census until CONAPO municipal projections are registered; each value states the years it combines. |
+| F12 | Per-capita ratios use population of the numerator's year where it exists (state GDP per person: PIBE year ÷ CONAPO same year, checked by a test). Census economic units (reference 2023) use 2023 population; DENUE (2026) uses 2026; metros sum CONAPO municipal projections over members. Each value states the years it combines. |
 | Totals | INEGI total rows are matched exactly (`LOC == "0000"`, `MUN == "000"`, `CODIGO == "TOTAL DE SECTOR"`), never by prefix. |
 
 ### 5.8 Display gating
 
 A layer displays only when every data condition in `pipeline/builders/emit.py` `LAYERS` is closed (its processed
-input exists). Displayed layers carry "independent re-audit pending" until the Phase 2 audit adds an `audit` key.
+input exists). Displayed layers carry "independent re-audit pending" until the Phase 2 audit adds an `audit` key; since 2026-12-08 every displayed layer has one (`emit.AUDIT_VERDICTS`, qa/VERIFICATION_REPORT_2.md).
 
 | Layer | Display | Condition or reason |
 |---|---|---|
-| economy_gdp, business_density, science, ai_talent, digital_access, terrain | yes | — |
-| innovation_chain | no | IMPI, SNII, SECIHTI funding |
+| economy_gdp, business_density, science, ai_talent, digital_access, terrain | yes | science and ai_talent keep the government-rule caveat (audit M1, O11/O18) |
+| innovation_chain | no | IMPI, SECIHTI funding |
 | patents_ip | no | IMPI publishes no table by inventor place |
-| intl_patents | no | OECD REGPAT archives (owner download) |
-| research_chairs | no | SNII register (owner download) |
+| intl_patents | yes, by state | OECD REGPAT; metros N/A (audit 2 verdict) |
+| research_chairs | yes, by state | SNII register; metros N/A (audit 2 verdict, E12) |
 | federal_reach, tech_funding | no | no geocoded register of federal programme recipients |
 | stem_workforce | no | field of study is only in the census sample microdata |
 | venture_capital | no | no public VC series by state |
@@ -176,7 +176,7 @@ input exists). Displayed layers carry "independent re-audit pending" until the P
 | Boundaries | INEGI Marco Geoestadístico 2024 (`mg_2024_integrado.zip`) | state, municipality | Lambert conformal in the source; reprojected |
 | Metro delineation | SEDATU/CONAPO/INEGI, *Metrópolis de México 2020* (PDF) | metro → municipalities | CSV/SHP on repodatos refuse scripts; the PDF is reachable |
 | Land cover | CEC NALCMS 2020 v2, Mexico, 30 m | raster | overview read only |
-| Population | CONAPO projections (state, mid-year); INEGI Census 2020 ITER (municipal) | state; municipality | CONAPO municipal file needs an owner download |
+| Population | CONAPO projections (state and municipal, mid-year, one edition); INEGI Census 2020 ITER (municipal) | state; municipality | CONAPO municipal file is an owner download (registered 2026-12-07) |
 | GDP | INEGI PIBE, base 2018 | state | latest revised year |
 | Business | INEGI Censos Económicos 2024 (reference 2023); DENUE (November 2026 edition, 33 files) | municipality, establishment | economic units, not firms |
 | Science | OpenAlex institutions and distinct works (API key) | institution → metro/state | government, umbrella and unlocated rules |
@@ -196,7 +196,7 @@ every INEGI download is checked for the ZIP signature.
 - **HQ attribution.** National institutes in capitals are reported as government totals; multi-campus systems
   recorded under one OpenAlex institution are credited to the head office's city (for example Tecnológico de
   Monterrey).
-- **Population years.** Metro ratios use the 2020 Census population; state ratios use CONAPO for the numerator's year.
+- **Population years.** Ratios use CONAPO population of the numerator's year (metros: municipal projections summed over members); the metro "population" figure is the 2020 Census count.
 - **Conurbations are shown, not ranked.**
 - **Digital access is not AI adoption.**
 

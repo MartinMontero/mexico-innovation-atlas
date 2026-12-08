@@ -131,7 +131,7 @@ const LENSES := [
 ]
 
 const LAYER_REASON_ES := {
-	"innovation_chain": "La etapa de Patentes aún no tiene una fuente mexicana por lugar (IMPI), y dos insumos de Ciencia (SNII y financiamiento de SECIHTI) solo se publican en repodatos.atdt.gob.mx, que rechaza clientes automatizados.",
+	"innovation_chain": "La etapa de Patentes aún no tiene una fuente mexicana por lugar (IMPI), y el financiamiento de proyectos de SECIHTI (F002/F003) no está en el catálogo de datos.gob.mx.",
 	"federal_reach": "No existe un registro geocodificado de beneficiarios de programas federales de innovación.",
 	"patents_ip": "El IMPI no publica solicitudes por lugar del inventor en una tabla legible por máquina.",
 	"intl_patents": "Requiere los archivos REGPAT de la OCDE (el servidor responde 403 a los scripts; descarga del propietario).",
@@ -145,6 +145,7 @@ const LAYER_REASON_ES := {
 
 const METRIC_LABELS := {
 	"population": {"es": "Población", "en": "Population"},
+	"population_2025": {"es": "Población 2025 (proyección de CONAPO)", "en": "Population 2025 (CONAPO projection)"},
 	"population_mean_2021_2025": {"es": "Población media 2021–2025", "en": "Mean population 2021–2025"},
 	"member_municipalities": {"es": "Municipios", "en": "Municipalities"},
 	"gdp_mmxn": {"es": "PIB (millones de pesos de 2018)", "en": "GDP (millions of 2018 pesos)"},
@@ -231,7 +232,7 @@ static func is_number(v: Variant) -> bool:
 
 ## Intl.NumberFormat("es-MX" | "en-US") equivalent: both group with "," and use "." for decimals.
 static func num(v: float, _lang: String, digits: int = 0) -> String:
-	digits = clampi(digits, 0, 2)
+	digits = clampi(digits, 0, 3) # as num() in web/src/i18n.ts (REGPAT rates need 3)
 	var neg := v < 0.0
 	var s: String = ("%." + str(digits) + "f") % absf(v)
 	var parts := s.split(".")
@@ -252,12 +253,14 @@ static func num(v: float, _lang: String, digits: int = 0) -> String:
 static func decimals_for(metric: String) -> int:
 	if metric == "ki_business_locations_per_1k":
 		return 2
+	if metric in ["pct_patents_per_100k", "epo_patents_per_100k"]:
+		return 3
 	if metric in ["business_locations_per_1k", "gerd_pct_gdp", "science_top10_share_pct"]:
 		return 1
 	if metric in ["vc_per_capita", "ai_works_share_pct"]:
 		return 2
 	if metric in ["stem_share_pct", "business_opening_rate", "large_employer_locations_per_10k", "research_chairs_per_100k",
-			"patents_per_100k", "pct_patents_per_100k", "epo_patents_per_100k", "household_internet_pct", "mining_share_vab_pct"]:
+			"patents_per_100k", "household_internet_pct", "mining_share_vab_pct"]:
 		return 1
 	return 0
 
@@ -275,7 +278,7 @@ static func format_metric(key: String, m: Variant, lang: String) -> String:
 	if typeof(v) == TYPE_BOOL:
 		return "✓" if v else "—"
 	var s := num(float(v), lang, decimals_for(key))
-	return "≈ " + s if status == "estimated" else s
+	return "≈ " + s if status == "estimated" or bool(m.get("is_estimated", false)) else s
 
 
 ## Same as period() in web/src/i18n.ts.
@@ -373,4 +376,4 @@ static func compact_population(m: Variant, lang: String) -> String:
 		s = num(x / 1.0e3, lang, 0) + ("k" if lang == "en" else " mil")
 	else:
 		s = num(x, lang)
-	return "≈" + s if status == "estimated" else s
+	return "≈" + s if status == "estimated" or bool(m.get("is_estimated", false)) else s

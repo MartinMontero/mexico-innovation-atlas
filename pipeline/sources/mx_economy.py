@@ -34,7 +34,7 @@ def main(argv=None) -> int:
     argv = argv or sys.argv[1:]
     ok = bool(_get(f"{INEGI}/programas/pibent/2018/datosabiertos/conjunto_de_datos_pibe_csv.zip",
                    "inegi/pibe/conjunto_de_datos_pibe_csv.zip", "INEGI, PIB por entidad federativa (base 2018)",
-                   "PIBE 2018", "2003-2024"))
+                   "PIBE 2018", "2003-2025 (2025 preliminary; 2024 latest revised)"))
     for i, ab in enumerate(CE_ABBR, 1):
         ok &= bool(_get(f"{INEGI}/programas/ce/2024/datosabiertos/conjunto_de_datos_ce_{ab}_2024_csv.zip",
                         f"inegi/ce2024/conjunto_de_datos_ce_{ab}_2024_csv.zip",

@@ -133,17 +133,18 @@ const STATE_LENSES: Partial<Record<LensId, string>> = {
   economy_gdp: "gdp_per_capita",
   science: "science_works_per_100k",
   venture_capital: "vc_per_capita",
+  // REGPAT and the SNII register place people by state only (layers.json scope "state only").
+  research_chairs: "research_chairs_per_100k",
+  intl_patents: "pct_patents_per_100k",
 };
 
 /** Lenses that colour metropolises by one metric from regions.json. */
 const MEASURE_LENSES: Partial<Record<LensId, string>> = {
   stem_workforce: "stem_share_pct",
-  research_chairs: "research_chairs_per_100k",
   ai_talent: "ai_works_share_pct",
   digital_access: "household_internet_pct",
   tech_funding: "tech_funding_per_capita",
   patents_ip: "patents_per_100k",
-  intl_patents: "pct_patents_per_100k",
   federal_reach: "federal_reach",
 };
 

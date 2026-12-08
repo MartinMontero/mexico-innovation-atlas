@@ -282,6 +282,58 @@ def test_metro_science_per_100k_waits_on_municipal_projections(cma):
             assert m["status"] in ("blocked", "na") and m["value"] is None, r["name"]
 
 
+def test_metro_science_per_100k_uses_municipal_projections(cma, crosswalk):
+    """N6 with CONAPO municipal projections registered: works / mean 2021-2025 population of the members."""
+    path = os.path.join(PROC, "inputs", "conapo_municipal.json")
+    if not os.path.exists(path):
+        pytest.skip("CONAPO municipal projections not registered")
+    mun = load(path)["mun"]
+    for uid, r in cma.items():
+        w, s = r["metrics"].get("science_works_2021_2025"), r["metrics"]["science_works_per_100k"]
+        if s["status"] != "ok":
+            continue
+        pm = sum(sum(mun[c][str(y)] for c in crosswalk[uid]["members"]) for y in range(2021, 2026)) / 5
+        assert s["value"] == round(1e5 * w["value"] / pm, 2), r["name"]
+
+
+def test_owner_inputs_store_no_names():
+    """The SNII register names each member; the input keeps counts per state only."""
+    path = os.path.join(PROC, "inputs", "snii.json")
+    if not os.path.exists(path):
+        pytest.skip("SNII register not registered")
+    text = open(path, encoding="utf-8").read()
+    assert "cvu" not in text and "nombre" not in text and "apellido" not in text
+    d = load(path)
+    assert set(d) == {"er"} and len(d["er"]) == 32
+    assert all(set(v) == {"num", "year", "source", "note", "by_level"} for v in d["er"].values())
+
+
+def test_regpat_and_snii_are_state_only(cma, er):
+    """REGPAT and SNII place people by state: metros are N/A with a reason, never 0 or blocked once registered."""
+    for key, f in (("pct_patents_per_100k", "regpat.json"), ("epo_patents_per_100k", "regpat.json"),
+                   ("research_chairs_per_100k", "snii.json")):
+        if not os.path.exists(os.path.join(PROC, "inputs", f)):
+            continue
+        for r in cma.values():
+            v = r["metrics"][key]
+            assert v["status"] == "na" and v["value"] is None and v["note"], (r["name"], key)
+        assert all(r["metrics"][key]["status"] == "ok" for r in er.values()), key
+
+
+def test_regpat_rates_use_window_mean_population(er):
+    path = os.path.join(PROC, "inputs", "regpat.json")
+    if not os.path.exists(path):
+        pytest.skip("REGPAT not registered")
+    from pipeline.builders.metrics import conapo_states, mean_pop
+
+    rp, pop = load(path)["er"], conapo_states()
+    for sid, r in er.items():
+        for office in ("pct", "epo"):
+            y0, y1 = rp[sid][f"{office}_window"]
+            want = round(1e5 * rp[sid][f"{office}_per_year"] / mean_pop(pop[sid], y0, y1), 3)
+            assert r["metrics"][f"{office}_patents_per_100k"]["value"] == want, (r["name"], office)
+
+
 def test_large_employers_exclude_education_health_and_government():
     from pipeline.builders.metrics import LARGE_EXCLUDED
 

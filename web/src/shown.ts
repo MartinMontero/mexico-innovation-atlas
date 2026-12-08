@@ -4,7 +4,7 @@
 import type { Layers, LensId } from "./types";
 
 export const CMA_SECTIONS = {
-  economy: ["population", "member_municipalities", "vacb_mmxn", "vacb_per_worker", "household_internet_pct"],
+  economy: ["population", "population_2025", "member_municipalities", "vacb_mmxn", "vacb_per_worker", "household_internet_pct"],
   business: ["business_locations_per_1k", "ki_business_locations_per_1k", "business_opening_rate",
     "large_employer_locations_per_10k", "stem_share_pct"],
   science: ["science_works_2021_2025", "science_works_per_100k", "science_top10_share_pct", "research_funding_per_capita",

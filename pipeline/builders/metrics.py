@@ -16,9 +16,10 @@ Bundle slots (kept from the Canadian atlas so the web client, the Ask Worker and
 
 Sources and rulings (docs/SPEC.md §5):
   * Population. States: CONAPO 2023 projections (mid-year, sum of single ages and both sexes).
-    Metropolises: 2020 Census (ITER, municipal totals), because CONAPO's municipal projections are served
-    only from repodatos.atdt.gob.mx, which refuses scripted clients (data/ISSUES.md). The year is stated on
-    every value that uses it.
+    Metropolises: CONAPO's municipal projections of the same edition (data/processed/inputs/conapo_municipal.json,
+    owner download, summed over member municipalities) for every rate, as for states; the "population" record
+    stays the 2020 Census count (ITER). Without the municipal file, metro rates fall back to the 2020 Census and
+    metro per-100k science is blocked. The year is stated on every value that uses it.
   * GDP. States: PIBE (base 2018), GDP at market prices in millions of constant 2018 pesos, latest revised
     year, divided by the same-year CONAPO population (F12). PIBE is not published below the state, so a
     metropolis carries census gross value added (Censos Económicos 2024, A131A, reference year 2023) per
@@ -31,12 +32,17 @@ Sources and rulings (docs/SPEC.md §5):
     The census's size strata cannot make that exclusion: education and health are published in a confidential
     group in most metropolitan municipalities. Needs all 33 DENUE files; otherwise blocked.
   * Science. OpenAlex distinct works 2021-2025 (pipeline.sources.mx_openalex); per 100k mean 2021-2025
-    population (N6). States use CONAPO; metropolises are blocked until CONAPO municipal projections are
-    registered (owner download), because a 2020 census base would not match the 2021-2025 window.
+    population (N6), CONAPO for states and metropolises (a 2020 census base would not match the window).
     The top-10% share needs >= 500 works (M2). AI share = works whose primary topic is OpenAlex subfield 1702.
+  * SNII researchers (research_chairs_per_100k). SECIHTI's register, first semester 2026, by the state of the
+    accrediting institution (pipeline.builders.owner_inputs), per 100k CONAPO 2026 population. States only: the
+    register gives no municipality.
+  * International patents. OECD REGPAT (pipeline.builders.regpat): PCT priority years 2019-2023 and EPO
+    2018-2022, fractional by inventor, annual mean per 100k mean CONAPO population over the same years. States
+    only: REGPAT's Mexican regions are states and sub-state regions that are not metropolitan areas.
   * Digital access. Share of inhabited private dwellings with internet (ITER 2020, VPH_INTER / TVIVPARHAB).
-  * Blocked with a reason: SNII researchers, SECIHTI project funding, IMPI patents, REGPAT, VC, federal
-    reach, technology funding, STEM workforce. Not yet fetched: business births (EDN).
+  * Blocked with a reason: SECIHTI project funding, IMPI patents, VC, federal reach, technology funding, STEM
+    workforce. Business births (EDN 2019-2023) are national only, so N/A.
 
 Usage:  .venv\\Scripts\\python -m pipeline.builders.metrics
 """
@@ -67,6 +73,7 @@ CE_SRC = "INEGI, Censos Económicos 2024"
 CE_YEAR = "2023 (CE 2024)"
 ITER_SRC = "INEGI, Censo de Población y Vivienda 2020 (ITER)"
 CONAPO_SRC = "CONAPO, Proyecciones de la Población de México 2020-2070"
+CONAPO_MUN_SRC = "CONAPO, municipal population projections (pobproy_quinq1.csv, datos.gob.mx)"
 PIBE_SRC = "INEGI, PIB por Entidad Federativa (base 2018)"
 OA_SRC = "OpenAlex distinct works (pipeline.sources.mx_openalex)"
 
@@ -112,7 +119,7 @@ def conapo_states():
     iy, ic, ip = header.index("ano") if "ano" in header else 1, header.index("cve_geo"), header.index("poblacion")
     for r in rows:
         y = int(r[iy])
-        if 2020 <= y <= 2026:
+        if 2015 <= y <= 2030:
             out[f"{int(r[ic]):02d}"][y] += float(r[ip])
     return {k: dict(v) for k, v in out.items()}
 
@@ -120,6 +127,25 @@ def conapo_states():
 def mean_pop(series, y0=2021, y1=2025):
     vals = [series.get(y) for y in range(y0, y1 + 1)]
     return sum(vals) / len(vals) if all(v is not None for v in vals) else None
+
+
+INPUTS = os.path.join(PROC, "inputs")
+
+
+def load_input(name):
+    path = os.path.join(INPUTS, name)
+    return load(path) if os.path.exists(path) else None
+
+
+def conapo_metro_series(mun, members):
+    """{year: population} summed over member municipalities, or None if any member is missing."""
+    if mun is None or any(c not in mun["mun"] for c in members):
+        return None
+    out = defaultdict(float)
+    for c in members:
+        for y, v in mun["mun"][c].items():
+            out[int(y)] += v
+    return dict(out)
 
 
 def iter_2020():
@@ -281,13 +307,16 @@ def science(level):
 
 def science_metrics(row, pop_mean, mean_note=None):
     if row is None:
-        note = "no research institutions located here (OpenAlex geocodes)"  # N3: not 0, not a percentile
+        # N3: not 0, not a percentile. Audit m6: a located record with no 2021-2025 work has no row either.
+        note = "no research institutions with 2021-2025 output located here (OpenAlex geocodes)"
         return {"science_works_per_100k": na(OA_SRC, note, "2021-2025"),
                 "science_top10_share_pct": na(OA_SRC, note, "2021-2025"),
                 "ai_works_share_pct": na(OA_SRC, note, "2021-2025")}
     w, t, ai = row["distinct_works_2021_2025"], row["distinct_top10pct_works_2021_2025"], row.get("distinct_ai_works_2021_2025")
     note = (f"distinct works; top {row['institutions_queried']} of {row['institutions']} institutions "
             f"({row['coverage_pct']}% of output)")
+    if w == 0:  # audit m5: an observed zero, not a filled N/A
+        note += "; an observed zero: the located institutions here have no 2021-2025 works in OpenAlex"
     out = {"science_works_2021_2025": m(w, year="2021-2025", source=OA_SRC, note=note)}
     if pop_mean:
         out["science_works_per_100k"] = m(round(1e5 * w / pop_mean, 2), year="2021-2025", source=OA_SRC,
@@ -312,18 +341,66 @@ def science_metrics(row, pop_mean, mean_note=None):
 
 # ---------------------------------------------------------------- not yet available (data/ISSUES.md)
 
+REGPAT_SRC = "OECD, REGPAT database, August 2026"
+SNII_SRC = "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)"
+
+
+def regpat_metrics(level, uid, series, rp):
+    """International patent applications per 100k (pipeline.builders.regpat). rp is the input file or None:
+    missing means the archives are not registered, so blocked, never zero. Per 100k of the mean CONAPO population
+    over the same priority years."""
+    out = {}
+    for office, label in (("pct", "PCT international applications"), ("epo", "EPO applications")):
+        key = f"{office}_patents_per_100k"
+        window = "2019-2023" if office == "pct" else "2018-2022"
+        if rp is None:
+            out[key] = blocked("awaiting the OECD REGPAT archives (pipeline.sources.oecd_files) and its builder")
+            continue
+        if level == "cma":
+            out[key] = na(REGPAT_SRC, "REGPAT places Mexican inventors by state; its sub-state regions are not "
+                                      "metropolitan areas, so nothing is apportioned to a metropolis (see the state)",
+                          window)
+            continue
+        r = rp.get(level, {}).get(uid) or {}
+        y0, y1 = r.get(f"{office}_window", [None, None])
+        pm = mean_pop(series or {}, y0, y1) if y0 else None
+        if f"{office}_per_year" in r and pm:
+            out[key] = m(round(1e5 * r[f"{office}_per_year"] / pm, 3), year=f"{y0}-{y1}", source=REGPAT_SRC,
+                         note=r[f"{office}_note"] + f"; per 100k mean CONAPO population {y0}-{y1}")
+        else:
+            out[key] = na(REGPAT_SRC, f"no {label} row or population for this state", window)
+    return out
+
+
+def snii_metrics(level, uid, pop26, snii):
+    """SNII members per 100k (pipeline.builders.owner_inputs), states only."""
+    if snii is None:
+        b = blocked("SNII researcher register (SECIHTI) is served only from repodatos.atdt.gob.mx, which refuses "
+                    "scripted clients; owner download")
+        return {"research_chairs_per_100k": b, "research_chairs": b}
+    if level == "cma":
+        why = ("the SNII register gives the state of each member's accrediting institution, not its municipality; "
+               "multi-campus institutions cannot be placed in a metropolis (see the state)")
+        return {"research_chairs_per_100k": na(SNII_SRC, why, "2026"), "research_chairs": na(SNII_SRC, why, "2026")}
+    r = snii["er"].get(uid)
+    if r is None or not pop26:
+        n = na(SNII_SRC, "no SNII member with an institution in this state, or no population", "2026")
+        return {"research_chairs_per_100k": n, "research_chairs": n}
+    return {"research_chairs_per_100k": m(round(1e5 * r["num"] / pop26, 2), year=r["year"], source=SNII_SRC,
+                                          note=r["note"] + "; per 100k, CONAPO population 2026"),
+            "research_chairs": m(r["num"], year=r["year"], source=SNII_SRC, note=r["note"])}
+
+
 def blocked_metrics():
     return {
-        "research_chairs_per_100k": blocked("SNII researcher register (SECIHTI) is served only from "
-                                            "repodatos.atdt.gob.mx, which refuses scripted clients; owner download"),
         "research_funding_per_capita": blocked("SECIHTI project funding (F002/F003) is served only from "
                                                "repodatos.atdt.gob.mx; owner download"),
         "patents_per_100k": blocked("IMPI applications by state of the inventor are not published as a machine-"
                                     "readable table; metropolitan placement needs inventor addresses"),
-        "pct_patents_per_100k": blocked("awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"),
-        "epo_patents_per_100k": blocked("awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"),
-        "business_opening_rate": blocked("INEGI EDN business births are published by state and for selected "
-                                         "metropolitan areas; not fetched yet"),
+        # E2 (checked 2026-12-08): EDN 2019-2023's nine tables are for Mexico as a whole, by size and sector.
+        "business_opening_rate": na("INEGI, Estudio sobre la Demografía de los Negocios (EDN) 2019-2023",
+                                    "EDN publishes establishment births for Mexico as a whole (by size and sector); "
+                                    "there is no table by state or metropolis", "2019-2023"),
         "vc_per_capita": blocked("no public venture-capital series by state or metropolis (AMEXCAP publishes "
                                  "national totals)"),
         "federal_reach": blocked("no geocoded register of federal innovation programme recipients"),
@@ -355,25 +432,41 @@ def build_metros(ce, mun_iter, denue):
     xw = {f["properties"]["metro_id"]: f["properties"]
           for f in load(os.path.join(PROC, "boundaries", "metro.geojson"))["features"]}
     sci = science("cma")
+    mun = load_input("conapo_municipal.json")
+    rp, snii = load_input("regpat.json"), load_input("snii.json")
+    mun_src = CONAPO_MUN_SRC + " (sum of member municipalities)"
     out = []
     for mid, p in sorted(xw.items()):
         members = p["members"]
         it = sum_iter([mun_iter.get(c) for c in members])
         pop20 = it and it["pop"]
-        mt = {"population": m(pop20, year="2020", source=ITER_SRC, note="2020 Census, sum of member municipalities")
+        series = conapo_metro_series(mun, members)
+        pmean = mean_pop(series) if series else None
+        pop_note = "2020 Census, sum of member municipalities" + (
+            "; rates divide by CONAPO projections of the numerator's year, not by this count" if series else "")
+        mt = {"population": m(pop20, year="2020", source=ITER_SRC, note=pop_note)
               if pop20 else na(ITER_SRC, "missing municipal totals", "2020"),
-              "population_mean_2021_2025": blocked("CONAPO municipal projections are served only from "
-                                                   "repodatos.atdt.gob.mx; owner download"),
+              "population_mean_2021_2025": (m(round(pmean, 1), year="2021-2025", source=mun_src) if pmean else
+                                            blocked("CONAPO municipal projections are served only from "
+                                                    "repodatos.atdt.gob.mx; owner download")),
               "member_municipalities": m(len(members), year="2020", source="SEDATU/CONAPO/INEGI, Metrópolis de México 2020"),
               "gdp_per_capita": na(PIBE_SRC, "PIBE is published by state only; see census value added per worker",
                                    "2024"),
               "household_internet_pct": internet(it)}
-        mt.update(business_metrics(ce_sum(ce, members), pop20, "2020", ITER_SRC))
-        mt["large_employer_locations_per_10k"] = large_metric(denue, members, pop20, "2020", ITER_SRC)
-        mt.update(science_metrics(sci.get(mid), None,
+        if series:
+            mt["population_2025"] = m(round(series[2025]), year="2025", source=mun_src, note="mid-year projection")
+            mt.update(business_metrics(ce_sum(ce, members), series.get(2023), "2023", CONAPO_MUN_SRC))
+            mt["large_employer_locations_per_10k"] = large_metric(denue, members, series.get(2026), "2026",
+                                                                  CONAPO_MUN_SRC)
+        else:
+            mt.update(business_metrics(ce_sum(ce, members), pop20, "2020", ITER_SRC))
+            mt["large_employer_locations_per_10k"] = large_metric(denue, members, pop20, "2020", ITER_SRC)
+        mt.update(science_metrics(sci.get(mid), pmean,
                                   "needs a 2021-2025 municipal population (CONAPO municipal projections, owner "
                                   "download); a 2020 census base would not match the window (N6)"))
         mt.update(blocked_metrics())
+        mt.update(regpat_metrics("cma", mid, None, rp))
+        mt.update(snii_metrics("cma", mid, None, snii))
         out.append({"id": mid, "level": "cma", "cmatype": "CA" if p["type"] == "ZC" else "B",
                     "metro_type": p["type"], "name": p["name"], "pruids": p["state_ids"],
                     "members": members, "has_capital": p["has_capital"], "peer_set": p["type"] != "ZC",
@@ -387,6 +480,7 @@ def build_states(ce, state_iter, con, gdp, gdp_years, denue):
     feats = load(os.path.join(PROC, "boundaries", "state.geojson"))["features"]
     names = {f["properties"]["state_id"]: f["properties"]["name"] for f in feats}
     sci = science("er")
+    rp, snii = load_input("regpat.json"), load_input("snii.json")
     revised = [h for h in gdp_years.values() if h.endswith("<R>")]
     gdp_label = revised[-1] if revised else max(h for h in gdp_years.values() if h.isdigit())
     gyear = int(gdp_label[:4])
@@ -409,12 +503,15 @@ def build_states(ce, state_iter, con, gdp, gdp_years, denue):
                 if gv and gp else na(PIBE_SRC, "missing GDP or population", str(gyear)),
                 "household_internet_pct": internet(state_iter.get(sid))}
         mt = dict(base)
-        mt.update(business_metrics(ce_sum(ce, [sid]), p.get(2024), "2024", CONAPO_SRC))
+        # F12 (audit m1): census units of reference year 2023 per 2023 population.
+        mt.update(business_metrics(ce_sum(ce, [sid]), p.get(2023), "2023", CONAPO_SRC))
         mt["large_employer_locations_per_10k"] = large_metric(
             {k: v for k, v in (denue or {}).items() if k[:2] == sid} if denue is not None else None,
             [k for k in (denue or {}) if k[:2] == sid], p.get(2026), "2026", CONAPO_SRC)
         mt.update(science_metrics(sci.get(sid), pmean))
         mt.update(blocked_metrics())
+        mt.update(regpat_metrics("er", sid, p, rp))
+        mt.update(snii_metrics("er", sid, p.get(2026), snii))
         er.append({"id": sid, "level": "er", "name": name, "pruids": [sid], "peer_set": True, "metrics": mt})
         mn, tv = (mining.get(fold(name)) or {}).get(gdp_label), (vab.get(fold(name)) or {}).get(gdp_label)
         mining_share = (m(round(100 * mn / tv, 1), year=f"{gyear} (revised)", source=PIBE_SRC,

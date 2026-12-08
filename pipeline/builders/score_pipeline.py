@@ -52,7 +52,7 @@ SMALL_BASE = 40
 #   science   OpenAlex distinct works per 100k and top-10% share; SECIHTI project funding and SNII researchers
 #             per 100k (both blocked until the owner registers the repodatos downloads)
 #   patents   IMPI applications per 100k (blocked)
-#   startups  knowledge-intensive economic units (CE 2024) and business births (EDN, blocked)
+#   startups  knowledge-intensive economic units (CE 2024) and business births (EDN: national only, N/A)
 #   scaleup   VC (blocked) and establishments with 101+ people outside education/health/government (DENUE)
 STAGES = [
     ("science", ["science_works_per_100k", "science_top10_share_pct", "research_funding_per_capita",
@@ -75,7 +75,17 @@ def percentiles(values):
     return out
 
 
-def indicator_percentiles(regions):
+# Indicators that have their own display layer: a hidden layer's values never enter a score (audit 2, MJ2).
+GATED = {"research_chairs_per_100k": "research_chairs"}
+
+
+def hidden_indicators():
+    from pipeline.builders import emit
+
+    return {i for i, layer in GATED.items() if not emit.layer_displays(layer)}
+
+
+def indicator_percentiles(regions, hidden=frozenset()):
     """{indicator: {region_id: percentile}} over the peer set, using only status 'ok' values."""
     peers = [r for r in regions if r.get("peer_set")]
     names = {k for _, inds in STAGES for k in inds} | {"ip_retention_pct", "federal_reach"}
@@ -83,7 +93,7 @@ def indicator_percentiles(regions):
     for ind in sorted(names):  # sorted: set order varies per run (hash seed), which made rebuilds differ
         vals = {r["id"]: r["metrics"][ind]["value"] for r in peers
                 if ind in r["metrics"] and r["metrics"][ind]["status"] == "ok"}
-        out[ind] = percentiles(vals) if len(vals) >= 3 else {}
+        out[ind] = percentiles(vals) if len(vals) >= 3 and ind not in hidden else {}
     return out
 
 
@@ -91,7 +101,8 @@ def stage_scores(rid, pct, metrics):
     scores, detail = {}, {}
     for stage, inds in STAGES:
         used = {i: pct[i][rid] for i in inds if rid in pct.get(i, {})}
-        missing = {i: (metrics.get(i) or {}).get("status", "not built") for i in inds if i not in used}
+        missing = {i: ("layer hidden" if (metrics.get(i) or {}).get("status") == "ok" else
+                       (metrics.get(i) or {}).get("status", "not built")) for i in inds if i not in used}
         scores[stage] = round(sum(used.values()) / len(used), 2) if used else None
         detail[stage] = {"score": scores[stage], "indicators": used, "missing": missing,
                          "strong": scores[stage] is not None and scores[stage] > STRONG}
@@ -149,7 +160,7 @@ def track2(scores, reach, active_projects=None):
 
 def score_level(level):
     regions = json.load(open(os.path.join(PROC, "metrics", f"{level}.json"), encoding="utf-8"))
-    pct = indicator_percentiles(regions)
+    pct = indicator_percentiles(regions, hidden_indicators())
     out = []
     for r in regions:
         if not r.get("peer_set"):

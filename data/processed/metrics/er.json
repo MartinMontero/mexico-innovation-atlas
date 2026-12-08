@@ -57,17 +57,17 @@
     "note": "economic units (establishments), not firms"
    },
    "business_locations_per_1k": {
-    "value": 42.18,
+    "value": 42.72,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024 / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "economic units (establishments, not firms) per 1,000 residents"
    },
    "ki_business_locations_per_1k": {
-    "value": 1.217,
+    "value": 1.233,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024, SCIAN 51 + 54 + 334",
     "is_estimated": false,
     "note": "information, professional/scientific/technical services and computer and electronic manufacturing units per 1,000 residents"
@@ -136,14 +136,6 @@
     "is_estimated": false,
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
-   "research_chairs_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "SNII researcher register (SECIHTI) is served only from repodatos.atdt.gob.mx, which refuses scripted clients; owner download"
-   },
    "research_funding_per_capita": {
     "value": null,
     "status": "blocked",
@@ -160,29 +152,13 @@
     "is_estimated": false,
     "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
    },
-   "pct_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
-   "epo_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
    "business_opening_rate": {
     "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "status": "na",
+    "year": "2019-2023",
+    "source": "INEGI, Estudio sobre la Demografía de los Negocios (EDN) 2019-2023",
     "is_estimated": false,
-    "note": "INEGI EDN business births are published by state and for selected metropolitan areas; not fetched yet"
+    "note": "EDN publishes establishment births for Mexico as a whole (by size and sector); there is no table by state or metropolis"
    },
    "vc_per_capita": {
     "value": null,
@@ -215,6 +191,38 @@
     "source": null,
     "is_estimated": false,
     "note": "2020 Census field of study is in the sample microdata, not in ITER; not built"
+   },
+   "pct_patents_per_100k": {
+    "value": 0.158,
+    "status": "ok",
+    "year": "2019-2023",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2019-2023"
+   },
+   "epo_patents_per_100k": {
+    "value": 0.128,
+    "status": "ok",
+    "year": "2018-2022",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2018-2022"
+   },
+   "research_chairs_per_100k": {
+    "value": 28.32,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
+   },
+   "research_chairs": {
+    "value": 444,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed"
    },
    "mining_share_vab_pct": {
     "value": 1.1,
@@ -284,17 +292,17 @@
     "note": "economic units (establishments), not firms"
    },
    "business_locations_per_1k": {
-    "value": 29.71,
+    "value": 30.17,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024 / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "economic units (establishments, not firms) per 1,000 residents"
    },
    "ki_business_locations_per_1k": {
-    "value": 1.09,
+    "value": 1.107,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024, SCIAN 51 + 54 + 334",
     "is_estimated": false,
     "note": "information, professional/scientific/technical services and computer and electronic manufacturing units per 1,000 residents"
@@ -363,14 +371,6 @@
     "is_estimated": false,
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
-   "research_chairs_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "SNII researcher register (SECIHTI) is served only from repodatos.atdt.gob.mx, which refuses scripted clients; owner download"
-   },
    "research_funding_per_capita": {
     "value": null,
     "status": "blocked",
@@ -387,29 +387,13 @@
     "is_estimated": false,
     "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
    },
-   "pct_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
-   "epo_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
    "business_opening_rate": {
     "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "status": "na",
+    "year": "2019-2023",
+    "source": "INEGI, Estudio sobre la Demografía de los Negocios (EDN) 2019-2023",
     "is_estimated": false,
-    "note": "INEGI EDN business births are published by state and for selected metropolitan areas; not fetched yet"
+    "note": "EDN publishes establishment births for Mexico as a whole (by size and sector); there is no table by state or metropolis"
    },
    "vc_per_capita": {
     "value": null,
@@ -442,6 +426,38 @@
     "source": null,
     "is_estimated": false,
     "note": "2020 Census field of study is in the sample microdata, not in ITER; not built"
+   },
+   "pct_patents_per_100k": {
+    "value": 0.085,
+    "status": "ok",
+    "year": "2019-2023",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2019-2023"
+   },
+   "epo_patents_per_100k": {
+    "value": 0.065,
+    "status": "ok",
+    "year": "2018-2022",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2018-2022"
+   },
+   "research_chairs_per_100k": {
+    "value": 40.15,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
+   },
+   "research_chairs": {
+    "value": 1682,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed"
    },
    "mining_share_vab_pct": {
     "value": 0.2,
@@ -511,17 +527,17 @@
     "note": "economic units (establishments), not firms"
    },
    "business_locations_per_1k": {
-    "value": 40.79,
+    "value": 41.65,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024 / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "economic units (establishments, not firms) per 1,000 residents"
    },
    "ki_business_locations_per_1k": {
-    "value": 1.308,
+    "value": 1.336,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024, SCIAN 51 + 54 + 334",
     "is_estimated": false,
     "note": "information, professional/scientific/technical services and computer and electronic manufacturing units per 1,000 residents"
@@ -590,14 +606,6 @@
     "is_estimated": false,
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
-   "research_chairs_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "SNII researcher register (SECIHTI) is served only from repodatos.atdt.gob.mx, which refuses scripted clients; owner download"
-   },
    "research_funding_per_capita": {
     "value": null,
     "status": "blocked",
@@ -614,29 +622,13 @@
     "is_estimated": false,
     "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
    },
-   "pct_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
-   "epo_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
    "business_opening_rate": {
     "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "status": "na",
+    "year": "2019-2023",
+    "source": "INEGI, Estudio sobre la Demografía de los Negocios (EDN) 2019-2023",
     "is_estimated": false,
-    "note": "INEGI EDN business births are published by state and for selected metropolitan areas; not fetched yet"
+    "note": "EDN publishes establishment births for Mexico as a whole (by size and sector); there is no table by state or metropolis"
    },
    "vc_per_capita": {
     "value": null,
@@ -669,6 +661,38 @@
     "source": null,
     "is_estimated": false,
     "note": "2020 Census field of study is in the sample microdata, not in ITER; not built"
+   },
+   "pct_patents_per_100k": {
+    "value": 0.01,
+    "status": "ok",
+    "year": "2019-2023",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2019-2023"
+   },
+   "epo_patents_per_100k": {
+    "value": 0.01,
+    "status": "ok",
+    "year": "2018-2022",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2018-2022"
+   },
+   "research_chairs_per_100k": {
+    "value": 40.58,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
+   },
+   "research_chairs": {
+    "value": 374,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed"
    },
    "mining_share_vab_pct": {
     "value": 3.0,
@@ -738,17 +762,17 @@
     "note": "economic units (establishments), not firms"
    },
    "business_locations_per_1k": {
-    "value": 43.35,
+    "value": 43.55,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024 / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "economic units (establishments, not firms) per 1,000 residents"
    },
    "ki_business_locations_per_1k": {
-    "value": 0.911,
+    "value": 0.916,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024, SCIAN 51 + 54 + 334",
     "is_estimated": false,
     "note": "information, professional/scientific/technical services and computer and electronic manufacturing units per 1,000 residents"
@@ -817,14 +841,6 @@
     "is_estimated": false,
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
-   "research_chairs_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "SNII researcher register (SECIHTI) is served only from repodatos.atdt.gob.mx, which refuses scripted clients; owner download"
-   },
    "research_funding_per_capita": {
     "value": null,
     "status": "blocked",
@@ -841,29 +857,13 @@
     "is_estimated": false,
     "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
    },
-   "pct_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
-   "epo_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
    "business_opening_rate": {
     "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "status": "na",
+    "year": "2019-2023",
+    "source": "INEGI, Estudio sobre la Demografía de los Negocios (EDN) 2019-2023",
     "is_estimated": false,
-    "note": "INEGI EDN business births are published by state and for selected metropolitan areas; not fetched yet"
+    "note": "EDN publishes establishment births for Mexico as a whole (by size and sector); there is no table by state or metropolis"
    },
    "vc_per_capita": {
     "value": null,
@@ -896,6 +896,38 @@
     "source": null,
     "is_estimated": false,
     "note": "2020 Census field of study is in the sample microdata, not in ITER; not built"
+   },
+   "pct_patents_per_100k": {
+    "value": 0.025,
+    "status": "ok",
+    "year": "2019-2023",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2019-2023"
+   },
+   "epo_patents_per_100k": {
+    "value": 0.0,
+    "status": "ok",
+    "year": "2018-2022",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2018-2022"
+   },
+   "research_chairs_per_100k": {
+    "value": 37.73,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
+   },
+   "research_chairs": {
+    "value": 363,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed"
    },
    "mining_share_vab_pct": {
     "value": 61.3,
@@ -965,17 +997,17 @@
     "note": "economic units (establishments), not firms"
    },
    "business_locations_per_1k": {
-    "value": 32.52,
+    "value": 32.93,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024 / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "economic units (establishments, not firms) per 1,000 residents"
    },
    "ki_business_locations_per_1k": {
-    "value": 0.932,
+    "value": 0.944,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024, SCIAN 51 + 54 + 334",
     "is_estimated": false,
     "note": "information, professional/scientific/technical services and computer and electronic manufacturing units per 1,000 residents"
@@ -1044,14 +1076,6 @@
     "is_estimated": false,
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
-   "research_chairs_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "SNII researcher register (SECIHTI) is served only from repodatos.atdt.gob.mx, which refuses scripted clients; owner download"
-   },
    "research_funding_per_capita": {
     "value": null,
     "status": "blocked",
@@ -1068,29 +1092,13 @@
     "is_estimated": false,
     "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
    },
-   "pct_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
-   "epo_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
    "business_opening_rate": {
     "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "status": "na",
+    "year": "2019-2023",
+    "source": "INEGI, Estudio sobre la Demografía de los Negocios (EDN) 2019-2023",
     "is_estimated": false,
-    "note": "INEGI EDN business births are published by state and for selected metropolitan areas; not fetched yet"
+    "note": "EDN publishes establishment births for Mexico as a whole (by size and sector); there is no table by state or metropolis"
    },
    "vc_per_capita": {
     "value": null,
@@ -1123,6 +1131,38 @@
     "source": null,
     "is_estimated": false,
     "note": "2020 Census field of study is in the sample microdata, not in ITER; not built"
+   },
+   "pct_patents_per_100k": {
+    "value": 0.068,
+    "status": "ok",
+    "year": "2019-2023",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2019-2023"
+   },
+   "epo_patents_per_100k": {
+    "value": 0.042,
+    "status": "ok",
+    "year": "2018-2022",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2018-2022"
+   },
+   "research_chairs_per_100k": {
+    "value": 26.48,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
+   },
+   "research_chairs": {
+    "value": 911,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed"
    },
    "mining_share_vab_pct": {
     "value": 1.4,
@@ -1192,17 +1232,17 @@
     "note": "economic units (establishments), not firms"
    },
    "business_locations_per_1k": {
-    "value": 48.24,
+    "value": 48.56,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024 / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "economic units (establishments, not firms) per 1,000 residents"
    },
    "ki_business_locations_per_1k": {
-    "value": 1.207,
+    "value": 1.215,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024, SCIAN 51 + 54 + 334",
     "is_estimated": false,
     "note": "information, professional/scientific/technical services and computer and electronic manufacturing units per 1,000 residents"
@@ -1271,14 +1311,6 @@
     "is_estimated": false,
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
-   "research_chairs_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "SNII researcher register (SECIHTI) is served only from repodatos.atdt.gob.mx, which refuses scripted clients; owner download"
-   },
    "research_funding_per_capita": {
     "value": null,
     "status": "blocked",
@@ -1295,29 +1327,13 @@
     "is_estimated": false,
     "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
    },
-   "pct_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
-   "epo_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
    "business_opening_rate": {
     "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "status": "na",
+    "year": "2019-2023",
+    "source": "INEGI, Estudio sobre la Demografía de los Negocios (EDN) 2019-2023",
     "is_estimated": false,
-    "note": "INEGI EDN business births are published by state and for selected metropolitan areas; not fetched yet"
+    "note": "EDN publishes establishment births for Mexico as a whole (by size and sector); there is no table by state or metropolis"
    },
    "vc_per_capita": {
     "value": null,
@@ -1350,6 +1366,38 @@
     "source": null,
     "is_estimated": false,
     "note": "2020 Census field of study is in the sample microdata, not in ITER; not built"
+   },
+   "pct_patents_per_100k": {
+    "value": 0.128,
+    "status": "ok",
+    "year": "2019-2023",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2019-2023"
+   },
+   "epo_patents_per_100k": {
+    "value": 0.0,
+    "status": "ok",
+    "year": "2018-2022",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2018-2022"
+   },
+   "research_chairs_per_100k": {
+    "value": 51.97,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
+   },
+   "research_chairs": {
+    "value": 401,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed"
    },
    "mining_share_vab_pct": {
     "value": 2.4,
@@ -1419,17 +1467,17 @@
     "note": "economic units (establishments), not firms"
    },
    "business_locations_per_1k": {
-    "value": 34.62,
+    "value": 35.1,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024 / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "economic units (establishments, not firms) per 1,000 residents"
    },
    "ki_business_locations_per_1k": {
-    "value": 0.562,
+    "value": 0.569,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024, SCIAN 51 + 54 + 334",
     "is_estimated": false,
     "note": "information, professional/scientific/technical services and computer and electronic manufacturing units per 1,000 residents"
@@ -1498,14 +1546,6 @@
     "is_estimated": false,
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
-   "research_chairs_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "SNII researcher register (SECIHTI) is served only from repodatos.atdt.gob.mx, which refuses scripted clients; owner download"
-   },
    "research_funding_per_capita": {
     "value": null,
     "status": "blocked",
@@ -1522,29 +1562,13 @@
     "is_estimated": false,
     "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
    },
-   "pct_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
-   "epo_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
    "business_opening_rate": {
     "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "status": "na",
+    "year": "2019-2023",
+    "source": "INEGI, Estudio sobre la Demografía de los Negocios (EDN) 2019-2023",
     "is_estimated": false,
-    "note": "INEGI EDN business births are published by state and for selected metropolitan areas; not fetched yet"
+    "note": "EDN publishes establishment births for Mexico as a whole (by size and sector); there is no table by state or metropolis"
    },
    "vc_per_capita": {
     "value": null,
@@ -1577,6 +1601,38 @@
     "source": null,
     "is_estimated": false,
     "note": "2020 Census field of study is in the sample microdata, not in ITER; not built"
+   },
+   "pct_patents_per_100k": {
+    "value": 0.011,
+    "status": "ok",
+    "year": "2019-2023",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2019-2023"
+   },
+   "epo_patents_per_100k": {
+    "value": 0.009,
+    "status": "ok",
+    "year": "2018-2022",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2018-2022"
+   },
+   "research_chairs_per_100k": {
+    "value": 12.55,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
+   },
+   "research_chairs": {
+    "value": 776,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed"
    },
    "mining_share_vab_pct": {
     "value": 2.4,
@@ -1646,17 +1702,17 @@
     "note": "economic units (establishments), not firms"
    },
    "business_locations_per_1k": {
-    "value": 30.63,
+    "value": 31.01,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024 / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "economic units (establishments, not firms) per 1,000 residents"
    },
    "ki_business_locations_per_1k": {
-    "value": 0.815,
+    "value": 0.825,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024, SCIAN 51 + 54 + 334",
     "is_estimated": false,
     "note": "information, professional/scientific/technical services and computer and electronic manufacturing units per 1,000 residents"
@@ -1725,14 +1781,6 @@
     "is_estimated": false,
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
-   "research_chairs_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "SNII researcher register (SECIHTI) is served only from repodatos.atdt.gob.mx, which refuses scripted clients; owner download"
-   },
    "research_funding_per_capita": {
     "value": null,
     "status": "blocked",
@@ -1749,29 +1797,13 @@
     "is_estimated": false,
     "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
    },
-   "pct_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
-   "epo_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
    "business_opening_rate": {
     "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "status": "na",
+    "year": "2019-2023",
+    "source": "INEGI, Estudio sobre la Demografía de los Negocios (EDN) 2019-2023",
     "is_estimated": false,
-    "note": "INEGI EDN business births are published by state and for selected metropolitan areas; not fetched yet"
+    "note": "EDN publishes establishment births for Mexico as a whole (by size and sector); there is no table by state or metropolis"
    },
    "vc_per_capita": {
     "value": null,
@@ -1804,6 +1836,38 @@
     "source": null,
     "is_estimated": false,
     "note": "2020 Census field of study is in the sample microdata, not in ITER; not built"
+   },
+   "pct_patents_per_100k": {
+    "value": 0.104,
+    "status": "ok",
+    "year": "2019-2023",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2019-2023"
+   },
+   "epo_patents_per_100k": {
+    "value": 0.117,
+    "status": "ok",
+    "year": "2018-2022",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2018-2022"
+   },
+   "research_chairs_per_100k": {
+    "value": 27.55,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
+   },
+   "research_chairs": {
+    "value": 1126,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed"
    },
    "mining_share_vab_pct": {
     "value": 1.4,
@@ -1873,17 +1937,17 @@
     "note": "economic units (establishments), not firms"
    },
    "business_locations_per_1k": {
-    "value": 46.18,
+    "value": 46.09,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024 / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "economic units (establishments, not firms) per 1,000 residents"
    },
    "ki_business_locations_per_1k": {
-    "value": 1.285,
+    "value": 1.282,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024, SCIAN 51 + 54 + 334",
     "is_estimated": false,
     "note": "information, professional/scientific/technical services and computer and electronic manufacturing units per 1,000 residents"
@@ -1952,14 +2016,6 @@
     "is_estimated": false,
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
-   "research_chairs_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "SNII researcher register (SECIHTI) is served only from repodatos.atdt.gob.mx, which refuses scripted clients; owner download"
-   },
    "research_funding_per_capita": {
     "value": null,
     "status": "blocked",
@@ -1976,29 +2032,13 @@
     "is_estimated": false,
     "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
    },
-   "pct_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
-   "epo_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
    "business_opening_rate": {
     "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "status": "na",
+    "year": "2019-2023",
+    "source": "INEGI, Estudio sobre la Demografía de los Negocios (EDN) 2019-2023",
     "is_estimated": false,
-    "note": "INEGI EDN business births are published by state and for selected metropolitan areas; not fetched yet"
+    "note": "EDN publishes establishment births for Mexico as a whole (by size and sector); there is no table by state or metropolis"
    },
    "vc_per_capita": {
     "value": null,
@@ -2031,6 +2071,38 @@
     "source": null,
     "is_estimated": false,
     "note": "2020 Census field of study is in the sample microdata, not in ITER; not built"
+   },
+   "pct_patents_per_100k": {
+    "value": 0.38,
+    "status": "ok",
+    "year": "2019-2023",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2019-2023"
+   },
+   "epo_patents_per_100k": {
+    "value": 0.166,
+    "status": "ok",
+    "year": "2018-2022",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2018-2022"
+   },
+   "research_chairs_per_100k": {
+    "value": 125.44,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
+   },
+   "research_chairs": {
+    "value": 11490,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed"
    },
    "mining_share_vab_pct": {
     "value": 0.0,
@@ -2100,17 +2172,17 @@
     "note": "economic units (establishments), not firms"
    },
    "business_locations_per_1k": {
-    "value": 33.84,
+    "value": 34.09,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024 / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "economic units (establishments, not firms) per 1,000 residents"
    },
    "ki_business_locations_per_1k": {
-    "value": 0.744,
+    "value": 0.749,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024, SCIAN 51 + 54 + 334",
     "is_estimated": false,
     "note": "information, professional/scientific/technical services and computer and electronic manufacturing units per 1,000 residents"
@@ -2179,14 +2251,6 @@
     "is_estimated": false,
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
-   "research_chairs_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "SNII researcher register (SECIHTI) is served only from repodatos.atdt.gob.mx, which refuses scripted clients; owner download"
-   },
    "research_funding_per_capita": {
     "value": null,
     "status": "blocked",
@@ -2203,29 +2267,13 @@
     "is_estimated": false,
     "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
    },
-   "pct_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
-   "epo_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
    "business_opening_rate": {
     "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "status": "na",
+    "year": "2019-2023",
+    "source": "INEGI, Estudio sobre la Demografía de los Negocios (EDN) 2019-2023",
     "is_estimated": false,
-    "note": "INEGI EDN business births are published by state and for selected metropolitan areas; not fetched yet"
+    "note": "EDN publishes establishment births for Mexico as a whole (by size and sector); there is no table by state or metropolis"
    },
    "vc_per_capita": {
     "value": null,
@@ -2258,6 +2306,38 @@
     "source": null,
     "is_estimated": false,
     "note": "2020 Census field of study is in the sample microdata, not in ITER; not built"
+   },
+   "pct_patents_per_100k": {
+    "value": 0.046,
+    "status": "ok",
+    "year": "2019-2023",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2019-2023"
+   },
+   "epo_patents_per_100k": {
+    "value": 0.011,
+    "status": "ok",
+    "year": "2018-2022",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2018-2022"
+   },
+   "research_chairs_per_100k": {
+    "value": 22.63,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
+   },
+   "research_chairs": {
+    "value": 439,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed"
    },
    "mining_share_vab_pct": {
     "value": 6.4,
@@ -2327,17 +2407,17 @@
     "note": "economic units (establishments), not firms"
    },
    "business_locations_per_1k": {
-    "value": 41.66,
+    "value": 42.05,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024 / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "economic units (establishments, not firms) per 1,000 residents"
    },
    "ki_business_locations_per_1k": {
-    "value": 0.894,
+    "value": 0.902,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024, SCIAN 51 + 54 + 334",
     "is_estimated": false,
     "note": "information, professional/scientific/technical services and computer and electronic manufacturing units per 1,000 residents"
@@ -2406,14 +2486,6 @@
     "is_estimated": false,
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
-   "research_chairs_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "SNII researcher register (SECIHTI) is served only from repodatos.atdt.gob.mx, which refuses scripted clients; owner download"
-   },
    "research_funding_per_capita": {
     "value": null,
     "status": "blocked",
@@ -2430,29 +2502,13 @@
     "is_estimated": false,
     "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
    },
-   "pct_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
-   "epo_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
    "business_opening_rate": {
     "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "status": "na",
+    "year": "2019-2023",
+    "source": "INEGI, Estudio sobre la Demografía de los Negocios (EDN) 2019-2023",
     "is_estimated": false,
-    "note": "INEGI EDN business births are published by state and for selected metropolitan areas; not fetched yet"
+    "note": "EDN publishes establishment births for Mexico as a whole (by size and sector); there is no table by state or metropolis"
    },
    "vc_per_capita": {
     "value": null,
@@ -2485,6 +2541,38 @@
     "source": null,
     "is_estimated": false,
     "note": "2020 Census field of study is in the sample microdata, not in ITER; not built"
+   },
+   "pct_patents_per_100k": {
+    "value": 0.132,
+    "status": "ok",
+    "year": "2019-2023",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2019-2023"
+   },
+   "epo_patents_per_100k": {
+    "value": 0.035,
+    "status": "ok",
+    "year": "2018-2022",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2018-2022"
+   },
+   "research_chairs_per_100k": {
+    "value": 22.85,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
+   },
+   "research_chairs": {
+    "value": 1506,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed"
    },
    "mining_share_vab_pct": {
     "value": 0.2,
@@ -2554,9 +2642,9 @@
     "note": "economic units (establishments), not firms"
    },
    "business_locations_per_1k": {
-    "value": 46.32,
+    "value": 46.35,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024 / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "economic units (establishments, not firms) per 1,000 residents"
@@ -2564,7 +2652,7 @@
    "ki_business_locations_per_1k": {
     "value": 0.52,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024, SCIAN 51 + 54 + 334",
     "is_estimated": false,
     "note": "information, professional/scientific/technical services and computer and electronic manufacturing units per 1,000 residents"
@@ -2633,14 +2721,6 @@
     "is_estimated": false,
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
-   "research_chairs_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "SNII researcher register (SECIHTI) is served only from repodatos.atdt.gob.mx, which refuses scripted clients; owner download"
-   },
    "research_funding_per_capita": {
     "value": null,
     "status": "blocked",
@@ -2657,29 +2737,13 @@
     "is_estimated": false,
     "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
    },
-   "pct_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
-   "epo_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
    "business_opening_rate": {
     "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "status": "na",
+    "year": "2019-2023",
+    "source": "INEGI, Estudio sobre la Demografía de los Negocios (EDN) 2019-2023",
     "is_estimated": false,
-    "note": "INEGI EDN business births are published by state and for selected metropolitan areas; not fetched yet"
+    "note": "EDN publishes establishment births for Mexico as a whole (by size and sector); there is no table by state or metropolis"
    },
    "vc_per_capita": {
     "value": null,
@@ -2712,6 +2776,38 @@
     "source": null,
     "is_estimated": false,
     "note": "2020 Census field of study is in the sample microdata, not in ITER; not built"
+   },
+   "pct_patents_per_100k": {
+    "value": 0.0,
+    "status": "ok",
+    "year": "2019-2023",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2019-2023"
+   },
+   "epo_patents_per_100k": {
+    "value": 0.0,
+    "status": "ok",
+    "year": "2018-2022",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2018-2022"
+   },
+   "research_chairs_per_100k": {
+    "value": 12.76,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
+   },
+   "research_chairs": {
+    "value": 460,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed"
    },
    "mining_share_vab_pct": {
     "value": 2.0,
@@ -2781,17 +2877,17 @@
     "note": "economic units (establishments), not firms"
    },
    "business_locations_per_1k": {
-    "value": 43.67,
+    "value": 44.17,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024 / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "economic units (establishments, not firms) per 1,000 residents"
    },
    "ki_business_locations_per_1k": {
-    "value": 0.93,
+    "value": 0.94,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024, SCIAN 51 + 54 + 334",
     "is_estimated": false,
     "note": "information, professional/scientific/technical services and computer and electronic manufacturing units per 1,000 residents"
@@ -2860,14 +2956,6 @@
     "is_estimated": false,
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
-   "research_chairs_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "SNII researcher register (SECIHTI) is served only from repodatos.atdt.gob.mx, which refuses scripted clients; owner download"
-   },
    "research_funding_per_capita": {
     "value": null,
     "status": "blocked",
@@ -2884,29 +2972,13 @@
     "is_estimated": false,
     "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
    },
-   "pct_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
-   "epo_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
    "business_opening_rate": {
     "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "status": "na",
+    "year": "2019-2023",
+    "source": "INEGI, Estudio sobre la Demografía de los Negocios (EDN) 2019-2023",
     "is_estimated": false,
-    "note": "INEGI EDN business births are published by state and for selected metropolitan areas; not fetched yet"
+    "note": "EDN publishes establishment births for Mexico as a whole (by size and sector); there is no table by state or metropolis"
    },
    "vc_per_capita": {
     "value": null,
@@ -2939,6 +3011,38 @@
     "source": null,
     "is_estimated": false,
     "note": "2020 Census field of study is in the sample microdata, not in ITER; not built"
+   },
+   "pct_patents_per_100k": {
+    "value": 0.023,
+    "status": "ok",
+    "year": "2019-2023",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2019-2023"
+   },
+   "epo_patents_per_100k": {
+    "value": 0.013,
+    "status": "ok",
+    "year": "2018-2022",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2018-2022"
+   },
+   "research_chairs_per_100k": {
+    "value": 27.95,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
+   },
+   "research_chairs": {
+    "value": 932,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed"
    },
    "mining_share_vab_pct": {
     "value": 1.4,
@@ -3008,17 +3112,17 @@
     "note": "economic units (establishments), not firms"
    },
    "business_locations_per_1k": {
-    "value": 41.43,
+    "value": 41.83,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024 / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "economic units (establishments, not firms) per 1,000 residents"
    },
    "ki_business_locations_per_1k": {
-    "value": 0.911,
+    "value": 0.92,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024, SCIAN 51 + 54 + 334",
     "is_estimated": false,
     "note": "information, professional/scientific/technical services and computer and electronic manufacturing units per 1,000 residents"
@@ -3087,14 +3191,6 @@
     "is_estimated": false,
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
-   "research_chairs_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "SNII researcher register (SECIHTI) is served only from repodatos.atdt.gob.mx, which refuses scripted clients; owner download"
-   },
    "research_funding_per_capita": {
     "value": null,
     "status": "blocked",
@@ -3111,29 +3207,13 @@
     "is_estimated": false,
     "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
    },
-   "pct_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
-   "epo_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
    "business_opening_rate": {
     "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "status": "na",
+    "year": "2019-2023",
+    "source": "INEGI, Estudio sobre la Demografía de los Negocios (EDN) 2019-2023",
     "is_estimated": false,
-    "note": "INEGI EDN business births are published by state and for selected metropolitan areas; not fetched yet"
+    "note": "EDN publishes establishment births for Mexico as a whole (by size and sector); there is no table by state or metropolis"
    },
    "vc_per_capita": {
     "value": null,
@@ -3166,6 +3246,38 @@
     "source": null,
     "is_estimated": false,
     "note": "2020 Census field of study is in the sample microdata, not in ITER; not built"
+   },
+   "pct_patents_per_100k": {
+    "value": 0.661,
+    "status": "ok",
+    "year": "2019-2023",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2019-2023"
+   },
+   "epo_patents_per_100k": {
+    "value": 0.126,
+    "status": "ok",
+    "year": "2018-2022",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2018-2022"
+   },
+   "research_chairs_per_100k": {
+    "value": 34.56,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
+   },
+   "research_chairs": {
+    "value": 3104,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed"
    },
    "mining_share_vab_pct": {
     "value": 0.4,
@@ -3235,17 +3347,17 @@
     "note": "economic units (establishments), not firms"
    },
    "business_locations_per_1k": {
-    "value": 42.54,
+    "value": 42.82,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024 / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "economic units (establishments, not firms) per 1,000 residents"
    },
    "ki_business_locations_per_1k": {
-    "value": 0.662,
+    "value": 0.667,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024, SCIAN 51 + 54 + 334",
     "is_estimated": false,
     "note": "information, professional/scientific/technical services and computer and electronic manufacturing units per 1,000 residents"
@@ -3314,14 +3426,6 @@
     "is_estimated": false,
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
-   "research_chairs_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "SNII researcher register (SECIHTI) is served only from repodatos.atdt.gob.mx, which refuses scripted clients; owner download"
-   },
    "research_funding_per_capita": {
     "value": null,
     "status": "blocked",
@@ -3338,29 +3442,13 @@
     "is_estimated": false,
     "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
    },
-   "pct_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
-   "epo_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
    "business_opening_rate": {
     "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "status": "na",
+    "year": "2019-2023",
+    "source": "INEGI, Estudio sobre la Demografía de los Negocios (EDN) 2019-2023",
     "is_estimated": false,
-    "note": "INEGI EDN business births are published by state and for selected metropolitan areas; not fetched yet"
+    "note": "EDN publishes establishment births for Mexico as a whole (by size and sector); there is no table by state or metropolis"
    },
    "vc_per_capita": {
     "value": null,
@@ -3393,6 +3481,38 @@
     "source": null,
     "is_estimated": false,
     "note": "2020 Census field of study is in the sample microdata, not in ITER; not built"
+   },
+   "pct_patents_per_100k": {
+    "value": 0.069,
+    "status": "ok",
+    "year": "2019-2023",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2019-2023"
+   },
+   "epo_patents_per_100k": {
+    "value": 0.032,
+    "status": "ok",
+    "year": "2018-2022",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2018-2022"
+   },
+   "research_chairs_per_100k": {
+    "value": 16.59,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
+   },
+   "research_chairs": {
+    "value": 2956,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed"
    },
    "mining_share_vab_pct": {
     "value": 0.2,
@@ -3462,17 +3582,17 @@
     "note": "economic units (establishments), not firms"
    },
    "business_locations_per_1k": {
-    "value": 52.14,
+    "value": 52.65,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024 / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "economic units (establishments, not firms) per 1,000 residents"
    },
    "ki_business_locations_per_1k": {
-    "value": 1.001,
+    "value": 1.011,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024, SCIAN 51 + 54 + 334",
     "is_estimated": false,
     "note": "information, professional/scientific/technical services and computer and electronic manufacturing units per 1,000 residents"
@@ -3541,14 +3661,6 @@
     "is_estimated": false,
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
-   "research_chairs_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "SNII researcher register (SECIHTI) is served only from repodatos.atdt.gob.mx, which refuses scripted clients; owner download"
-   },
    "research_funding_per_capita": {
     "value": null,
     "status": "blocked",
@@ -3565,29 +3677,13 @@
     "is_estimated": false,
     "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
    },
-   "pct_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
-   "epo_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
    "business_opening_rate": {
     "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "status": "na",
+    "year": "2019-2023",
+    "source": "INEGI, Estudio sobre la Demografía de los Negocios (EDN) 2019-2023",
     "is_estimated": false,
-    "note": "INEGI EDN business births are published by state and for selected metropolitan areas; not fetched yet"
+    "note": "EDN publishes establishment births for Mexico as a whole (by size and sector); there is no table by state or metropolis"
    },
    "vc_per_capita": {
     "value": null,
@@ -3620,6 +3716,38 @@
     "source": null,
     "is_estimated": false,
     "note": "2020 Census field of study is in the sample microdata, not in ITER; not built"
+   },
+   "pct_patents_per_100k": {
+    "value": 0.026,
+    "status": "ok",
+    "year": "2019-2023",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2019-2023"
+   },
+   "epo_patents_per_100k": {
+    "value": 0.014,
+    "status": "ok",
+    "year": "2018-2022",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2018-2022"
+   },
+   "research_chairs_per_100k": {
+    "value": 25.88,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
+   },
+   "research_chairs": {
+    "value": 1317,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed"
    },
    "mining_share_vab_pct": {
     "value": 1.0,
@@ -3689,17 +3817,17 @@
     "note": "economic units (establishments), not firms"
    },
    "business_locations_per_1k": {
-    "value": 49.71,
+    "value": 50.03,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024 / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "economic units (establishments, not firms) per 1,000 residents"
    },
    "ki_business_locations_per_1k": {
-    "value": 0.965,
+    "value": 0.971,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024, SCIAN 51 + 54 + 334",
     "is_estimated": false,
     "note": "information, professional/scientific/technical services and computer and electronic manufacturing units per 1,000 residents"
@@ -3768,14 +3896,6 @@
     "is_estimated": false,
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
-   "research_chairs_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "SNII researcher register (SECIHTI) is served only from repodatos.atdt.gob.mx, which refuses scripted clients; owner download"
-   },
    "research_funding_per_capita": {
     "value": null,
     "status": "blocked",
@@ -3792,29 +3912,13 @@
     "is_estimated": false,
     "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
    },
-   "pct_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
-   "epo_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
    "business_opening_rate": {
     "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "status": "na",
+    "year": "2019-2023",
+    "source": "INEGI, Estudio sobre la Demografía de los Negocios (EDN) 2019-2023",
     "is_estimated": false,
-    "note": "INEGI EDN business births are published by state and for selected metropolitan areas; not fetched yet"
+    "note": "EDN publishes establishment births for Mexico as a whole (by size and sector); there is no table by state or metropolis"
    },
    "vc_per_capita": {
     "value": null,
@@ -3847,6 +3951,38 @@
     "source": null,
     "is_estimated": false,
     "note": "2020 Census field of study is in the sample microdata, not in ITER; not built"
+   },
+   "pct_patents_per_100k": {
+    "value": 0.089,
+    "status": "ok",
+    "year": "2019-2023",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2019-2023"
+   },
+   "epo_patents_per_100k": {
+    "value": 0.029,
+    "status": "ok",
+    "year": "2018-2022",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2018-2022"
+   },
+   "research_chairs_per_100k": {
+    "value": 70.42,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
+   },
+   "research_chairs": {
+    "value": 1456,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed"
    },
    "mining_share_vab_pct": {
     "value": 0.2,
@@ -3916,17 +4052,17 @@
     "note": "economic units (establishments), not firms"
    },
    "business_locations_per_1k": {
-    "value": 49.59,
+    "value": 50.18,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024 / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "economic units (establishments, not firms) per 1,000 residents"
    },
    "ki_business_locations_per_1k": {
-    "value": 0.983,
+    "value": 0.994,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024, SCIAN 51 + 54 + 334",
     "is_estimated": false,
     "note": "information, professional/scientific/technical services and computer and electronic manufacturing units per 1,000 residents"
@@ -3995,14 +4131,6 @@
     "is_estimated": false,
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
-   "research_chairs_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "SNII researcher register (SECIHTI) is served only from repodatos.atdt.gob.mx, which refuses scripted clients; owner download"
-   },
    "research_funding_per_capita": {
     "value": null,
     "status": "blocked",
@@ -4019,29 +4147,13 @@
     "is_estimated": false,
     "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
    },
-   "pct_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
-   "epo_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
    "business_opening_rate": {
     "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "status": "na",
+    "year": "2019-2023",
+    "source": "INEGI, Estudio sobre la Demografía de los Negocios (EDN) 2019-2023",
     "is_estimated": false,
-    "note": "INEGI EDN business births are published by state and for selected metropolitan areas; not fetched yet"
+    "note": "EDN publishes establishment births for Mexico as a whole (by size and sector); there is no table by state or metropolis"
    },
    "vc_per_capita": {
     "value": null,
@@ -4074,6 +4186,38 @@
     "source": null,
     "is_estimated": false,
     "note": "2020 Census field of study is in the sample microdata, not in ITER; not built"
+   },
+   "pct_patents_per_100k": {
+    "value": 0.046,
+    "status": "ok",
+    "year": "2019-2023",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2019-2023"
+   },
+   "epo_patents_per_100k": {
+    "value": 0.008,
+    "status": "ok",
+    "year": "2018-2022",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2018-2022"
+   },
+   "research_chairs_per_100k": {
+    "value": 22.19,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
+   },
+   "research_chairs": {
+    "value": 297,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed"
    },
    "mining_share_vab_pct": {
     "value": 1.1,
@@ -4143,17 +4287,17 @@
     "note": "economic units (establishments), not firms"
    },
    "business_locations_per_1k": {
-    "value": 28.82,
+    "value": 29.31,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024 / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "economic units (establishments, not firms) per 1,000 residents"
    },
    "ki_business_locations_per_1k": {
-    "value": 0.9,
+    "value": 0.915,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024, SCIAN 51 + 54 + 334",
     "is_estimated": false,
     "note": "information, professional/scientific/technical services and computer and electronic manufacturing units per 1,000 residents"
@@ -4222,14 +4366,6 @@
     "is_estimated": false,
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
-   "research_chairs_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "SNII researcher register (SECIHTI) is served only from repodatos.atdt.gob.mx, which refuses scripted clients; owner download"
-   },
    "research_funding_per_capita": {
     "value": null,
     "status": "blocked",
@@ -4246,29 +4382,13 @@
     "is_estimated": false,
     "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
    },
-   "pct_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
-   "epo_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
    "business_opening_rate": {
     "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "status": "na",
+    "year": "2019-2023",
+    "source": "INEGI, Estudio sobre la Demografía de los Negocios (EDN) 2019-2023",
     "is_estimated": false,
-    "note": "INEGI EDN business births are published by state and for selected metropolitan areas; not fetched yet"
+    "note": "EDN publishes establishment births for Mexico as a whole (by size and sector); there is no table by state or metropolis"
    },
    "vc_per_capita": {
     "value": null,
@@ -4301,6 +4421,38 @@
     "source": null,
     "is_estimated": false,
     "note": "2020 Census field of study is in the sample microdata, not in ITER; not built"
+   },
+   "pct_patents_per_100k": {
+    "value": 0.322,
+    "status": "ok",
+    "year": "2019-2023",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2019-2023"
+   },
+   "epo_patents_per_100k": {
+    "value": 0.149,
+    "status": "ok",
+    "year": "2018-2022",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2018-2022"
+   },
+   "research_chairs_per_100k": {
+    "value": 32.35,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
+   },
+   "research_chairs": {
+    "value": 2108,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed"
    },
    "mining_share_vab_pct": {
     "value": 0.7,
@@ -4370,17 +4522,17 @@
     "note": "economic units (establishments), not firms"
    },
    "business_locations_per_1k": {
-    "value": 58.53,
+    "value": 58.96,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024 / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "economic units (establishments, not firms) per 1,000 residents"
    },
    "ki_business_locations_per_1k": {
-    "value": 0.842,
+    "value": 0.848,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024, SCIAN 51 + 54 + 334",
     "is_estimated": false,
     "note": "information, professional/scientific/technical services and computer and electronic manufacturing units per 1,000 residents"
@@ -4449,14 +4601,6 @@
     "is_estimated": false,
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
-   "research_chairs_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "SNII researcher register (SECIHTI) is served only from repodatos.atdt.gob.mx, which refuses scripted clients; owner download"
-   },
    "research_funding_per_capita": {
     "value": null,
     "status": "blocked",
@@ -4473,29 +4617,13 @@
     "is_estimated": false,
     "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
    },
-   "pct_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
-   "epo_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
    "business_opening_rate": {
     "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "status": "na",
+    "year": "2019-2023",
+    "source": "INEGI, Estudio sobre la Demografía de los Negocios (EDN) 2019-2023",
     "is_estimated": false,
-    "note": "INEGI EDN business births are published by state and for selected metropolitan areas; not fetched yet"
+    "note": "EDN publishes establishment births for Mexico as a whole (by size and sector); there is no table by state or metropolis"
    },
    "vc_per_capita": {
     "value": null,
@@ -4528,6 +4656,38 @@
     "source": null,
     "is_estimated": false,
     "note": "2020 Census field of study is in the sample microdata, not in ITER; not built"
+   },
+   "pct_patents_per_100k": {
+    "value": 0.009,
+    "status": "ok",
+    "year": "2019-2023",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2019-2023"
+   },
+   "epo_patents_per_100k": {
+    "value": 0.001,
+    "status": "ok",
+    "year": "2018-2022",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2018-2022"
+   },
+   "research_chairs_per_100k": {
+    "value": 15.95,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
+   },
+   "research_chairs": {
+    "value": 697,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed"
    },
    "mining_share_vab_pct": {
     "value": 0.3,
@@ -4597,17 +4757,17 @@
     "note": "economic units (establishments), not firms"
    },
    "business_locations_per_1k": {
-    "value": 52.67,
+    "value": 53.29,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024 / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "economic units (establishments, not firms) per 1,000 residents"
    },
    "ki_business_locations_per_1k": {
-    "value": 0.901,
+    "value": 0.911,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024, SCIAN 51 + 54 + 334",
     "is_estimated": false,
     "note": "information, professional/scientific/technical services and computer and electronic manufacturing units per 1,000 residents"
@@ -4676,14 +4836,6 @@
     "is_estimated": false,
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
-   "research_chairs_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "SNII researcher register (SECIHTI) is served only from repodatos.atdt.gob.mx, which refuses scripted clients; owner download"
-   },
    "research_funding_per_capita": {
     "value": null,
     "status": "blocked",
@@ -4700,29 +4852,13 @@
     "is_estimated": false,
     "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
    },
-   "pct_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
-   "epo_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
    "business_opening_rate": {
     "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "status": "na",
+    "year": "2019-2023",
+    "source": "INEGI, Estudio sobre la Demografía de los Negocios (EDN) 2019-2023",
     "is_estimated": false,
-    "note": "INEGI EDN business births are published by state and for selected metropolitan areas; not fetched yet"
+    "note": "EDN publishes establishment births for Mexico as a whole (by size and sector); there is no table by state or metropolis"
    },
    "vc_per_capita": {
     "value": null,
@@ -4755,6 +4891,38 @@
     "source": null,
     "is_estimated": false,
     "note": "2020 Census field of study is in the sample microdata, not in ITER; not built"
+   },
+   "pct_patents_per_100k": {
+    "value": 0.094,
+    "status": "ok",
+    "year": "2019-2023",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2019-2023"
+   },
+   "epo_patents_per_100k": {
+    "value": 0.049,
+    "status": "ok",
+    "year": "2018-2022",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2018-2022"
+   },
+   "research_chairs_per_100k": {
+    "value": 27.28,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
+   },
+   "research_chairs": {
+    "value": 1950,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed"
    },
    "mining_share_vab_pct": {
     "value": 0.6,
@@ -4824,17 +4992,17 @@
     "note": "economic units (establishments), not firms"
    },
    "business_locations_per_1k": {
-    "value": 37.48,
+    "value": 38.19,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024 / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "economic units (establishments, not firms) per 1,000 residents"
    },
    "ki_business_locations_per_1k": {
-    "value": 1.083,
+    "value": 1.104,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024, SCIAN 51 + 54 + 334",
     "is_estimated": false,
     "note": "information, professional/scientific/technical services and computer and electronic manufacturing units per 1,000 residents"
@@ -4903,14 +5071,6 @@
     "is_estimated": false,
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
-   "research_chairs_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "SNII researcher register (SECIHTI) is served only from repodatos.atdt.gob.mx, which refuses scripted clients; owner download"
-   },
    "research_funding_per_capita": {
     "value": null,
     "status": "blocked",
@@ -4927,29 +5087,13 @@
     "is_estimated": false,
     "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
    },
-   "pct_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
-   "epo_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
    "business_opening_rate": {
     "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "status": "na",
+    "year": "2019-2023",
+    "source": "INEGI, Estudio sobre la Demografía de los Negocios (EDN) 2019-2023",
     "is_estimated": false,
-    "note": "INEGI EDN business births are published by state and for selected metropolitan areas; not fetched yet"
+    "note": "EDN publishes establishment births for Mexico as a whole (by size and sector); there is no table by state or metropolis"
    },
    "vc_per_capita": {
     "value": null,
@@ -4982,6 +5126,38 @@
     "source": null,
     "is_estimated": false,
     "note": "2020 Census field of study is in the sample microdata, not in ITER; not built"
+   },
+   "pct_patents_per_100k": {
+    "value": 0.312,
+    "status": "ok",
+    "year": "2019-2023",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2019-2023"
+   },
+   "epo_patents_per_100k": {
+    "value": 0.292,
+    "status": "ok",
+    "year": "2018-2022",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2018-2022"
+   },
+   "research_chairs_per_100k": {
+    "value": 47.91,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
+   },
+   "research_chairs": {
+    "value": 1294,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed"
    },
    "mining_share_vab_pct": {
     "value": 0.7,
@@ -5051,17 +5227,17 @@
     "note": "economic units (establishments), not firms"
    },
    "business_locations_per_1k": {
-    "value": 28.49,
+    "value": 29.08,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024 / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "economic units (establishments, not firms) per 1,000 residents"
    },
    "ki_business_locations_per_1k": {
-    "value": 0.614,
+    "value": 0.626,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024, SCIAN 51 + 54 + 334",
     "is_estimated": false,
     "note": "information, professional/scientific/technical services and computer and electronic manufacturing units per 1,000 residents"
@@ -5130,14 +5306,6 @@
     "is_estimated": false,
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
-   "research_chairs_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "SNII researcher register (SECIHTI) is served only from repodatos.atdt.gob.mx, which refuses scripted clients; owner download"
-   },
    "research_funding_per_capita": {
     "value": null,
     "status": "blocked",
@@ -5154,29 +5322,13 @@
     "is_estimated": false,
     "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
    },
-   "pct_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
-   "epo_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
    "business_opening_rate": {
     "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "status": "na",
+    "year": "2019-2023",
+    "source": "INEGI, Estudio sobre la Demografía de los Negocios (EDN) 2019-2023",
     "is_estimated": false,
-    "note": "INEGI EDN business births are published by state and for selected metropolitan areas; not fetched yet"
+    "note": "EDN publishes establishment births for Mexico as a whole (by size and sector); there is no table by state or metropolis"
    },
    "vc_per_capita": {
     "value": null,
@@ -5209,6 +5361,38 @@
     "source": null,
     "is_estimated": false,
     "note": "2020 Census field of study is in the sample microdata, not in ITER; not built"
+   },
+   "pct_patents_per_100k": {
+    "value": 0.054,
+    "status": "ok",
+    "year": "2019-2023",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2019-2023"
+   },
+   "epo_patents_per_100k": {
+    "value": 0.013,
+    "status": "ok",
+    "year": "2018-2022",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2018-2022"
+   },
+   "research_chairs_per_100k": {
+    "value": 13.64,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
+   },
+   "research_chairs": {
+    "value": 292,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed"
    },
    "mining_share_vab_pct": {
     "value": 0.0,
@@ -5278,17 +5462,17 @@
     "note": "economic units (establishments), not firms"
    },
    "business_locations_per_1k": {
-    "value": 38.43,
+    "value": 38.76,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024 / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "economic units (establishments, not firms) per 1,000 residents"
    },
    "ki_business_locations_per_1k": {
-    "value": 0.892,
+    "value": 0.9,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024, SCIAN 51 + 54 + 334",
     "is_estimated": false,
     "note": "information, professional/scientific/technical services and computer and electronic manufacturing units per 1,000 residents"
@@ -5357,14 +5541,6 @@
     "is_estimated": false,
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
-   "research_chairs_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "SNII researcher register (SECIHTI) is served only from repodatos.atdt.gob.mx, which refuses scripted clients; owner download"
-   },
    "research_funding_per_capita": {
     "value": null,
     "status": "blocked",
@@ -5381,29 +5557,13 @@
     "is_estimated": false,
     "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
    },
-   "pct_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
-   "epo_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
    "business_opening_rate": {
     "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "status": "na",
+    "year": "2019-2023",
+    "source": "INEGI, Estudio sobre la Demografía de los Negocios (EDN) 2019-2023",
     "is_estimated": false,
-    "note": "INEGI EDN business births are published by state and for selected metropolitan areas; not fetched yet"
+    "note": "EDN publishes establishment births for Mexico as a whole (by size and sector); there is no table by state or metropolis"
    },
    "vc_per_capita": {
     "value": null,
@@ -5436,6 +5596,38 @@
     "source": null,
     "is_estimated": false,
     "note": "2020 Census field of study is in the sample microdata, not in ITER; not built"
+   },
+   "pct_patents_per_100k": {
+    "value": 0.115,
+    "status": "ok",
+    "year": "2019-2023",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2019-2023"
+   },
+   "epo_patents_per_100k": {
+    "value": 0.055,
+    "status": "ok",
+    "year": "2018-2022",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2018-2022"
+   },
+   "research_chairs_per_100k": {
+    "value": 36.3,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
+   },
+   "research_chairs": {
+    "value": 1090,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed"
    },
    "mining_share_vab_pct": {
     "value": 2.5,
@@ -5505,17 +5697,17 @@
     "note": "economic units (establishments), not firms"
    },
    "business_locations_per_1k": {
-    "value": 38.83,
+    "value": 39.12,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024 / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "economic units (establishments, not firms) per 1,000 residents"
    },
    "ki_business_locations_per_1k": {
-    "value": 0.95,
+    "value": 0.957,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024, SCIAN 51 + 54 + 334",
     "is_estimated": false,
     "note": "information, professional/scientific/technical services and computer and electronic manufacturing units per 1,000 residents"
@@ -5584,14 +5776,6 @@
     "is_estimated": false,
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
-   "research_chairs_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "SNII researcher register (SECIHTI) is served only from repodatos.atdt.gob.mx, which refuses scripted clients; owner download"
-   },
    "research_funding_per_capita": {
     "value": null,
     "status": "blocked",
@@ -5608,29 +5792,13 @@
     "is_estimated": false,
     "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
    },
-   "pct_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
-   "epo_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
    "business_opening_rate": {
     "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "status": "na",
+    "year": "2019-2023",
+    "source": "INEGI, Estudio sobre la Demografía de los Negocios (EDN) 2019-2023",
     "is_estimated": false,
-    "note": "INEGI EDN business births are published by state and for selected metropolitan areas; not fetched yet"
+    "note": "EDN publishes establishment births for Mexico as a whole (by size and sector); there is no table by state or metropolis"
    },
    "vc_per_capita": {
     "value": null,
@@ -5663,6 +5831,38 @@
     "source": null,
     "is_estimated": false,
     "note": "2020 Census field of study is in the sample microdata, not in ITER; not built"
+   },
+   "pct_patents_per_100k": {
+    "value": 0.138,
+    "status": "ok",
+    "year": "2019-2023",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2019-2023"
+   },
+   "epo_patents_per_100k": {
+    "value": 0.006,
+    "status": "ok",
+    "year": "2018-2022",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2018-2022"
+   },
+   "research_chairs_per_100k": {
+    "value": 35.44,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
+   },
+   "research_chairs": {
+    "value": 1137,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed"
    },
    "mining_share_vab_pct": {
     "value": 0.6,
@@ -5732,17 +5932,17 @@
     "note": "economic units (establishments), not firms"
    },
    "business_locations_per_1k": {
-    "value": 35.57,
+    "value": 35.92,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024 / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "economic units (establishments, not firms) per 1,000 residents"
    },
    "ki_business_locations_per_1k": {
-    "value": 1.087,
+    "value": 1.097,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024, SCIAN 51 + 54 + 334",
     "is_estimated": false,
     "note": "information, professional/scientific/technical services and computer and electronic manufacturing units per 1,000 residents"
@@ -5811,14 +6011,6 @@
     "is_estimated": false,
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
-   "research_chairs_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "SNII researcher register (SECIHTI) is served only from repodatos.atdt.gob.mx, which refuses scripted clients; owner download"
-   },
    "research_funding_per_capita": {
     "value": null,
     "status": "blocked",
@@ -5835,29 +6027,13 @@
     "is_estimated": false,
     "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
    },
-   "pct_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
-   "epo_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
    "business_opening_rate": {
     "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "status": "na",
+    "year": "2019-2023",
+    "source": "INEGI, Estudio sobre la Demografía de los Negocios (EDN) 2019-2023",
     "is_estimated": false,
-    "note": "INEGI EDN business births are published by state and for selected metropolitan areas; not fetched yet"
+    "note": "EDN publishes establishment births for Mexico as a whole (by size and sector); there is no table by state or metropolis"
    },
    "vc_per_capita": {
     "value": null,
@@ -5890,6 +6066,38 @@
     "source": null,
     "is_estimated": false,
     "note": "2020 Census field of study is in the sample microdata, not in ITER; not built"
+   },
+   "pct_patents_per_100k": {
+    "value": 0.092,
+    "status": "ok",
+    "year": "2019-2023",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2019-2023"
+   },
+   "epo_patents_per_100k": {
+    "value": 0.016,
+    "status": "ok",
+    "year": "2018-2022",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2018-2022"
+   },
+   "research_chairs_per_100k": {
+    "value": 41.85,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
+   },
+   "research_chairs": {
+    "value": 1326,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed"
    },
    "mining_share_vab_pct": {
     "value": 8.8,
@@ -5959,17 +6167,17 @@
     "note": "economic units (establishments), not firms"
    },
    "business_locations_per_1k": {
-    "value": 34.08,
+    "value": 34.17,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024 / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "economic units (establishments, not firms) per 1,000 residents"
    },
    "ki_business_locations_per_1k": {
-    "value": 0.678,
+    "value": 0.68,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024, SCIAN 51 + 54 + 334",
     "is_estimated": false,
     "note": "information, professional/scientific/technical services and computer and electronic manufacturing units per 1,000 residents"
@@ -6038,14 +6246,6 @@
     "is_estimated": false,
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
-   "research_chairs_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "SNII researcher register (SECIHTI) is served only from repodatos.atdt.gob.mx, which refuses scripted clients; owner download"
-   },
    "research_funding_per_capita": {
     "value": null,
     "status": "blocked",
@@ -6062,29 +6262,13 @@
     "is_estimated": false,
     "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
    },
-   "pct_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
-   "epo_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
    "business_opening_rate": {
     "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "status": "na",
+    "year": "2019-2023",
+    "source": "INEGI, Estudio sobre la Demografía de los Negocios (EDN) 2019-2023",
     "is_estimated": false,
-    "note": "INEGI EDN business births are published by state and for selected metropolitan areas; not fetched yet"
+    "note": "EDN publishes establishment births for Mexico as a whole (by size and sector); there is no table by state or metropolis"
    },
    "vc_per_capita": {
     "value": null,
@@ -6117,6 +6301,38 @@
     "source": null,
     "is_estimated": false,
     "note": "2020 Census field of study is in the sample microdata, not in ITER; not built"
+   },
+   "pct_patents_per_100k": {
+    "value": 0.089,
+    "status": "ok",
+    "year": "2019-2023",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2019-2023"
+   },
+   "epo_patents_per_100k": {
+    "value": 0.008,
+    "status": "ok",
+    "year": "2018-2022",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2018-2022"
+   },
+   "research_chairs_per_100k": {
+    "value": 24.35,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
+   },
+   "research_chairs": {
+    "value": 602,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed"
    },
    "mining_share_vab_pct": {
     "value": 48.2,
@@ -6186,17 +6402,17 @@
     "note": "economic units (establishments), not firms"
    },
    "business_locations_per_1k": {
-    "value": 34.81,
+    "value": 35.11,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024 / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "economic units (establishments, not firms) per 1,000 residents"
    },
    "ki_business_locations_per_1k": {
-    "value": 0.773,
+    "value": 0.779,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024, SCIAN 51 + 54 + 334",
     "is_estimated": false,
     "note": "information, professional/scientific/technical services and computer and electronic manufacturing units per 1,000 residents"
@@ -6265,14 +6481,6 @@
     "is_estimated": false,
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
-   "research_chairs_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "SNII researcher register (SECIHTI) is served only from repodatos.atdt.gob.mx, which refuses scripted clients; owner download"
-   },
    "research_funding_per_capita": {
     "value": null,
     "status": "blocked",
@@ -6289,29 +6497,13 @@
     "is_estimated": false,
     "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
    },
-   "pct_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
-   "epo_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
    "business_opening_rate": {
     "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "status": "na",
+    "year": "2019-2023",
+    "source": "INEGI, Estudio sobre la Demografía de los Negocios (EDN) 2019-2023",
     "is_estimated": false,
-    "note": "INEGI EDN business births are published by state and for selected metropolitan areas; not fetched yet"
+    "note": "EDN publishes establishment births for Mexico as a whole (by size and sector); there is no table by state or metropolis"
    },
    "vc_per_capita": {
     "value": null,
@@ -6344,6 +6536,38 @@
     "source": null,
     "is_estimated": false,
     "note": "2020 Census field of study is in the sample microdata, not in ITER; not built"
+   },
+   "pct_patents_per_100k": {
+    "value": 0.024,
+    "status": "ok",
+    "year": "2019-2023",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2019-2023"
+   },
+   "epo_patents_per_100k": {
+    "value": 0.042,
+    "status": "ok",
+    "year": "2018-2022",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2018-2022"
+   },
+   "research_chairs_per_100k": {
+    "value": 18.88,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
+   },
+   "research_chairs": {
+    "value": 713,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed"
    },
    "mining_share_vab_pct": {
     "value": 2.9,
@@ -6413,17 +6637,17 @@
     "note": "economic units (establishments), not firms"
    },
    "business_locations_per_1k": {
-    "value": 61.0,
+    "value": 61.76,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024 / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "economic units (establishments, not firms) per 1,000 residents"
    },
    "ki_business_locations_per_1k": {
-    "value": 0.877,
+    "value": 0.888,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024, SCIAN 51 + 54 + 334",
     "is_estimated": false,
     "note": "information, professional/scientific/technical services and computer and electronic manufacturing units per 1,000 residents"
@@ -6492,14 +6716,6 @@
     "is_estimated": false,
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
-   "research_chairs_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "SNII researcher register (SECIHTI) is served only from repodatos.atdt.gob.mx, which refuses scripted clients; owner download"
-   },
    "research_funding_per_capita": {
     "value": null,
     "status": "blocked",
@@ -6516,29 +6732,13 @@
     "is_estimated": false,
     "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
    },
-   "pct_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
-   "epo_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
    "business_opening_rate": {
     "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "status": "na",
+    "year": "2019-2023",
+    "source": "INEGI, Estudio sobre la Demografía de los Negocios (EDN) 2019-2023",
     "is_estimated": false,
-    "note": "INEGI EDN business births are published by state and for selected metropolitan areas; not fetched yet"
+    "note": "EDN publishes establishment births for Mexico as a whole (by size and sector); there is no table by state or metropolis"
    },
    "vc_per_capita": {
     "value": null,
@@ -6571,6 +6771,38 @@
     "source": null,
     "is_estimated": false,
     "note": "2020 Census field of study is in the sample microdata, not in ITER; not built"
+   },
+   "pct_patents_per_100k": {
+    "value": 0.15,
+    "status": "ok",
+    "year": "2019-2023",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2019-2023"
+   },
+   "epo_patents_per_100k": {
+    "value": 0.047,
+    "status": "ok",
+    "year": "2018-2022",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2018-2022"
+   },
+   "research_chairs_per_100k": {
+    "value": 23.83,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
+   },
+   "research_chairs": {
+    "value": 349,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed"
    },
    "mining_share_vab_pct": {
     "value": 0.4,
@@ -6640,9 +6872,9 @@
     "note": "economic units (establishments), not firms"
    },
    "business_locations_per_1k": {
-    "value": 38.68,
+    "value": 38.66,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024 / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "economic units (establishments, not firms) per 1,000 residents"
@@ -6650,7 +6882,7 @@
    "ki_business_locations_per_1k": {
     "value": 0.673,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024, SCIAN 51 + 54 + 334",
     "is_estimated": false,
     "note": "information, professional/scientific/technical services and computer and electronic manufacturing units per 1,000 residents"
@@ -6719,14 +6951,6 @@
     "is_estimated": false,
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
-   "research_chairs_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "SNII researcher register (SECIHTI) is served only from repodatos.atdt.gob.mx, which refuses scripted clients; owner download"
-   },
    "research_funding_per_capita": {
     "value": null,
     "status": "blocked",
@@ -6743,29 +6967,13 @@
     "is_estimated": false,
     "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
    },
-   "pct_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
-   "epo_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
    "business_opening_rate": {
     "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "status": "na",
+    "year": "2019-2023",
+    "source": "INEGI, Estudio sobre la Demografía de los Negocios (EDN) 2019-2023",
     "is_estimated": false,
-    "note": "INEGI EDN business births are published by state and for selected metropolitan areas; not fetched yet"
+    "note": "EDN publishes establishment births for Mexico as a whole (by size and sector); there is no table by state or metropolis"
    },
    "vc_per_capita": {
     "value": null,
@@ -6798,6 +7006,38 @@
     "source": null,
     "is_estimated": false,
     "note": "2020 Census field of study is in the sample microdata, not in ITER; not built"
+   },
+   "pct_patents_per_100k": {
+    "value": 0.029,
+    "status": "ok",
+    "year": "2019-2023",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2019-2023"
+   },
+   "epo_patents_per_100k": {
+    "value": 0.014,
+    "status": "ok",
+    "year": "2018-2022",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2018-2022"
+   },
+   "research_chairs_per_100k": {
+    "value": 23.29,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
+   },
+   "research_chairs": {
+    "value": 1889,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed"
    },
    "mining_share_vab_pct": {
     "value": 5.0,
@@ -6867,17 +7107,17 @@
     "note": "economic units (establishments), not firms"
    },
    "business_locations_per_1k": {
-    "value": 52.52,
+    "value": 53.19,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024 / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "economic units (establishments, not firms) per 1,000 residents"
    },
    "ki_business_locations_per_1k": {
-    "value": 1.017,
+    "value": 1.03,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024, SCIAN 51 + 54 + 334",
     "is_estimated": false,
     "note": "information, professional/scientific/technical services and computer and electronic manufacturing units per 1,000 residents"
@@ -6946,14 +7186,6 @@
     "is_estimated": false,
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
-   "research_chairs_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "SNII researcher register (SECIHTI) is served only from repodatos.atdt.gob.mx, which refuses scripted clients; owner download"
-   },
    "research_funding_per_capita": {
     "value": null,
     "status": "blocked",
@@ -6970,29 +7202,13 @@
     "is_estimated": false,
     "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
    },
-   "pct_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
-   "epo_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
    "business_opening_rate": {
     "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "status": "na",
+    "year": "2019-2023",
+    "source": "INEGI, Estudio sobre la Demografía de los Negocios (EDN) 2019-2023",
     "is_estimated": false,
-    "note": "INEGI EDN business births are published by state and for selected metropolitan areas; not fetched yet"
+    "note": "EDN publishes establishment births for Mexico as a whole (by size and sector); there is no table by state or metropolis"
    },
    "vc_per_capita": {
     "value": null,
@@ -7025,6 +7241,38 @@
     "source": null,
     "is_estimated": false,
     "note": "2020 Census field of study is in the sample microdata, not in ITER; not built"
+   },
+   "pct_patents_per_100k": {
+    "value": 0.083,
+    "status": "ok",
+    "year": "2019-2023",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2019-2023"
+   },
+   "epo_patents_per_100k": {
+    "value": 0.054,
+    "status": "ok",
+    "year": "2018-2022",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2018-2022"
+   },
+   "research_chairs_per_100k": {
+    "value": 43.74,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
+   },
+   "research_chairs": {
+    "value": 1112,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed"
    },
    "mining_share_vab_pct": {
     "value": 1.4,
@@ -7094,17 +7342,17 @@
     "note": "economic units (establishments), not firms"
    },
    "business_locations_per_1k": {
-    "value": 38.59,
+    "value": 38.94,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024 / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "economic units (establishments, not firms) per 1,000 residents"
    },
    "ki_business_locations_per_1k": {
-    "value": 0.886,
+    "value": 0.894,
     "status": "ok",
-    "year": "2023 (CE 2024) / pop 2024",
+    "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024, SCIAN 51 + 54 + 334",
     "is_estimated": false,
     "note": "information, professional/scientific/technical services and computer and electronic manufacturing units per 1,000 residents"
@@ -7173,14 +7421,6 @@
     "is_estimated": false,
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
-   "research_chairs_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "SNII researcher register (SECIHTI) is served only from repodatos.atdt.gob.mx, which refuses scripted clients; owner download"
-   },
    "research_funding_per_capita": {
     "value": null,
     "status": "blocked",
@@ -7197,29 +7437,13 @@
     "is_estimated": false,
     "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
    },
-   "pct_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
-   "epo_patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
-    "is_estimated": false,
-    "note": "awaiting the OECD REGPAT archives (pipeline.sources.oecd_files)"
-   },
    "business_opening_rate": {
     "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "status": "na",
+    "year": "2019-2023",
+    "source": "INEGI, Estudio sobre la Demografía de los Negocios (EDN) 2019-2023",
     "is_estimated": false,
-    "note": "INEGI EDN business births are published by state and for selected metropolitan areas; not fetched yet"
+    "note": "EDN publishes establishment births for Mexico as a whole (by size and sector); there is no table by state or metropolis"
    },
    "vc_per_capita": {
     "value": null,
@@ -7252,6 +7476,38 @@
     "source": null,
     "is_estimated": false,
     "note": "2020 Census field of study is in the sample microdata, not in ITER; not built"
+   },
+   "pct_patents_per_100k": {
+    "value": 0.0,
+    "status": "ok",
+    "year": "2019-2023",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2019-2023"
+   },
+   "epo_patents_per_100k": {
+    "value": 0.0,
+    "status": "ok",
+    "year": "2018-2022",
+    "source": "OECD, REGPAT database, August 2026",
+    "is_estimated": false,
+    "note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean; per 100k mean CONAPO population 2018-2022"
+   },
+   "research_chairs_per_100k": {
+    "value": 42.27,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
+   },
+   "research_chairs": {
+    "value": 730,
+    "status": "ok",
+    "year": "2026",
+    "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+    "is_estimated": false,
+    "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed"
    },
    "mining_share_vab_pct": {
     "value": 14.1,

@@ -1,0 +1,2040 @@
+{
+ "01.1.01": {
+  "name": "Aguascalientes",
+  "members_match": true,
+  "pdf_members": [
+   "01001",
+   "01005",
+   "01011"
+  ],
+  "pub_members": [
+   "01001",
+   "01005",
+   "01011"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 1140916,
+  "peer_set": true
+ },
+ "02.1.01": {
+  "name": "Tijuana",
+  "members_match": true,
+  "pdf_members": [
+   "02004",
+   "02005"
+  ],
+  "pub_members": [
+   "02004",
+   "02005"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 2049413,
+  "peer_set": true
+ },
+ "02.2.02": {
+  "name": "Ensenada",
+  "members_match": true,
+  "pdf_members": [
+   "02001"
+  ],
+  "pub_members": [
+   "02001"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 443807,
+  "peer_set": true
+ },
+ "02.2.03": {
+  "name": "Mexicali",
+  "members_match": true,
+  "pdf_members": [
+   "02002"
+  ],
+  "pub_members": [
+   "02002"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 1049792,
+  "peer_set": true
+ },
+ "03.2.01": {
+  "name": "La Paz",
+  "members_match": true,
+  "pdf_members": [
+   "03003"
+  ],
+  "pub_members": [
+   "03003"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 292241,
+  "peer_set": true
+ },
+ "03.2.02": {
+  "name": "Los Cabos",
+  "members_match": true,
+  "pdf_members": [
+   "03008"
+  ],
+  "pub_members": [
+   "03008"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": null,
+  "peer_set": true
+ },
+ "04.2.01": {
+  "name": "Campeche",
+  "members_match": true,
+  "pdf_members": [
+   "04002"
+  ],
+  "pub_members": [
+   "04002"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 294077,
+  "peer_set": true
+ },
+ "05.1.01": {
+  "name": "La Laguna",
+  "members_match": true,
+  "pdf_members": [
+   "05017",
+   "05035",
+   "10007",
+   "10012"
+  ],
+  "pub_members": [
+   "05017",
+   "05035",
+   "10007",
+   "10012"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 1375248,
+  "peer_set": true
+ },
+ "05.1.02": {
+  "name": "Monclova-Frontera",
+  "members_match": true,
+  "pdf_members": [
+   "05006",
+   "05010",
+   "05018",
+   "05031"
+  ],
+  "pub_members": [
+   "05006",
+   "05010",
+   "05018",
+   "05031"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 374247,
+  "peer_set": true
+ },
+ "05.1.03": {
+  "name": "Piedras Negras",
+  "members_match": true,
+  "pdf_members": [
+   "05022",
+   "05025"
+  ],
+  "pub_members": [
+   "05022",
+   "05025"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 209456,
+  "peer_set": true
+ },
+ "05.1.04": {
+  "name": "Saltillo",
+  "members_match": true,
+  "pdf_members": [
+   "05004",
+   "05027",
+   "05030"
+  ],
+  "pub_members": [
+   "05004",
+   "05027",
+   "05030"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 1031779,
+  "peer_set": true
+ },
+ "05.3.05": {
+  "name": "Sabinas",
+  "members_match": true,
+  "pdf_members": [
+   "05028",
+   "05032"
+  ],
+  "pub_members": [
+   "05028",
+   "05032"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 107071,
+  "peer_set": false
+ },
+ "06.1.01": {
+  "name": "Colima-Villa de Álvarez",
+  "members_match": true,
+  "pdf_members": [
+   "06002",
+   "06003",
+   "06010"
+  ],
+  "pub_members": [
+   "06002",
+   "06003",
+   "06010"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 328471,
+  "peer_set": true
+ },
+ "06.3.02": {
+  "name": "Tecomán",
+  "members_match": true,
+  "pdf_members": [
+   "06001",
+   "06009"
+  ],
+  "pub_members": [
+   "06001",
+   "06009"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 143931,
+  "peer_set": false
+ },
+ "07.1.01": {
+  "name": "Tapachula",
+  "members_match": true,
+  "pdf_members": [
+   "07055",
+   "07089",
+   "07102"
+  ],
+  "pub_members": [
+   "07055",
+   "07089",
+   "07102"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 400606,
+  "peer_set": true
+ },
+ "07.1.02": {
+  "name": "Tuxtla Gutiérrez",
+  "members_match": true,
+  "pdf_members": [
+   "07012",
+   "07027",
+   "07079",
+   "07086",
+   "07101"
+  ],
+  "pub_members": [
+   "07012",
+   "07027",
+   "07079",
+   "07086",
+   "07101"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 848274,
+  "peer_set": true
+ },
+ "08.1.01": {
+  "name": "Chihuahua",
+  "members_match": true,
+  "pdf_members": [
+   "08002",
+   "08004",
+   "08019"
+  ],
+  "pub_members": [
+   "08002",
+   "08004",
+   "08019"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 988065,
+  "peer_set": true
+ },
+ "08.1.02": {
+  "name": "Delicias",
+  "members_match": true,
+  "pdf_members": [
+   "08021",
+   "08045",
+   "08055"
+  ],
+  "pub_members": [
+   "08021",
+   "08045",
+   "08055"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 212135,
+  "peer_set": true
+ },
+ "08.2.03": {
+  "name": "Juárez",
+  "members_match": true,
+  "pdf_members": [
+   "08037"
+  ],
+  "pub_members": [
+   "08037"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 1512450,
+  "peer_set": true
+ },
+ "08.3.04": {
+  "name": "Hidalgo del Parral",
+  "members_match": true,
+  "pdf_members": [
+   "08032",
+   "08059"
+  ],
+  "pub_members": [
+   "08032",
+   "08059"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 121666,
+  "peer_set": false
+ },
+ "09.1.01": {
+  "name": "Ciudad de México",
+  "members_match": true,
+  "pdf_members": [
+   "09002",
+   "09003",
+   "09004",
+   "09005",
+   "09006",
+   "09007",
+   "09008",
+   "09009",
+   "09010",
+   "09011",
+   "09012",
+   "09013",
+   "09014",
+   "09015",
+   "09016",
+   "09017",
+   "13013",
+   "13069",
+   "15002",
+   "15011",
+   "15013",
+   "15020",
+   "15022",
+   "15023",
+   "15024",
+   "15025",
+   "15028",
+   "15029",
+   "15030",
+   "15031",
+   "15033",
+   "15035",
+   "15037",
+   "15038",
+   "15039",
+   "15044",
+   "15046",
+   "15053",
+   "15057",
+   "15058",
+   "15059",
+   "15060",
+   "15069",
+   "15070",
+   "15075",
+   "15081",
+   "15083",
+   "15084",
+   "15089",
+   "15091",
+   "15092",
+   "15093",
+   "15095",
+   "15099",
+   "15100",
+   "15103",
+   "15104",
+   "15108",
+   "15109",
+   "15120",
+   "15121",
+   "15122",
+   "15125"
+  ],
+  "pub_members": [
+   "09002",
+   "09003",
+   "09004",
+   "09005",
+   "09006",
+   "09007",
+   "09008",
+   "09009",
+   "09010",
+   "09011",
+   "09012",
+   "09013",
+   "09014",
+   "09015",
+   "09016",
+   "09017",
+   "13013",
+   "13069",
+   "15002",
+   "15011",
+   "15013",
+   "15020",
+   "15022",
+   "15023",
+   "15024",
+   "15025",
+   "15028",
+   "15029",
+   "15030",
+   "15031",
+   "15033",
+   "15035",
+   "15037",
+   "15038",
+   "15039",
+   "15044",
+   "15046",
+   "15053",
+   "15057",
+   "15058",
+   "15059",
+   "15060",
+   "15069",
+   "15070",
+   "15075",
+   "15081",
+   "15083",
+   "15084",
+   "15089",
+   "15091",
+   "15092",
+   "15093",
+   "15095",
+   "15099",
+   "15100",
+   "15103",
+   "15104",
+   "15108",
+   "15109",
+   "15120",
+   "15121",
+   "15122",
+   "15125"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": null,
+  "peer_set": true
+ },
+ "10.2.01": {
+  "name": "Durango",
+  "members_match": true,
+  "pdf_members": [
+   "10005"
+  ],
+  "pub_members": [
+   "10005"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 688697,
+  "peer_set": true
+ },
+ "11.1.01": {
+  "name": "Celaya",
+  "members_match": true,
+  "pdf_members": [
+   "11007",
+   "11011",
+   "11044"
+  ],
+  "pub_members": [
+   "11007",
+   "11011",
+   "11044"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 684888,
+  "peer_set": true
+ },
+ "11.1.02": {
+  "name": "León",
+  "members_match": true,
+  "pdf_members": [
+   "11020",
+   "11025",
+   "11031"
+  ],
+  "pub_members": [
+   "11020",
+   "11025",
+   "11031"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 1935928,
+  "peer_set": true
+ },
+ "11.2.03": {
+  "name": "Guanajuato",
+  "members_match": true,
+  "pdf_members": [
+   "11015"
+  ],
+  "pub_members": [
+   "11015"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 194500,
+  "peer_set": true
+ },
+ "11.2.04": {
+  "name": "Irapuato",
+  "members_match": true,
+  "pdf_members": [
+   "11017"
+  ],
+  "pub_members": [
+   "11017"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 592953,
+  "peer_set": true
+ },
+ "11.3.05": {
+  "name": "Moroleón-Uriangato",
+  "members_match": true,
+  "pdf_members": [
+   "11021",
+   "11041",
+   "16020"
+  ],
+  "pub_members": [
+   "11021",
+   "11041",
+   "16020"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 138665,
+  "peer_set": false
+ },
+ "11.3.06": {
+  "name": "Silao",
+  "members_match": true,
+  "pdf_members": [
+   "11026",
+   "11037"
+  ],
+  "pub_members": [
+   "11026",
+   "11037"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 269322,
+  "peer_set": false
+ },
+ "12.1.01": {
+  "name": "Chilpancingo",
+  "members_match": true,
+  "pdf_members": [
+   "12029",
+   "12075"
+  ],
+  "pub_members": [
+   "12029",
+   "12075"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 336480,
+  "peer_set": true
+ },
+ "12.2.02": {
+  "name": "Acapulco",
+  "members_match": true,
+  "pdf_members": [
+   "12001"
+  ],
+  "pub_members": [
+   "12001"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 779566,
+  "peer_set": true
+ },
+ "13.1.01": {
+  "name": "Pachuca",
+  "members_match": true,
+  "pdf_members": [
+   "13039",
+   "13048",
+   "13051",
+   "13082",
+   "13083"
+  ],
+  "pub_members": [
+   "13039",
+   "13048",
+   "13051",
+   "13082",
+   "13083"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 610753,
+  "peer_set": true
+ },
+ "13.1.02": {
+  "name": "Tulancingo",
+  "members_match": true,
+  "pdf_members": [
+   "13016",
+   "13056",
+   "13077"
+  ],
+  "pub_members": [
+   "13016",
+   "13056",
+   "13077"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 268351,
+  "peer_set": true
+ },
+ "13.3.03": {
+  "name": "Atitalaquia",
+  "members_match": true,
+  "pdf_members": [
+   "13010",
+   "13074"
+  ],
+  "pub_members": [
+   "13010",
+   "13074"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 60151,
+  "peer_set": false
+ },
+ "14.1.01": {
+  "name": "Guadalajara",
+  "members_match": true,
+  "pdf_members": [
+   "14039",
+   "14051",
+   "14070",
+   "14097",
+   "14098",
+   "14101",
+   "14120"
+  ],
+  "pub_members": [
+   "14039",
+   "14051",
+   "14070",
+   "14097",
+   "14098",
+   "14101",
+   "14120"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 5110617,
+  "peer_set": true
+ },
+ "14.1.02": {
+  "name": "Puerto Vallarta",
+  "members_match": true,
+  "pdf_members": [
+   "14067",
+   "18020"
+  ],
+  "pub_members": [
+   "14067",
+   "18020"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 479471,
+  "peer_set": true
+ },
+ "14.3.03": {
+  "name": "Ocotlán",
+  "members_match": true,
+  "pdf_members": [
+   "14047",
+   "14063",
+   "14066"
+  ],
+  "pub_members": [
+   "14047",
+   "14063",
+   "14066"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 184603,
+  "peer_set": false
+ },
+ "15.1.01": {
+  "name": "Toluca",
+  "members_match": true,
+  "pdf_members": [
+   "15005",
+   "15018",
+   "15027",
+   "15051",
+   "15054",
+   "15055",
+   "15062",
+   "15067",
+   "15072",
+   "15073",
+   "15076",
+   "15087",
+   "15090",
+   "15106",
+   "15115",
+   "15118"
+  ],
+  "pub_members": [
+   "15005",
+   "15018",
+   "15027",
+   "15051",
+   "15054",
+   "15055",
+   "15062",
+   "15067",
+   "15072",
+   "15073",
+   "15076",
+   "15087",
+   "15090",
+   "15106",
+   "15115",
+   "15118"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 2353924,
+  "peer_set": true
+ },
+ "15.3.02": {
+  "name": "Ozumba",
+  "members_match": true,
+  "pdf_members": [
+   "15015",
+   "15068",
+   "15094"
+  ],
+  "pub_members": [
+   "15015",
+   "15068",
+   "15094"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 83185,
+  "peer_set": false
+ },
+ "15.3.03": {
+  "name": "Tianguistenco",
+  "members_match": true,
+  "pdf_members": [
+   "15006",
+   "15012",
+   "15019",
+   "15043",
+   "15098",
+   "15101"
+  ],
+  "pub_members": [
+   "15006",
+   "15012",
+   "15019",
+   "15043",
+   "15098",
+   "15101"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 183281,
+  "peer_set": false
+ },
+ "16.1.01": {
+  "name": "La Piedad-Pénjamo",
+  "members_match": true,
+  "pdf_members": [
+   "11023",
+   "16069"
+  ],
+  "pub_members": [
+   "11023",
+   "16069"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 261450,
+  "peer_set": true
+ },
+ "16.1.02": {
+  "name": "Morelia",
+  "members_match": true,
+  "pdf_members": [
+   "16022",
+   "16053",
+   "16088"
+  ],
+  "pub_members": [
+   "16022",
+   "16053",
+   "16088"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 988704,
+  "peer_set": true
+ },
+ "16.1.03": {
+  "name": "Zamora",
+  "members_match": true,
+  "pdf_members": [
+   "16043",
+   "16108"
+  ],
+  "pub_members": [
+   "16043",
+   "16108"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 273641,
+  "peer_set": true
+ },
+ "16.2.04": {
+  "name": "Uruapan",
+  "members_match": true,
+  "pdf_members": [
+   "16102"
+  ],
+  "pub_members": [
+   "16102"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 356786,
+  "peer_set": true
+ },
+ "16.3.05": {
+  "name": "Lázaro Cárdenas",
+  "members_match": true,
+  "pdf_members": [
+   "12068",
+   "16052"
+  ],
+  "pub_members": [
+   "12068",
+   "16052"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 222352,
+  "peer_set": false
+ },
+ "16.3.06": {
+  "name": "Sahuayo",
+  "members_match": true,
+  "pdf_members": [
+   "16045",
+   "16076"
+  ],
+  "pub_members": [
+   "16045",
+   "16076"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 114635,
+  "peer_set": false
+ },
+ "17.1.01": {
+  "name": "Cuautla",
+  "members_match": true,
+  "pdf_members": [
+   "17002",
+   "17004",
+   "17006",
+   "17030"
+  ],
+  "pub_members": [
+   "17002",
+   "17004",
+   "17006",
+   "17030"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 358267,
+  "peer_set": true
+ },
+ "17.1.02": {
+  "name": "Cuernavaca",
+  "members_match": true,
+  "pdf_members": [
+   "17007",
+   "17008",
+   "17009",
+   "17011",
+   "17018",
+   "17020",
+   "17028",
+   "17029",
+   "17034",
+   "17035"
+  ],
+  "pub_members": [
+   "17007",
+   "17008",
+   "17009",
+   "17011",
+   "17018",
+   "17020",
+   "17028",
+   "17029",
+   "17034",
+   "17035"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 1121122,
+  "peer_set": true
+ },
+ "18.1.01": {
+  "name": "Tepic",
+  "members_match": true,
+  "pdf_members": [
+   "18008",
+   "18017"
+  ],
+  "pub_members": [
+   "18008",
+   "18017"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 491153,
+  "peer_set": true
+ },
+ "19.1.01": {
+  "name": "Monterrey",
+  "members_match": true,
+  "pdf_members": [
+   "19006",
+   "19009",
+   "19010",
+   "19012",
+   "19018",
+   "19019",
+   "19021",
+   "19025",
+   "19026",
+   "19031",
+   "19039",
+   "19041",
+   "19045",
+   "19046",
+   "19048",
+   "19049"
+  ],
+  "pub_members": [
+   "19006",
+   "19009",
+   "19010",
+   "19012",
+   "19018",
+   "19019",
+   "19021",
+   "19025",
+   "19026",
+   "19031",
+   "19039",
+   "19041",
+   "19045",
+   "19046",
+   "19048",
+   "19049"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 5322117,
+  "peer_set": true
+ },
+ "20.1.01": {
+  "name": "Oaxaca",
+  "members_match": true,
+  "pdf_members": [
+   "20023",
+   "20045",
+   "20063",
+   "20067",
+   "20083",
+   "20087",
+   "20091",
+   "20107",
+   "20115",
+   "20157",
+   "20174",
+   "20227",
+   "20293",
+   "20338",
+   "20342",
+   "20350",
+   "20375",
+   "20385",
+   "20390",
+   "20399",
+   "20403",
+   "20409",
+   "20519",
+   "20539",
+   "20553",
+   "20565"
+  ],
+  "pub_members": [
+   "20023",
+   "20045",
+   "20063",
+   "20067",
+   "20083",
+   "20087",
+   "20091",
+   "20107",
+   "20115",
+   "20157",
+   "20174",
+   "20227",
+   "20293",
+   "20338",
+   "20342",
+   "20350",
+   "20375",
+   "20385",
+   "20390",
+   "20399",
+   "20403",
+   "20409",
+   "20519",
+   "20539",
+   "20553",
+   "20565"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": null,
+  "peer_set": true
+ },
+ "20.3.02": {
+  "name": "Juchitán",
+  "members_match": true,
+  "pdf_members": [
+   "20030",
+   "20043",
+   "20441"
+  ],
+  "pub_members": [
+   "20030",
+   "20043",
+   "20441"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 131534,
+  "peer_set": false
+ },
+ "20.3.03": {
+  "name": "Salina Cruz",
+  "members_match": true,
+  "pdf_members": [
+   "20079",
+   "20308"
+  ],
+  "pub_members": [
+   "20079",
+   "20308"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 87745,
+  "peer_set": false
+ },
+ "20.3.04": {
+  "name": "Tehuantepec",
+  "members_match": true,
+  "pdf_members": [
+   "20124",
+   "20515"
+  ],
+  "pub_members": [
+   "20124",
+   "20515"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 87435,
+  "peer_set": false
+ },
+ "21.1.01": {
+  "name": "Puebla-Tlaxcala",
+  "members_match": true,
+  "pdf_members": [
+   "21001",
+   "21015",
+   "21034",
+   "21041",
+   "21090",
+   "21106",
+   "21114",
+   "21119",
+   "21125",
+   "21136",
+   "21140",
+   "21163",
+   "21181",
+   "29017",
+   "29022",
+   "29025",
+   "29027",
+   "29028",
+   "29029",
+   "29032",
+   "29041",
+   "29042",
+   "29044",
+   "29051",
+   "29053",
+   "29054",
+   "29058",
+   "29059"
+  ],
+  "pub_members": [
+   "21001",
+   "21015",
+   "21034",
+   "21041",
+   "21090",
+   "21106",
+   "21114",
+   "21119",
+   "21125",
+   "21136",
+   "21140",
+   "21163",
+   "21181",
+   "29017",
+   "29022",
+   "29025",
+   "29027",
+   "29028",
+   "29029",
+   "29032",
+   "29041",
+   "29042",
+   "29044",
+   "29051",
+   "29053",
+   "29054",
+   "29058",
+   "29059"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": null,
+  "peer_set": true
+ },
+ "21.1.02": {
+  "name": "San Martín Texmelucan",
+  "members_match": true,
+  "pdf_members": [
+   "21048",
+   "21074",
+   "21122",
+   "21132",
+   "21143"
+  ],
+  "pub_members": [
+   "21048",
+   "21074",
+   "21122",
+   "21132",
+   "21143"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 314514,
+  "peer_set": true
+ },
+ "21.1.03": {
+  "name": "Tehuacán",
+  "members_match": true,
+  "pdf_members": [
+   "21149",
+   "21156"
+  ],
+  "pub_members": [
+   "21149",
+   "21156"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 357621,
+  "peer_set": true
+ },
+ "21.3.04": {
+  "name": "Huauchinango",
+  "members_match": true,
+  "pdf_members": [
+   "21071",
+   "21091"
+  ],
+  "pub_members": [
+   "21071",
+   "21091"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 113774,
+  "peer_set": false
+ },
+ "21.3.05": {
+  "name": "Teziutlán",
+  "members_match": true,
+  "pdf_members": [
+   "21054",
+   "21174"
+  ],
+  "pub_members": [
+   "21054",
+   "21174"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 138806,
+  "peer_set": false
+ },
+ "22.1.01": {
+  "name": "Querétaro",
+  "members_match": true,
+  "pdf_members": [
+   "22006",
+   "22008",
+   "22011",
+   "22014"
+  ],
+  "pub_members": [
+   "22006",
+   "22008",
+   "22011",
+   "22014"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 1530820,
+  "peer_set": true
+ },
+ "23.1.01": {
+  "name": "Cancún",
+  "members_match": true,
+  "pdf_members": [
+   "23003",
+   "23005"
+  ],
+  "pub_members": [
+   "23003",
+   "23005"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 934189,
+  "peer_set": true
+ },
+ "23.2.02": {
+  "name": "Chetumal",
+  "members_match": true,
+  "pdf_members": [
+   "23004"
+  ],
+  "pub_members": [
+   "23004"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 233648,
+  "peer_set": true
+ },
+ "23.2.03": {
+  "name": "Playa del Carmen",
+  "members_match": true,
+  "pdf_members": [
+   "23008"
+  ],
+  "pub_members": [
+   "23008"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": null,
+  "peer_set": true
+ },
+ "24.1.01": {
+  "name": "San Luis Potosí",
+  "members_match": true,
+  "pdf_members": [
+   "24028",
+   "24035"
+  ],
+  "pub_members": [
+   "24028",
+   "24035"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 1243980,
+  "peer_set": true
+ },
+ "24.3.02": {
+  "name": "Matehuala",
+  "members_match": true,
+  "pdf_members": [
+   "24020",
+   "24048"
+  ],
+  "pub_members": [
+   "24020",
+   "24048"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 107497,
+  "peer_set": false
+ },
+ "24.3.03": {
+  "name": "Rioverde",
+  "members_match": true,
+  "pdf_members": [
+   "24011",
+   "24024"
+  ],
+  "pub_members": [
+   "24011",
+   "24024"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 146049,
+  "peer_set": false
+ },
+ "25.2.01": {
+  "name": "Culiacán",
+  "members_match": true,
+  "pdf_members": [
+   "25006"
+  ],
+  "pub_members": [
+   "25006"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 1003530,
+  "peer_set": true
+ },
+ "25.2.02": {
+  "name": "Los Mochis",
+  "members_match": true,
+  "pdf_members": [
+   "25001"
+  ],
+  "pub_members": [
+   "25001"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 459310,
+  "peer_set": true
+ },
+ "25.2.03": {
+  "name": "Mazatlán",
+  "members_match": true,
+  "pdf_members": [
+   "25012"
+  ],
+  "pub_members": [
+   "25012"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 501441,
+  "peer_set": true
+ },
+ "26.1.01": {
+  "name": "Guaymas",
+  "members_match": true,
+  "pdf_members": [
+   "26025",
+   "26029"
+  ],
+  "pub_members": [
+   "26025",
+   "26029"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 208294,
+  "peer_set": true
+ },
+ "26.2.02": {
+  "name": "Ciudad Obregón",
+  "members_match": true,
+  "pdf_members": [
+   "26018"
+  ],
+  "pub_members": [
+   "26018"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 436484,
+  "peer_set": true
+ },
+ "26.2.03": {
+  "name": "Hermosillo",
+  "members_match": true,
+  "pdf_members": [
+   "26030"
+  ],
+  "pub_members": [
+   "26030"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 936263,
+  "peer_set": true
+ },
+ "26.2.04": {
+  "name": "Nogales",
+  "members_match": true,
+  "pdf_members": [
+   "26043"
+  ],
+  "pub_members": [
+   "26043"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 264782,
+  "peer_set": true
+ },
+ "26.3.05": {
+  "name": "Caborca",
+  "members_match": true,
+  "pdf_members": [
+   "26017",
+   "26047"
+  ],
+  "pub_members": [
+   "26017",
+   "26047"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 98244,
+  "peer_set": false
+ },
+ "27.1.01": {
+  "name": "Villahermosa",
+  "members_match": true,
+  "pdf_members": [
+   "27004",
+   "27013"
+  ],
+  "pub_members": [
+   "27004",
+   "27013"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 833907,
+  "peer_set": true
+ },
+ "28.1.01": {
+  "name": "Reynosa",
+  "members_match": true,
+  "pdf_members": [
+   "28032",
+   "28033"
+  ],
+  "pub_members": [
+   "28032",
+   "28033"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 837251,
+  "peer_set": true
+ },
+ "28.1.02": {
+  "name": "Tampico",
+  "members_match": true,
+  "pdf_members": [
+   "28003",
+   "28009",
+   "28038",
+   "30123",
+   "30133"
+  ],
+  "pub_members": [
+   "28003",
+   "28009",
+   "28038",
+   "30123",
+   "30133"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 927379,
+  "peer_set": true
+ },
+ "28.2.03": {
+  "name": "Ciudad Victoria",
+  "members_match": true,
+  "pdf_members": [
+   "28041"
+  ],
+  "pub_members": [
+   "28041"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 349688,
+  "peer_set": true
+ },
+ "28.2.04": {
+  "name": "Matamoros",
+  "members_match": true,
+  "pdf_members": [
+   "28022"
+  ],
+  "pub_members": [
+   "28022"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 541979,
+  "peer_set": true
+ },
+ "28.2.05": {
+  "name": "Nuevo Laredo",
+  "members_match": true,
+  "pdf_members": [
+   "28027"
+  ],
+  "pub_members": [
+   "28027"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 425058,
+  "peer_set": true
+ },
+ "29.1.01": {
+  "name": "Tlaxcala-Apizaco",
+  "members_match": true,
+  "pdf_members": [
+   "29001",
+   "29002",
+   "29003",
+   "29005",
+   "29009",
+   "29010",
+   "29011",
+   "29015",
+   "29018",
+   "29024",
+   "29026",
+   "29031",
+   "29033",
+   "29034",
+   "29035",
+   "29036",
+   "29038",
+   "29039",
+   "29043",
+   "29048",
+   "29049",
+   "29050",
+   "29056",
+   "29060"
+  ],
+  "pub_members": [
+   "29001",
+   "29002",
+   "29003",
+   "29005",
+   "29009",
+   "29010",
+   "29011",
+   "29015",
+   "29018",
+   "29024",
+   "29026",
+   "29031",
+   "29033",
+   "29034",
+   "29035",
+   "29036",
+   "29038",
+   "29039",
+   "29043",
+   "29048",
+   "29049",
+   "29050",
+   "29056",
+   "29060"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": null,
+  "peer_set": true
+ },
+ "29.3.02": {
+  "name": "Huamantla",
+  "members_match": true,
+  "pdf_members": [
+   "29013",
+   "29016"
+  ],
+  "pub_members": [
+   "29013",
+   "29016"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 106268,
+  "peer_set": false
+ },
+ "30.1.01": {
+  "name": "Coatzacoalcos",
+  "members_match": true,
+  "pdf_members": [
+   "30039",
+   "30082",
+   "30206"
+  ],
+  "pub_members": [
+   "30039",
+   "30082",
+   "30206"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 355738,
+  "peer_set": true
+ },
+ "30.1.02": {
+  "name": "Córdoba",
+  "members_match": true,
+  "pdf_members": [
+   "30014",
+   "30044",
+   "30068",
+   "30113",
+   "30196"
+  ],
+  "pub_members": [
+   "30014",
+   "30044",
+   "30068",
+   "30113",
+   "30196"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 340564,
+  "peer_set": true
+ },
+ "30.1.03": {
+  "name": "Minatitlán",
+  "members_match": true,
+  "pdf_members": [
+   "30048",
+   "30059",
+   "30108",
+   "30120",
+   "30199"
+  ],
+  "pub_members": [
+   "30048",
+   "30059",
+   "30108",
+   "30120",
+   "30199"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 320559,
+  "peer_set": true
+ },
+ "30.1.04": {
+  "name": "Orizaba",
+  "members_match": true,
+  "pdf_members": [
+   "30006",
+   "30030",
+   "30074",
+   "30081",
+   "30085",
+   "30098",
+   "30099",
+   "30101",
+   "30115",
+   "30118",
+   "30135",
+   "30138",
+   "30140",
+   "30185"
+  ],
+  "pub_members": [
+   "30006",
+   "30030",
+   "30074",
+   "30081",
+   "30085",
+   "30098",
+   "30099",
+   "30101",
+   "30115",
+   "30118",
+   "30135",
+   "30138",
+   "30140",
+   "30185"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 468923,
+  "peer_set": true
+ },
+ "30.1.05": {
+  "name": "Poza Rica",
+  "members_match": true,
+  "pdf_members": [
+   "30040",
+   "30131",
+   "30175"
+  ],
+  "pub_members": [
+   "30040",
+   "30131",
+   "30175"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 337199,
+  "peer_set": true
+ },
+ "30.1.06": {
+  "name": "Veracruz",
+  "members_match": true,
+  "pdf_members": [
+   "30028",
+   "30090",
+   "30100",
+   "30105",
+   "30193"
+  ],
+  "pub_members": [
+   "30028",
+   "30090",
+   "30100",
+   "30105",
+   "30193"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 882011,
+  "peer_set": true
+ },
+ "30.1.07": {
+  "name": "Xalapa",
+  "members_match": true,
+  "pdf_members": [
+   "30001",
+   "30026",
+   "30036",
+   "30038",
+   "30065",
+   "30087",
+   "30092",
+   "30093",
+   "30136",
+   "30182"
+  ],
+  "pub_members": [
+   "30001",
+   "30026",
+   "30036",
+   "30038",
+   "30065",
+   "30087",
+   "30092",
+   "30093",
+   "30136",
+   "30182"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 798858,
+  "peer_set": true
+ },
+ "30.3.08": {
+  "name": "Acayucan",
+  "members_match": true,
+  "pdf_members": [
+   "30003",
+   "30116",
+   "30145"
+  ],
+  "pub_members": [
+   "30003",
+   "30116",
+   "30145"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 114416,
+  "peer_set": false
+ },
+ "31.1.01": {
+  "name": "Mérida",
+  "members_match": true,
+  "pdf_members": [
+   "31002",
+   "31013",
+   "31020",
+   "31038",
+   "31039",
+   "31041",
+   "31050",
+   "31063",
+   "31090",
+   "31093",
+   "31095",
+   "31100",
+   "31101"
+  ],
+  "pub_members": [
+   "31002",
+   "31013",
+   "31020",
+   "31038",
+   "31039",
+   "31041",
+   "31050",
+   "31063",
+   "31090",
+   "31093",
+   "31095",
+   "31100",
+   "31101"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 1324771,
+  "peer_set": true
+ },
+ "31.3.02": {
+  "name": "Valladolid",
+  "members_match": true,
+  "pdf_members": [
+   "31021",
+   "31099",
+   "31102"
+  ],
+  "pub_members": [
+   "31021",
+   "31099",
+   "31102"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 99057,
+  "peer_set": false
+ },
+ "32.1.01": {
+  "name": "Zacatecas-Guadalupe",
+  "members_match": true,
+  "pdf_members": [
+   "32017",
+   "32032",
+   "32050",
+   "32056",
+   "32057"
+  ],
+  "pub_members": [
+   "32017",
+   "32032",
+   "32050",
+   "32056",
+   "32057"
+  ],
+  "type_match": true,
+  "cmatype_ok": true,
+  "states_match": true,
+  "pdf_total_pop_2020": 405285,
+  "peer_set": true
+ }
+}

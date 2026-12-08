@@ -130,7 +130,7 @@ export const LENSES: { id: LensId; es: string; en: string }[] = [
 
 // Spanish versions of the reasons in layers.json (which the builder writes in English).
 export const LAYER_REASON_ES: Record<string, string> = {
-  innovation_chain: "La etapa de Patentes aún no tiene una fuente mexicana por lugar (IMPI), y dos insumos de Ciencia (SNII y financiamiento de SECIHTI) solo se publican en repodatos.atdt.gob.mx, que rechaza clientes automatizados.",
+  innovation_chain: "La etapa de Patentes aún no tiene una fuente mexicana por lugar (IMPI), y el financiamiento de proyectos de SECIHTI (F002/F003) no está en el catálogo de datos.gob.mx.",
   federal_reach: "No existe un registro geocodificado de beneficiarios de programas federales de innovación.",
   patents_ip: "El IMPI no publica solicitudes por lugar del inventor en una tabla legible por máquina.",
   intl_patents: "Requiere los archivos REGPAT de la OCDE (el servidor responde 403 a los scripts; descarga del propietario).",
@@ -163,6 +163,8 @@ export function valueNote(note: string | null | undefined, lang: Lang): string |
 
 export const METRIC_LABELS: Dict = {
   population: { es: "Población", en: "Population" },
+  // Metros: the CONAPO projection (sum of member municipalities) that rates divide by; "population" is the 2020 Census.
+  population_2025: { es: "Población 2025 (proyección de CONAPO)", en: "Population 2025 (CONAPO projection)" },
   population_mean_2021_2025: { es: "Población media 2021–2025", en: "Mean population 2021–2025" },
   member_municipalities: { es: "Municipios", en: "Municipalities" },
   gdp_mmxn: { es: "PIB (millones de pesos de 2018)", en: "GDP (millions of 2018 pesos)" },
@@ -227,21 +229,24 @@ export const BIOME_LABELS: Dict = {
 };
 
 const NF: Record<Lang, Intl.NumberFormat[]> = {
-  es: [0, 1, 2].map((d) => new Intl.NumberFormat("es-MX", { minimumFractionDigits: d, maximumFractionDigits: d })),
-  en: [0, 1, 2].map((d) => new Intl.NumberFormat("en-US", { minimumFractionDigits: d, maximumFractionDigits: d })),
+  es: [0, 1, 2, 3].map((d) => new Intl.NumberFormat("es-MX", { minimumFractionDigits: d, maximumFractionDigits: d })),
+  en: [0, 1, 2, 3].map((d) => new Intl.NumberFormat("en-US", { minimumFractionDigits: d, maximumFractionDigits: d })),
 };
 
 export function num(v: number, lang: Lang, digits = 0): string {
-  const f = NF[lang][Math.max(0, Math.min(2, digits))];
+  // Up to 3 decimals: REGPAT rates (decimalsFor) are below 1 per 100k (audit 2, MJ1).
+  const f = NF[lang][Math.max(0, Math.min(3, digits))];
   return f ? f.format(v) : String(v);
 }
 
 export function decimalsFor(metric: string): number {
   if (metric === "ki_business_locations_per_1k") return 2;
+  // REGPAT rates in Mexico are below 1 per 100k: one decimal would print a measured 0.025 as 0.0.
+  if (metric === "pct_patents_per_100k" || metric === "epo_patents_per_100k") return 3;
   if (metric === "business_locations_per_1k" || metric === "gerd_pct_gdp" || metric === "science_top10_share_pct") return 1;
   if (metric === "vc_per_capita" || metric === "ai_works_share_pct") return 2;
   if (["stem_share_pct", "business_opening_rate", "large_employer_locations_per_10k", "research_chairs_per_100k",
-       "patents_per_100k", "pct_patents_per_100k", "epo_patents_per_100k", "household_internet_pct",
+       "patents_per_100k", "household_internet_pct",
        "mining_share_vab_pct"].includes(metric)) return 1;
   return 0;
 }
@@ -253,7 +258,8 @@ export function formatMetric(key: string, m: MetricRecord | undefined, lang: Lan
   if (m.status === "na" || m.value === null) return t("na", lang);
   if (typeof m.value === "boolean") return m.value ? "✓" : "—";
   const s = num(m.value, lang, decimalsFor(key));
-  return m.status === "estimated" ? `≈ ${s}` : s;
+  // Audit m8: an imputed value carries is_estimated: true; either flag earns the ≈ (CLAUDE.md rule 6).
+  return m.status === "estimated" || m.is_estimated === true ? `≈ ${s}` : s;
 }
 
 // Period labels come from the data in English ("2023 (CE 2024) / pop 2020", "2026-11 / pop 2026").

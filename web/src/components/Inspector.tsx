@@ -1,6 +1,6 @@
 import { layerReason, valueNote, METRIC_LABELS, OUTCOMES, STAGES, colon, formatMetric, num, period, provinceName, regionName, t } from "../i18n";
-import { CMA_SECTIONS, ER_SECTIONS, PR_SECTIONS } from "../shown";
-import type { Bundle, ComputeSite, Lang, MetricRecord, ScienceRegionContext, ScoredRegion, Selection, Wonder } from "../types";
+import { CMA_SECTIONS, ER_SECTIONS, PR_SECTIONS, METRIC_LAYER, metricShown } from "../shown";
+import type { Bundle, ComputeSite, Lang, Layers, MetricRecord, ScienceRegionContext, ScoredRegion, Selection, Wonder } from "../types";
 
 interface Props {
   bundle: Bundle;
@@ -10,15 +10,21 @@ interface Props {
   onClose: () => void;
 }
 
-function MetricRow({ k, m, lang }: { k: string; m: MetricRecord | undefined; lang: Lang }) {
+function MetricRow({ k, m: raw, lang, layers }: { k: string; m: MetricRecord | undefined; lang: Lang; layers: Layers }) {
   const label = METRIC_LABELS[k]?.[lang] ?? k;
+  // Audit 2, MJ2: a value whose layer is hidden (layers.json display false) is not shown, whatever its status.
+  const gated = raw && (raw.status === "ok" || raw.status === "estimated") && !metricShown(layers, k);
+  const m: MetricRecord | undefined = gated && raw
+    ? { ...raw, value: null, status: "blocked", is_estimated: false,
+        note: layerReason(METRIC_LAYER[k] ?? "", layers[METRIC_LAYER[k] ?? ""]?.reason, lang) }
+    : raw;
   return (
     <div className={`metric metric-${m?.status ?? "na"}`}>
       <span className="metric-label">{label}</span>
       <span className="metric-value">{formatMetric(k, m, lang)}</span>
       <span className="metric-badges">
         {m?.year && m.status !== "blocked" && <span className="badge" title={m.source ?? ""}>{period(m.year, lang)}</span>}
-        {m?.status === "estimated" && <span className="badge badge-est">{t("estimated", lang)}</span>}
+        {(m?.status === "estimated" || m?.is_estimated === true) && <span className="badge badge-est">{t("estimated", lang)}</span>}
       </span>
       {(m?.status === "blocked" || m?.status === "na") && m.note && <span className="metric-note">{m.note}</span>}
       {m && m.status !== "blocked" && m.status !== "na" && valueNote(m.note, lang) && <span className="metric-note">{valueNote(m.note, lang)}</span>}
@@ -146,11 +152,11 @@ export function Inspector({ bundle, selection, lang, wondersByCma, onClose }: Pr
     body = (
       <>
         <Section title={t("economy", lang)}>
-          {CMA_SECTIONS.economy.map((k) => <MetricRow key={k} k={k} m={m[k]} lang={lang} />)}
+          {CMA_SECTIONS.economy.map((k) => <MetricRow key={k} k={k} m={m[k]} lang={lang} layers={bundle.layers} />)}
           {m.gdp_boundary_flag?.value === true && <p className="caveat">{t("boundaryFlag", lang)}</p>}
         </Section>
         <Section title={t("business", lang)}>
-          {CMA_SECTIONS.business.map((k) => <MetricRow key={k} k={k} m={m[k]} lang={lang} />)}
+          {CMA_SECTIONS.business.map((k) => <MetricRow key={k} k={k} m={m[k]} lang={lang} layers={bundle.layers} />)}
           {bundle.layers.cluster_beacons?.display && bundle.features.beacons.items.filter((b) => b.cma === c.id).map((b) => (
             <p key={b.name} className="small">
               <span className="beacon-dot" aria-hidden="true">◆</span> {t("beacons", lang)}: <strong>{b.name}</strong>{" "}
@@ -161,7 +167,7 @@ export function Inspector({ bundle, selection, lang, wondersByCma, onClose }: Pr
         <Section title={t("science", lang)}>
           {scienceShown ? (
             <>
-              {CMA_SECTIONS.science.map((k) => <MetricRow key={k} k={k} m={m[k]} lang={lang} />)}
+              {CMA_SECTIONS.science.map((k) => <MetricRow key={k} k={k} m={m[k]} lang={lang} layers={bundle.layers} />)}
               <ScienceNotes ctx={bundle.science.by_cma[c.id]} lang={lang} />
             </>
           ) : (
@@ -181,10 +187,10 @@ export function Inspector({ bundle, selection, lang, wondersByCma, onClose }: Pr
         <ComputeSites bundle={bundle} lang={lang} match={(s) => s.cma === c.id} />
         {c.cmatype === "B" && <Chain s={score} bundle={bundle} lang={lang} />}
         <Section title={t("patentsFunding", lang)}>
-          {CMA_SECTIONS.patentsFunding.map((k) => <MetricRow key={k} k={k} m={m[k]} lang={lang} />)}
+          {CMA_SECTIONS.patentsFunding.map((k) => <MetricRow key={k} k={k} m={m[k]} lang={lang} layers={bundle.layers} />)}
         </Section>
         <Section title={t("unavailableData", lang)}>
-          {CMA_SECTIONS.unavailableData.map((k) => <MetricRow key={k} k={k} m={m[k]} lang={lang} />)}
+          {CMA_SECTIONS.unavailableData.map((k) => <MetricRow key={k} k={k} m={m[k]} lang={lang} layers={bundle.layers} />)}
         </Section>
       </>
     );
@@ -201,12 +207,12 @@ export function Inspector({ bundle, selection, lang, wondersByCma, onClose }: Pr
     body = (
       <>
         <Section title={t("economy", lang)}>
-          {ER_SECTIONS.economy.map((k) => <MetricRow key={k} k={k} m={e.metrics[k]} lang={lang} />)}
+          {ER_SECTIONS.economy.map((k) => <MetricRow key={k} k={k} m={e.metrics[k]} lang={lang} layers={bundle.layers} />)}
         </Section>
         <Section title={t("science", lang)}>
           {scienceShown ? (
             <>
-              {ER_SECTIONS.science.map((k) => <MetricRow key={k} k={k} m={e.metrics[k]} lang={lang} />)}
+              {ER_SECTIONS.science.map((k) => <MetricRow key={k} k={k} m={e.metrics[k]} lang={lang} layers={bundle.layers} />)}
               <ScienceNotes ctx={bundle.science.by_er[e.id]} lang={lang} region />
             </>
           ) : (
@@ -214,7 +220,7 @@ export function Inspector({ bundle, selection, lang, wondersByCma, onClose }: Pr
           )}
         </Section>
         <Section title={t("patentsFunding", lang)}>
-          {ER_SECTIONS.patentsFunding.map((k) => <MetricRow key={k} k={k} m={e.metrics[k]} lang={lang} />)}
+          {ER_SECTIONS.patentsFunding.map((k) => <MetricRow key={k} k={k} m={e.metrics[k]} lang={lang} layers={bundle.layers} />)}
         </Section>
         <ComputeSites bundle={bundle} lang={lang} match={(s) => s.er === e.id} />
         <Chain s={score} bundle={bundle} lang={lang} />
@@ -232,10 +238,10 @@ export function Inspector({ bundle, selection, lang, wondersByCma, onClose }: Pr
     body = (
       <>
         <Section title={t("economy", lang)}>
-          {PR_SECTIONS.economy.map((k) => <MetricRow key={k} k={k} m={p.metrics[k]} lang={lang} />)}
+          {PR_SECTIONS.economy.map((k) => <MetricRow key={k} k={k} m={p.metrics[k]} lang={lang} layers={bundle.layers} />)}
         </Section>
         <Section title={t("capital", lang)}>
-          {PR_SECTIONS.capital.map((k) => <MetricRow key={k} k={k} m={p.metrics[k]} lang={lang} />)}
+          {PR_SECTIONS.capital.map((k) => <MetricRow key={k} k={k} m={p.metrics[k]} lang={lang} layers={bundle.layers} />)}
         </Section>
       </>
     );

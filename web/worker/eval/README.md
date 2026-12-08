@@ -1,18 +1,18 @@
 # Ask the atlas: evaluation
 
-`questions.json` holds 40 questions (20 English, 20 French, none containing a figure other than a year or the "per 100,000" unit).
+`questions.json` holds 40 questions (20 English, 20 Spanish, none containing a figure other than a year or the "per 100,000" unit).
 `run.ts` sends them to a local Worker and records, for each, what came back, the best retrieval score (`debug.best`), and every source id with its language (from `data/processed/chat/corpus.jsonl`) and whether the answer cites it (`source_ids`, `same_lang_sources`; since 2026-12-07).
 `debug.best` is a similarity score, not a statistic. It is returned only when the Worker runs with `EVAL=true`, and the site never shows it.
 
-The offline parts are done and tested: the debug flag, the question set (every question passes `validate`, region ids `001` St. John's and `462` Montréal match `regions.json`) and the runner.
-The Cloudflare resources exist (created 2026-12-06; see `docs/CHAT.md`). Live runs: 2026-12-06 and three runs on 2026-12-07 (UTC), the third stopped at question 23 by the account's Workers AI allowance; results are in `qa/ask_eval_*`. The free allowance is per account, so the Worker's KV counter can read under its cap while Workers AI already refuses (see the third run in `qa/ask_eval_2026-12.md`).
+The offline parts are done and tested: the debug flag, the question set (every question passes `validate`, region ids `19.1.01` Monterrey and `14.1.01` Guadalajara match `regions.json`) and the runner.
+The Cloudflare resources exist (created 2026-12-07; see `docs/CHAT.md`). Live run: 2026-12-08 (UTC), both models; results are in `qa/ask_eval_*` and `qa/ask_eval_2026-12.md`. The free allowance (10,000 Neurons a day) is per Cloudflare account, so the Worker's KV counter can read under its cap while Workers AI already refuses if other Workers on the same account used the allowance.
 Do not write `qa/ask_eval_*` by hand; they are produced by these steps.
 
 `tsx` is already a dev dependency, so `npx tsx` works from `web/`.
 
 ## Before you start
 
-Done by the owner, in their own Cloudflare account (Task 8):
+Done once (2026-12-07), in the owner's Cloudflare account:
 
 - Follow the numbered steps in `docs/CHAT.md`, section "Index the corpus", in that order: login, create D1 and KV, replace the `PASTE_` ids, apply the schema, create the Vectorize index (1,024 dimensions), start the indexer with `--ip 127.0.0.1`, confirm `/dims` (with the `X-Atlas-Indexer: 1` header), then `npm run chat:index`.
   Until the ids are replaced, `wrangler dev` with remote bindings fails.
@@ -57,9 +57,9 @@ npx wrangler kv key get --binding KV --remote -c worker/wrangler.jsonc neurons:2
    - questions that matched expectation (`expect: "sources"` accepts any sources-only reason; `no_match` needs that exact reason);
    - answers shown versus sources-only;
    - checker failure rate (`unchecked` divided by attempts);
-   - French quality notes;
+   - Spanish quality notes;
    - Neurons per answer (KV day total divided by answers);
    - a "wrong figure" column;
    - language of the sources: for each answer and sources-only result, how many listed sources are in the question's language. Retrieval moves same-language entries ahead of the context cut (final review I3, no Vectorize metadata index); this column measures whether that is enough.
 6. Reading rule: a person compares every figure in every shown answer, one by one, with the source it cites. The count of wrong figures must be zero. A model with any wrong figure is not chosen, whatever its other scores.
-7. Choose the model with zero wrong figures, then better French, then fewer Neurons per answer. Set `GEN_MODEL` and `MIN_SCORE` in `worker/wrangler.jsonc`, and commit the results with the change.
+7. Choose the model with zero wrong figures, then better Spanish, then fewer Neurons per answer. Set `GEN_MODEL` and `MIN_SCORE` in `worker/wrangler.jsonc`, and commit the results with the change.

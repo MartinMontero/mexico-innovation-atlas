@@ -1,6 +1,6 @@
 # Ask the atlas
 
-Status: **live since 2026-12-07** at https://mexico-innovation-atlas.these3remain.workers.dev (`ASK_ENABLED=true`), deployed at the owner's request for parity with the Canadian atlas. **Several [Release gate](#release-gate) checks are still open** (policy documents, live evaluation, independent audit, account plan, budget counter); the owner's decision to keep Ask on before they pass is MISSING_WORK O14.
+Status: **live since 2026-12-07** at https://mexico-innovation-atlas.these3remain.workers.dev (`ASK_ENABLED=true`), deployed at the owner's request for parity with the Canadian atlas. **Several [Release gate](#release-gate) checks are still open** (policy documents, account plan, budget counter; the live evaluation and the independent data audits ran on 2026-12-08); on 2026-12-07 the owner decided to keep Ask on while they are open (MISSING_WORK O14).
 
 Design: [docs/superpowers/specs/2026-12-03-ask-the-atlas-design.md](superpowers/specs/2026-12-03-ask-the-atlas-design.md) (written for the Canadian atlas; the Mexican build keeps its architecture). Authority: the second owner-approved exception in `CLAUDE.md`.
 
@@ -120,7 +120,7 @@ Build the site with `VITE_ASK=1` so the panel appears. All bindings are remote, 
 
 `web/worker/eval/` holds 40 questions (20 Spanish, 20 English) about Mexican places and measures, and a runner. The procedure, spend rules and reading rule are in [web/worker/eval/README.md](../web/worker/eval/README.md). In short: run each candidate model, record best retrieval scores, choose `MIN_SCORE`, then read every answer and compare each figure with its cited source. A model with any wrong figure is not chosen.
 
-No live run yet for the Mexican atlas. `GEN_MODEL` (`@cf/google/gemma-4-26b-a4b-it`) and `MIN_SCORE` (`0.45`) are the Canadian atlas's defaults, kept until a Mexican run with zero wrong figures and a person's sign-off.
+First live run: 2026-12-08 (UTC), both models ([qa/ask_eval_2026-12.md](../qa/ask_eval_2026-12.md)). Zero wrong figures for both; Gemma matched 32/40 and GLM 29/40. `GEN_MODEL` stays `@cf/google/gemma-4-26b-a4b-it` and `MIN_SCORE` stays `0.45` (the off-topic and in-scope score ranges overlap, as in Canada). Claude read every answer against its cited entries; a person's read is still open (MISSING_WORK O16).
 
 ## Privacy
 
@@ -131,7 +131,7 @@ What the code and configs show:
 - KV holds only the day's Neuron estimate, under the key `neurons:<UTC date>`. It expires after two days. See [Allowance](#allowance) for the counter's limits.
 - D1 and Vectorize hold the corpus only.
 
-Verified for the Canadian atlas on 2026-12-06 (check again before release): Cloudflare's [Workers AI data usage](https://developers.cloudflare.com/workers-ai/platform/data-usage/) page (last updated 2026-10-16) states zero data retention for standard inference requests and no training on customer content. This covers the Workers AI models used here. It does not cover AI Gateway or logging, which this Worker does not use.
+Verified for the Canadian atlas on 2026-12-06 and re-checked for this deployment on 2026-12-08: Cloudflare's [Workers AI data usage](https://developers.cloudflare.com/workers-ai/platform/data-usage/) page (last updated 2026-10-16) states zero data retention for standard inference requests and no training on customer content. This covers the Workers AI models used here. It does not cover AI Gateway or logging, which this Worker does not use.
 
 ## Allowance
 
@@ -173,10 +173,10 @@ The panel stays off any public site until every check below passes and the owner
 | Owner's Cloudflare setup done (login, D1, KV, Vectorize, remote schema, index loaded) | Done 2026-12-07 (Vectorize was still processing at deploy: MISSING_WORK E7) |
 | No empty `database_id` or KV `id` remains in `web/worker/wrangler*.jsonc` | Passes |
 | Policy documents approved by the owner and fetched | Not done (list empty) |
-| Zero data retention confirmed | Recheck before release |
-| Live evaluation run, results in `qa/ask_eval_*`, wrong-figure count zero | Not run |
-| `GEN_MODEL` and `MIN_SCORE` chosen by the evaluation | Not done; Canadian defaults kept |
-| Independent audit recorded in `qa/VERIFICATION_REPORT.md` | Not run |
+| Zero data retention confirmed | Re-checked 2026-12-08 for this deployment: Cloudflare's data-usage page (modified 2026-10-16) says Workers AI does not train on customer content and keeps no content from plain inference; Ask stores no questions or answers (only its corpus vectors and a KV spend counter) |
+| Live evaluation run, results in `qa/ask_eval_*`, wrong-figure count zero | Done 2026-12-08: 0 wrong figures (both models); person's read open (O16) |
+| `GEN_MODEL` and `MIN_SCORE` chosen by the evaluation | Done 2026-12-08: Gemma, 0.45 |
+| Independent audit recorded in `qa/VERIFICATION_REPORT.md` | Done 2026-12-08: two audits of the data bundle (`qa/VERIFICATION_REPORT.md`, `qa/VERIFICATION_REPORT_2.md`), 0 critical findings. They did not audit the Ask Worker itself (report 2, §8); the checker is covered by `check.test.ts` (598 tests) and the live evaluation |
 | Account plan confirmed (Workers Free or Paid) | Not done |
 | Budget counter limits accepted, or counter moved to D1 (see [Limits of the budget counter](#limits-of-the-budget-counter)) | Not done |
 | Corpus rebuilt against the bundle being deployed and `npm run chat:index` run (index matches that corpus) | Done 2026-12-07 (second run: 0 changed) |

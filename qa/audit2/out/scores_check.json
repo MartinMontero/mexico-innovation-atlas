@@ -1,0 +1,30 @@
+{
+ "cma": {
+  "scored": 70,
+  "peers": 70,
+  "zc_scored": [],
+  "indicator_pct_mismatches": [],
+  "n_indicator_mismatch": 0,
+  "stage_mismatches": [],
+  "n_stage_mismatch": 0,
+  "break_mismatches": [],
+  "n_break_mismatch": 0,
+  "outcomes": [
+   "not computable"
+  ]
+ },
+ "er": {
+  "scored": 32,
+  "peers": 32,
+  "zc_scored": [],
+  "indicator_pct_mismatches": [],
+  "n_indicator_mismatch": 0,
+  "stage_mismatches": [],
+  "n_stage_mismatch": 0,
+  "break_mismatches": [],
+  "n_break_mismatch": 0,
+  "outcomes": [
+   "not computable"
+  ]
+ }
+}

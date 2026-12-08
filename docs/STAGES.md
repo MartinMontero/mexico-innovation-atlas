@@ -7,14 +7,13 @@ municipales of *Metrópolis de México 2020*) and the 32 states. Zonas conurbada
 
 | Stage | Indicators | Source | Geography | State of the build |
 | --- | --- | --- | --- | --- |
-| Science | research works per 100k; top-10% cited share; SECIHTI project funding per person; SNII researchers per 100k | OpenAlex (distinct works 2021-2025); SECIHTI F002/F003; SNII register | metropolis, state | works and share are built; per-100k for metropolises waits on CONAPO municipal projections; SNII and SECIHTI funding wait on owner downloads |
+| Science | research works per 100k; top-10% cited share; SECIHTI project funding per person; SNII researchers per 100k | OpenAlex (distinct works 2021-2025); SECIHTI F002/F003; SNII register | metropolis, state (SNII: state) | works, per-100k and share built for metropolises and states; SNII members per 100k built by state (register gives no municipality); SECIHTI funding has no open dataset (MISSING_WORK O7) |
 | Patents & IP | invention applications per 100k | IMPI | state | blocked: IMPI publishes no machine-readable table by inventor place |
 | Startups | knowledge-intensive economic units per 1,000; business births | Censos Económicos 2024 (SCIAN 51, 54 and subsector 334); EDN | metropolis, state | economic units built; births (EDN) not fetched |
 | Scale-up | VC per person; establishments with 101+ people per 10k, excluding SCIAN 61, 62 and 93 | DENUE (November 2026 edition) | metropolis, state | DENUE measure built; VC has no public series by place |
-| International patents (lens, not scored) | PCT and EPO applications per 100k by inventor region | OECD REGPAT | state | waits on the owner's browser download (the OECD server answers 403 to scripts) |
+| International patents (lens, not scored) | PCT and EPO applications per 100k by inventor region | OECD REGPAT | state | built from the August 2026 edition (PCT 2019-2023, EPO 2018-2022); metros N/A (REGPAT's Mexican regions are states and non-metropolitan sub-state regions) |
 
-The chain diagnosis is shown only when all four stages have a score. Until IMPI and the SNII and SECIHTI
-files are in, the `innovation_chain` layer stays hidden, with that reason in `layers.json`.
+The chain diagnosis is shown only when all four stages have a score. Until IMPI and SECIHTI funding are in, the `innovation_chain` layer stays hidden, with that reason in `layers.json`.
 
 ## Choices and substitutions
 
@@ -44,9 +43,9 @@ files are in, the `innovation_chain` layer stays hidden, with that reason in `la
     institutes based in capitals (ruling N1, inherited).
   - Multi-campus systems that OpenAlex records under one head office (for example Tecnológico de Monterrey)
     are credited to the head office's city. The caveat is on "How to read".
-  - Per-100k values divide by the mean population of 2021-2025 (ruling N6). CONAPO publishes it by state.
-    The municipal projections are served only from repodatos.atdt.gob.mx, which refuses scripted clients,
-    so metropolitan per-100k values stay blocked until the owner registers that file.
+  - Per-100k values divide by the mean population of 2021-2025 (ruling N6): CONAPO's state projections, and for
+    metropolises CONAPO's municipal projections (`pobproy_quinq1.csv`, owner download) summed over members. The
+    municipal file sums exactly to the state projections, so both are one edition.
   - The top-10% cited share is shown only on 500 or more works (audit M2).
 - **AI research (Atlas of AI).** The share of distinct works whose primary topic is in OpenAlex subfield 1702
   (Artificial Intelligence), using OpenAlex's own topic classifier, on 500 or more works. Not part of any
@@ -57,15 +56,20 @@ files are in, the `innovation_chain` layer stays hidden, with that reason in `la
   pesos, with CONAPO population of the same year (ruling F12). Metropolises show census gross value added
   (Censos Económicos 2024, reference year 2023) and value added per person employed. Both are observed, not
   imputed, so neither carries ≈.
-- **Population.** States use CONAPO projections for the year of each numerator. Metropolises use the 2020
-  Census (ITER municipal totals) until the CONAPO municipal projections are registered; every value says
-  which year it uses.
+- **Population.** Rates use CONAPO projections for the year of each numerator, for states and (summed over member
+  municipalities) for metropolises: census economic units (reference year 2023) per 2023 population (F12),
+  DENUE (November 2026) per 2026 population, 5-year flows per the 2021-2025 mean. The metro "population" figure
+  shown is the 2020 Census count (ITER), with a 2025 projection beside it; every value says which year it uses.
 - **Patents.** IMPI publishes statistics (*IMPI en cifras*) but no open table of applications by inventor
-  municipality or state. The Patents stage and the `patents_ip` lens stay blocked. REGPAT, once the owner
-  registers it, places inventors in OECD regions, which for Mexico are the states.
+  municipality or state. The Patents stage and the `patents_ip` lens stay blocked. OECD REGPAT (August 2026)
+  places Mexican inventors in OECD regions: states, and sub-state regions that are not metropolitan areas. The
+  `intl_patents` lens shows PCT applications per 100k by state, a separate lens as in Canada; it does not fill
+  the chain's Patents stage (using it there would change the method; MISSING_WORK O17).
 - **Research chairs.** The Canadian layer counted Canada Research Chairs. The Mexican equivalent is the SNII
-  register of researchers (SECIHTI), by host institution. It is served only from repodatos.atdt.gob.mx; see
-  `pipeline/sources/owner_files.py`.
+  register of researchers (SECIHTI), first semester 2026: members at every level (candidates, levels I-III,
+  emeritus) by the state of their accrediting institution, per 100k 2026 population. The register gives no
+  municipality, so metropolises are N/A; placing members in a metropolis would need a campus register
+  (MISSING_WORK E12). Names in the file are never stored (`pipeline/builders/owner_inputs.py`).
 - **Federal reach and technology funding (Track 2).** Canada used Proactive Disclosure grant agreements.
   Mexico has no geocoded register of federal innovation programme recipients, so Track 2 is "not computable"
   everywhere and both lenses are hidden.

@@ -1,0 +1,264 @@
+{
+ "checks": [
+  {
+   "finding": "gdp_per_capita_range",
+   "check": "extremes ids",
+   "verdict": "PASS",
+   "detail": [
+    "04",
+    497196.5539527727,
+    "07",
+    64277.758497875126,
+    7.735125890695284
+   ]
+  },
+  {
+   "finding": "gdp_per_capita_range",
+   "check": "max value es",
+   "verdict": "PASS",
+   "detail": 497197
+  },
+  {
+   "finding": "gdp_per_capita_range",
+   "check": "min value es",
+   "verdict": "PASS",
+   "detail": 64278
+  },
+  {
+   "finding": "gdp_per_capita_range",
+   "check": "ratio es",
+   "verdict": "PASS",
+   "detail": 7.74
+  },
+  {
+   "finding": "gdp_per_capita_range",
+   "check": "mining share es",
+   "verdict": "PASS",
+   "detail": 61.32021284116906
+  },
+  {
+   "finding": "gdp_per_capita_range",
+   "check": "max value en",
+   "verdict": "PASS",
+   "detail": 497197
+  },
+  {
+   "finding": "gdp_per_capita_range",
+   "check": "min value en",
+   "verdict": "PASS",
+   "detail": 64278
+  },
+  {
+   "finding": "gdp_per_capita_range",
+   "check": "ratio en",
+   "verdict": "PASS",
+   "detail": 7.74
+  },
+  {
+   "finding": "gdp_per_capita_range",
+   "check": "mining share en",
+   "verdict": "PASS",
+   "detail": 61.32021284116906
+  },
+  {
+   "finding": "gdp_per_capita_range",
+   "check": "m2: vintage says revised",
+   "verdict": "PASS",
+   "detail": "Campeche has the highest GDP per person (497,197 2018 pesos in 2024 (revised figures)), 7.7× that of Chiapas (64,278)."
+  },
+  {
+   "finding": "gdp_per_capita_range",
+   "check": "info: 2025 preliminary max (not a failure)",
+   "verdict": "PASS",
+   "detail": [
+    "Ciudad de México",
+    434307
+   ]
+  },
+  {
+   "finding": "ki_density_range",
+   "check": "peer set size 70",
+   "verdict": "PASS",
+   "detail": 70
+  },
+  {
+   "finding": "ki_density_range",
+   "check": "extremes ids",
+   "verdict": "PASS",
+   "detail": [
+    "20.1.01",
+    "Oaxaca",
+    "23.2.03",
+    "Playa del Carmen"
+   ]
+  },
+  {
+   "finding": "ki_density_range",
+   "check": "max es",
+   "verdict": "PASS",
+   "detail": 1.927
+  },
+  {
+   "finding": "ki_density_range",
+   "check": "min es",
+   "verdict": "PASS",
+   "detail": 0.4961
+  },
+  {
+   "finding": "ki_density_range",
+   "check": "ratio es",
+   "verdict": "PASS",
+   "detail": 3.884
+  },
+  {
+   "finding": "ki_density_range",
+   "check": "max en",
+   "verdict": "PASS",
+   "detail": 1.927
+  },
+  {
+   "finding": "ki_density_range",
+   "check": "min en",
+   "verdict": "PASS",
+   "detail": 0.4961
+  },
+  {
+   "finding": "ki_density_range",
+   "check": "ratio en",
+   "verdict": "PASS",
+   "detail": 3.884
+  },
+  {
+   "finding": "ki_density_range",
+   "check": "m4: metropolis wording",
+   "verdict": "PASS",
+   "detail": ""
+  },
+  {
+   "finding": "ki_density_range",
+   "check": "m4: SCIAN 334 described beyond computers",
+   "verdict": "PASS",
+   "detail": ""
+  },
+  {
+   "finding": "ki_density_range",
+   "check": "year label pop 2023",
+   "verdict": "PASS",
+   "detail": "2023 (CE 2024) / pop 2023"
+  },
+  {
+   "finding": "science_range",
+   "check": "extremes ids",
+   "verdict": "PASS",
+   "detail": [
+    "Ciudad de México",
+    "Chiapas"
+   ]
+  },
+  {
+   "finding": "science_range",
+   "check": "max es",
+   "verdict": "PASS",
+   "detail": 1440.36
+  },
+  {
+   "finding": "science_range",
+   "check": "min es",
+   "verdict": "PASS",
+   "detail": 60.27
+  },
+  {
+   "finding": "science_range",
+   "check": "max en",
+   "verdict": "PASS",
+   "detail": 1440.36
+  },
+  {
+   "finding": "science_range",
+   "check": "min en",
+   "verdict": "PASS",
+   "detail": 60.27
+  },
+  {
+   "finding": "science_range",
+   "check": "M2: no 'counted through their campuses'",
+   "verdict": "PASS",
+   "detail": "Government bodies located in a metropolis with a state capital are reported as government totals, not credited to the state; multi-campus systems are credited to their head office's city; in the largest states only the 100 most active institutions are counted, so their totals are lower bounds."
+  },
+  {
+   "finding": "science_range",
+   "check": "M2: head-office rule stated",
+   "verdict": "PASS",
+   "detail": ""
+  },
+  {
+   "finding": "science_range",
+   "check": "m3: lower bound stated",
+   "verdict": "PASS",
+   "detail": ""
+  },
+  {
+   "finding": "internet_range",
+   "check": "extremes ids",
+   "verdict": "PASS",
+   "detail": [
+    "Ciudad de México",
+    "Chiapas"
+   ]
+  },
+  {
+   "finding": "internet_range",
+   "check": "max es",
+   "verdict": "PASS",
+   "detail": 75.614
+  },
+  {
+   "finding": "internet_range",
+   "check": "min es",
+   "verdict": "PASS",
+   "detail": 21.627
+  },
+  {
+   "finding": "internet_range",
+   "check": "max en",
+   "verdict": "PASS",
+   "detail": 75.614
+  },
+  {
+   "finding": "internet_range",
+   "check": "min en",
+   "verdict": "PASS",
+   "detail": 21.627
+  }
+ ],
+ "extremes": {
+  "gdp": [
+   "04",
+   497196.5539527727,
+   "07",
+   64277.758497875126,
+   7.735125890695284
+  ],
+  "ki": [
+   "20.1.01",
+   1.9269791122615378,
+   "23.2.03",
+   0.49613536661792357,
+   3.8839785306930446
+  ],
+  "science": [
+   "09",
+   1440.363562516124,
+   "07",
+   60.27410456292462,
+   23.89688860516246
+  ],
+  "internet": [
+   "09",
+   75.61374427270573,
+   "07",
+   21.627240987015025,
+   3.496227018421081
+  ]
+ }
+}

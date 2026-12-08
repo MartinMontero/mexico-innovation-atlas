@@ -35,6 +35,16 @@ BIOME_ORDER = ["tropical_forest", "temperate_forest", "shrubland", "grassland", 
                "urban", "water"]
 
 NEW_LAYER = "new in this build: checked by the pipeline tests; independent re-audit pending"
+# Independent re-audit of the rebuilt bundle, 2026-12-08 (qa/VERIFICATION_REPORT_2.md, per-layer verdicts).
+AUDIT_2 = "qa/VERIFICATION_REPORT_2.md (2026-12-08)"
+AUDITED = "independently audited: re-derived from the raw files (" + AUDIT_2 + ")"
+AUDIT_VERDICTS = {
+    "economy_gdp": AUDIT_2, "business_density": AUDIT_2, "digital_access": AUDIT_2, "terrain": AUDIT_2,
+    # may display with the government-rule caveat kept visible while the owner ruling (MISSING_WORK O11) is open
+    "science": AUDIT_2 + "; government-rule caveat required", "ai_talent": AUDIT_2 + "; government-rule caveat required",
+    # by state only; displays after MJ1 (3-decimal display) was fixed
+    "intl_patents": AUDIT_2 + "; by state only", "research_chairs": AUDIT_2 + "; by state only",
+}
 OWNER_DOWNLOAD = ("served only from repodatos.atdt.gob.mx (datos.gob.mx), which refuses scripted clients; the "
                   "owner can download it in a browser and register it (data/ISSUES.md)")
 
@@ -53,23 +63,24 @@ LAYERS = {
                                 NEW_LAYER]},
     "business_density": {"display": True, "conditions": [],
                          "caveats": ["economic units (establishments), not firms (F11), Censos Económicos 2024",
-                                     "metropolises use the 2020 Census population; states use CONAPO 2024",
+                                     "per 1,000 residents, CONAPO 2023 projections, the census's reference year (F12; "
+                                     "metropolises: the sum of their member municipalities)",
                                      NEW_LAYER]},
     "science": {"display": True, "conditions": [],
                 "caveats": ["Government bodies that are a jurisdiction root or are located in a metropolis with a "
                             "state capital are reported as government totals, not credited to a city or state; this "
                             "includes national institutes based in capitals (for example in Cuernavaca, Hermosillo "
                             "or Ciudad de México)",
-                            "distinct works 2021-2025; per 100k mean 2021-2025 population for states only, because "
-                            "CONAPO municipal projections are not registered yet; top-10% share needs >= 500 works",
+                            "distinct works 2021-2025; per 100k mean 2021-2025 CONAPO population (metropolises: "
+                            "municipal projections summed over members); top-10% share needs >= 500 works",
                             "multi-campus systems recorded under one head office (for example Tecnológico de "
                             "Monterrey) are credited to the head office's city",
                             "in the largest regions only the 100 most active institutions are counted",
                             NEW_LAYER]},
     "innovation_chain": {"display": False, "conditions": ["IMPI", "SNII", "SECIHTI-FUNDING"],
-                         "reason": "the Patents stage has no Mexican source by place yet (IMPI), and two Science "
-                                   "inputs (SNII, SECIHTI funding) are " + OWNER_DOWNLOAD,
-                         "caveats": ["startups: knowledge-intensive economic units (business births, EDN, not built)",
+                         "reason": "the Patents stage has no Mexican source by place yet (IMPI), and SECIHTI project "
+                                   "funding (F002/F003) is not in the datos.gob.mx catalog",
+                         "caveats": ["startups: knowledge-intensive economic units; business births (EDN 2019-2023) are published for Mexico as a whole only",
                                      "scale-up: establishments with 101+ people excluding education, health and public "
                                      "administration (DENUE); VC by place is not published",
                                      "the 'Patents leaking abroad' diagnosis cannot be assessed", NEW_LAYER]},
@@ -77,15 +88,26 @@ LAYERS = {
                       "reason": "there is no geocoded register of federal innovation programme recipients"},
     "patents_ip": {"display": False, "conditions": ["IMPI"],
                    "reason": "IMPI does not publish applications by inventor place as a machine-readable table"},
-    "intl_patents": {"display": False, "conditions": ["REGPAT"],
+    "intl_patents": {"display": False, "conditions": ["REGPAT"], "scope": "state only",
                      "reason": "needs the OECD REGPAT archives (the OECD server answers 403 to scripts; owner "
-                               "download, pipeline.sources.oecd_files)"},
+                               "download, pipeline.sources.oecd_files)",
+                     "caveats": ["OECD REGPAT, August 2026: PCT priority years 2019-2023 (EPO 2018-2022), "
+                                 "fractional by inventor, annual mean per 100k mean CONAPO population of the same years",
+                                 "by state only: REGPAT's Mexican sub-state regions are not metropolitan areas",
+                                 "a state where REGPAT placed no inventor in the window shows a measured 0",
+                                 "many states rest on few inventor records (often 10 or fewer in the window), so the "
+                                 "order among low values is noise",
+                                 NEW_LAYER]},
     "tech_funding": {"display": False, "conditions": ["FEDERAL-REGISTER"],
                      "reason": "there is no geocoded register of federal technology funding"},
     "stem_workforce": {"display": False, "conditions": ["CENSUS-SAMPLE"],
                        "reason": "field of study is in the 2020 Census sample microdata, not in ITER; not built"},
-    "research_chairs": {"display": False, "conditions": ["SNII"],
-                        "reason": "the SNII researcher register (SECIHTI) is " + OWNER_DOWNLOAD},
+    "research_chairs": {"display": False, "conditions": ["SNII"], "scope": "state only",
+                        "reason": "the SNII researcher register (SECIHTI) is " + OWNER_DOWNLOAD,
+                        "caveats": ["SNII register, first semester 2026: members at every level (candidates, I-III, "
+                                    "emeritus) by the state of their accrediting institution, per 100k CONAPO 2026",
+                                    "by state only: the register gives no municipality",
+                                    "counts only; names in the register are never stored", NEW_LAYER]},
     "venture_capital": {"display": False, "conditions": ["VC-SOURCE"],
                         "reason": "no public venture-capital series by state (AMEXCAP publishes national totals)"},
     "cluster_beacons": {"display": False, "conditions": ["CLUSTER-LIST"],
@@ -105,6 +127,9 @@ LAYERS = {
                        "caveats": ["share of inhabited private dwellings with internet, 2020 Census (ITER)",
                                    "digital access, not AI", NEW_LAYER]},
 }
+for _name, _verdict in AUDIT_VERDICTS.items():  # SPEC §5.8: the independent verdict lets a layer display
+    LAYERS[_name]["audit"] = _verdict
+    LAYERS[_name]["caveats"] = [AUDITED if c == NEW_LAYER else c for c in LAYERS[_name].get("caveats", [])]
 
 
 def load(path):
@@ -272,7 +297,37 @@ def raw_inputs():
              "data/raw/openalex/state_distinct_works_2021_2025.json"]
     ce = [f"data/raw/inegi/ce2024/conjunto_de_datos_ce_{a}_2024_csv.zip" for a in CE_ABBR]
     denue = [f"data/raw/inegi/denue/denue_{p}_csv.zip" for p in DENUE_PARTS]
-    return fixed + ce + [p for p in denue if os.path.exists(os.path.join(ROOT, p))]
+    # Owner downloads (optional): used only when registered.
+    owner = ["data/raw/secihti/snii/s191_snii_01s_2026.csv", "data/raw/secihti/snii/base_snii-s191_2025.csv",
+             "data/raw/conapo/municipal/pobproy_quinq1.csv"] + [
+        f"data/raw/oecd/OECD_REGPAT_202608/{f}" for f in ("202608_PCT_Inv_reg.7z", "202608_PCT_IPC.7z",
+                                                         "202608_EPO_Inv_reg.7z", "202608_EPO_IPC.7z",
+                                                         "REGPAT_REGIONS.txt")]
+    return fixed + ce + [p for p in denue + owner if os.path.exists(os.path.join(ROOT, p))]
+
+
+def layer_displays(name):
+    """Whether a layer will display: no conditions and display True, or every condition closed and an audit key
+    (the rule main() applies to layers.json)."""
+    layer = LAYERS[name]
+    if not layer["conditions"]:
+        return bool(layer["display"])
+    return set(layer["conditions"]) <= closed_conditions() and bool(layer.get("audit"))
+
+
+def add_input_caveats():
+    """Caveats whose counts come from the input builders' audit files (never typed in)."""
+    rp = os.path.join(PROC, "inputs", "regpat_audit.json")
+    if os.path.exists(rp):
+        a = load(rp)
+        shares = [f"{100 * (1 - a[o]['placed_share']):.0f}% of {o.upper()}" for o in ("pct", "epo") if a.get(o)]
+        LAYERS["intl_patents"]["caveats"].insert(
+            -1, "not placed: inventor shares REGPAT could not regionalise in Mexico (" + ", ".join(shares) + ")")
+    oi = os.path.join(PROC, "inputs", "owner_inputs_audit.json")
+    if os.path.exists(oi) and load(oi).get("snii"):
+        a = load(oi)["snii"]
+        LAYERS["research_chairs"]["caveats"].insert(
+            -1, f"not placed: {a['without_institution']:,} of {a['rows']:,} members listed with no institution")
 
 
 def closed_conditions():
@@ -308,6 +363,7 @@ def main() -> int:
     dump("map_features.json", {"cities": cities, "wonders": wonders(national), "beacons": beacons(),
                                "ai_compute": ai_compute()})
     dump("science_context.json", science_context())
+    add_input_caveats()
     closed = closed_conditions()
     for layer in LAYERS.values():
         if layer["conditions"] and set(layer["conditions"]) <= closed:
@@ -332,7 +388,8 @@ def main() -> int:
         "built_at": datetime.now(timezone.utc).replace(microsecond=0).isoformat(),
         "phase": int(open(os.path.join(ROOT, "docs", "PHASE.txt")).read().strip()),
         "builders": ["pipeline.builders.metro_crosswalk", "pipeline.builders.mx_boundaries",
-                     "pipeline.builders.hexgrid", "pipeline.builders.metrics", "pipeline.builders.score_pipeline",
+                     "pipeline.builders.hexgrid", "pipeline.builders.regpat", "pipeline.builders.owner_inputs",
+                     "pipeline.builders.metrics", "pipeline.builders.score_pipeline",
                      "pipeline.builders.findings", "pipeline.builders.emit"],
         "inputs": provenance(raw_inputs()),
         "insets": insets,

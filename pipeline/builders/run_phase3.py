@@ -1,6 +1,6 @@
 """Run every Phase 3 builder in order (no network).
 
-    metro_crosswalk -> mx_boundaries -> hexgrid -> metrics -> score_pipeline -> findings -> emit (+ validator)
+    metro_crosswalk -> mx_boundaries -> hexgrid -> regpat -> owner_inputs -> metrics -> score_pipeline -> findings -> emit (+ validator)
     -> preservation -> chat_corpus
 
 Inputs are the files Phase 1 saved in data/raw/ (pipeline.sources.run_phase1). Sources the owner must
@@ -12,10 +12,11 @@ Usage:  .venv\\Scripts\\python -m pipeline.builders.run_phase3
 import sys
 
 from pipeline.builders import (chat_corpus, emit, findings, hexgrid, metrics, metro_crosswalk, mx_boundaries,
-                               preservation, score_pipeline)
+                               owner_inputs, preservation, regpat, score_pipeline)
 
 STEPS = [("metro_crosswalk", metro_crosswalk.main), ("mx_boundaries", mx_boundaries.main),
-         ("hexgrid", hexgrid.main), ("metrics", metrics.main), ("score_pipeline", score_pipeline.main),
+         ("hexgrid", hexgrid.main), ("regpat", regpat.main), ("owner_inputs", owner_inputs.main),
+         ("metrics", metrics.main), ("score_pipeline", score_pipeline.main),
          ("findings", findings.main), ("emit", emit.main), ("preservation", preservation.main),
          ("chat_corpus", chat_corpus.main)]
 

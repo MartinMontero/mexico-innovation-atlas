@@ -1,0 +1,227 @@
+{
+ "raw_files": 97,
+ "raw_not_in_manifest": [],
+ "manifest_sha_mismatch": [],
+ "manifest_missing_fields": [],
+ "manifest_null_table_id": [],
+ "manifest_entries": 97,
+ "manifest_duplicate_paths": [],
+ "prov_sha_mismatch": [],
+ "prov_not_in_manifest_flag": [],
+ "raw_used_not_in_provenance": [
+  "data/raw/cec/nalcms2020/MEX_NALCMS_landcover_2020v2_30m.tif.aux.xml",
+  "data/raw/cec/nalcms2020/MEX_NALCMS_landcover_2020v2_30m.tif.vat.dbf",
+  "data/raw/sedatu/metropolis2020/metropolis_2020.zip",
+  "data/raw/sedatu/metropolis2020/metropolis_caracteristicas.csv",
+  "data/raw/sedatu/metropolis2020/metropolis_poblacion.csv",
+  "data/raw/sedatu/metropolis2020/municipios_poblacion.csv",
+  "data/raw/sedatu/metropolis2020/municipios_tipologia.csv",
+  "data/raw/worldbank/GB.XPD.RSDV.GD.ZS.json",
+  "data/raw/worldbank/IT.NET.USER.ZS.json",
+  "data/raw/worldbank/NY.GDP.MKTP.CD.json",
+  "data/raw/worldbank/SP.POP.SCIE.RD.P6.json",
+  "data/raw/worldbank/SP.POP.TOTL.json",
+  "data/raw/worldbank/TX.VAL.TECH.MF.ZS.json"
+ ],
+ "metric_sources": {
+  "INEGI, Censo de Población y Vivienda 2020 (ITER)": 92,
+  "CONAPO, municipal population projections (pobproy_quinq1.csv, datos.gob.mx) (sum of member municipalities)": 184,
+  "SEDATU/CONAPO/INEGI, Metrópolis de México 2020": 92,
+  "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)": 124,
+  "INEGI, Censos Económicos 2024": 124,
+  "INEGI, Censos Económicos 2024 / CONAPO, municipal population projections (pobproy_quinq1.csv, datos.gob.mx)": 92,
+  "INEGI, Censos Económicos 2024, SCIAN 51 + 54 + 334": 124,
+  "INEGI, Censos Económicos 2024 (A131A / H001A)": 124,
+  "INEGI, Censos Económicos 2024 (A131A)": 124,
+  "INEGI, DENUE 11/2026 / CONAPO, municipal population projections (pobproy_quinq1.csv, datos.gob.mx)": 92,
+  "OpenAlex distinct works (pipeline.sources.mx_openalex)": 476,
+  "CONAPO, Proyecciones de la Población de México 2020-2070": 96,
+  "INEGI, PIB por Entidad Federativa (base 2018)": 128,
+  "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070": 64,
+  "INEGI, Censos Económicos 2024 / CONAPO, Proyecciones de la Población de México 2020-2070": 32,
+  "INEGI, DENUE 11/2026 / CONAPO, Proyecciones de la Población de México 2020-2070": 32,
+  "OECD, REGPAT database, August 2026": 64,
+  "SECIHTI, Sistema Nacional de Investigadoras e Investigadores, padrón 2026 (first semester)": 64
+ },
+ "metric_sources_without_provenance_input": [],
+ "is_estimated_true": [],
+ "status_estimated": [],
+ "layers": {
+  "economy_gdp": {
+   "display": true,
+   "conditions": [],
+   "has_reason": false,
+   "has_audit_key": false
+  },
+  "business_density": {
+   "display": true,
+   "conditions": [],
+   "has_reason": false,
+   "has_audit_key": false
+  },
+  "science": {
+   "display": true,
+   "conditions": [],
+   "has_reason": false,
+   "has_audit_key": false
+  },
+  "innovation_chain": {
+   "display": false,
+   "conditions": [
+    "IMPI",
+    "SNII",
+    "SECIHTI-FUNDING"
+   ],
+   "has_reason": true,
+   "has_audit_key": false
+  },
+  "federal_reach": {
+   "display": false,
+   "conditions": [
+    "FEDERAL-REGISTER"
+   ],
+   "has_reason": true,
+   "has_audit_key": false
+  },
+  "patents_ip": {
+   "display": false,
+   "conditions": [
+    "IMPI"
+   ],
+   "has_reason": true,
+   "has_audit_key": false
+  },
+  "intl_patents": {
+   "display": false,
+   "conditions": [
+    "REGPAT"
+   ],
+   "has_reason": true,
+   "has_audit_key": false
+  },
+  "tech_funding": {
+   "display": false,
+   "conditions": [
+    "FEDERAL-REGISTER"
+   ],
+   "has_reason": true,
+   "has_audit_key": false
+  },
+  "stem_workforce": {
+   "display": false,
+   "conditions": [
+    "CENSUS-SAMPLE"
+   ],
+   "has_reason": true,
+   "has_audit_key": false
+  },
+  "research_chairs": {
+   "display": false,
+   "conditions": [
+    "SNII"
+   ],
+   "has_reason": true,
+   "has_audit_key": false
+  },
+  "venture_capital": {
+   "display": false,
+   "conditions": [
+    "VC-SOURCE"
+   ],
+   "has_reason": true,
+   "has_audit_key": false
+  },
+  "cluster_beacons": {
+   "display": false,
+   "conditions": [
+    "CLUSTER-LIST"
+   ],
+   "has_reason": true,
+   "has_audit_key": false
+  },
+  "terrain": {
+   "display": true,
+   "conditions": [],
+   "has_reason": false,
+   "has_audit_key": false
+  },
+  "ai_compute": {
+   "display": false,
+   "conditions": [
+    "AI-COMPUTE-LIST"
+   ],
+   "has_reason": true,
+   "has_audit_key": false
+  },
+  "ai_talent": {
+   "display": true,
+   "conditions": [],
+   "has_reason": false,
+   "has_audit_key": false
+  },
+  "digital_access": {
+   "display": true,
+   "conditions": [],
+   "has_reason": false,
+   "has_audit_key": false
+  }
+ },
+ "displayed_layer_ok_counts": {
+  "economy_gdp": {
+   "gdp_per_capita": 32,
+   "vacb_mmxn": 124,
+   "vacb_per_worker": 124
+  },
+  "business_density": {
+   "business_locations_per_1k": 124,
+   "ki_business_locations_per_1k": 124,
+   "large_employer_locations_per_10k": 124
+  },
+  "science": {
+   "science_works_2021_2025": 110,
+   "science_works_per_100k": 110,
+   "science_top10_share_pct": 73
+  },
+  "ai_talent": {
+   "ai_works_2021_2025": 110,
+   "ai_works_share_pct": 73
+  },
+  "digital_access": {
+   "household_internet_pct": 124
+  },
+  "intl_patents": {
+   "pct_patents_per_100k": 32,
+   "epo_patents_per_100k": 32
+  },
+  "research_chairs": {
+   "research_chairs_per_100k": 32,
+   "research_chairs": 32
+  }
+ },
+ "metric_year_labels": [
+  "ai_works_2021_2025 | 2021-2025 | n=110",
+  "ai_works_share_pct | 2021-2025 | n=73",
+  "business_locations | 2023 (CE 2024) | n=124",
+  "business_locations_per_1k | 2023 (CE 2024) / pop 2023 | n=124",
+  "epo_patents_per_100k | 2018-2022 | n=32",
+  "gdp_mmxn | 2024 (revised) | n=64",
+  "gdp_per_capita | 2024 | n=64",
+  "household_internet_pct | 2020 | n=124",
+  "ki_business_locations_per_1k | 2023 (CE 2024) / pop 2023 | n=124",
+  "large_employer_locations_per_10k | 2026-11 / pop 2026 | n=124",
+  "member_municipalities | 2020 | n=92",
+  "mining_share_vab_pct | 2024 (revised) | n=64",
+  "pct_patents_per_100k | 2019-2023 | n=32",
+  "population | 2020 | n=92",
+  "population | 2025 | n=64",
+  "population_2025 | 2025 | n=92",
+  "population_mean_2021_2025 | 2021-2025 | n=124",
+  "research_chairs | 2026 (first semester) | n=32",
+  "research_chairs_per_100k | 2026 (first semester) | n=32",
+  "science_top10_share_pct | 2021-2025 | n=73",
+  "science_works_2021_2025 | 2021-2025 | n=110",
+  "science_works_per_100k | 2021-2025 | n=110",
+  "vacb_mmxn | 2023 (CE 2024) | n=124",
+  "vacb_per_worker | 2023 (CE 2024) | n=124"
+ ]
+}

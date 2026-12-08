@@ -9,8 +9,9 @@ interface Props {
   onSelect: (s: Selection) => void;
 }
 
-const CMA_COLS = ["population", "gdp_musd", "gdp_per_capita", "business_locations_per_1k", "ki_business_locations_per_1k"];
-const PR_COLS = ["population", "gdp_musd", "gerd_pct_gdp", "vc_musd", "vc_deals", "vc_per_capita"];
+// Audit m9: Mexican metric keys. Metros have census value added (PIBE GDP is by state only).
+const CMA_COLS = ["population", "vacb_mmxn", "vacb_per_worker", "business_locations_per_1k", "ki_business_locations_per_1k"];
+const PR_COLS = ["population", "gdp_mmxn", "gdp_per_capita", "mining_share_vab_pct", "gerd_pct_gdp", "vc_per_capita"];
 
 interface Row {
   id: string;

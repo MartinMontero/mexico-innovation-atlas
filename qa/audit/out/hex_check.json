@@ -1,0 +1,131 @@
+{
+ "count_meta": 22697,
+ "count_rows": 22697,
+ "unique_qr": 22697,
+ "missing_labels": 0,
+ "pr_ne_er": 0,
+ "cd_state_mismatch": [],
+ "cd_not_in_mg": 0,
+ "pr_values": 32,
+ "biome_counts": {
+  "4": 3729,
+  "5": 334,
+  "7": 135,
+  "0": 4069,
+  "1": 3949,
+  "3": 2599,
+  "2": 7616,
+  "-1": 30,
+  "8": 108,
+  "6": 128
+ },
+ "biome_invalid": 0,
+ "cma_label_vs_membership_mismatch": 0,
+ "cma_mismatch_sample": [],
+ "metros_without_hex": [
+  "13.3.03"
+ ],
+ "mg_municipalities": 2478,
+ "centre_outside_every_municipality": 2,
+ "outside_sample": [
+  [
+   -202,
+   201,
+   "03002"
+  ],
+  [
+   -225,
+   208,
+   "03002"
+  ]
+ ],
+ "centre_in_other_municipality": 29,
+ "pip_mismatch_sample": [
+  [
+   76,
+   50,
+   "07117",
+   [
+    "07008"
+   ]
+  ],
+  [
+   28,
+   59,
+   "20028",
+   [
+    "20015"
+   ]
+  ],
+  [
+   41,
+   61,
+   "20472",
+   [
+    "20412"
+   ]
+  ],
+  [
+   36,
+   62,
+   "20064",
+   [
+    "20125"
+   ]
+  ],
+  [
+   -3,
+   66,
+   "12076",
+   [
+    "12051"
+   ]
+  ],
+  [
+   54,
+   72,
+   "27008",
+   [
+    "07062"
+   ]
+  ],
+  [
+   68,
+   72,
+   "07100",
+   [
+    "07077"
+   ]
+  ],
+  [
+   44,
+   77,
+   "30061",
+   [
+    "30108"
+   ]
+  ],
+  [
+   -43,
+   79,
+   "16010",
+   [
+    "16052"
+   ]
+  ],
+  [
+   -2,
+   83,
+   "21042",
+   [
+    "21206"
+   ]
+  ]
+ ],
+ "geodesic_area_max_dev_pct_300_sample": 5.692449891474326e-05,
+ "biome_centre_pixel_agreement_2000_sample_pct": 74.3,
+ "biome_centre_pixel_unmapped_values": {
+  "0": 12
+ },
+ "raster_nodata": 127.0
+}

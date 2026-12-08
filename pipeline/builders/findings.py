@@ -42,6 +42,10 @@ def build():
     st = sorted([r for r in er if ok(r, "gdp_per_capita")], key=lambda r: -val(r, "gdp_per_capita"))
     hi, lo = st[0], st[-1]
     year = hi["metrics"]["gdp_per_capita"]["year"]
+    # Audit m2: PIBE's latest year is preliminary and ranks differently; say the year used is the revised one.
+    year_es = year_en = year
+    if "revised" in (hi["metrics"]["gdp_mmxn"].get("year") or ""):
+        year_es, year_en = f"{year} (cifras revisadas)", f"{year} (revised figures)"
     mining = [r for r in st[:3] if ok(r, "mining_share_vab_pct") and val(r, "mining_share_vab_pct") >= MINING_NOTE_PCT]
     cav_es = "Pesos constantes de 2018; población de CONAPO del mismo año."
     cav_en = "Constant 2018 pesos; CONAPO population for the same year."
@@ -57,10 +61,10 @@ def build():
         "title": {"es": "PIB por persona", "en": "GDP per person"},
         "text": {
             "es": f"{hi['name']} tiene el PIB por persona más alto ({fmt(val(hi, 'gdp_per_capita'), 'es')} pesos de "
-                  f"2018 en {year}), {fmt(val(hi, 'gdp_per_capita') / val(lo, 'gdp_per_capita'), 'es', 1)} veces el de "
+                  f"2018 en {year_es}), {fmt(val(hi, 'gdp_per_capita') / val(lo, 'gdp_per_capita'), 'es', 1)} veces el de "
                   f"{lo['name']} ({fmt(val(lo, 'gdp_per_capita'), 'es')}).",
             "en": f"{hi['name']} has the highest GDP per person ({fmt(val(hi, 'gdp_per_capita'), 'en')} 2018 pesos in "
-                  f"{year}), {fmt(val(hi, 'gdp_per_capita') / val(lo, 'gdp_per_capita'), 'en', 1)}× that of "
+                  f"{year_en}), {fmt(val(hi, 'gdp_per_capita') / val(lo, 'gdp_per_capita'), 'en', 1)}× that of "
                   f"{lo['name']} ({fmt(val(lo, 'gdp_per_capita'), 'en')}).",
         },
         "caveat": {"es": cav_es, "en": cav_en},
@@ -71,21 +75,26 @@ def build():
                 key=lambda r: -val(r, "ki_business_locations_per_1k"))
     a, b = ki[0], ki[-1]
     va, vb = val(a, "ki_business_locations_per_1k"), val(b, "ki_business_locations_per_1k")
+    ki_year = a["metrics"]["ki_business_locations_per_1k"]["year"]
+    pop_year = ki_year.split("pop ")[-1] if "pop " in ki_year else ki_year
     cards.append({
         "id": "ki_density_range", "layer": "business_density", "metric": "ki_business_locations_per_1k",
         "highlight": {"level": "cma", "ids": [a["id"], b["id"]]}, "year": a["metrics"]["ki_business_locations_per_1k"]["year"],
         "source": "INEGI Censos Económicos 2024, SCIAN 51 + 54 + 334",
         "title": {"es": "Unidades intensivas en conocimiento", "en": "Knowledge-intensive businesses"},
         "text": {
-            "es": f"{a['name']} tiene {fmt(va, 'es', 2)} unidades económicas de información, servicios profesionales, "
-                  f"científicos y técnicos, y fabricación de equipo de cómputo por cada 1,000 habitantes, "
-                  f"{fmt(va / vb, 'es', 1)} veces la tasa de {b['name']} ({fmt(vb, 'es', 2)}).",
-            "en": f"{a['name']} has {fmt(va, 'en', 2)} information, professional, scientific and technical, and computer "
-                  f"manufacturing establishments per 1,000 people, {fmt(va / vb, 'en', 1)}× the rate in {b['name']} "
-                  f"({fmt(vb, 'en', 2)}).",
+            "es": f"La metrópoli de {a['name']} tiene {fmt(va, 'es', 2)} unidades económicas de información, servicios "
+                  f"profesionales, científicos y técnicos, y fabricación de equipo de cómputo, comunicación y "
+                  f"electrónico por cada 1,000 habitantes, {fmt(va / vb, 'es', 1)} veces la tasa de la metrópoli de "
+                  f"{b['name']} ({fmt(vb, 'es', 2)}).",
+            "en": f"The {a['name']} metropolis has {fmt(va, 'en', 2)} information, professional, scientific and "
+                  f"technical, and computer and electronic product manufacturing establishments per 1,000 people, "
+                  f"{fmt(va / vb, 'en', 1)}× the rate in the {b['name']} metropolis ({fmt(vb, 'en', 2)}).",
         },
-        "caveat": {"es": "Cuenta establecimientos (unidades económicas), no empresas; población del Censo 2020.",
-                   "en": "Counts establishments (economic units), not firms; 2020 Census population."},
+        "caveat": {"es": f"Cuenta establecimientos (unidades económicas), no empresas; metrópolis puntuadas; "
+                         f"población de {pop_year}.",
+                   "en": f"Counts establishments (economic units), not firms; scored metropolises; {pop_year} "
+                         f"population."},
     })
 
     # 3. Research output per person by state.
@@ -103,10 +112,14 @@ def build():
             "en": f"Institutions in {hi['name']} produced {fmt(val(hi, 'science_works_per_100k'), 'en')} distinct works per "
                   f"100,000 people in 2021-2025; those in {lo['name']}, {fmt(val(lo, 'science_works_per_100k'), 'en')}.",
         },
-        "caveat": {"es": "Los organismos de gobierno con sede en una capital se reportan como totales de gobierno; "
-                         "las redes nacionales se cuentan por sus planteles.",
-                   "en": "Government bodies based in a capital are reported as government totals; national networks "
-                         "are counted through their campuses."},
+        "caveat": {"es": "Los organismos de gobierno con sede en una metrópoli con capital estatal se reportan como "
+                         "totales de gobierno, no se acreditan al estado; los sistemas con varios planteles se acreditan "
+                         "a la ciudad de su sede; en los estados más grandes solo se cuentan las 100 instituciones más "
+                         "activas, así que su total es un mínimo.",
+                   "en": "Government bodies located in a metropolis with a state capital are reported as government "
+                         "totals, not credited to the state; multi-campus systems are credited to their head office's "
+                         "city; in the largest states only the 100 most active institutions are counted, so their "
+                         "totals are lower bounds."},
     })
 
     # 4. Digital access: share of homes with internet by state (2020 Census).

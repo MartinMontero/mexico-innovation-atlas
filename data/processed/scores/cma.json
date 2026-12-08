@@ -21,7 +21,7 @@
   "research_chairs_per_100k": 0,
   "research_funding_per_capita": 0,
   "science_top10_share_pct": 41,
-  "science_works_per_100k": 0,
+  "science_works_per_100k": 64,
   "vc_per_capita": 0
  },
  "regions": [
@@ -31,16 +31,16 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 64.63,
+     "score": 57.7,
      "indicators": {
+      "science_works_per_100k": 50.78,
       "science_top10_share_pct": 64.63
      },
      "missing": {
-      "science_works_per_100k": "blocked",
       "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_chairs_per_100k": "na"
      },
-     "strong": true
+     "strong": false
     },
     "patents": {
      "score": null,
@@ -51,12 +51,12 @@
      "strong": false
     },
     "startups": {
-     "score": 90.71,
+     "score": 89.29,
      "indicators": {
-      "ki_business_locations_per_1k": 90.71
+      "ki_business_locations_per_1k": 89.29
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": true
     },
@@ -82,7 +82,7 @@
     }
    },
    "track2": {
-    "base": 77.67,
+    "base": 73.5,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -99,14 +99,14 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 93.9,
+     "score": 63.75,
      "indicators": {
+      "science_works_per_100k": 33.59,
       "science_top10_share_pct": 93.9
      },
      "missing": {
-      "science_works_per_100k": "blocked",
       "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_chairs_per_100k": "na"
      },
      "strong": true
     },
@@ -119,19 +119,19 @@
      "strong": false
     },
     "startups": {
-     "score": 57.86,
+     "score": 52.14,
      "indicators": {
-      "ki_business_locations_per_1k": 57.86
+      "ki_business_locations_per_1k": 52.14
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": false
     },
     "scaleup": {
-     "score": 90.71,
+     "score": 89.29,
      "indicators": {
-      "large_employer_locations_per_10k": 90.71
+      "large_employer_locations_per_10k": 89.29
      },
      "missing": {
       "vc_per_capita": "blocked"
@@ -150,7 +150,7 @@
     }
    },
    "track2": {
-    "base": 75.88,
+    "base": 57.95,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -167,16 +167,16 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 41.46,
+     "score": 60.97,
      "indicators": {
+      "science_works_per_100k": 80.47,
       "science_top10_share_pct": 41.46
      },
      "missing": {
-      "science_works_per_100k": "blocked",
       "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_chairs_per_100k": "na"
      },
-     "strong": false
+     "strong": true
     },
     "patents": {
      "score": null,
@@ -187,24 +187,24 @@
      "strong": false
     },
     "startups": {
-     "score": 83.57,
+     "score": 85.71,
      "indicators": {
-      "ki_business_locations_per_1k": 83.57
+      "ki_business_locations_per_1k": 85.71
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": true
     },
     "scaleup": {
-     "score": 59.29,
+     "score": 60.71,
      "indicators": {
-      "large_employer_locations_per_10k": 59.29
+      "large_employer_locations_per_10k": 60.71
      },
      "missing": {
       "vc_per_capita": "blocked"
      },
-     "strong": false
+     "strong": true
     }
    },
    "track1": {
@@ -212,7 +212,7 @@
      {
       "from": "startups",
       "to": "scaleup",
-      "drop": 24.28
+      "drop": 25.0
      }
     ],
     "ip_leakage_warning": false,
@@ -224,7 +224,7 @@
     }
    },
    "track2": {
-    "base": 62.52,
+    "base": 73.34,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -241,14 +241,14 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 86.59,
+     "score": 84.31,
      "indicators": {
+      "science_works_per_100k": 82.03,
       "science_top10_share_pct": 86.59
      },
      "missing": {
-      "science_works_per_100k": "blocked",
       "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_chairs_per_100k": "na"
      },
      "strong": true
     },
@@ -261,19 +261,19 @@
      "strong": false
     },
     "startups": {
-     "score": 49.29,
+     "score": 53.57,
      "indicators": {
-      "ki_business_locations_per_1k": 49.29
+      "ki_business_locations_per_1k": 53.57
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": false
     },
     "scaleup": {
-     "score": 72.14,
+     "score": 77.86,
      "indicators": {
-      "large_employer_locations_per_10k": 72.14
+      "large_employer_locations_per_10k": 77.86
      },
      "missing": {
       "vc_per_capita": "blocked"
@@ -292,7 +292,7 @@
     }
    },
    "track2": {
-    "base": 67.94,
+    "base": 68.94,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -309,14 +309,14 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 71.95,
+     "score": 80.12,
      "indicators": {
+      "science_works_per_100k": 88.28,
       "science_top10_share_pct": 71.95
      },
      "missing": {
-      "science_works_per_100k": "blocked",
       "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_chairs_per_100k": "na"
      },
      "strong": true
     },
@@ -334,7 +334,7 @@
       "ki_business_locations_per_1k": 97.86
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": true
     },
@@ -366,7 +366,7 @@
     }
    },
    "track2": {
-    "base": 84.91,
+    "base": 88.99,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -389,7 +389,7 @@
       "science_works_per_100k": "na",
       "science_top10_share_pct": "na",
       "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_chairs_per_100k": "na"
      },
      "strong": false
     },
@@ -402,19 +402,19 @@
      "strong": false
     },
     "startups": {
-     "score": 79.29,
+     "score": 75.0,
      "indicators": {
-      "ki_business_locations_per_1k": 79.29
+      "ki_business_locations_per_1k": 75.0
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": true
     },
     "scaleup": {
-     "score": 95.0,
+     "score": 93.57,
      "indicators": {
-      "large_employer_locations_per_10k": 95.0
+      "large_employer_locations_per_10k": 93.57
      },
      "missing": {
       "vc_per_capita": "blocked"
@@ -434,7 +434,7 @@
     }
    },
    "track2": {
-    "base": 79.29,
+    "base": 75.0,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -451,14 +451,14 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 91.46,
+     "score": 94.56,
      "indicators": {
+      "science_works_per_100k": 97.66,
       "science_top10_share_pct": 91.46
      },
      "missing": {
-      "science_works_per_100k": "blocked",
       "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_chairs_per_100k": "na"
      },
      "strong": true
     },
@@ -471,19 +471,19 @@
      "strong": false
     },
     "startups": {
-     "score": 76.43,
+     "score": 77.86,
      "indicators": {
-      "ki_business_locations_per_1k": 76.43
+      "ki_business_locations_per_1k": 77.86
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": true
     },
     "scaleup": {
-     "score": 19.29,
+     "score": 20.71,
      "indicators": {
-      "large_employer_locations_per_10k": 19.29
+      "large_employer_locations_per_10k": 20.71
      },
      "missing": {
       "vc_per_capita": "blocked"
@@ -496,7 +496,7 @@
      {
       "from": "startups",
       "to": "scaleup",
-      "drop": 57.14
+      "drop": 57.15
      }
     ],
     "ip_leakage_warning": false,
@@ -508,7 +508,7 @@
     }
    },
    "track2": {
-    "base": 83.94,
+    "base": 86.21,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -525,13 +525,14 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": null,
-     "indicators": {},
+     "score": 22.66,
+     "indicators": {
+      "science_works_per_100k": 22.66
+     },
      "missing": {
-      "science_works_per_100k": "blocked",
       "science_top10_share_pct": "na",
       "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_chairs_per_100k": "na"
      },
      "strong": false
     },
@@ -544,19 +545,19 @@
      "strong": false
     },
     "startups": {
-     "score": 37.86,
+     "score": 35.0,
      "indicators": {
-      "ki_business_locations_per_1k": 37.86
+      "ki_business_locations_per_1k": 35.0
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": false
     },
     "scaleup": {
-     "score": 69.29,
+     "score": 70.71,
      "indicators": {
-      "large_employer_locations_per_10k": 69.29
+      "large_employer_locations_per_10k": 70.71
      },
      "missing": {
       "vc_per_capita": "blocked"
@@ -570,13 +571,12 @@
     "outcome": {
      "label": "not computable",
      "missing_stages": [
-      "science",
       "patents"
      ]
     }
    },
    "track2": {
-    "base": 37.86,
+    "base": 28.83,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -593,13 +593,14 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": null,
-     "indicators": {},
+     "score": 8.59,
+     "indicators": {
+      "science_works_per_100k": 8.59
+     },
      "missing": {
-      "science_works_per_100k": "blocked",
       "science_top10_share_pct": "na",
       "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_chairs_per_100k": "na"
      },
      "strong": false
     },
@@ -617,75 +618,7 @@
       "ki_business_locations_per_1k": 47.86
      },
      "missing": {
-      "business_opening_rate": "blocked"
-     },
-     "strong": false
-    },
-    "scaleup": {
-     "score": 76.43,
-     "indicators": {
-      "large_employer_locations_per_10k": 76.43
-     },
-     "missing": {
-      "vc_per_capita": "blocked"
-     },
-     "strong": true
-    }
-   },
-   "track1": {
-    "breaks": [],
-    "ip_leakage_warning": false,
-    "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "science",
-      "patents"
-     ]
-    }
-   },
-   "track2": {
-    "base": 47.86,
-    "base_partial": true,
-    "reach": null,
-    "category": {
-     "label": "not computable",
-     "missing": [
-      "reach"
-     ]
-    }
-   }
-  },
-  {
-   "id": "05.1.03",
-   "name": "Piedras Negras",
-   "level": "cma",
-   "stages": {
-    "science": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "science_works_per_100k": "blocked",
-      "science_top10_share_pct": "na",
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "startups": {
-     "score": 43.57,
-     "indicators": {
-      "ki_business_locations_per_1k": 43.57
-     },
-     "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": false
     },
@@ -706,13 +639,12 @@
     "outcome": {
      "label": "not computable",
      "missing_stages": [
-      "science",
       "patents"
      ]
     }
    },
    "track2": {
-    "base": 43.57,
+    "base": 28.23,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -724,19 +656,19 @@
    }
   },
   {
-   "id": "05.1.04",
-   "name": "Saltillo",
+   "id": "05.1.03",
+   "name": "Piedras Negras",
    "level": "cma",
    "stages": {
     "science": {
-     "score": 25.61,
+     "score": 3.91,
      "indicators": {
-      "science_top10_share_pct": 25.61
+      "science_works_per_100k": 3.91
      },
      "missing": {
-      "science_works_per_100k": "blocked",
+      "science_top10_share_pct": "na",
       "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_chairs_per_100k": "na"
      },
      "strong": false
     },
@@ -749,19 +681,19 @@
      "strong": false
     },
     "startups": {
-     "score": 23.57,
+     "score": 42.14,
      "indicators": {
-      "ki_business_locations_per_1k": 23.57
+      "ki_business_locations_per_1k": 42.14
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": false
     },
     "scaleup": {
-     "score": 93.57,
+     "score": 76.43,
      "indicators": {
-      "large_employer_locations_per_10k": 93.57
+      "large_employer_locations_per_10k": 76.43
      },
      "missing": {
       "vc_per_capita": "blocked"
@@ -780,7 +712,75 @@
     }
    },
    "track2": {
-    "base": 24.59,
+    "base": 23.02,
+    "base_partial": true,
+    "reach": null,
+    "category": {
+     "label": "not computable",
+     "missing": [
+      "reach"
+     ]
+    }
+   }
+  },
+  {
+   "id": "05.1.04",
+   "name": "Saltillo",
+   "level": "cma",
+   "stages": {
+    "science": {
+     "score": 48.35,
+     "indicators": {
+      "science_works_per_100k": 71.09,
+      "science_top10_share_pct": 25.61
+     },
+     "missing": {
+      "research_funding_per_capita": "blocked",
+      "research_chairs_per_100k": "na"
+     },
+     "strong": false
+    },
+    "patents": {
+     "score": null,
+     "indicators": {},
+     "missing": {
+      "patents_per_100k": "blocked"
+     },
+     "strong": false
+    },
+    "startups": {
+     "score": 19.29,
+     "indicators": {
+      "ki_business_locations_per_1k": 19.29
+     },
+     "missing": {
+      "business_opening_rate": "na"
+     },
+     "strong": false
+    },
+    "scaleup": {
+     "score": 95.0,
+     "indicators": {
+      "large_employer_locations_per_10k": 95.0
+     },
+     "missing": {
+      "vc_per_capita": "blocked"
+     },
+     "strong": true
+    }
+   },
+   "track1": {
+    "breaks": [],
+    "ip_leakage_warning": false,
+    "outcome": {
+     "label": "not computable",
+     "missing_stages": [
+      "patents"
+     ]
+    }
+   },
+   "track2": {
+    "base": 33.82,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -797,14 +797,14 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 84.15,
+     "score": 84.66,
      "indicators": {
+      "science_works_per_100k": 85.16,
       "science_top10_share_pct": 84.15
      },
      "missing": {
-      "science_works_per_100k": "blocked",
       "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_chairs_per_100k": "na"
      },
      "strong": true
     },
@@ -822,14 +822,14 @@
       "ki_business_locations_per_1k": 96.43
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": true
     },
     "scaleup": {
-     "score": 27.86,
+     "score": 29.29,
      "indicators": {
-      "large_employer_locations_per_10k": 27.86
+      "large_employer_locations_per_10k": 29.29
      },
      "missing": {
       "vc_per_capita": "blocked"
@@ -842,7 +842,7 @@
      {
       "from": "startups",
       "to": "scaleup",
-      "drop": 68.57
+      "drop": 67.14
      }
     ],
     "ip_leakage_warning": false,
@@ -854,7 +854,7 @@
     }
    },
    "track2": {
-    "base": 90.29,
+    "base": 90.55,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -871,13 +871,14 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": null,
-     "indicators": {},
+     "score": 11.72,
+     "indicators": {
+      "science_works_per_100k": 11.72
+     },
      "missing": {
-      "science_works_per_100k": "blocked",
       "science_top10_share_pct": "na",
       "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_chairs_per_100k": "na"
      },
      "strong": false
     },
@@ -895,7 +896,7 @@
       "ki_business_locations_per_1k": 27.86
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": false
     },
@@ -916,13 +917,12 @@
     "outcome": {
      "label": "not computable",
      "missing_stages": [
-      "science",
       "patents"
      ]
     }
    },
    "track2": {
-    "base": 27.86,
+    "base": 19.79,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -939,14 +939,14 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 69.51,
+     "score": 63.27,
      "indicators": {
+      "science_works_per_100k": 57.03,
       "science_top10_share_pct": 69.51
      },
      "missing": {
-      "science_works_per_100k": "blocked",
       "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_chairs_per_100k": "na"
      },
      "strong": true
     },
@@ -959,19 +959,19 @@
      "strong": false
     },
     "startups": {
-     "score": 72.14,
+     "score": 67.86,
      "indicators": {
-      "ki_business_locations_per_1k": 72.14
+      "ki_business_locations_per_1k": 67.86
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": true
     },
     "scaleup": {
-     "score": 16.43,
+     "score": 13.57,
      "indicators": {
-      "large_employer_locations_per_10k": 16.43
+      "large_employer_locations_per_10k": 13.57
      },
      "missing": {
       "vc_per_capita": "blocked"
@@ -984,7 +984,7 @@
      {
       "from": "startups",
       "to": "scaleup",
-      "drop": 55.71
+      "drop": 54.29
      }
     ],
     "ip_leakage_warning": false,
@@ -996,7 +996,7 @@
     }
    },
    "track2": {
-    "base": 70.83,
+    "base": 65.56,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -1013,16 +1013,16 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 53.66,
+     "score": 60.03,
      "indicators": {
+      "science_works_per_100k": 66.41,
       "science_top10_share_pct": 53.66
      },
      "missing": {
-      "science_works_per_100k": "blocked",
       "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_chairs_per_100k": "na"
      },
-     "strong": false
+     "strong": true
     },
     "patents": {
      "score": null,
@@ -1033,19 +1033,19 @@
      "strong": false
     },
     "startups": {
-     "score": 65.0,
+     "score": 60.71,
      "indicators": {
-      "ki_business_locations_per_1k": 65.0
+      "ki_business_locations_per_1k": 60.71
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": true
     },
     "scaleup": {
-     "score": 87.86,
+     "score": 86.43,
      "indicators": {
-      "large_employer_locations_per_10k": 87.86
+      "large_employer_locations_per_10k": 86.43
      },
      "missing": {
       "vc_per_capita": "blocked"
@@ -1064,7 +1064,7 @@
     }
    },
    "track2": {
-    "base": 59.33,
+    "base": 60.37,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -1081,13 +1081,14 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": null,
-     "indicators": {},
+     "score": 10.16,
+     "indicators": {
+      "science_works_per_100k": 10.16
+     },
      "missing": {
-      "science_works_per_100k": "blocked",
       "science_top10_share_pct": "na",
       "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_chairs_per_100k": "na"
      },
      "strong": false
     },
@@ -1100,12 +1101,12 @@
      "strong": false
     },
     "startups": {
-     "score": 30.71,
+     "score": 32.14,
      "indicators": {
-      "ki_business_locations_per_1k": 30.71
+      "ki_business_locations_per_1k": 32.14
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": false
     },
@@ -1126,13 +1127,12 @@
     "outcome": {
      "label": "not computable",
      "missing_stages": [
-      "science",
       "patents"
      ]
     }
    },
    "track2": {
-    "base": 30.71,
+    "base": 21.15,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -1149,14 +1149,14 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 30.49,
+     "score": 36.73,
      "indicators": {
+      "science_works_per_100k": 42.97,
       "science_top10_share_pct": 30.49
      },
      "missing": {
-      "science_works_per_100k": "blocked",
       "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_chairs_per_100k": "na"
      },
      "strong": false
     },
@@ -1174,7 +1174,7 @@
       "ki_business_locations_per_1k": 3.57
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": false
     },
@@ -1200,7 +1200,7 @@
     }
    },
    "track2": {
-    "base": 17.03,
+    "base": 20.15,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -1217,14 +1217,14 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 79.27,
+     "score": 81.43,
      "indicators": {
+      "science_works_per_100k": 83.59,
       "science_top10_share_pct": 79.27
      },
      "missing": {
-      "science_works_per_100k": "blocked",
       "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_chairs_per_100k": "na"
      },
      "strong": true
     },
@@ -1242,7 +1242,7 @@
       "ki_business_locations_per_1k": 29.29
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": false
     },
@@ -1268,7 +1268,7 @@
     }
    },
    "track2": {
-    "base": 54.28,
+    "base": 55.36,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -1285,14 +1285,14 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 32.93,
+     "score": 42.64,
      "indicators": {
+      "science_works_per_100k": 52.34,
       "science_top10_share_pct": 32.93
      },
      "missing": {
-      "science_works_per_100k": "blocked",
       "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_chairs_per_100k": "na"
      },
      "strong": false
     },
@@ -1305,19 +1305,19 @@
      "strong": false
     },
     "startups": {
-     "score": 69.29,
+     "score": 70.71,
      "indicators": {
-      "ki_business_locations_per_1k": 69.29
+      "ki_business_locations_per_1k": 70.71
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": true
     },
     "scaleup": {
-     "score": 45.0,
+     "score": 43.57,
      "indicators": {
-      "large_employer_locations_per_10k": 45.0
+      "large_employer_locations_per_10k": 43.57
      },
      "missing": {
       "vc_per_capita": "blocked"
@@ -1330,7 +1330,7 @@
      {
       "from": "startups",
       "to": "scaleup",
-      "drop": 24.29
+      "drop": 27.14
      }
     ],
     "ip_leakage_warning": false,
@@ -1342,7 +1342,7 @@
     }
    },
    "track2": {
-    "base": 51.11,
+    "base": 56.67,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -1359,14 +1359,14 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 28.05,
+     "score": 34.73,
      "indicators": {
+      "science_works_per_100k": 41.41,
       "science_top10_share_pct": 28.05
      },
      "missing": {
-      "science_works_per_100k": "blocked",
       "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_chairs_per_100k": "na"
      },
      "strong": false
     },
@@ -1379,19 +1379,19 @@
      "strong": false
     },
     "startups": {
-     "score": 15.0,
+     "score": 12.14,
      "indicators": {
-      "ki_business_locations_per_1k": 15.0
+      "ki_business_locations_per_1k": 12.14
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": false
     },
     "scaleup": {
-     "score": 60.71,
+     "score": 63.57,
      "indicators": {
-      "large_employer_locations_per_10k": 60.71
+      "large_employer_locations_per_10k": 63.57
      },
      "missing": {
       "vc_per_capita": "blocked"
@@ -1410,7 +1410,7 @@
     }
    },
    "track2": {
-    "base": 21.52,
+    "base": 23.43,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -1427,14 +1427,14 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 57.32,
+     "score": 50.92,
      "indicators": {
+      "science_works_per_100k": 44.53,
       "science_top10_share_pct": 57.32
      },
      "missing": {
-      "science_works_per_100k": "blocked",
       "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_chairs_per_100k": "na"
      },
      "strong": false
     },
@@ -1452,14 +1452,14 @@
       "ki_business_locations_per_1k": 40.71
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": false
     },
     "scaleup": {
-     "score": 67.86,
+     "score": 68.57,
      "indicators": {
-      "large_employer_locations_per_10k": 67.86
+      "large_employer_locations_per_10k": 68.57
      },
      "missing": {
       "vc_per_capita": "blocked"
@@ -1478,7 +1478,7 @@
     }
    },
    "track2": {
-    "base": 49.02,
+    "base": 45.81,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -1495,16 +1495,16 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 46.34,
+     "score": 72.78,
      "indicators": {
+      "science_works_per_100k": 99.22,
       "science_top10_share_pct": 46.34
      },
      "missing": {
-      "science_works_per_100k": "blocked",
       "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_chairs_per_100k": "na"
      },
-     "strong": false
+     "strong": true
     },
     "patents": {
      "score": null,
@@ -1520,14 +1520,14 @@
       "ki_business_locations_per_1k": 46.43
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": false
     },
     "scaleup": {
-     "score": 25.0,
+     "score": 23.57,
      "indicators": {
-      "large_employer_locations_per_10k": 25.0
+      "large_employer_locations_per_10k": 23.57
      },
      "missing": {
       "vc_per_capita": "blocked"
@@ -1546,7 +1546,7 @@
     }
    },
    "track2": {
-    "base": 46.39,
+    "base": 59.61,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -1563,13 +1563,14 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": null,
-     "indicators": {},
+     "score": 28.91,
+     "indicators": {
+      "science_works_per_100k": 28.91
+     },
      "missing": {
-      "science_works_per_100k": "blocked",
       "science_top10_share_pct": "na",
       "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_chairs_per_100k": "na"
      },
      "strong": false
     },
@@ -1582,1501 +1583,12 @@
      "strong": false
     },
     "startups": {
-     "score": 32.86,
-     "indicators": {
-      "ki_business_locations_per_1k": 32.86
-     },
-     "missing": {
-      "business_opening_rate": "blocked"
-     },
-     "strong": false
-    },
-    "scaleup": {
-     "score": 66.43,
-     "indicators": {
-      "large_employer_locations_per_10k": 66.43
-     },
-     "missing": {
-      "vc_per_capita": "blocked"
-     },
-     "strong": true
-    }
-   },
-   "track1": {
-    "breaks": [],
-    "ip_leakage_warning": false,
-    "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "science",
-      "patents"
-     ]
-    }
-   },
-   "track2": {
-    "base": 32.86,
-    "base_partial": true,
-    "reach": null,
-    "category": {
-     "label": "not computable",
-     "missing": [
-      "reach"
-     ]
-    }
-   }
-  },
-  {
-   "id": "12.1.01",
-   "name": "Chilpancingo",
-   "level": "cma",
-   "stages": {
-    "science": {
-     "score": 62.2,
-     "indicators": {
-      "science_top10_share_pct": 62.2
-     },
-     "missing": {
-      "science_works_per_100k": "blocked",
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
-     },
-     "strong": true
-    },
-    "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "startups": {
-     "score": 13.57,
-     "indicators": {
-      "ki_business_locations_per_1k": 13.57
-     },
-     "missing": {
-      "business_opening_rate": "blocked"
-     },
-     "strong": false
-    },
-    "scaleup": {
-     "score": 0.71,
-     "indicators": {
-      "large_employer_locations_per_10k": 0.71
-     },
-     "missing": {
-      "vc_per_capita": "blocked"
-     },
-     "strong": false
-    }
-   },
-   "track1": {
-    "breaks": [],
-    "ip_leakage_warning": false,
-    "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "patents"
-     ]
-    }
-   },
-   "track2": {
-    "base": 37.89,
-    "base_partial": true,
-    "reach": null,
-    "category": {
-     "label": "not computable",
-     "missing": [
-      "reach"
-     ]
-    }
-   }
-  },
-  {
-   "id": "12.2.02",
-   "name": "Acapulco",
-   "level": "cma",
-   "stages": {
-    "science": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "science_works_per_100k": "blocked",
-      "science_top10_share_pct": "na",
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "startups": {
-     "score": 7.86,
-     "indicators": {
-      "ki_business_locations_per_1k": 7.86
-     },
-     "missing": {
-      "business_opening_rate": "blocked"
-     },
-     "strong": false
-    },
-    "scaleup": {
-     "score": 7.86,
-     "indicators": {
-      "large_employer_locations_per_10k": 7.86
-     },
-     "missing": {
-      "vc_per_capita": "blocked"
-     },
-     "strong": false
-    }
-   },
-   "track1": {
-    "breaks": [],
-    "ip_leakage_warning": false,
-    "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "science",
-      "patents"
-     ]
-    }
-   },
-   "track2": {
-    "base": 7.86,
-    "base_partial": true,
-    "reach": null,
-    "category": {
-     "label": "not computable",
-     "missing": [
-      "reach"
-     ]
-    }
-   }
-  },
-  {
-   "id": "13.1.01",
-   "name": "Pachuca",
-   "level": "cma",
-   "stages": {
-    "science": {
-     "score": 12.2,
-     "indicators": {
-      "science_top10_share_pct": 12.2
-     },
-     "missing": {
-      "science_works_per_100k": "blocked",
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "startups": {
-     "score": 95.0,
-     "indicators": {
-      "ki_business_locations_per_1k": 95.0
-     },
-     "missing": {
-      "business_opening_rate": "blocked"
-     },
-     "strong": true
-    },
-    "scaleup": {
      "score": 33.57,
      "indicators": {
-      "large_employer_locations_per_10k": 33.57
+      "ki_business_locations_per_1k": 33.57
      },
      "missing": {
-      "vc_per_capita": "blocked"
-     },
-     "strong": false
-    }
-   },
-   "track1": {
-    "breaks": [
-     {
-      "from": "startups",
-      "to": "scaleup",
-      "drop": 61.43
-     }
-    ],
-    "ip_leakage_warning": false,
-    "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "patents"
-     ]
-    }
-   },
-   "track2": {
-    "base": 53.6,
-    "base_partial": true,
-    "reach": null,
-    "category": {
-     "label": "not computable",
-     "missing": [
-      "reach"
-     ]
-    }
-   }
-  },
-  {
-   "id": "13.1.02",
-   "name": "Tulancingo",
-   "level": "cma",
-   "stages": {
-    "science": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "science_works_per_100k": "blocked",
-      "science_top10_share_pct": "na",
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "startups": {
-     "score": 92.14,
-     "indicators": {
-      "ki_business_locations_per_1k": 92.14
-     },
-     "missing": {
-      "business_opening_rate": "blocked"
-     },
-     "strong": true
-    },
-    "scaleup": {
-     "score": 2.14,
-     "indicators": {
-      "large_employer_locations_per_10k": 2.14
-     },
-     "missing": {
-      "vc_per_capita": "blocked"
-     },
-     "strong": false
-    }
-   },
-   "track1": {
-    "breaks": [
-     {
-      "from": "startups",
-      "to": "scaleup",
-      "drop": 90.0
-     }
-    ],
-    "ip_leakage_warning": false,
-    "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "science",
-      "patents"
-     ]
-    }
-   },
-   "track2": {
-    "base": 92.14,
-    "base_partial": true,
-    "reach": null,
-    "category": {
-     "label": "not computable",
-     "missing": [
-      "reach"
-     ]
-    }
-   }
-  },
-  {
-   "id": "14.1.01",
-   "name": "Guadalajara",
-   "level": "cma",
-   "stages": {
-    "science": {
-     "score": 41.46,
-     "indicators": {
-      "science_top10_share_pct": 41.46
-     },
-     "missing": {
-      "science_works_per_100k": "blocked",
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "startups": {
-     "score": 26.43,
-     "indicators": {
-      "ki_business_locations_per_1k": 26.43
-     },
-     "missing": {
-      "business_opening_rate": "blocked"
-     },
-     "strong": false
-    },
-    "scaleup": {
-     "score": 65.0,
-     "indicators": {
-      "large_employer_locations_per_10k": 65.0
-     },
-     "missing": {
-      "vc_per_capita": "blocked"
-     },
-     "strong": true
-    }
-   },
-   "track1": {
-    "breaks": [],
-    "ip_leakage_warning": false,
-    "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "patents"
-     ]
-    }
-   },
-   "track2": {
-    "base": 33.95,
-    "base_partial": true,
-    "reach": null,
-    "category": {
-     "label": "not computable",
-     "missing": [
-      "reach"
-     ]
-    }
-   }
-  },
-  {
-   "id": "14.1.02",
-   "name": "Puerto Vallarta",
-   "level": "cma",
-   "stages": {
-    "science": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "science_works_per_100k": "blocked",
-      "science_top10_share_pct": "na",
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "startups": {
-     "score": 53.57,
-     "indicators": {
-      "ki_business_locations_per_1k": 53.57
-     },
-     "missing": {
-      "business_opening_rate": "blocked"
-     },
-     "strong": false
-    },
-    "scaleup": {
-     "score": 62.14,
-     "indicators": {
-      "large_employer_locations_per_10k": 62.14
-     },
-     "missing": {
-      "vc_per_capita": "blocked"
-     },
-     "strong": true
-    }
-   },
-   "track1": {
-    "breaks": [],
-    "ip_leakage_warning": false,
-    "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "science",
-      "patents"
-     ]
-    }
-   },
-   "track2": {
-    "base": 53.57,
-    "base_partial": true,
-    "reach": null,
-    "category": {
-     "label": "not computable",
-     "missing": [
-      "reach"
-     ]
-    }
-   }
-  },
-  {
-   "id": "15.1.01",
-   "name": "Toluca",
-   "level": "cma",
-   "stages": {
-    "science": {
-     "score": 12.2,
-     "indicators": {
-      "science_top10_share_pct": 12.2
-     },
-     "missing": {
-      "science_works_per_100k": "blocked",
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "startups": {
-     "score": 16.43,
-     "indicators": {
-      "ki_business_locations_per_1k": 16.43
-     },
-     "missing": {
-      "business_opening_rate": "blocked"
-     },
-     "strong": false
-    },
-    "scaleup": {
-     "score": 53.57,
-     "indicators": {
-      "large_employer_locations_per_10k": 53.57
-     },
-     "missing": {
-      "vc_per_capita": "blocked"
-     },
-     "strong": false
-    }
-   },
-   "track1": {
-    "breaks": [],
-    "ip_leakage_warning": false,
-    "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "patents"
-     ]
-    }
-   },
-   "track2": {
-    "base": 14.31,
-    "base_partial": true,
-    "reach": null,
-    "category": {
-     "label": "not computable",
-     "missing": [
-      "reach"
-     ]
-    }
-   }
-  },
-  {
-   "id": "16.1.01",
-   "name": "La Piedad-Pénjamo",
-   "level": "cma",
-   "stages": {
-    "science": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "science_works_per_100k": "na",
-      "science_top10_share_pct": "na",
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "startups": {
-     "score": 67.86,
-     "indicators": {
-      "ki_business_locations_per_1k": 67.86
-     },
-     "missing": {
-      "business_opening_rate": "blocked"
-     },
-     "strong": true
-    },
-    "scaleup": {
-     "score": 20.71,
-     "indicators": {
-      "large_employer_locations_per_10k": 20.71
-     },
-     "missing": {
-      "vc_per_capita": "blocked"
-     },
-     "strong": false
-    }
-   },
-   "track1": {
-    "breaks": [
-     {
-      "from": "startups",
-      "to": "scaleup",
-      "drop": 47.15
-     }
-    ],
-    "ip_leakage_warning": false,
-    "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "science",
-      "patents"
-     ]
-    }
-   },
-   "track2": {
-    "base": 67.86,
-    "base_partial": true,
-    "reach": null,
-    "category": {
-     "label": "not computable",
-     "missing": [
-      "reach"
-     ]
-    }
-   }
-  },
-  {
-   "id": "16.1.02",
-   "name": "Morelia",
-   "level": "cma",
-   "stages": {
-    "science": {
-     "score": 19.51,
-     "indicators": {
-      "science_top10_share_pct": 19.51
-     },
-     "missing": {
-      "science_works_per_100k": "blocked",
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "startups": {
-     "score": 80.71,
-     "indicators": {
-      "ki_business_locations_per_1k": 80.71
-     },
-     "missing": {
-      "business_opening_rate": "blocked"
-     },
-     "strong": true
-    },
-    "scaleup": {
-     "score": 37.86,
-     "indicators": {
-      "large_employer_locations_per_10k": 37.86
-     },
-     "missing": {
-      "vc_per_capita": "blocked"
-     },
-     "strong": false
-    }
-   },
-   "track1": {
-    "breaks": [
-     {
-      "from": "startups",
-      "to": "scaleup",
-      "drop": 42.85
-     }
-    ],
-    "ip_leakage_warning": false,
-    "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "patents"
-     ]
-    }
-   },
-   "track2": {
-    "base": 50.11,
-    "base_partial": true,
-    "reach": null,
-    "category": {
-     "label": "not computable",
-     "missing": [
-      "reach"
-     ]
-    }
-   }
-  },
-  {
-   "id": "16.1.03",
-   "name": "Zamora",
-   "level": "cma",
-   "stages": {
-    "science": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "science_works_per_100k": "blocked",
-      "science_top10_share_pct": "na",
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "startups": {
-     "score": 62.14,
-     "indicators": {
-      "ki_business_locations_per_1k": 62.14
-     },
-     "missing": {
-      "business_opening_rate": "blocked"
-     },
-     "strong": true
-    },
-    "scaleup": {
-     "score": 36.43,
-     "indicators": {
-      "large_employer_locations_per_10k": 36.43
-     },
-     "missing": {
-      "vc_per_capita": "blocked"
-     },
-     "strong": false
-    }
-   },
-   "track1": {
-    "breaks": [
-     {
-      "from": "startups",
-      "to": "scaleup",
-      "drop": 25.71
-     }
-    ],
-    "ip_leakage_warning": false,
-    "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "science",
-      "patents"
-     ]
-    }
-   },
-   "track2": {
-    "base": 62.14,
-    "base_partial": true,
-    "reach": null,
-    "category": {
-     "label": "not computable",
-     "missing": [
-      "reach"
-     ]
-    }
-   }
-  },
-  {
-   "id": "16.2.04",
-   "name": "Uruapan",
-   "level": "cma",
-   "stages": {
-    "science": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "science_works_per_100k": "blocked",
-      "science_top10_share_pct": "na",
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "startups": {
-     "score": 82.14,
-     "indicators": {
-      "ki_business_locations_per_1k": 82.14
-     },
-     "missing": {
-      "business_opening_rate": "blocked"
-     },
-     "strong": true
-    },
-    "scaleup": {
-     "score": 35.0,
-     "indicators": {
-      "large_employer_locations_per_10k": 35.0
-     },
-     "missing": {
-      "vc_per_capita": "blocked"
-     },
-     "strong": false
-    }
-   },
-   "track1": {
-    "breaks": [
-     {
-      "from": "startups",
-      "to": "scaleup",
-      "drop": 47.14
-     }
-    ],
-    "ip_leakage_warning": false,
-    "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "science",
-      "patents"
-     ]
-    }
-   },
-   "track2": {
-    "base": 82.14,
-    "base_partial": true,
-    "reach": null,
-    "category": {
-     "label": "not computable",
-     "missing": [
-      "reach"
-     ]
-    }
-   }
-  },
-  {
-   "id": "17.1.01",
-   "name": "Cuautla",
-   "level": "cma",
-   "stages": {
-    "science": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "science_works_per_100k": "blocked",
-      "science_top10_share_pct": "na",
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "startups": {
-     "score": 36.43,
-     "indicators": {
-      "ki_business_locations_per_1k": 36.43
-     },
-     "missing": {
-      "business_opening_rate": "blocked"
-     },
-     "strong": false
-    },
-    "scaleup": {
-     "score": 17.86,
-     "indicators": {
-      "large_employer_locations_per_10k": 17.86
-     },
-     "missing": {
-      "vc_per_capita": "blocked"
-     },
-     "strong": false
-    }
-   },
-   "track1": {
-    "breaks": [],
-    "ip_leakage_warning": false,
-    "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "science",
-      "patents"
-     ]
-    }
-   },
-   "track2": {
-    "base": 36.43,
-    "base_partial": true,
-    "reach": null,
-    "category": {
-     "label": "not computable",
-     "missing": [
-      "reach"
-     ]
-    }
-   }
-  },
-  {
-   "id": "17.1.02",
-   "name": "Cuernavaca",
-   "level": "cma",
-   "stages": {
-    "science": {
-     "score": 35.37,
-     "indicators": {
-      "science_top10_share_pct": 35.37
-     },
-     "missing": {
-      "science_works_per_100k": "blocked",
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "startups": {
-     "score": 52.14,
-     "indicators": {
-      "ki_business_locations_per_1k": 52.14
-     },
-     "missing": {
-      "business_opening_rate": "blocked"
-     },
-     "strong": false
-    },
-    "scaleup": {
-     "score": 30.71,
-     "indicators": {
-      "large_employer_locations_per_10k": 30.71
-     },
-     "missing": {
-      "vc_per_capita": "blocked"
-     },
-     "strong": false
-    }
-   },
-   "track1": {
-    "breaks": [
-     {
-      "from": "startups",
-      "to": "scaleup",
-      "drop": 21.43
-     }
-    ],
-    "ip_leakage_warning": false,
-    "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "patents"
-     ]
-    }
-   },
-   "track2": {
-    "base": 43.75,
-    "base_partial": true,
-    "reach": null,
-    "category": {
-     "label": "not computable",
-     "missing": [
-      "reach"
-     ]
-    }
-   }
-  },
-  {
-   "id": "18.1.01",
-   "name": "Tepic",
-   "level": "cma",
-   "stages": {
-    "science": {
-     "score": 8.54,
-     "indicators": {
-      "science_top10_share_pct": 8.54
-     },
-     "missing": {
-      "science_works_per_100k": "blocked",
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "startups": {
-     "score": 93.57,
-     "indicators": {
-      "ki_business_locations_per_1k": 93.57
-     },
-     "missing": {
-      "business_opening_rate": "blocked"
-     },
-     "strong": true
-    },
-    "scaleup": {
-     "score": 9.29,
-     "indicators": {
-      "large_employer_locations_per_10k": 9.29
-     },
-     "missing": {
-      "vc_per_capita": "blocked"
-     },
-     "strong": false
-    }
-   },
-   "track1": {
-    "breaks": [
-     {
-      "from": "startups",
-      "to": "scaleup",
-      "drop": 84.28
-     }
-    ],
-    "ip_leakage_warning": false,
-    "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "patents"
-     ]
-    }
-   },
-   "track2": {
-    "base": 51.05,
-    "base_partial": true,
-    "reach": null,
-    "category": {
-     "label": "not computable",
-     "missing": [
-      "reach"
-     ]
-    }
-   }
-  },
-  {
-   "id": "19.1.01",
-   "name": "Monterrey",
-   "level": "cma",
-   "stages": {
-    "science": {
-     "score": 98.78,
-     "indicators": {
-      "science_top10_share_pct": 98.78
-     },
-     "missing": {
-      "science_works_per_100k": "blocked",
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
-     },
-     "strong": true
-    },
-    "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "startups": {
-     "score": 39.29,
-     "indicators": {
-      "ki_business_locations_per_1k": 39.29
-     },
-     "missing": {
-      "business_opening_rate": "blocked"
-     },
-     "strong": false
-    },
-    "scaleup": {
-     "score": 97.86,
-     "indicators": {
-      "large_employer_locations_per_10k": 97.86
-     },
-     "missing": {
-      "vc_per_capita": "blocked"
-     },
-     "strong": true
-    }
-   },
-   "track1": {
-    "breaks": [],
-    "ip_leakage_warning": false,
-    "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "patents"
-     ]
-    }
-   },
-   "track2": {
-    "base": 69.03,
-    "base_partial": true,
-    "reach": null,
-    "category": {
-     "label": "not computable",
-     "missing": [
-      "reach"
-     ]
-    }
-   }
-  },
-  {
-   "id": "20.1.01",
-   "name": "Oaxaca",
-   "level": "cma",
-   "stages": {
-    "science": {
-     "score": 37.8,
-     "indicators": {
-      "science_top10_share_pct": 37.8
-     },
-     "missing": {
-      "science_works_per_100k": "blocked",
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "startups": {
-     "score": 99.29,
-     "indicators": {
-      "ki_business_locations_per_1k": 99.29
-     },
-     "missing": {
-      "business_opening_rate": "blocked"
-     },
-     "strong": true
-    },
-    "scaleup": {
-     "score": 12.14,
-     "indicators": {
-      "large_employer_locations_per_10k": 12.14
-     },
-     "missing": {
-      "vc_per_capita": "blocked"
-     },
-     "strong": false
-    }
-   },
-   "track1": {
-    "breaks": [
-     {
-      "from": "startups",
-      "to": "scaleup",
-      "drop": 87.15
-     }
-    ],
-    "ip_leakage_warning": false,
-    "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "patents"
-     ]
-    }
-   },
-   "track2": {
-    "base": 68.55,
-    "base_partial": true,
-    "reach": null,
-    "category": {
-     "label": "not computable",
-     "missing": [
-      "reach"
-     ]
-    }
-   }
-  },
-  {
-   "id": "21.1.01",
-   "name": "Puebla-Tlaxcala",
-   "level": "cma",
-   "stages": {
-    "science": {
-     "score": 76.83,
-     "indicators": {
-      "science_top10_share_pct": 76.83
-     },
-     "missing": {
-      "science_works_per_100k": "blocked",
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
-     },
-     "strong": true
-    },
-    "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "startups": {
-     "score": 70.71,
-     "indicators": {
-      "ki_business_locations_per_1k": 70.71
-     },
-     "missing": {
-      "business_opening_rate": "blocked"
-     },
-     "strong": true
-    },
-    "scaleup": {
-     "score": 50.71,
-     "indicators": {
-      "large_employer_locations_per_10k": 50.71
-     },
-     "missing": {
-      "vc_per_capita": "blocked"
-     },
-     "strong": false
-    }
-   },
-   "track1": {
-    "breaks": [],
-    "ip_leakage_warning": false,
-    "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "patents"
-     ]
-    }
-   },
-   "track2": {
-    "base": 73.77,
-    "base_partial": true,
-    "reach": null,
-    "category": {
-     "label": "not computable",
-     "missing": [
-      "reach"
-     ]
-    }
-   }
-  },
-  {
-   "id": "21.1.02",
-   "name": "San Martín Texmelucan",
-   "level": "cma",
-   "stages": {
-    "science": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "science_works_per_100k": "blocked",
-      "science_top10_share_pct": "na",
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "startups": {
-     "score": 25.0,
-     "indicators": {
-      "ki_business_locations_per_1k": 25.0
-     },
-     "missing": {
-      "business_opening_rate": "blocked"
-     },
-     "strong": false
-    },
-    "scaleup": {
-     "score": 29.29,
-     "indicators": {
-      "large_employer_locations_per_10k": 29.29
-     },
-     "missing": {
-      "vc_per_capita": "blocked"
-     },
-     "strong": false
-    }
-   },
-   "track1": {
-    "breaks": [],
-    "ip_leakage_warning": false,
-    "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "science",
-      "patents"
-     ]
-    }
-   },
-   "track2": {
-    "base": 25.0,
-    "base_partial": true,
-    "reach": null,
-    "category": {
-     "label": "not computable",
-     "missing": [
-      "reach"
-     ]
-    }
-   }
-  },
-  {
-   "id": "21.1.03",
-   "name": "Tehuacán",
-   "level": "cma",
-   "stages": {
-    "science": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "science_works_per_100k": "blocked",
-      "science_top10_share_pct": "na",
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "startups": {
-     "score": 66.43,
-     "indicators": {
-      "ki_business_locations_per_1k": 66.43
-     },
-     "missing": {
-      "business_opening_rate": "blocked"
-     },
-     "strong": true
-    },
-    "scaleup": {
-     "score": 32.14,
-     "indicators": {
-      "large_employer_locations_per_10k": 32.14
-     },
-     "missing": {
-      "vc_per_capita": "blocked"
-     },
-     "strong": false
-    }
-   },
-   "track1": {
-    "breaks": [
-     {
-      "from": "startups",
-      "to": "scaleup",
-      "drop": 34.29
-     }
-    ],
-    "ip_leakage_warning": false,
-    "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "science",
-      "patents"
-     ]
-    }
-   },
-   "track2": {
-    "base": 66.43,
-    "base_partial": true,
-    "reach": null,
-    "category": {
-     "label": "not computable",
-     "missing": [
-      "reach"
-     ]
-    }
-   }
-  },
-  {
-   "id": "22.1.01",
-   "name": "Querétaro",
-   "level": "cma",
-   "stages": {
-    "science": {
-     "score": 74.39,
-     "indicators": {
-      "science_top10_share_pct": 74.39
-     },
-     "missing": {
-      "science_works_per_100k": "blocked",
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
-     },
-     "strong": true
-    },
-    "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "startups": {
-     "score": 85.0,
-     "indicators": {
-      "ki_business_locations_per_1k": 85.0
-     },
-     "missing": {
-      "business_opening_rate": "blocked"
-     },
-     "strong": true
-    },
-    "scaleup": {
-     "score": 99.29,
-     "indicators": {
-      "large_employer_locations_per_10k": 99.29
-     },
-     "missing": {
-      "vc_per_capita": "blocked"
-     },
-     "strong": true
-    }
-   },
-   "track1": {
-    "breaks": [],
-    "ip_leakage_warning": false,
-    "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "patents"
-     ]
-    }
-   },
-   "track2": {
-    "base": 79.69,
-    "base_partial": true,
-    "reach": null,
-    "category": {
-     "label": "not computable",
-     "missing": [
-      "reach"
-     ]
-    }
-   }
-  },
-  {
-   "id": "23.1.01",
-   "name": "Cancún",
-   "level": "cma",
-   "stages": {
-    "science": {
-     "score": 50.0,
-     "indicators": {
-      "science_top10_share_pct": 50.0
-     },
-     "missing": {
-      "science_works_per_100k": "blocked",
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "startups": {
-     "score": 6.43,
-     "indicators": {
-      "ki_business_locations_per_1k": 6.43
-     },
-     "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": false
     },
@@ -3102,7 +1614,7 @@
     }
    },
    "track2": {
-    "base": 28.21,
+    "base": 31.24,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -3114,21 +1626,21 @@
    }
   },
   {
-   "id": "23.2.02",
-   "name": "Chetumal",
+   "id": "12.1.01",
+   "name": "Chilpancingo",
    "level": "cma",
    "stages": {
     "science": {
-     "score": 53.66,
+     "score": 76.81,
      "indicators": {
-      "science_top10_share_pct": 53.66
+      "science_works_per_100k": 91.41,
+      "science_top10_share_pct": 62.2
      },
      "missing": {
-      "science_works_per_100k": "blocked",
       "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_chairs_per_100k": "na"
      },
-     "strong": false
+     "strong": true
     },
     "patents": {
      "score": null,
@@ -3139,19 +1651,19 @@
      "strong": false
     },
     "startups": {
-     "score": 20.71,
+     "score": 13.57,
      "indicators": {
-      "ki_business_locations_per_1k": 20.71
+      "ki_business_locations_per_1k": 13.57
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": false
     },
     "scaleup": {
-     "score": 10.71,
+     "score": 0.71,
      "indicators": {
-      "large_employer_locations_per_10k": 10.71
+      "large_employer_locations_per_10k": 0.71
      },
      "missing": {
       "vc_per_capita": "blocked"
@@ -3170,7 +1682,1501 @@
     }
    },
    "track2": {
-    "base": 37.19,
+    "base": 45.19,
+    "base_partial": true,
+    "reach": null,
+    "category": {
+     "label": "not computable",
+     "missing": [
+      "reach"
+     ]
+    }
+   }
+  },
+  {
+   "id": "12.2.02",
+   "name": "Acapulco",
+   "level": "cma",
+   "stages": {
+    "science": {
+     "score": 24.22,
+     "indicators": {
+      "science_works_per_100k": 24.22
+     },
+     "missing": {
+      "science_top10_share_pct": "na",
+      "research_funding_per_capita": "blocked",
+      "research_chairs_per_100k": "na"
+     },
+     "strong": false
+    },
+    "patents": {
+     "score": null,
+     "indicators": {},
+     "missing": {
+      "patents_per_100k": "blocked"
+     },
+     "strong": false
+    },
+    "startups": {
+     "score": 7.86,
+     "indicators": {
+      "ki_business_locations_per_1k": 7.86
+     },
+     "missing": {
+      "business_opening_rate": "na"
+     },
+     "strong": false
+    },
+    "scaleup": {
+     "score": 12.14,
+     "indicators": {
+      "large_employer_locations_per_10k": 12.14
+     },
+     "missing": {
+      "vc_per_capita": "blocked"
+     },
+     "strong": false
+    }
+   },
+   "track1": {
+    "breaks": [],
+    "ip_leakage_warning": false,
+    "outcome": {
+     "label": "not computable",
+     "missing_stages": [
+      "patents"
+     ]
+    }
+   },
+   "track2": {
+    "base": 16.04,
+    "base_partial": true,
+    "reach": null,
+    "category": {
+     "label": "not computable",
+     "missing": [
+      "reach"
+     ]
+    }
+   }
+  },
+  {
+   "id": "13.1.01",
+   "name": "Pachuca",
+   "level": "cma",
+   "stages": {
+    "science": {
+     "score": 53.37,
+     "indicators": {
+      "science_works_per_100k": 94.53,
+      "science_top10_share_pct": 12.2
+     },
+     "missing": {
+      "research_funding_per_capita": "blocked",
+      "research_chairs_per_100k": "na"
+     },
+     "strong": false
+    },
+    "patents": {
+     "score": null,
+     "indicators": {},
+     "missing": {
+      "patents_per_100k": "blocked"
+     },
+     "strong": false
+    },
+    "startups": {
+     "score": 92.14,
+     "indicators": {
+      "ki_business_locations_per_1k": 92.14
+     },
+     "missing": {
+      "business_opening_rate": "na"
+     },
+     "strong": true
+    },
+    "scaleup": {
+     "score": 27.86,
+     "indicators": {
+      "large_employer_locations_per_10k": 27.86
+     },
+     "missing": {
+      "vc_per_capita": "blocked"
+     },
+     "strong": false
+    }
+   },
+   "track1": {
+    "breaks": [
+     {
+      "from": "startups",
+      "to": "scaleup",
+      "drop": 64.28
+     }
+    ],
+    "ip_leakage_warning": false,
+    "outcome": {
+     "label": "not computable",
+     "missing_stages": [
+      "patents"
+     ]
+    }
+   },
+   "track2": {
+    "base": 72.75,
+    "base_partial": true,
+    "reach": null,
+    "category": {
+     "label": "not computable",
+     "missing": [
+      "reach"
+     ]
+    }
+   }
+  },
+  {
+   "id": "13.1.02",
+   "name": "Tulancingo",
+   "level": "cma",
+   "stages": {
+    "science": {
+     "score": 36.72,
+     "indicators": {
+      "science_works_per_100k": 36.72
+     },
+     "missing": {
+      "science_top10_share_pct": "na",
+      "research_funding_per_capita": "blocked",
+      "research_chairs_per_100k": "na"
+     },
+     "strong": false
+    },
+    "patents": {
+     "score": null,
+     "indicators": {},
+     "missing": {
+      "patents_per_100k": "blocked"
+     },
+     "strong": false
+    },
+    "startups": {
+     "score": 95.0,
+     "indicators": {
+      "ki_business_locations_per_1k": 95.0
+     },
+     "missing": {
+      "business_opening_rate": "na"
+     },
+     "strong": true
+    },
+    "scaleup": {
+     "score": 2.14,
+     "indicators": {
+      "large_employer_locations_per_10k": 2.14
+     },
+     "missing": {
+      "vc_per_capita": "blocked"
+     },
+     "strong": false
+    }
+   },
+   "track1": {
+    "breaks": [
+     {
+      "from": "startups",
+      "to": "scaleup",
+      "drop": 92.86
+     }
+    ],
+    "ip_leakage_warning": false,
+    "outcome": {
+     "label": "not computable",
+     "missing_stages": [
+      "patents"
+     ]
+    }
+   },
+   "track2": {
+    "base": 65.86,
+    "base_partial": true,
+    "reach": null,
+    "category": {
+     "label": "not computable",
+     "missing": [
+      "reach"
+     ]
+    }
+   }
+  },
+  {
+   "id": "14.1.01",
+   "name": "Guadalajara",
+   "level": "cma",
+   "stages": {
+    "science": {
+     "score": 47.69,
+     "indicators": {
+      "science_works_per_100k": 53.91,
+      "science_top10_share_pct": 41.46
+     },
+     "missing": {
+      "research_funding_per_capita": "blocked",
+      "research_chairs_per_100k": "na"
+     },
+     "strong": false
+    },
+    "patents": {
+     "score": null,
+     "indicators": {},
+     "missing": {
+      "patents_per_100k": "blocked"
+     },
+     "strong": false
+    },
+    "startups": {
+     "score": 25.71,
+     "indicators": {
+      "ki_business_locations_per_1k": 25.71
+     },
+     "missing": {
+      "business_opening_rate": "na"
+     },
+     "strong": false
+    },
+    "scaleup": {
+     "score": 66.43,
+     "indicators": {
+      "large_employer_locations_per_10k": 66.43
+     },
+     "missing": {
+      "vc_per_capita": "blocked"
+     },
+     "strong": true
+    }
+   },
+   "track1": {
+    "breaks": [],
+    "ip_leakage_warning": false,
+    "outcome": {
+     "label": "not computable",
+     "missing_stages": [
+      "patents"
+     ]
+    }
+   },
+   "track2": {
+    "base": 36.7,
+    "base_partial": true,
+    "reach": null,
+    "category": {
+     "label": "not computable",
+     "missing": [
+      "reach"
+     ]
+    }
+   }
+  },
+  {
+   "id": "14.1.02",
+   "name": "Puerto Vallarta",
+   "level": "cma",
+   "stages": {
+    "science": {
+     "score": 0.78,
+     "indicators": {
+      "science_works_per_100k": 0.78
+     },
+     "missing": {
+      "science_top10_share_pct": "na",
+      "research_funding_per_capita": "blocked",
+      "research_chairs_per_100k": "na"
+     },
+     "strong": false
+    },
+    "patents": {
+     "score": null,
+     "indicators": {},
+     "missing": {
+      "patents_per_100k": "blocked"
+     },
+     "strong": false
+    },
+    "startups": {
+     "score": 49.29,
+     "indicators": {
+      "ki_business_locations_per_1k": 49.29
+     },
+     "missing": {
+      "business_opening_rate": "na"
+     },
+     "strong": false
+    },
+    "scaleup": {
+     "score": 59.29,
+     "indicators": {
+      "large_employer_locations_per_10k": 59.29
+     },
+     "missing": {
+      "vc_per_capita": "blocked"
+     },
+     "strong": false
+    }
+   },
+   "track1": {
+    "breaks": [],
+    "ip_leakage_warning": false,
+    "outcome": {
+     "label": "not computable",
+     "missing_stages": [
+      "patents"
+     ]
+    }
+   },
+   "track2": {
+    "base": 25.04,
+    "base_partial": true,
+    "reach": null,
+    "category": {
+     "label": "not computable",
+     "missing": [
+      "reach"
+     ]
+    }
+   }
+  },
+  {
+   "id": "15.1.01",
+   "name": "Toluca",
+   "level": "cma",
+   "stages": {
+    "science": {
+     "score": 33.84,
+     "indicators": {
+      "science_works_per_100k": 55.47,
+      "science_top10_share_pct": 12.2
+     },
+     "missing": {
+      "research_funding_per_capita": "blocked",
+      "research_chairs_per_100k": "na"
+     },
+     "strong": false
+    },
+    "patents": {
+     "score": null,
+     "indicators": {},
+     "missing": {
+      "patents_per_100k": "blocked"
+     },
+     "strong": false
+    },
+    "startups": {
+     "score": 15.0,
+     "indicators": {
+      "ki_business_locations_per_1k": 15.0
+     },
+     "missing": {
+      "business_opening_rate": "na"
+     },
+     "strong": false
+    },
+    "scaleup": {
+     "score": 53.57,
+     "indicators": {
+      "large_employer_locations_per_10k": 53.57
+     },
+     "missing": {
+      "vc_per_capita": "blocked"
+     },
+     "strong": false
+    }
+   },
+   "track1": {
+    "breaks": [],
+    "ip_leakage_warning": false,
+    "outcome": {
+     "label": "not computable",
+     "missing_stages": [
+      "patents"
+     ]
+    }
+   },
+   "track2": {
+    "base": 24.42,
+    "base_partial": true,
+    "reach": null,
+    "category": {
+     "label": "not computable",
+     "missing": [
+      "reach"
+     ]
+    }
+   }
+  },
+  {
+   "id": "16.1.01",
+   "name": "La Piedad-Pénjamo",
+   "level": "cma",
+   "stages": {
+    "science": {
+     "score": null,
+     "indicators": {},
+     "missing": {
+      "science_works_per_100k": "na",
+      "science_top10_share_pct": "na",
+      "research_funding_per_capita": "blocked",
+      "research_chairs_per_100k": "na"
+     },
+     "strong": false
+    },
+    "patents": {
+     "score": null,
+     "indicators": {},
+     "missing": {
+      "patents_per_100k": "blocked"
+     },
+     "strong": false
+    },
+    "startups": {
+     "score": 72.14,
+     "indicators": {
+      "ki_business_locations_per_1k": 72.14
+     },
+     "missing": {
+      "business_opening_rate": "na"
+     },
+     "strong": true
+    },
+    "scaleup": {
+     "score": 19.29,
+     "indicators": {
+      "large_employer_locations_per_10k": 19.29
+     },
+     "missing": {
+      "vc_per_capita": "blocked"
+     },
+     "strong": false
+    }
+   },
+   "track1": {
+    "breaks": [
+     {
+      "from": "startups",
+      "to": "scaleup",
+      "drop": 52.85
+     }
+    ],
+    "ip_leakage_warning": false,
+    "outcome": {
+     "label": "not computable",
+     "missing_stages": [
+      "science",
+      "patents"
+     ]
+    }
+   },
+   "track2": {
+    "base": 72.14,
+    "base_partial": true,
+    "reach": null,
+    "category": {
+     "label": "not computable",
+     "missing": [
+      "reach"
+     ]
+    }
+   }
+  },
+  {
+   "id": "16.1.02",
+   "name": "Morelia",
+   "level": "cma",
+   "stages": {
+    "science": {
+     "score": 53.12,
+     "indicators": {
+      "science_works_per_100k": 86.72,
+      "science_top10_share_pct": 19.51
+     },
+     "missing": {
+      "research_funding_per_capita": "blocked",
+      "research_chairs_per_100k": "na"
+     },
+     "strong": false
+    },
+    "patents": {
+     "score": null,
+     "indicators": {},
+     "missing": {
+      "patents_per_100k": "blocked"
+     },
+     "strong": false
+    },
+    "startups": {
+     "score": 80.71,
+     "indicators": {
+      "ki_business_locations_per_1k": 80.71
+     },
+     "missing": {
+      "business_opening_rate": "na"
+     },
+     "strong": true
+    },
+    "scaleup": {
+     "score": 33.57,
+     "indicators": {
+      "large_employer_locations_per_10k": 33.57
+     },
+     "missing": {
+      "vc_per_capita": "blocked"
+     },
+     "strong": false
+    }
+   },
+   "track1": {
+    "breaks": [
+     {
+      "from": "startups",
+      "to": "scaleup",
+      "drop": 47.14
+     }
+    ],
+    "ip_leakage_warning": false,
+    "outcome": {
+     "label": "not computable",
+     "missing_stages": [
+      "patents"
+     ]
+    }
+   },
+   "track2": {
+    "base": 66.91,
+    "base_partial": true,
+    "reach": null,
+    "category": {
+     "label": "not computable",
+     "missing": [
+      "reach"
+     ]
+    }
+   }
+  },
+  {
+   "id": "16.1.03",
+   "name": "Zamora",
+   "level": "cma",
+   "stages": {
+    "science": {
+     "score": 39.84,
+     "indicators": {
+      "science_works_per_100k": 39.84
+     },
+     "missing": {
+      "science_top10_share_pct": "na",
+      "research_funding_per_capita": "blocked",
+      "research_chairs_per_100k": "na"
+     },
+     "strong": false
+    },
+    "patents": {
+     "score": null,
+     "indicators": {},
+     "missing": {
+      "patents_per_100k": "blocked"
+     },
+     "strong": false
+    },
+    "startups": {
+     "score": 65.0,
+     "indicators": {
+      "ki_business_locations_per_1k": 65.0
+     },
+     "missing": {
+      "business_opening_rate": "na"
+     },
+     "strong": true
+    },
+    "scaleup": {
+     "score": 37.86,
+     "indicators": {
+      "large_employer_locations_per_10k": 37.86
+     },
+     "missing": {
+      "vc_per_capita": "blocked"
+     },
+     "strong": false
+    }
+   },
+   "track1": {
+    "breaks": [
+     {
+      "from": "startups",
+      "to": "scaleup",
+      "drop": 27.14
+     }
+    ],
+    "ip_leakage_warning": false,
+    "outcome": {
+     "label": "not computable",
+     "missing_stages": [
+      "patents"
+     ]
+    }
+   },
+   "track2": {
+    "base": 52.42,
+    "base_partial": true,
+    "reach": null,
+    "category": {
+     "label": "not computable",
+     "missing": [
+      "reach"
+     ]
+    }
+   }
+  },
+  {
+   "id": "16.2.04",
+   "name": "Uruapan",
+   "level": "cma",
+   "stages": {
+    "science": {
+     "score": 2.34,
+     "indicators": {
+      "science_works_per_100k": 2.34
+     },
+     "missing": {
+      "science_top10_share_pct": "na",
+      "research_funding_per_capita": "blocked",
+      "research_chairs_per_100k": "na"
+     },
+     "strong": false
+    },
+    "patents": {
+     "score": null,
+     "indicators": {},
+     "missing": {
+      "patents_per_100k": "blocked"
+     },
+     "strong": false
+    },
+    "startups": {
+     "score": 82.14,
+     "indicators": {
+      "ki_business_locations_per_1k": 82.14
+     },
+     "missing": {
+      "business_opening_rate": "na"
+     },
+     "strong": true
+    },
+    "scaleup": {
+     "score": 32.14,
+     "indicators": {
+      "large_employer_locations_per_10k": 32.14
+     },
+     "missing": {
+      "vc_per_capita": "blocked"
+     },
+     "strong": false
+    }
+   },
+   "track1": {
+    "breaks": [
+     {
+      "from": "startups",
+      "to": "scaleup",
+      "drop": 50.0
+     }
+    ],
+    "ip_leakage_warning": false,
+    "outcome": {
+     "label": "not computable",
+     "missing_stages": [
+      "patents"
+     ]
+    }
+   },
+   "track2": {
+    "base": 42.24,
+    "base_partial": true,
+    "reach": null,
+    "category": {
+     "label": "not computable",
+     "missing": [
+      "reach"
+     ]
+    }
+   }
+  },
+  {
+   "id": "17.1.01",
+   "name": "Cuautla",
+   "level": "cma",
+   "stages": {
+    "science": {
+     "score": 5.47,
+     "indicators": {
+      "science_works_per_100k": 5.47
+     },
+     "missing": {
+      "science_top10_share_pct": "na",
+      "research_funding_per_capita": "blocked",
+      "research_chairs_per_100k": "na"
+     },
+     "strong": false
+    },
+    "patents": {
+     "score": null,
+     "indicators": {},
+     "missing": {
+      "patents_per_100k": "blocked"
+     },
+     "strong": false
+    },
+    "startups": {
+     "score": 37.86,
+     "indicators": {
+      "ki_business_locations_per_1k": 37.86
+     },
+     "missing": {
+      "business_opening_rate": "na"
+     },
+     "strong": false
+    },
+    "scaleup": {
+     "score": 16.43,
+     "indicators": {
+      "large_employer_locations_per_10k": 16.43
+     },
+     "missing": {
+      "vc_per_capita": "blocked"
+     },
+     "strong": false
+    }
+   },
+   "track1": {
+    "breaks": [],
+    "ip_leakage_warning": false,
+    "outcome": {
+     "label": "not computable",
+     "missing_stages": [
+      "patents"
+     ]
+    }
+   },
+   "track2": {
+    "base": 21.66,
+    "base_partial": true,
+    "reach": null,
+    "category": {
+     "label": "not computable",
+     "missing": [
+      "reach"
+     ]
+    }
+   }
+  },
+  {
+   "id": "17.1.02",
+   "name": "Cuernavaca",
+   "level": "cma",
+   "stages": {
+    "science": {
+     "score": 55.58,
+     "indicators": {
+      "science_works_per_100k": 75.78,
+      "science_top10_share_pct": 35.37
+     },
+     "missing": {
+      "research_funding_per_capita": "blocked",
+      "research_chairs_per_100k": "na"
+     },
+     "strong": false
+    },
+    "patents": {
+     "score": null,
+     "indicators": {},
+     "missing": {
+      "patents_per_100k": "blocked"
+     },
+     "strong": false
+    },
+    "startups": {
+     "score": 56.43,
+     "indicators": {
+      "ki_business_locations_per_1k": 56.43
+     },
+     "missing": {
+      "business_opening_rate": "na"
+     },
+     "strong": false
+    },
+    "scaleup": {
+     "score": 35.0,
+     "indicators": {
+      "large_employer_locations_per_10k": 35.0
+     },
+     "missing": {
+      "vc_per_capita": "blocked"
+     },
+     "strong": false
+    }
+   },
+   "track1": {
+    "breaks": [
+     {
+      "from": "startups",
+      "to": "scaleup",
+      "drop": 21.43
+     }
+    ],
+    "ip_leakage_warning": false,
+    "outcome": {
+     "label": "not computable",
+     "missing_stages": [
+      "patents"
+     ]
+    }
+   },
+   "track2": {
+    "base": 56.0,
+    "base_partial": true,
+    "reach": null,
+    "category": {
+     "label": "not computable",
+     "missing": [
+      "reach"
+     ]
+    }
+   }
+  },
+  {
+   "id": "18.1.01",
+   "name": "Tepic",
+   "level": "cma",
+   "stages": {
+    "science": {
+     "score": 38.25,
+     "indicators": {
+      "science_works_per_100k": 67.97,
+      "science_top10_share_pct": 8.54
+     },
+     "missing": {
+      "research_funding_per_capita": "blocked",
+      "research_chairs_per_100k": "na"
+     },
+     "strong": false
+    },
+    "patents": {
+     "score": null,
+     "indicators": {},
+     "missing": {
+      "patents_per_100k": "blocked"
+     },
+     "strong": false
+    },
+    "startups": {
+     "score": 93.57,
+     "indicators": {
+      "ki_business_locations_per_1k": 93.57
+     },
+     "missing": {
+      "business_opening_rate": "na"
+     },
+     "strong": true
+    },
+    "scaleup": {
+     "score": 7.86,
+     "indicators": {
+      "large_employer_locations_per_10k": 7.86
+     },
+     "missing": {
+      "vc_per_capita": "blocked"
+     },
+     "strong": false
+    }
+   },
+   "track1": {
+    "breaks": [
+     {
+      "from": "startups",
+      "to": "scaleup",
+      "drop": 85.71
+     }
+    ],
+    "ip_leakage_warning": false,
+    "outcome": {
+     "label": "not computable",
+     "missing_stages": [
+      "patents"
+     ]
+    }
+   },
+   "track2": {
+    "base": 65.91,
+    "base_partial": true,
+    "reach": null,
+    "category": {
+     "label": "not computable",
+     "missing": [
+      "reach"
+     ]
+    }
+   }
+  },
+  {
+   "id": "19.1.01",
+   "name": "Monterrey",
+   "level": "cma",
+   "stages": {
+    "science": {
+     "score": 88.06,
+     "indicators": {
+      "science_works_per_100k": 77.34,
+      "science_top10_share_pct": 98.78
+     },
+     "missing": {
+      "research_funding_per_capita": "blocked",
+      "research_chairs_per_100k": "na"
+     },
+     "strong": true
+    },
+    "patents": {
+     "score": null,
+     "indicators": {},
+     "missing": {
+      "patents_per_100k": "blocked"
+     },
+     "strong": false
+    },
+    "startups": {
+     "score": 30.71,
+     "indicators": {
+      "ki_business_locations_per_1k": 30.71
+     },
+     "missing": {
+      "business_opening_rate": "na"
+     },
+     "strong": false
+    },
+    "scaleup": {
+     "score": 97.86,
+     "indicators": {
+      "large_employer_locations_per_10k": 97.86
+     },
+     "missing": {
+      "vc_per_capita": "blocked"
+     },
+     "strong": true
+    }
+   },
+   "track1": {
+    "breaks": [],
+    "ip_leakage_warning": false,
+    "outcome": {
+     "label": "not computable",
+     "missing_stages": [
+      "patents"
+     ]
+    }
+   },
+   "track2": {
+    "base": 59.39,
+    "base_partial": true,
+    "reach": null,
+    "category": {
+     "label": "not computable",
+     "missing": [
+      "reach"
+     ]
+    }
+   }
+  },
+  {
+   "id": "20.1.01",
+   "name": "Oaxaca",
+   "level": "cma",
+   "stages": {
+    "science": {
+     "score": 41.95,
+     "indicators": {
+      "science_works_per_100k": 46.09,
+      "science_top10_share_pct": 37.8
+     },
+     "missing": {
+      "research_funding_per_capita": "blocked",
+      "research_chairs_per_100k": "na"
+     },
+     "strong": false
+    },
+    "patents": {
+     "score": null,
+     "indicators": {},
+     "missing": {
+      "patents_per_100k": "blocked"
+     },
+     "strong": false
+    },
+    "startups": {
+     "score": 99.29,
+     "indicators": {
+      "ki_business_locations_per_1k": 99.29
+     },
+     "missing": {
+      "business_opening_rate": "na"
+     },
+     "strong": true
+    },
+    "scaleup": {
+     "score": 10.71,
+     "indicators": {
+      "large_employer_locations_per_10k": 10.71
+     },
+     "missing": {
+      "vc_per_capita": "blocked"
+     },
+     "strong": false
+    }
+   },
+   "track1": {
+    "breaks": [
+     {
+      "from": "startups",
+      "to": "scaleup",
+      "drop": 88.58
+     }
+    ],
+    "ip_leakage_warning": false,
+    "outcome": {
+     "label": "not computable",
+     "missing_stages": [
+      "patents"
+     ]
+    }
+   },
+   "track2": {
+    "base": 70.62,
+    "base_partial": true,
+    "reach": null,
+    "category": {
+     "label": "not computable",
+     "missing": [
+      "reach"
+     ]
+    }
+   }
+  },
+  {
+   "id": "21.1.01",
+   "name": "Puebla-Tlaxcala",
+   "level": "cma",
+   "stages": {
+    "science": {
+     "score": 74.75,
+     "indicators": {
+      "science_works_per_100k": 72.66,
+      "science_top10_share_pct": 76.83
+     },
+     "missing": {
+      "research_funding_per_capita": "blocked",
+      "research_chairs_per_100k": "na"
+     },
+     "strong": true
+    },
+    "patents": {
+     "score": null,
+     "indicators": {},
+     "missing": {
+      "patents_per_100k": "blocked"
+     },
+     "strong": false
+    },
+    "startups": {
+     "score": 66.43,
+     "indicators": {
+      "ki_business_locations_per_1k": 66.43
+     },
+     "missing": {
+      "business_opening_rate": "na"
+     },
+     "strong": true
+    },
+    "scaleup": {
+     "score": 46.43,
+     "indicators": {
+      "large_employer_locations_per_10k": 46.43
+     },
+     "missing": {
+      "vc_per_capita": "blocked"
+     },
+     "strong": false
+    }
+   },
+   "track1": {
+    "breaks": [
+     {
+      "from": "startups",
+      "to": "scaleup",
+      "drop": 20.0
+     }
+    ],
+    "ip_leakage_warning": false,
+    "outcome": {
+     "label": "not computable",
+     "missing_stages": [
+      "patents"
+     ]
+    }
+   },
+   "track2": {
+    "base": 70.59,
+    "base_partial": true,
+    "reach": null,
+    "category": {
+     "label": "not computable",
+     "missing": [
+      "reach"
+     ]
+    }
+   }
+  },
+  {
+   "id": "21.1.02",
+   "name": "San Martín Texmelucan",
+   "level": "cma",
+   "stages": {
+    "science": {
+     "score": 21.09,
+     "indicators": {
+      "science_works_per_100k": 21.09
+     },
+     "missing": {
+      "science_top10_share_pct": "na",
+      "research_funding_per_capita": "blocked",
+      "research_chairs_per_100k": "na"
+     },
+     "strong": false
+    },
+    "patents": {
+     "score": null,
+     "indicators": {},
+     "missing": {
+      "patents_per_100k": "blocked"
+     },
+     "strong": false
+    },
+    "startups": {
+     "score": 25.71,
+     "indicators": {
+      "ki_business_locations_per_1k": 25.71
+     },
+     "missing": {
+      "business_opening_rate": "na"
+     },
+     "strong": false
+    },
+    "scaleup": {
+     "score": 30.71,
+     "indicators": {
+      "large_employer_locations_per_10k": 30.71
+     },
+     "missing": {
+      "vc_per_capita": "blocked"
+     },
+     "strong": false
+    }
+   },
+   "track1": {
+    "breaks": [],
+    "ip_leakage_warning": false,
+    "outcome": {
+     "label": "not computable",
+     "missing_stages": [
+      "patents"
+     ]
+    }
+   },
+   "track2": {
+    "base": 23.4,
+    "base_partial": true,
+    "reach": null,
+    "category": {
+     "label": "not computable",
+     "missing": [
+      "reach"
+     ]
+    }
+   }
+  },
+  {
+   "id": "21.1.03",
+   "name": "Tehuacán",
+   "level": "cma",
+   "stages": {
+    "science": {
+     "score": 25.78,
+     "indicators": {
+      "science_works_per_100k": 25.78
+     },
+     "missing": {
+      "science_top10_share_pct": "na",
+      "research_funding_per_capita": "blocked",
+      "research_chairs_per_100k": "na"
+     },
+     "strong": false
+    },
+    "patents": {
+     "score": null,
+     "indicators": {},
+     "missing": {
+      "patents_per_100k": "blocked"
+     },
+     "strong": false
+    },
+    "startups": {
+     "score": 69.29,
+     "indicators": {
+      "ki_business_locations_per_1k": 69.29
+     },
+     "missing": {
+      "business_opening_rate": "na"
+     },
+     "strong": true
+    },
+    "scaleup": {
+     "score": 36.43,
+     "indicators": {
+      "large_employer_locations_per_10k": 36.43
+     },
+     "missing": {
+      "vc_per_capita": "blocked"
+     },
+     "strong": false
+    }
+   },
+   "track1": {
+    "breaks": [
+     {
+      "from": "startups",
+      "to": "scaleup",
+      "drop": 32.86
+     }
+    ],
+    "ip_leakage_warning": false,
+    "outcome": {
+     "label": "not computable",
+     "missing_stages": [
+      "patents"
+     ]
+    }
+   },
+   "track2": {
+    "base": 47.54,
+    "base_partial": true,
+    "reach": null,
+    "category": {
+     "label": "not computable",
+     "missing": [
+      "reach"
+     ]
+    }
+   }
+  },
+  {
+   "id": "22.1.01",
+   "name": "Querétaro",
+   "level": "cma",
+   "stages": {
+    "science": {
+     "score": 66.49,
+     "indicators": {
+      "science_works_per_100k": 58.59,
+      "science_top10_share_pct": 74.39
+     },
+     "missing": {
+      "research_funding_per_capita": "blocked",
+      "research_chairs_per_100k": "na"
+     },
+     "strong": true
+    },
+    "patents": {
+     "score": null,
+     "indicators": {},
+     "missing": {
+      "patents_per_100k": "blocked"
+     },
+     "strong": false
+    },
+    "startups": {
+     "score": 79.29,
+     "indicators": {
+      "ki_business_locations_per_1k": 79.29
+     },
+     "missing": {
+      "business_opening_rate": "na"
+     },
+     "strong": true
+    },
+    "scaleup": {
+     "score": 99.29,
+     "indicators": {
+      "large_employer_locations_per_10k": 99.29
+     },
+     "missing": {
+      "vc_per_capita": "blocked"
+     },
+     "strong": true
+    }
+   },
+   "track1": {
+    "breaks": [],
+    "ip_leakage_warning": false,
+    "outcome": {
+     "label": "not computable",
+     "missing_stages": [
+      "patents"
+     ]
+    }
+   },
+   "track2": {
+    "base": 72.89,
+    "base_partial": true,
+    "reach": null,
+    "category": {
+     "label": "not computable",
+     "missing": [
+      "reach"
+     ]
+    }
+   }
+  },
+  {
+   "id": "23.1.01",
+   "name": "Cancún",
+   "level": "cma",
+   "stages": {
+    "science": {
+     "score": 38.67,
+     "indicators": {
+      "science_works_per_100k": 27.34,
+      "science_top10_share_pct": 50.0
+     },
+     "missing": {
+      "research_funding_per_capita": "blocked",
+      "research_chairs_per_100k": "na"
+     },
+     "strong": false
+    },
+    "patents": {
+     "score": null,
+     "indicators": {},
+     "missing": {
+      "patents_per_100k": "blocked"
+     },
+     "strong": false
+    },
+    "startups": {
+     "score": 6.43,
+     "indicators": {
+      "ki_business_locations_per_1k": 6.43
+     },
+     "missing": {
+      "business_opening_rate": "na"
+     },
+     "strong": false
+    },
+    "scaleup": {
+     "score": 68.57,
+     "indicators": {
+      "large_employer_locations_per_10k": 68.57
+     },
+     "missing": {
+      "vc_per_capita": "blocked"
+     },
+     "strong": true
+    }
+   },
+   "track1": {
+    "breaks": [],
+    "ip_leakage_warning": false,
+    "outcome": {
+     "label": "not computable",
+     "missing_stages": [
+      "patents"
+     ]
+    }
+   },
+   "track2": {
+    "base": 22.55,
+    "base_partial": true,
+    "reach": null,
+    "category": {
+     "label": "not computable",
+     "missing": [
+      "reach"
+     ]
+    }
+   }
+  },
+  {
+   "id": "23.2.02",
+   "name": "Chetumal",
+   "level": "cma",
+   "stages": {
+    "science": {
+     "score": 57.69,
+     "indicators": {
+      "science_works_per_100k": 61.72,
+      "science_top10_share_pct": 53.66
+     },
+     "missing": {
+      "research_funding_per_capita": "blocked",
+      "research_chairs_per_100k": "na"
+     },
+     "strong": false
+    },
+    "patents": {
+     "score": null,
+     "indicators": {},
+     "missing": {
+      "patents_per_100k": "blocked"
+     },
+     "strong": false
+    },
+    "startups": {
+     "score": 16.43,
+     "indicators": {
+      "ki_business_locations_per_1k": 16.43
+     },
+     "missing": {
+      "business_opening_rate": "na"
+     },
+     "strong": false
+    },
+    "scaleup": {
+     "score": 5.0,
+     "indicators": {
+      "large_employer_locations_per_10k": 5.0
+     },
+     "missing": {
+      "vc_per_capita": "blocked"
+     },
+     "strong": false
+    }
+   },
+   "track1": {
+    "breaks": [],
+    "ip_leakage_warning": false,
+    "outcome": {
+     "label": "not computable",
+     "missing_stages": [
+      "patents"
+     ]
+    }
+   },
+   "track2": {
+    "base": 37.06,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -3193,7 +3199,7 @@
       "science_works_per_100k": "na",
       "science_top10_share_pct": "na",
       "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_chairs_per_100k": "na"
      },
      "strong": false
     },
@@ -3206,19 +3212,19 @@
      "strong": false
     },
     "startups": {
-     "score": 2.14,
+     "score": 0.71,
      "indicators": {
-      "ki_business_locations_per_1k": 2.14
+      "ki_business_locations_per_1k": 0.71
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": false
     },
     "scaleup": {
-     "score": 80.71,
+     "score": 65.0,
      "indicators": {
-      "large_employer_locations_per_10k": 80.71
+      "large_employer_locations_per_10k": 65.0
      },
      "missing": {
       "vc_per_capita": "blocked"
@@ -3238,7 +3244,7 @@
     }
    },
    "track2": {
-    "base": 2.14,
+    "base": 0.71,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -3255,14 +3261,14 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 23.17,
+     "score": 51.04,
      "indicators": {
+      "science_works_per_100k": 78.91,
       "science_top10_share_pct": 23.17
      },
      "missing": {
-      "science_works_per_100k": "blocked",
       "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_chairs_per_100k": "na"
      },
      "strong": false
     },
@@ -3280,7 +3286,7 @@
       "ki_business_locations_per_1k": 73.57
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": true
     },
@@ -3306,7 +3312,7 @@
     }
    },
    "track2": {
-    "base": 48.37,
+    "base": 62.3,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -3323,14 +3329,14 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 81.71,
+     "score": 75.62,
      "indicators": {
+      "science_works_per_100k": 69.53,
       "science_top10_share_pct": 81.71
      },
      "missing": {
-      "science_works_per_100k": "blocked",
       "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_chairs_per_100k": "na"
      },
      "strong": true
     },
@@ -3343,19 +3349,19 @@
      "strong": false
     },
     "startups": {
-     "score": 60.71,
+     "score": 59.29,
      "indicators": {
-      "ki_business_locations_per_1k": 60.71
+      "ki_business_locations_per_1k": 59.29
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
-     "strong": true
+     "strong": false
     },
     "scaleup": {
-     "score": 52.14,
+     "score": 49.29,
      "indicators": {
-      "large_employer_locations_per_10k": 52.14
+      "large_employer_locations_per_10k": 49.29
      },
      "missing": {
       "vc_per_capita": "blocked"
@@ -3374,7 +3380,7 @@
     }
    },
    "track2": {
-    "base": 71.21,
+    "base": 67.45,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -3391,14 +3397,14 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 19.51,
+     "score": 33.59,
      "indicators": {
+      "science_works_per_100k": 47.66,
       "science_top10_share_pct": 19.51
      },
      "missing": {
-      "science_works_per_100k": "blocked",
       "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_chairs_per_100k": "na"
      },
      "strong": false
     },
@@ -3411,19 +3417,19 @@
      "strong": false
     },
     "startups": {
-     "score": 63.57,
+     "score": 62.14,
      "indicators": {
-      "ki_business_locations_per_1k": 63.57
+      "ki_business_locations_per_1k": 62.14
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": true
     },
     "scaleup": {
-     "score": 46.43,
+     "score": 45.0,
      "indicators": {
-      "large_employer_locations_per_10k": 46.43
+      "large_employer_locations_per_10k": 45.0
      },
      "missing": {
       "vc_per_capita": "blocked"
@@ -3442,7 +3448,7 @@
     }
    },
    "track2": {
-    "base": 41.54,
+    "base": 47.87,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -3459,13 +3465,14 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": null,
-     "indicators": {},
+     "score": 32.03,
+     "indicators": {
+      "science_works_per_100k": 32.03
+     },
      "missing": {
-      "science_works_per_100k": "blocked",
       "science_top10_share_pct": "na",
       "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_chairs_per_100k": "na"
      },
      "strong": false
     },
@@ -3478,19 +3485,19 @@
      "strong": false
     },
     "startups": {
-     "score": 86.43,
+     "score": 90.71,
      "indicators": {
-      "ki_business_locations_per_1k": 86.43
+      "ki_business_locations_per_1k": 90.71
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": true
     },
     "scaleup": {
-     "score": 77.86,
+     "score": 80.71,
      "indicators": {
-      "large_employer_locations_per_10k": 77.86
+      "large_employer_locations_per_10k": 80.71
      },
      "missing": {
       "vc_per_capita": "blocked"
@@ -3504,13 +3511,12 @@
     "outcome": {
      "label": "not computable",
      "missing_stages": [
-      "science",
       "patents"
      ]
     }
    },
    "track2": {
-    "base": 86.43,
+    "base": 61.37,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -3533,563 +3539,7 @@
       "science_works_per_100k": "na",
       "science_top10_share_pct": "na",
       "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "startups": {
-     "score": 18.57,
-     "indicators": {
-      "ki_business_locations_per_1k": 18.57
-     },
-     "missing": {
-      "business_opening_rate": "blocked"
-     },
-     "strong": false
-    },
-    "scaleup": {
-     "score": 85.0,
-     "indicators": {
-      "large_employer_locations_per_10k": 85.0
-     },
-     "missing": {
-      "vc_per_capita": "blocked"
-     },
-     "strong": true
-    }
-   },
-   "track1": {
-    "breaks": [],
-    "ip_leakage_warning": false,
-    "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "science",
-      "patents"
-     ]
-    }
-   },
-   "track2": {
-    "base": 18.57,
-    "base_partial": true,
-    "reach": null,
-    "category": {
-     "label": "not computable",
-     "missing": [
-      "reach"
-     ]
-    }
-   }
-  },
-  {
-   "id": "26.2.02",
-   "name": "Ciudad Obregón",
-   "level": "cma",
-   "stages": {
-    "science": {
-     "score": 89.02,
-     "indicators": {
-      "science_top10_share_pct": 89.02
-     },
-     "missing": {
-      "science_works_per_100k": "blocked",
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
-     },
-     "strong": true
-    },
-    "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "startups": {
-     "score": 75.0,
-     "indicators": {
-      "ki_business_locations_per_1k": 75.0
-     },
-     "missing": {
-      "business_opening_rate": "blocked"
-     },
-     "strong": true
-    },
-    "scaleup": {
-     "score": 55.0,
-     "indicators": {
-      "large_employer_locations_per_10k": 55.0
-     },
-     "missing": {
-      "vc_per_capita": "blocked"
-     },
-     "strong": false
-    }
-   },
-   "track1": {
-    "breaks": [
-     {
-      "from": "startups",
-      "to": "scaleup",
-      "drop": 20.0
-     }
-    ],
-    "ip_leakage_warning": false,
-    "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "patents"
-     ]
-    }
-   },
-   "track2": {
-    "base": 82.01,
-    "base_partial": true,
-    "reach": null,
-    "category": {
-     "label": "not computable",
-     "missing": [
-      "reach"
-     ]
-    }
-   }
-  },
-  {
-   "id": "26.2.03",
-   "name": "Hermosillo",
-   "level": "cma",
-   "stages": {
-    "science": {
-     "score": 96.34,
-     "indicators": {
-      "science_top10_share_pct": 96.34
-     },
-     "missing": {
-      "science_works_per_100k": "blocked",
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
-     },
-     "strong": true
-    },
-    "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "startups": {
-     "score": 89.29,
-     "indicators": {
-      "ki_business_locations_per_1k": 89.29
-     },
-     "missing": {
-      "business_opening_rate": "blocked"
-     },
-     "strong": true
-    },
-    "scaleup": {
-     "score": 89.29,
-     "indicators": {
-      "large_employer_locations_per_10k": 89.29
-     },
-     "missing": {
-      "vc_per_capita": "blocked"
-     },
-     "strong": true
-    }
-   },
-   "track1": {
-    "breaks": [],
-    "ip_leakage_warning": false,
-    "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "patents"
-     ]
-    }
-   },
-   "track2": {
-    "base": 92.81,
-    "base_partial": true,
-    "reach": null,
-    "category": {
-     "label": "not computable",
-     "missing": [
-      "reach"
-     ]
-    }
-   }
-  },
-  {
-   "id": "26.2.04",
-   "name": "Nogales",
-   "level": "cma",
-   "stages": {
-    "science": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "science_works_per_100k": "blocked",
-      "science_top10_share_pct": "na",
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "startups": {
-     "score": 45.0,
-     "indicators": {
-      "ki_business_locations_per_1k": 45.0
-     },
-     "missing": {
-      "business_opening_rate": "blocked"
-     },
-     "strong": false
-    },
-    "scaleup": {
-     "score": 96.43,
-     "indicators": {
-      "large_employer_locations_per_10k": 96.43
-     },
-     "missing": {
-      "vc_per_capita": "blocked"
-     },
-     "strong": true
-    }
-   },
-   "track1": {
-    "breaks": [],
-    "ip_leakage_warning": false,
-    "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "science",
-      "patents"
-     ]
-    }
-   },
-   "track2": {
-    "base": 45.0,
-    "base_partial": true,
-    "reach": null,
-    "category": {
-     "label": "not computable",
-     "missing": [
-      "reach"
-     ]
-    }
-   }
-  },
-  {
-   "id": "27.1.01",
-   "name": "Villahermosa",
-   "level": "cma",
-   "stages": {
-    "science": {
-     "score": 3.66,
-     "indicators": {
-      "science_top10_share_pct": 3.66
-     },
-     "missing": {
-      "science_works_per_100k": "blocked",
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "startups": {
-     "score": 42.14,
-     "indicators": {
-      "ki_business_locations_per_1k": 42.14
-     },
-     "missing": {
-      "business_opening_rate": "blocked"
-     },
-     "strong": false
-    },
-    "scaleup": {
-     "score": 42.14,
-     "indicators": {
-      "large_employer_locations_per_10k": 42.14
-     },
-     "missing": {
-      "vc_per_capita": "blocked"
-     },
-     "strong": false
-    }
-   },
-   "track1": {
-    "breaks": [],
-    "ip_leakage_warning": false,
-    "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "patents"
-     ]
-    }
-   },
-   "track2": {
-    "base": 22.9,
-    "base_partial": true,
-    "reach": null,
-    "category": {
-     "label": "not computable",
-     "missing": [
-      "reach"
-     ]
-    }
-   }
-  },
-  {
-   "id": "28.1.01",
-   "name": "Reynosa",
-   "level": "cma",
-   "stages": {
-    "science": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "science_works_per_100k": "blocked",
-      "science_top10_share_pct": "na",
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "startups": {
-     "score": 5.0,
-     "indicators": {
-      "ki_business_locations_per_1k": 5.0
-     },
-     "missing": {
-      "business_opening_rate": "blocked"
-     },
-     "strong": false
-    },
-    "scaleup": {
-     "score": 86.43,
-     "indicators": {
-      "large_employer_locations_per_10k": 86.43
-     },
-     "missing": {
-      "vc_per_capita": "blocked"
-     },
-     "strong": true
-    }
-   },
-   "track1": {
-    "breaks": [],
-    "ip_leakage_warning": false,
-    "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "science",
-      "patents"
-     ]
-    }
-   },
-   "track2": {
-    "base": 5.0,
-    "base_partial": true,
-    "reach": null,
-    "category": {
-     "label": "not computable",
-     "missing": [
-      "reach"
-     ]
-    }
-   }
-  },
-  {
-   "id": "28.1.02",
-   "name": "Tampico",
-   "level": "cma",
-   "stages": {
-    "science": {
-     "score": 6.1,
-     "indicators": {
-      "science_top10_share_pct": 6.1
-     },
-     "missing": {
-      "science_works_per_100k": "blocked",
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "startups": {
-     "score": 9.29,
-     "indicators": {
-      "ki_business_locations_per_1k": 9.29
-     },
-     "missing": {
-      "business_opening_rate": "blocked"
-     },
-     "strong": false
-    },
-    "scaleup": {
-     "score": 43.57,
-     "indicators": {
-      "large_employer_locations_per_10k": 43.57
-     },
-     "missing": {
-      "vc_per_capita": "blocked"
-     },
-     "strong": false
-    }
-   },
-   "track1": {
-    "breaks": [],
-    "ip_leakage_warning": false,
-    "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "patents"
-     ]
-    }
-   },
-   "track2": {
-    "base": 7.69,
-    "base_partial": true,
-    "reach": null,
-    "category": {
-     "label": "not computable",
-     "missing": [
-      "reach"
-     ]
-    }
-   }
-  },
-  {
-   "id": "28.2.03",
-   "name": "Ciudad Victoria",
-   "level": "cma",
-   "stages": {
-    "science": {
-     "score": 46.34,
-     "indicators": {
-      "science_top10_share_pct": 46.34
-     },
-     "missing": {
-      "science_works_per_100k": "blocked",
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "startups": {
-     "score": 50.71,
-     "indicators": {
-      "ki_business_locations_per_1k": 50.71
-     },
-     "missing": {
-      "business_opening_rate": "blocked"
-     },
-     "strong": false
-    },
-    "scaleup": {
-     "score": 15.0,
-     "indicators": {
-      "large_employer_locations_per_10k": 15.0
-     },
-     "missing": {
-      "vc_per_capita": "blocked"
-     },
-     "strong": false
-    }
-   },
-   "track1": {
-    "breaks": [
-     {
-      "from": "startups",
-      "to": "scaleup",
-      "drop": 35.71
-     }
-    ],
-    "ip_leakage_warning": false,
-    "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "patents"
-     ]
-    }
-   },
-   "track2": {
-    "base": 48.53,
-    "base_partial": true,
-    "reach": null,
-    "category": {
-     "label": "not computable",
-     "missing": [
-      "reach"
-     ]
-    }
-   }
-  },
-  {
-   "id": "28.2.04",
-   "name": "Matamoros",
-   "level": "cma",
-   "stages": {
-    "science": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "science_works_per_100k": "blocked",
-      "science_top10_share_pct": "na",
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_chairs_per_100k": "na"
      },
      "strong": false
     },
@@ -4107,14 +3557,14 @@
       "ki_business_locations_per_1k": 22.14
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": false
     },
     "scaleup": {
-     "score": 70.71,
+     "score": 90.71,
      "indicators": {
-      "large_employer_locations_per_10k": 70.71
+      "large_employer_locations_per_10k": 90.71
      },
      "missing": {
       "vc_per_capita": "blocked"
@@ -4146,18 +3596,161 @@
    }
   },
   {
-   "id": "28.2.05",
-   "name": "Nuevo Laredo",
+   "id": "26.2.02",
+   "name": "Ciudad Obregón",
    "level": "cma",
    "stages": {
     "science": {
+     "score": 74.59,
+     "indicators": {
+      "science_works_per_100k": 60.16,
+      "science_top10_share_pct": 89.02
+     },
+     "missing": {
+      "research_funding_per_capita": "blocked",
+      "research_chairs_per_100k": "na"
+     },
+     "strong": true
+    },
+    "patents": {
      "score": null,
      "indicators": {},
      "missing": {
-      "science_works_per_100k": "blocked",
+      "patents_per_100k": "blocked"
+     },
+     "strong": false
+    },
+    "startups": {
+     "score": 76.43,
+     "indicators": {
+      "ki_business_locations_per_1k": 76.43
+     },
+     "missing": {
+      "business_opening_rate": "na"
+     },
+     "strong": true
+    },
+    "scaleup": {
+     "score": 55.0,
+     "indicators": {
+      "large_employer_locations_per_10k": 55.0
+     },
+     "missing": {
+      "vc_per_capita": "blocked"
+     },
+     "strong": false
+    }
+   },
+   "track1": {
+    "breaks": [
+     {
+      "from": "startups",
+      "to": "scaleup",
+      "drop": 21.43
+     }
+    ],
+    "ip_leakage_warning": false,
+    "outcome": {
+     "label": "not computable",
+     "missing_stages": [
+      "patents"
+     ]
+    }
+   },
+   "track2": {
+    "base": 75.51,
+    "base_partial": true,
+    "reach": null,
+    "category": {
+     "label": "not computable",
+     "missing": [
+      "reach"
+     ]
+    }
+   }
+  },
+  {
+   "id": "26.2.03",
+   "name": "Hermosillo",
+   "level": "cma",
+   "stages": {
+    "science": {
+     "score": 85.28,
+     "indicators": {
+      "science_works_per_100k": 74.22,
+      "science_top10_share_pct": 96.34
+     },
+     "missing": {
+      "research_funding_per_capita": "blocked",
+      "research_chairs_per_100k": "na"
+     },
+     "strong": true
+    },
+    "patents": {
+     "score": null,
+     "indicators": {},
+     "missing": {
+      "patents_per_100k": "blocked"
+     },
+     "strong": false
+    },
+    "startups": {
+     "score": 87.86,
+     "indicators": {
+      "ki_business_locations_per_1k": 87.86
+     },
+     "missing": {
+      "business_opening_rate": "na"
+     },
+     "strong": true
+    },
+    "scaleup": {
+     "score": 87.86,
+     "indicators": {
+      "large_employer_locations_per_10k": 87.86
+     },
+     "missing": {
+      "vc_per_capita": "blocked"
+     },
+     "strong": true
+    }
+   },
+   "track1": {
+    "breaks": [],
+    "ip_leakage_warning": false,
+    "outcome": {
+     "label": "not computable",
+     "missing_stages": [
+      "patents"
+     ]
+    }
+   },
+   "track2": {
+    "base": 86.57,
+    "base_partial": true,
+    "reach": null,
+    "category": {
+     "label": "not computable",
+     "missing": [
+      "reach"
+     ]
+    }
+   }
+  },
+  {
+   "id": "26.2.04",
+   "name": "Nogales",
+   "level": "cma",
+   "stages": {
+    "science": {
+     "score": 13.28,
+     "indicators": {
+      "science_works_per_100k": 13.28
+     },
+     "missing": {
       "science_top10_share_pct": "na",
       "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_chairs_per_100k": "na"
      },
      "strong": false
     },
@@ -4170,12 +3763,148 @@
      "strong": false
     },
     "startups": {
-     "score": 10.71,
+     "score": 43.57,
      "indicators": {
-      "ki_business_locations_per_1k": 10.71
+      "ki_business_locations_per_1k": 43.57
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
+     },
+     "strong": false
+    },
+    "scaleup": {
+     "score": 96.43,
+     "indicators": {
+      "large_employer_locations_per_10k": 96.43
+     },
+     "missing": {
+      "vc_per_capita": "blocked"
+     },
+     "strong": true
+    }
+   },
+   "track1": {
+    "breaks": [],
+    "ip_leakage_warning": false,
+    "outcome": {
+     "label": "not computable",
+     "missing_stages": [
+      "patents"
+     ]
+    }
+   },
+   "track2": {
+    "base": 28.43,
+    "base_partial": true,
+    "reach": null,
+    "category": {
+     "label": "not computable",
+     "missing": [
+      "reach"
+     ]
+    }
+   }
+  },
+  {
+   "id": "27.1.01",
+   "name": "Villahermosa",
+   "level": "cma",
+   "stages": {
+    "science": {
+     "score": 34.25,
+     "indicators": {
+      "science_works_per_100k": 64.84,
+      "science_top10_share_pct": 3.66
+     },
+     "missing": {
+      "research_funding_per_capita": "blocked",
+      "research_chairs_per_100k": "na"
+     },
+     "strong": false
+    },
+    "patents": {
+     "score": null,
+     "indicators": {},
+     "missing": {
+      "patents_per_100k": "blocked"
+     },
+     "strong": false
+    },
+    "startups": {
+     "score": 45.0,
+     "indicators": {
+      "ki_business_locations_per_1k": 45.0
+     },
+     "missing": {
+      "business_opening_rate": "na"
+     },
+     "strong": false
+    },
+    "scaleup": {
+     "score": 42.14,
+     "indicators": {
+      "large_employer_locations_per_10k": 42.14
+     },
+     "missing": {
+      "vc_per_capita": "blocked"
+     },
+     "strong": false
+    }
+   },
+   "track1": {
+    "breaks": [],
+    "ip_leakage_warning": false,
+    "outcome": {
+     "label": "not computable",
+     "missing_stages": [
+      "patents"
+     ]
+    }
+   },
+   "track2": {
+    "base": 39.62,
+    "base_partial": true,
+    "reach": null,
+    "category": {
+     "label": "not computable",
+     "missing": [
+      "reach"
+     ]
+    }
+   }
+  },
+  {
+   "id": "28.1.01",
+   "name": "Reynosa",
+   "level": "cma",
+   "stages": {
+    "science": {
+     "score": 19.53,
+     "indicators": {
+      "science_works_per_100k": 19.53
+     },
+     "missing": {
+      "science_top10_share_pct": "na",
+      "research_funding_per_capita": "blocked",
+      "research_chairs_per_100k": "na"
+     },
+     "strong": false
+    },
+    "patents": {
+     "score": null,
+     "indicators": {},
+     "missing": {
+      "patents_per_100k": "blocked"
+     },
+     "strong": false
+    },
+    "startups": {
+     "score": 5.0,
+     "indicators": {
+      "ki_business_locations_per_1k": 5.0
+     },
+     "missing": {
+      "business_opening_rate": "na"
      },
      "strong": false
     },
@@ -4196,13 +3925,12 @@
     "outcome": {
      "label": "not computable",
      "missing_stages": [
-      "science",
       "patents"
      ]
     }
    },
    "track2": {
-    "base": 10.71,
+    "base": 12.27,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -4214,19 +3942,19 @@
    }
   },
   {
-   "id": "29.1.01",
-   "name": "Tlaxcala-Apizaco",
+   "id": "28.1.02",
+   "name": "Tampico",
    "level": "cma",
    "stages": {
     "science": {
-     "score": 15.85,
+     "score": 18.29,
      "indicators": {
-      "science_top10_share_pct": 15.85
+      "science_works_per_100k": 30.47,
+      "science_top10_share_pct": 6.1
      },
      "missing": {
-      "science_works_per_100k": "blocked",
       "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_chairs_per_100k": "na"
      },
      "strong": false
     },
@@ -4239,85 +3967,12 @@
      "strong": false
     },
     "startups": {
-     "score": 56.43,
+     "score": 10.71,
      "indicators": {
-      "ki_business_locations_per_1k": 56.43
+      "ki_business_locations_per_1k": 10.71
      },
      "missing": {
-      "business_opening_rate": "blocked"
-     },
-     "strong": false
-    },
-    "scaleup": {
-     "score": 22.14,
-     "indicators": {
-      "large_employer_locations_per_10k": 22.14
-     },
-     "missing": {
-      "vc_per_capita": "blocked"
-     },
-     "strong": false
-    }
-   },
-   "track1": {
-    "breaks": [
-     {
-      "from": "startups",
-      "to": "scaleup",
-      "drop": 34.29
-     }
-    ],
-    "ip_leakage_warning": false,
-    "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "patents"
-     ]
-    }
-   },
-   "track2": {
-    "base": 36.14,
-    "base_partial": true,
-    "reach": null,
-    "category": {
-     "label": "not computable",
-     "missing": [
-      "reach"
-     ]
-    }
-   }
-  },
-  {
-   "id": "30.1.01",
-   "name": "Coatzacoalcos",
-   "level": "cma",
-   "stages": {
-    "science": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "science_works_per_100k": "blocked",
-      "science_top10_share_pct": "na",
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
-     },
-     "strong": false
-    },
-    "startups": {
-     "score": 32.86,
-     "indicators": {
-      "ki_business_locations_per_1k": 32.86
-     },
-     "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": false
     },
@@ -4338,13 +3993,364 @@
     "outcome": {
      "label": "not computable",
      "missing_stages": [
-      "science",
       "patents"
      ]
     }
    },
    "track2": {
-    "base": 32.86,
+    "base": 14.5,
+    "base_partial": true,
+    "reach": null,
+    "category": {
+     "label": "not computable",
+     "missing": [
+      "reach"
+     ]
+    }
+   }
+  },
+  {
+   "id": "28.2.03",
+   "name": "Ciudad Victoria",
+   "level": "cma",
+   "stages": {
+    "science": {
+     "score": 69.66,
+     "indicators": {
+      "science_works_per_100k": 92.97,
+      "science_top10_share_pct": 46.34
+     },
+     "missing": {
+      "research_funding_per_capita": "blocked",
+      "research_chairs_per_100k": "na"
+     },
+     "strong": true
+    },
+    "patents": {
+     "score": null,
+     "indicators": {},
+     "missing": {
+      "patents_per_100k": "blocked"
+     },
+     "strong": false
+    },
+    "startups": {
+     "score": 50.71,
+     "indicators": {
+      "ki_business_locations_per_1k": 50.71
+     },
+     "missing": {
+      "business_opening_rate": "na"
+     },
+     "strong": false
+    },
+    "scaleup": {
+     "score": 15.0,
+     "indicators": {
+      "large_employer_locations_per_10k": 15.0
+     },
+     "missing": {
+      "vc_per_capita": "blocked"
+     },
+     "strong": false
+    }
+   },
+   "track1": {
+    "breaks": [
+     {
+      "from": "startups",
+      "to": "scaleup",
+      "drop": 35.71
+     }
+    ],
+    "ip_leakage_warning": false,
+    "outcome": {
+     "label": "not computable",
+     "missing_stages": [
+      "patents"
+     ]
+    }
+   },
+   "track2": {
+    "base": 60.19,
+    "base_partial": true,
+    "reach": null,
+    "category": {
+     "label": "not computable",
+     "missing": [
+      "reach"
+     ]
+    }
+   }
+  },
+  {
+   "id": "28.2.04",
+   "name": "Matamoros",
+   "level": "cma",
+   "stages": {
+    "science": {
+     "score": 16.41,
+     "indicators": {
+      "science_works_per_100k": 16.41
+     },
+     "missing": {
+      "science_top10_share_pct": "na",
+      "research_funding_per_capita": "blocked",
+      "research_chairs_per_100k": "na"
+     },
+     "strong": false
+    },
+    "patents": {
+     "score": null,
+     "indicators": {},
+     "missing": {
+      "patents_per_100k": "blocked"
+     },
+     "strong": false
+    },
+    "startups": {
+     "score": 20.71,
+     "indicators": {
+      "ki_business_locations_per_1k": 20.71
+     },
+     "missing": {
+      "business_opening_rate": "na"
+     },
+     "strong": false
+    },
+    "scaleup": {
+     "score": 72.14,
+     "indicators": {
+      "large_employer_locations_per_10k": 72.14
+     },
+     "missing": {
+      "vc_per_capita": "blocked"
+     },
+     "strong": true
+    }
+   },
+   "track1": {
+    "breaks": [],
+    "ip_leakage_warning": false,
+    "outcome": {
+     "label": "not computable",
+     "missing_stages": [
+      "patents"
+     ]
+    }
+   },
+   "track2": {
+    "base": 18.56,
+    "base_partial": true,
+    "reach": null,
+    "category": {
+     "label": "not computable",
+     "missing": [
+      "reach"
+     ]
+    }
+   }
+  },
+  {
+   "id": "28.2.05",
+   "name": "Nuevo Laredo",
+   "level": "cma",
+   "stages": {
+    "science": {
+     "score": 7.03,
+     "indicators": {
+      "science_works_per_100k": 7.03
+     },
+     "missing": {
+      "science_top10_share_pct": "na",
+      "research_funding_per_capita": "blocked",
+      "research_chairs_per_100k": "na"
+     },
+     "strong": false
+    },
+    "patents": {
+     "score": null,
+     "indicators": {},
+     "missing": {
+      "patents_per_100k": "blocked"
+     },
+     "strong": false
+    },
+    "startups": {
+     "score": 9.29,
+     "indicators": {
+      "ki_business_locations_per_1k": 9.29
+     },
+     "missing": {
+      "business_opening_rate": "na"
+     },
+     "strong": false
+    },
+    "scaleup": {
+     "score": 85.0,
+     "indicators": {
+      "large_employer_locations_per_10k": 85.0
+     },
+     "missing": {
+      "vc_per_capita": "blocked"
+     },
+     "strong": true
+    }
+   },
+   "track1": {
+    "breaks": [],
+    "ip_leakage_warning": false,
+    "outcome": {
+     "label": "not computable",
+     "missing_stages": [
+      "patents"
+     ]
+    }
+   },
+   "track2": {
+    "base": 8.16,
+    "base_partial": true,
+    "reach": null,
+    "category": {
+     "label": "not computable",
+     "missing": [
+      "reach"
+     ]
+    }
+   }
+  },
+  {
+   "id": "29.1.01",
+   "name": "Tlaxcala-Apizaco",
+   "level": "cma",
+   "stages": {
+    "science": {
+     "score": 32.53,
+     "indicators": {
+      "science_works_per_100k": 49.22,
+      "science_top10_share_pct": 15.85
+     },
+     "missing": {
+      "research_funding_per_capita": "blocked",
+      "research_chairs_per_100k": "na"
+     },
+     "strong": false
+    },
+    "patents": {
+     "score": null,
+     "indicators": {},
+     "missing": {
+      "patents_per_100k": "blocked"
+     },
+     "strong": false
+    },
+    "startups": {
+     "score": 57.86,
+     "indicators": {
+      "ki_business_locations_per_1k": 57.86
+     },
+     "missing": {
+      "business_opening_rate": "na"
+     },
+     "strong": false
+    },
+    "scaleup": {
+     "score": 17.86,
+     "indicators": {
+      "large_employer_locations_per_10k": 17.86
+     },
+     "missing": {
+      "vc_per_capita": "blocked"
+     },
+     "strong": false
+    }
+   },
+   "track1": {
+    "breaks": [
+     {
+      "from": "startups",
+      "to": "scaleup",
+      "drop": 40.0
+     }
+    ],
+    "ip_leakage_warning": false,
+    "outcome": {
+     "label": "not computable",
+     "missing_stages": [
+      "patents"
+     ]
+    }
+   },
+   "track2": {
+    "base": 45.2,
+    "base_partial": true,
+    "reach": null,
+    "category": {
+     "label": "not computable",
+     "missing": [
+      "reach"
+     ]
+    }
+   }
+  },
+  {
+   "id": "30.1.01",
+   "name": "Coatzacoalcos",
+   "level": "cma",
+   "stages": {
+    "science": {
+     "score": 14.84,
+     "indicators": {
+      "science_works_per_100k": 14.84
+     },
+     "missing": {
+      "science_top10_share_pct": "na",
+      "research_funding_per_capita": "blocked",
+      "research_chairs_per_100k": "na"
+     },
+     "strong": false
+    },
+    "patents": {
+     "score": null,
+     "indicators": {},
+     "missing": {
+      "patents_per_100k": "blocked"
+     },
+     "strong": false
+    },
+    "startups": {
+     "score": 39.29,
+     "indicators": {
+      "ki_business_locations_per_1k": 39.29
+     },
+     "missing": {
+      "business_opening_rate": "na"
+     },
+     "strong": false
+    },
+    "scaleup": {
+     "score": 50.71,
+     "indicators": {
+      "large_employer_locations_per_10k": 50.71
+     },
+     "missing": {
+      "vc_per_capita": "blocked"
+     },
+     "strong": false
+    }
+   },
+   "track1": {
+    "breaks": [],
+    "ip_leakage_warning": false,
+    "outcome": {
+     "label": "not computable",
+     "missing_stages": [
+      "patents"
+     ]
+    }
+   },
+   "track2": {
+    "base": 27.06,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -4361,13 +4367,14 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": null,
-     "indicators": {},
+     "score": 38.28,
+     "indicators": {
+      "science_works_per_100k": 38.28
+     },
      "missing": {
-      "science_works_per_100k": "blocked",
       "science_top10_share_pct": "na",
       "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_chairs_per_100k": "na"
      },
      "strong": false
     },
@@ -4380,19 +4387,19 @@
      "strong": false
     },
     "startups": {
-     "score": 77.86,
+     "score": 83.57,
      "indicators": {
-      "ki_business_locations_per_1k": 77.86
+      "ki_business_locations_per_1k": 83.57
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": true
     },
     "scaleup": {
-     "score": 49.29,
+     "score": 52.14,
      "indicators": {
-      "large_employer_locations_per_10k": 49.29
+      "large_employer_locations_per_10k": 52.14
      },
      "missing": {
       "vc_per_capita": "blocked"
@@ -4405,20 +4412,19 @@
      {
       "from": "startups",
       "to": "scaleup",
-      "drop": 28.57
+      "drop": 31.43
      }
     ],
     "ip_leakage_warning": false,
     "outcome": {
      "label": "not computable",
      "missing_stages": [
-      "science",
       "patents"
      ]
     }
    },
    "track2": {
-    "base": 77.86,
+    "base": 60.92,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -4441,7 +4447,7 @@
       "science_works_per_100k": "na",
       "science_top10_share_pct": "na",
       "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_chairs_per_100k": "na"
      },
      "strong": false
     },
@@ -4454,19 +4460,19 @@
      "strong": false
     },
     "startups": {
-     "score": 0.71,
+     "score": 2.14,
      "indicators": {
-      "ki_business_locations_per_1k": 0.71
+      "ki_business_locations_per_1k": 2.14
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": false
     },
     "scaleup": {
-     "score": 13.57,
+     "score": 22.14,
      "indicators": {
-      "large_employer_locations_per_10k": 13.57
+      "large_employer_locations_per_10k": 22.14
      },
      "missing": {
       "vc_per_capita": "blocked"
@@ -4486,7 +4492,7 @@
     }
    },
    "track2": {
-    "base": 0.71,
+    "base": 2.14,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -4503,13 +4509,14 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": null,
-     "indicators": {},
+     "score": 35.16,
+     "indicators": {
+      "science_works_per_100k": 35.16
+     },
      "missing": {
-      "science_works_per_100k": "blocked",
       "science_top10_share_pct": "na",
       "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_chairs_per_100k": "na"
      },
      "strong": false
     },
@@ -4522,19 +4529,19 @@
      "strong": false
     },
     "startups": {
-     "score": 18.57,
+     "score": 23.57,
      "indicators": {
-      "ki_business_locations_per_1k": 18.57
+      "ki_business_locations_per_1k": 23.57
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": false
     },
     "scaleup": {
-     "score": 23.57,
+     "score": 26.43,
      "indicators": {
-      "large_employer_locations_per_10k": 23.57
+      "large_employer_locations_per_10k": 26.43
      },
      "missing": {
       "vc_per_capita": "blocked"
@@ -4548,13 +4555,12 @@
     "outcome": {
      "label": "not computable",
      "missing_stages": [
-      "science",
       "patents"
      ]
     }
    },
    "track2": {
-    "base": 18.57,
+    "base": 29.36,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -4577,7 +4583,7 @@
       "science_works_per_100k": "na",
       "science_top10_share_pct": "na",
       "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_chairs_per_100k": "na"
      },
      "strong": false
     },
@@ -4590,19 +4596,19 @@
      "strong": false
     },
     "startups": {
-     "score": 12.14,
+     "score": 17.86,
      "indicators": {
-      "ki_business_locations_per_1k": 12.14
+      "ki_business_locations_per_1k": 17.86
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": false
     },
     "scaleup": {
-     "score": 5.0,
+     "score": 6.43,
      "indicators": {
-      "large_employer_locations_per_10k": 5.0
+      "large_employer_locations_per_10k": 6.43
      },
      "missing": {
       "vc_per_capita": "blocked"
@@ -4622,7 +4628,7 @@
     }
    },
    "track2": {
-    "base": 12.14,
+    "base": 17.86,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -4639,13 +4645,14 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": null,
-     "indicators": {},
+     "score": 17.97,
+     "indicators": {
+      "science_works_per_100k": 17.97
+     },
      "missing": {
-      "science_works_per_100k": "blocked",
       "science_top10_share_pct": "na",
       "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_chairs_per_100k": "na"
      },
      "strong": false
     },
@@ -4658,12 +4665,12 @@
      "strong": false
     },
     "startups": {
-     "score": 35.0,
+     "score": 36.43,
      "indicators": {
-      "ki_business_locations_per_1k": 35.0
+      "ki_business_locations_per_1k": 36.43
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": false
     },
@@ -4684,13 +4691,12 @@
     "outcome": {
      "label": "not computable",
      "missing_stages": [
-      "science",
       "patents"
      ]
     }
    },
    "track2": {
-    "base": 35.0,
+    "base": 27.2,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -4707,16 +4713,16 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 59.76,
+     "score": 77.92,
      "indicators": {
+      "science_works_per_100k": 96.09,
       "science_top10_share_pct": 59.76
      },
      "missing": {
-      "science_works_per_100k": "blocked",
       "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_chairs_per_100k": "na"
      },
-     "strong": false
+     "strong": true
     },
     "patents": {
      "score": null,
@@ -4727,19 +4733,19 @@
      "strong": false
     },
     "startups": {
-     "score": 59.29,
+     "score": 63.57,
      "indicators": {
-      "ki_business_locations_per_1k": 59.29
+      "ki_business_locations_per_1k": 63.57
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
-     "strong": false
+     "strong": true
     },
     "scaleup": {
-     "score": 6.43,
+     "score": 9.29,
      "indicators": {
-      "large_employer_locations_per_10k": 6.43
+      "large_employer_locations_per_10k": 9.29
      },
      "missing": {
       "vc_per_capita": "blocked"
@@ -4752,7 +4758,7 @@
      {
       "from": "startups",
       "to": "scaleup",
-      "drop": 52.86
+      "drop": 54.28
      }
     ],
     "ip_leakage_warning": false,
@@ -4764,7 +4770,7 @@
     }
    },
    "track2": {
-    "base": 59.52,
+    "base": 70.75,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -4781,14 +4787,14 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 67.07,
+     "score": 65.17,
      "indicators": {
+      "science_works_per_100k": 63.28,
       "science_top10_share_pct": 67.07
      },
      "missing": {
-      "science_works_per_100k": "blocked",
       "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_chairs_per_100k": "na"
      },
      "strong": true
     },
@@ -4801,19 +4807,19 @@
      "strong": false
     },
     "startups": {
-     "score": 87.86,
+     "score": 85.71,
      "indicators": {
-      "ki_business_locations_per_1k": 87.86
+      "ki_business_locations_per_1k": 85.71
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": true
     },
     "scaleup": {
-     "score": 63.57,
+     "score": 62.14,
      "indicators": {
-      "large_employer_locations_per_10k": 63.57
+      "large_employer_locations_per_10k": 62.14
      },
      "missing": {
       "vc_per_capita": "blocked"
@@ -4826,7 +4832,7 @@
      {
       "from": "startups",
       "to": "scaleup",
-      "drop": 24.29
+      "drop": 23.57
      }
     ],
     "ip_leakage_warning": false,
@@ -4838,7 +4844,7 @@
     }
    },
    "track2": {
-    "base": 77.47,
+    "base": 75.44,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -4855,14 +4861,14 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 1.22,
+     "score": 45.53,
      "indicators": {
+      "science_works_per_100k": 89.84,
       "science_top10_share_pct": 1.22
      },
      "missing": {
-      "science_works_per_100k": "blocked",
       "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_chairs_per_100k": "na"
      },
      "strong": false
     },
@@ -4880,14 +4886,14 @@
       "ki_business_locations_per_1k": 55.0
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": false
     },
     "scaleup": {
-     "score": 26.43,
+     "score": 25.0,
      "indicators": {
-      "large_employer_locations_per_10k": 26.43
+      "large_employer_locations_per_10k": 25.0
      },
      "missing": {
       "vc_per_capita": "blocked"
@@ -4900,7 +4906,7 @@
      {
       "from": "startups",
       "to": "scaleup",
-      "drop": 28.57
+      "drop": 30.0
      }
     ],
     "ip_leakage_warning": false,
@@ -4912,7 +4918,7 @@
     }
    },
    "track2": {
-    "base": 28.11,
+    "base": 50.27,
     "base_partial": true,
     "reach": null,
     "category": {

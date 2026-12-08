@@ -59,12 +59,43 @@ Nothing is ever substituted. Workers append entries automatically through `pipel
   to the second quarter of 2021; its current file is not located (MISSING_WORK E3).
   URL: `https://www.gob.mx/impi/documentos/instituto-mexicano-de-la-propiedad-industrial-en-cifras-impi-en-cifras`
 
+- **2026-12-07 · resolved · owner downloads via the owner's browser**: at the owner's request, Claude in Chrome
+  downloaded in the owner's own Chrome the SNII register (first semester 2026), the 2025 S191 programme file,
+  CONAPO `pobproy_quinq1.csv` and the five Metrópolis de México 2020 files from repodatos.atdt.gob.mx; each was
+  registered with `pipeline.sources.owner_files --agent` (the manifest records how). No CAPTCHA was met. The
+  project's own client was never disguised. The OECD REGPAT archives are the owner's 2026-12-06 browser download
+  for the Canadian atlas (same August 2026 edition), registered with `pipeline.sources.oecd_files`.
+
+- **2026-12-07 · B · CONAPO municipal projections, resolved**: `pobproy_quinq1.csv` is the municipal series
+  (2,475 municipalities, 1990-2040, by sex and five-year age group). For every state and year 2015-2030 its
+  municipalities sum exactly to the state projections in `ConDem50a19_ProyPob20a70.zip` (checked on every build by
+  `pipeline.builders.owner_inputs`), so both are one edition. Every member municipality of the 92 metros is in it.
+
+- **2026-12-07 · SNII 2025 programme file**: `base_snii-s191_2025.csv` leaves `entidad_federativa_inst_adscrip`
+  as "Sin Informacion" for 40,730 of 44,835 rows, so it is a weak cross-check of the register by state (counts in
+  `data/processed/inputs/owner_inputs_audit.json`). The register (`s191_snii_01s_2026.csv`) lists 2,676 of 47,999
+  members as "Sin Institucion"; they are counted, not placed.
+
+- **2026-12-08 · SEDATU PDF printing defects (audit m12)**: in *Metrópolis de México 2020* the Ensenada B table is
+  printed under the heading "Cuadro B.02.1.01" (Tijuana's id), and the A tables of 28.2.03, 28.2.04 and 28.2.05
+  carry a stray "26043 Nogales" row. `pipeline.builders.metro_crosswalk` handles both (the independent audit matched
+  all 92 memberships, and the publication's own CSVs are now registered for checks).
+
+- **2026-12-08 · Municipalities created after 2020 (audit 2, m4)**: MG 2024 has nine municipalities that the 2020
+  census (ITER) and *Metrópolis de México 2020* do not: 02007 San Felipe, 04013 Dzitbalché, 12082 Las Vigas,
+  12083 Ñuu Savi, 12084 Santa Cruz del Rincón, 12085 San Nicolás, 24059 Villa de Pozos, 25019 Eldorado and
+  25020 Juan José Ríos. Metro sums use the 2020 member lists, so a metro whose 2020 member later lost territory to
+  one of these misses that part. CONAPO's municipal file lists the first six separately (San Felipe: 20,689 people
+  in 2025, outside the Mexicali sum) and does not list the last three (still counted in their parents). The parent
+  of each new municipality is not yet taken from an official change register in the pipeline, so nothing is
+  reassigned; San Felipe is 1.9% of Mexicali's (02.2.03) 2025 sum (1,092,460). Open as MISSING_WORK E16.
+
 ## Notes on sources that work
 
 - INEGI returns HTTP 200 with an HTML page for files that do not exist ("soft 404"). Every INEGI download is
   checked for the ZIP signature and discarded otherwise (`pipeline.sources.fetch.is_zip`).
 - The Metrópolis de México 2020 PDF is encrypted with owner permissions only (no password); pypdf needs the
   `cryptography` package to read it.
-- The Nogales (26.2.04) annex table in that PDF is an image; its single member is read from its section's map
-  page. The research pack's "seven interstate metropolises" is wrong: the publication says eight, and the
+- The Nogales (26.2.04) annex table was first read as an image; the audit found its text layer is extractable (it
+  prints the Nogales row twice). Its single member is read from its section's map page. The research pack's "seven interstate metropolises" is wrong: the publication says eight, and the
   crosswalk finds eight.

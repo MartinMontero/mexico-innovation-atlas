@@ -1,0 +1,282 @@
+[
+ {
+  "state": "17",
+  "name": "Morelos",
+  "per100k": 301.5,
+  "upper_bound_per100k": 448.8,
+  "rank": 5,
+  "rank_upper": 4,
+  "excluded_bodies": [
+   [
+    "Instituto Nacional de Salud Pública",
+    2993
+   ],
+   [
+    "Consejo de Ciencia y Tecnología del Estado de Morelos",
+    0
+   ]
+  ]
+ },
+ {
+  "state": "13",
+  "name": "Hidalgo",
+  "per100k": 283.5,
+  "upper_bound_per100k": 284.3,
+  "rank": 6,
+  "rank_upper": 7,
+  "excluded_bodies": [
+   [
+    "Mexican Geological Survey",
+    26
+   ],
+   [
+    "Consejo Estatal Para la Cultura y las Artes de Hidalgo",
+    0
+   ]
+  ]
+ },
+ {
+  "state": "22",
+  "name": "Querétaro",
+  "per100k": 265.1,
+  "upper_bound_per100k": 265.5,
+  "rank": 8,
+  "rank_upper": 9,
+  "excluded_bodies": [
+   [
+    "Consejo de Ciencia y Tecnología del Estado de Querétaro",
+    10
+   ]
+  ]
+ },
+ {
+  "state": "14",
+  "name": "Jalisco",
+  "per100k": 223.5,
+  "upper_bound_per100k": 238.4,
+  "rank": 13,
+  "rank_upper": 12,
+  "excluded_bodies": [
+   [
+    "Centro de Investigación y Asistencia en Tecnología y Diseño del Estado de Jalisco",
+    1261
+   ],
+   [
+    "Comisión Nacional Forestal",
+    42
+   ],
+   [
+    "Consejo Estatal de Ciencia y Tecnología de Jalisco",
+    0
+   ]
+  ]
+ },
+ {
+  "state": "26",
+  "name": "Sonora",
+  "per100k": 214.7,
+  "upper_bound_per100k": 286.6,
+  "rank": 14,
+  "rank_upper": 6,
+  "excluded_bodies": [
+   [
+    "Centro de Investigación en Alimentación y Desarrollo",
+    2209
+   ],
+   [
+    "Instituto de Acuacultura del Estado de Sonora",
+    7
+   ]
+  ]
+ },
+ {
+  "state": "11",
+  "name": "Guanajuato",
+  "per100k": 210.5,
+  "upper_bound_per100k": 210.5,
+  "rank": 15,
+  "rank_upper": 16,
+  "excluded_bodies": [
+   [
+    "IEEG",
+    3
+   ],
+   [
+    "Instituto de Ecología del Estado",
+    0
+   ]
+  ]
+ },
+ {
+  "state": "32",
+  "name": "Zacatecas",
+  "per100k": 203.6,
+  "upper_bound_per100k": 203.8,
+  "rank": 16,
+  "rank_upper": 17,
+  "excluded_bodies": [
+   [
+    "Consejo Zacatecano de Ciencia, Tecnología e Innovación",
+    2
+   ]
+  ]
+ },
+ {
+  "state": "01",
+  "name": "Aguascalientes",
+  "per100k": 198.3,
+  "upper_bound_per100k": 214.3,
+  "rank": 17,
+  "rank_upper": 15,
+  "excluded_bodies": [
+   [
+    "National Institute of Statistics and Geography",
+    183
+   ],
+   [
+    "Instituto de Servicios de Salud del Estado de Aguascalientes",
+    35
+   ],
+   [
+    "Instituto de Educación de Aguascalientes",
+    9
+   ],
+   [
+    "Laboratorio Nacional de GeoInteligencia",
+    14
+   ]
+  ]
+ },
+ {
+  "state": "25",
+  "name": "Sinaloa",
+  "per100k": 193.0,
+  "upper_bound_per100k": 193.0,
+  "rank": 18,
+  "rank_upper": 18,
+  "excluded_bodies": [
+   [
+    "Consejo Estatal de Ciencia y Tecnología, Gobierno del estado de Sinaloa",
+    2
+   ]
+  ]
+ },
+ {
+  "state": "08",
+  "name": "Chihuahua",
+  "per100k": 192.6,
+  "upper_bound_per100k": 192.6,
+  "rank": 19,
+  "rank_upper": 19,
+  "excluded_bodies": [
+   [
+    "Consejo Estatal de Ciencia, Tecnología e Innovación de Chihuahua",
+    0
+   ]
+  ]
+ },
+ {
+  "state": "18",
+  "name": "Nayarit",
+  "per100k": 173.1,
+  "upper_bound_per100k": 173.2,
+  "rank": 20,
+  "rank_upper": 21,
+  "excluded_bodies": [
+   [
+    "Secretría Ejecutiva del Sistema Local Anticorrupción de Nayarit",
+    1
+   ]
+  ]
+ },
+ {
+  "state": "05",
+  "name": "Coahuila de Zaragoza",
+  "per100k": 172.8,
+  "upper_bound_per100k": 173.9,
+  "rank": 22,
+  "rank_upper": 20,
+  "excluded_bodies": [
+   [
+    "Dirección General de Educación Tecnológica Industrial y de Servicios",
+    37
+   ],
+   [
+    "Consejo Estatal de Ciencia y Tecnología del Estado de Coahuila",
+    2
+   ]
+  ]
+ },
+ {
+  "state": "27",
+  "name": "Tabasco",
+  "per100k": 161.0,
+  "upper_bound_per100k": 161.2,
+  "rank": 24,
+  "rank_upper": 24,
+  "excluded_bodies": [
+   [
+    "Consejo de Ciencia y Tecnología del Estado de Tabasco",
+    5
+   ]
+  ]
+ },
+ {
+  "state": "15",
+  "name": "México",
+  "per100k": 139.6,
+  "upper_bound_per100k": 142.1,
+  "rank": 25,
+  "rank_upper": 25,
+  "excluded_bodies": [
+   [
+    "Instituto de Seguridad Social del Estado de México y Municipios",
+    193
+   ],
+   [
+    "Instituto de Salud del Estado de México",
+    149
+   ],
+   [
+    "Consejo Mexiquense de Ciencia y Tecnología",
+    59
+   ],
+   [
+    "Instituto Electoral del Estado de México",
+    20
+   ],
+   [
+    "Congreso del Estado de México",
+    11
+   ]
+  ]
+ },
+ {
+  "state": "28",
+  "name": "Tamaulipas",
+  "per100k": 125.1,
+  "upper_bound_per100k": 125.1,
+  "rank": 26,
+  "rank_upper": 26,
+  "excluded_bodies": [
+   [
+    "Consejo Tamaulipeco de Ciencia y Tecnología",
+    1
+   ]
+  ]
+ },
+ {
+  "state": "07",
+  "name": "Chiapas",
+  "per100k": 60.3,
+  "upper_bound_per100k": 60.4,
+  "rank": 32,
+  "rank_upper": 32,
+  "excluded_bodies": [
+   [
+    "Agencia Digital Tecnológica del Estado de Chiapas",
+    5
+   ]
+  ]
+ }
+]

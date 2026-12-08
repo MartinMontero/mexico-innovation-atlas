@@ -1,0 +1,128 @@
+{
+ "institutions": 1030,
+ "placed_in_a_municipality": 1028,
+ "metro_queried_ids_outside_metro": [],
+ "state_queried_ids_outside_state": [],
+ "excluded_ids_that_were_queried": [],
+ "regions_hitting_100_id_cap": [
+  [
+   "09.1.01",
+   "Ciudad de México",
+   221,
+   100,
+   98.81
+  ],
+  [
+   "09",
+   "Ciudad de México",
+   178,
+   100,
+   99.56
+  ]
+ ],
+ "na_metros_with_eligible_institution": {
+  "30.1.03": [
+   [
+    "I4210113627",
+    "Alpek (Mexico)",
+    "company"
+   ]
+  ]
+ },
+ "metros_with_institutions_but_not_in_raw": [
+  "30.1.03"
+ ],
+ "government_excluded_count": 67,
+ "government_excluded_top_research_bodies": [
+  [
+   "I4210090124",
+   "Tecnológico Nacional de México",
+   14711,
+   "09.1.01"
+  ],
+  [
+   "I164915025",
+   "Mexican Social Security Institute",
+   12060,
+   "09.1.01"
+  ],
+  [
+   "I4210163111",
+   "Secretaría de Ciencia, Humanidades, Tecnología e Innovación",
+   8980,
+   "09.1.01"
+  ],
+  [
+   "I882076700",
+   "Institute for Social Security and Services for State Workers",
+   3235,
+   "09.1.01"
+  ],
+  [
+   "I4210128723",
+   "Instituto Nacional de Salud Pública",
+   2993,
+   "17.1.02"
+  ],
+  [
+   "I4210153971",
+   "Instituto Nacional de Cancerología",
+   2423,
+   "09.1.01"
+  ],
+  [
+   "I4210100172",
+   "Centro de Investigación en Alimentación y Desarrollo",
+   2209,
+   "26.2.03"
+  ],
+  [
+   "I4210095685",
+   "Secretaria de Salud",
+   1880,
+   "09.1.01"
+  ],
+  [
+   "I4210164711",
+   "National Institute of Anthropology and History",
+   1676,
+   "09.1.01"
+  ],
+  [
+   "I4387153549",
+   "Centro de Investigación y Asistencia en Tecnología y Diseño del Estado de Jalisco",
+   1261,
+   "14.1.01"
+  ],
+  [
+   "I4210110970",
+   "National Institute of Genomic Medicine",
+   1202,
+   "09.1.01"
+  ],
+  [
+   "I52957644",
+   "Mexican Institute of Petroleum",
+   659,
+   "09.1.01"
+  ],
+  [
+   "I4405266376",
+   "Servicios de Salud del Instituto Mexicano del Seguro Social para el Bienestar",
+   457,
+   "09.1.01"
+  ],
+  [
+   "I4405258803",
+   "Centro de Investigación en Ciencias de Información Geoespacial",
+   382,
+   "09.1.01"
+  ],
+  [
+   "I1302736544",
+   "Secretariat of Public Education",
+   373,
+   "09.1.01"
+  ]
+ ]
+}

@@ -9,6 +9,16 @@ const MUTED := Style.MUTED
 const INK := Style.TEXT
 
 static var _bundle: Dictionary = {}
+## metric -> layer that must display for its value to show (METRIC_LAYER in web/src/shown.ts)
+const METRIC_LAYER := {
+	"science_works_2021_2025": "science", "science_works_per_100k": "science", "science_top10_share_pct": "science",
+	"research_funding_per_capita": "science", "research_chairs_per_100k": "research_chairs",
+	"ai_works_2021_2025": "ai_talent", "ai_works_share_pct": "ai_talent",
+	"patents_per_100k": "patents_ip", "pct_patents_per_100k": "intl_patents", "epo_patents_per_100k": "intl_patents",
+	"federal_reach": "federal_reach", "tech_funding_per_capita": "tech_funding",
+	"stem_share_pct": "stem_workforce", "gdp_per_capita": "economy_gdp", "business_locations_per_1k": "business_density",
+	"household_internet_pct": "digital_access", "vc_per_capita": "venture_capital",
+}
 
 
 static func _label(text: String, size: int = 14, col: Color = INK, wrap: bool = true) -> Label:
@@ -41,6 +51,12 @@ static func _metric_row(box: VBoxContainer, k: String, m: Variant, lang: String)
 	name.custom_minimum_size = Vector2(150, 0)
 	row.add_child(name)
 	var status: String = str(m.get("status", "na")) if typeof(m) == TYPE_DICTIONARY else "na"
+	# Audit 2, MJ2: a value whose layer is hidden is not shown (as MetricRow in web/src/components/Inspector.tsx).
+	var gate: String = METRIC_LAYER.get(k, "")
+	if status in ["ok", "estimated"] and gate != "" and not bool(_bundle.get("layers", {}).get(gate, {}).get("display", false)):
+		m = {"value": null, "status": "blocked", "year": null, "source": null, "is_estimated": false,
+			"note": str(_bundle.get("layers", {}).get(gate, {}).get("reason", ""))}
+		status = "blocked"
 	var val := _label(I18n.format_metric(k, m, lang), 14, INK if status in ["ok", "estimated"] else MUTED, false)
 	val.size_flags_horizontal = Control.SIZE_SHRINK_END
 	val.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
@@ -50,7 +66,7 @@ static func _metric_row(box: VBoxContainer, k: String, m: Variant, lang: String)
 		var badges := []
 		if m.get("year") != null and status != "blocked":
 			badges.append(I18n.period(m.get("year"), lang))
-		if status == "estimated":
+		if status == "estimated" or bool(m.get("is_estimated", false)):
 			badges.append(I18n.t("estimated", lang))
 		var foot := HBoxContainer.new()
 		var b := _label(" · ".join(badges), 11, MUTED)
@@ -312,7 +328,7 @@ static func build(box: VBoxContainer, main: Node, sel: Dictionary) -> void:
 		if city != null:
 			_yields(box, city, layers, lang)
 		_section(box, I18n.t("economy", lang))
-		for k in ["population", "member_municipalities", "vacb_mmxn", "vacb_per_worker", "household_internet_pct"]:
+		for k in ["population", "population_2025", "member_municipalities", "vacb_mmxn", "vacb_per_worker", "household_internet_pct"]:
 			_metric_row(box, k, m.get(k), lang)
 		_section(box, I18n.t("business", lang))
 		for k in ["business_locations_per_1k", "ki_business_locations_per_1k", "large_employer_locations_per_10k"]:

@@ -44,7 +44,7 @@ features.
 10. Keep official Spanish names unchanged, accents included (Ciudad de México, Nuevo León, San Luis Potosí).
 11. Join municipalities by `CVEGEO`, never by name.
 12. A layer displays only when its data conditions are closed (SPEC §5.8). Until the Phase 2 audit adds an `audit`
-    key, every displayed layer says "independent re-audit pending". The person who builds a layer does not audit it.
+    key, a displayed layer says "independent re-audit pending" (every layer has one since 2026-12-08). The person who builds a layer does not audit it.
 13. Cite figures in prose with their vintage ("Censos Económicos 2024, reference year 2023").
 
 ## 3. Architecture
@@ -57,7 +57,7 @@ pipeline/verify/    pytest gate (golden benchmarks re-derived from raw files, bu
 web/                Vite + React + TypeScript static site; reads web/public/data/*.json
 web/worker/         "Ask the atlas" Cloudflare Worker (RAG over the atlas's own data and docs)
 godot/              Godot 4.7 "4X view", exported to web/public/godot/ and served with the site
-qa/                 audits (empty until Phase 2), screenshots
+qa/                 audits (VERIFICATION_REPORT*.md, audit scripts), Ask evaluation results
 docs/               spec, system design, stages, chat, preservation, this hand-off
 ```
 
@@ -68,7 +68,7 @@ docs/               spec, system design, stages, chat, preservation, this hand-o
   `check.ts`/`claims.ts`, which verify every number, place, measure and vintage against the retrieved cards in Spanish
   and English. Any failure shows **sources only**. Resources are named `atlas-mx-ask` (created 2026-12-07; ids in
   `web/worker/wrangler*.jsonc`); they are not shared with the Canadian atlas. Nothing logs questions or answers.
-- Phase: `docs/PHASE.txt` = 4. Phase 2 (independent audit) is open; see SPEC §8.
+- Phase: `docs/PHASE.txt` = 4. The Phase 2 independent audit ran twice on 2026-12-08 (`qa/VERIFICATION_REPORT*.md`, 0 critical); Phase 5 (browser audit) is open; see SPEC §8.
 
 ## 4. Commands (Windows PowerShell; POSIX works with `/` paths and `.venv/bin/python`)
 
@@ -139,6 +139,6 @@ After any data rebuild that changes the bundle, refresh Ask's index before deplo
 ## 8. What to do first
 
 Owner items in `docs/MISSING_WORK.md` §1 come first (Cesium token, feedback target, browser downloads, rulings).
-The first engineering item is **E1, the independent Phase 2 audit**, by someone who did not write the builders.
+E1 (independent audit) is done; the open engineering items start at E2 in `docs/MISSING_WORK.md` §2, and a person's read of the Ask evaluation (O16) is still owed.
 When you finish an item, update `docs/MISSING_WORK.md` in the same change, and say what you verified and what you did
 not.

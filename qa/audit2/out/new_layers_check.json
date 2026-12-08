@@ -1,0 +1,2312 @@
+{
+ "mapping": [
+  {
+   "code": "ME01",
+   "regpat_label": "Aguascalientes",
+   "bundle_name": "Aguascalientes",
+   "match": true
+  },
+  {
+   "code": "ME02",
+   "regpat_label": "Baja California Norte",
+   "bundle_name": "Baja California",
+   "match": true
+  },
+  {
+   "code": "ME03",
+   "regpat_label": "Baja California Sur",
+   "bundle_name": "Baja California Sur",
+   "match": true
+  },
+  {
+   "code": "ME04",
+   "regpat_label": "Campeche",
+   "bundle_name": "Campeche",
+   "match": true
+  },
+  {
+   "code": "ME05",
+   "regpat_label": "Coahuila",
+   "bundle_name": "Coahuila de Zaragoza",
+   "match": true
+  },
+  {
+   "code": "ME06",
+   "regpat_label": "Colima",
+   "bundle_name": "Colima",
+   "match": true
+  },
+  {
+   "code": "ME07",
+   "regpat_label": "Chiapas",
+   "bundle_name": "Chiapas",
+   "match": true
+  },
+  {
+   "code": "ME08",
+   "regpat_label": "Chihuahua",
+   "bundle_name": "Chihuahua",
+   "match": true
+  },
+  {
+   "code": "ME09",
+   "regpat_label": "Federal District (MX)",
+   "bundle_name": "Ciudad de México",
+   "match": true
+  },
+  {
+   "code": "ME10",
+   "regpat_label": "Durango",
+   "bundle_name": "Durango",
+   "match": true
+  },
+  {
+   "code": "ME11",
+   "regpat_label": "Guanajuato",
+   "bundle_name": "Guanajuato",
+   "match": true
+  },
+  {
+   "code": "ME12",
+   "regpat_label": "Guerrero",
+   "bundle_name": "Guerrero",
+   "match": true
+  },
+  {
+   "code": "ME13",
+   "regpat_label": "Hidalgo",
+   "bundle_name": "Hidalgo",
+   "match": true
+  },
+  {
+   "code": "ME14",
+   "regpat_label": "Jalisco",
+   "bundle_name": "Jalisco",
+   "match": true
+  },
+  {
+   "code": "ME15",
+   "regpat_label": "Mexico",
+   "bundle_name": "México",
+   "match": true
+  },
+  {
+   "code": "ME16",
+   "regpat_label": "Michoacan",
+   "bundle_name": "Michoacán de Ocampo",
+   "match": true
+  },
+  {
+   "code": "ME17",
+   "regpat_label": "Morelos",
+   "bundle_name": "Morelos",
+   "match": true
+  },
+  {
+   "code": "ME18",
+   "regpat_label": "Nayarit",
+   "bundle_name": "Nayarit",
+   "match": true
+  },
+  {
+   "code": "ME19",
+   "regpat_label": "Nuevo Leon",
+   "bundle_name": "Nuevo León",
+   "match": true
+  },
+  {
+   "code": "ME20",
+   "regpat_label": "Oaxaca",
+   "bundle_name": "Oaxaca",
+   "match": true
+  },
+  {
+   "code": "ME21",
+   "regpat_label": "Puebla",
+   "bundle_name": "Puebla",
+   "match": true
+  },
+  {
+   "code": "ME22",
+   "regpat_label": "Queretaro",
+   "bundle_name": "Querétaro",
+   "match": true
+  },
+  {
+   "code": "ME23",
+   "regpat_label": "Quintana Roo",
+   "bundle_name": "Quintana Roo",
+   "match": true
+  },
+  {
+   "code": "ME24",
+   "regpat_label": "San Luis Potosi",
+   "bundle_name": "San Luis Potosí",
+   "match": true
+  },
+  {
+   "code": "ME25",
+   "regpat_label": "Sinaloa",
+   "bundle_name": "Sinaloa",
+   "match": true
+  },
+  {
+   "code": "ME26",
+   "regpat_label": "Sonora",
+   "bundle_name": "Sonora",
+   "match": true
+  },
+  {
+   "code": "ME27",
+   "regpat_label": "Tabasco",
+   "bundle_name": "Tabasco",
+   "match": true
+  },
+  {
+   "code": "ME28",
+   "regpat_label": "Tamaulipas",
+   "bundle_name": "Tamaulipas",
+   "match": true
+  },
+  {
+   "code": "ME29",
+   "regpat_label": "Tlaxcala",
+   "bundle_name": "Tlaxcala",
+   "match": true
+  },
+  {
+   "code": "ME30",
+   "regpat_label": "Veracruz",
+   "bundle_name": "Veracruz de Ignacio de la Llave",
+   "match": true
+  },
+  {
+   "code": "ME31",
+   "regpat_label": "Yucatan",
+   "bundle_name": "Yucatán",
+   "match": true
+  },
+  {
+   "code": "ME32",
+   "regpat_label": "Zacatecas",
+   "bundle_name": "Zacatecas",
+   "match": true
+  }
+ ],
+ "rows": [
+  {
+   "level": "er",
+   "id": "01",
+   "name": "Aguascalientes",
+   "metric": "pct_patents_per_100k",
+   "published": 0.158,
+   "rederived": 0.158,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2019-2023"
+  },
+  {
+   "level": "er",
+   "id": "02",
+   "name": "Baja California",
+   "metric": "pct_patents_per_100k",
+   "published": 0.085,
+   "rederived": 0.085,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2019-2023"
+  },
+  {
+   "level": "er",
+   "id": "03",
+   "name": "Baja California Sur",
+   "metric": "pct_patents_per_100k",
+   "published": 0.01,
+   "rederived": 0.01,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2019-2023"
+  },
+  {
+   "level": "er",
+   "id": "04",
+   "name": "Campeche",
+   "metric": "pct_patents_per_100k",
+   "published": 0.025,
+   "rederived": 0.025,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2019-2023"
+  },
+  {
+   "level": "er",
+   "id": "05",
+   "name": "Coahuila de Zaragoza",
+   "metric": "pct_patents_per_100k",
+   "published": 0.068,
+   "rederived": 0.068,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2019-2023"
+  },
+  {
+   "level": "er",
+   "id": "06",
+   "name": "Colima",
+   "metric": "pct_patents_per_100k",
+   "published": 0.128,
+   "rederived": 0.128,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2019-2023"
+  },
+  {
+   "level": "er",
+   "id": "07",
+   "name": "Chiapas",
+   "metric": "pct_patents_per_100k",
+   "published": 0.011,
+   "rederived": 0.011,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2019-2023"
+  },
+  {
+   "level": "er",
+   "id": "08",
+   "name": "Chihuahua",
+   "metric": "pct_patents_per_100k",
+   "published": 0.104,
+   "rederived": 0.104,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2019-2023"
+  },
+  {
+   "level": "er",
+   "id": "09",
+   "name": "Ciudad de México",
+   "metric": "pct_patents_per_100k",
+   "published": 0.38,
+   "rederived": 0.38,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2019-2023"
+  },
+  {
+   "level": "er",
+   "id": "10",
+   "name": "Durango",
+   "metric": "pct_patents_per_100k",
+   "published": 0.046,
+   "rederived": 0.046,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2019-2023"
+  },
+  {
+   "level": "er",
+   "id": "11",
+   "name": "Guanajuato",
+   "metric": "pct_patents_per_100k",
+   "published": 0.132,
+   "rederived": 0.132,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2019-2023"
+  },
+  {
+   "level": "er",
+   "id": "12",
+   "name": "Guerrero",
+   "metric": "pct_patents_per_100k",
+   "published": 0.0,
+   "rederived": 0.0,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2019-2023"
+  },
+  {
+   "level": "er",
+   "id": "13",
+   "name": "Hidalgo",
+   "metric": "pct_patents_per_100k",
+   "published": 0.023,
+   "rederived": 0.023,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2019-2023"
+  },
+  {
+   "level": "er",
+   "id": "14",
+   "name": "Jalisco",
+   "metric": "pct_patents_per_100k",
+   "published": 0.661,
+   "rederived": 0.661,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2019-2023"
+  },
+  {
+   "level": "er",
+   "id": "15",
+   "name": "México",
+   "metric": "pct_patents_per_100k",
+   "published": 0.069,
+   "rederived": 0.069,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2019-2023"
+  },
+  {
+   "level": "er",
+   "id": "16",
+   "name": "Michoacán de Ocampo",
+   "metric": "pct_patents_per_100k",
+   "published": 0.026,
+   "rederived": 0.026,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2019-2023"
+  },
+  {
+   "level": "er",
+   "id": "17",
+   "name": "Morelos",
+   "metric": "pct_patents_per_100k",
+   "published": 0.089,
+   "rederived": 0.089,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2019-2023"
+  },
+  {
+   "level": "er",
+   "id": "18",
+   "name": "Nayarit",
+   "metric": "pct_patents_per_100k",
+   "published": 0.046,
+   "rederived": 0.046,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2019-2023"
+  },
+  {
+   "level": "er",
+   "id": "19",
+   "name": "Nuevo León",
+   "metric": "pct_patents_per_100k",
+   "published": 0.322,
+   "rederived": 0.322,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2019-2023"
+  },
+  {
+   "level": "er",
+   "id": "20",
+   "name": "Oaxaca",
+   "metric": "pct_patents_per_100k",
+   "published": 0.009,
+   "rederived": 0.009,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2019-2023"
+  },
+  {
+   "level": "er",
+   "id": "21",
+   "name": "Puebla",
+   "metric": "pct_patents_per_100k",
+   "published": 0.094,
+   "rederived": 0.094,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2019-2023"
+  },
+  {
+   "level": "er",
+   "id": "22",
+   "name": "Querétaro",
+   "metric": "pct_patents_per_100k",
+   "published": 0.312,
+   "rederived": 0.312,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2019-2023"
+  },
+  {
+   "level": "er",
+   "id": "23",
+   "name": "Quintana Roo",
+   "metric": "pct_patents_per_100k",
+   "published": 0.054,
+   "rederived": 0.054,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2019-2023"
+  },
+  {
+   "level": "er",
+   "id": "24",
+   "name": "San Luis Potosí",
+   "metric": "pct_patents_per_100k",
+   "published": 0.115,
+   "rederived": 0.115,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2019-2023"
+  },
+  {
+   "level": "er",
+   "id": "25",
+   "name": "Sinaloa",
+   "metric": "pct_patents_per_100k",
+   "published": 0.138,
+   "rederived": 0.138,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2019-2023"
+  },
+  {
+   "level": "er",
+   "id": "26",
+   "name": "Sonora",
+   "metric": "pct_patents_per_100k",
+   "published": 0.092,
+   "rederived": 0.092,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2019-2023"
+  },
+  {
+   "level": "er",
+   "id": "27",
+   "name": "Tabasco",
+   "metric": "pct_patents_per_100k",
+   "published": 0.089,
+   "rederived": 0.089,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2019-2023"
+  },
+  {
+   "level": "er",
+   "id": "28",
+   "name": "Tamaulipas",
+   "metric": "pct_patents_per_100k",
+   "published": 0.024,
+   "rederived": 0.024,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2019-2023"
+  },
+  {
+   "level": "er",
+   "id": "29",
+   "name": "Tlaxcala",
+   "metric": "pct_patents_per_100k",
+   "published": 0.15,
+   "rederived": 0.15,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2019-2023"
+  },
+  {
+   "level": "er",
+   "id": "30",
+   "name": "Veracruz de Ignacio de la Llave",
+   "metric": "pct_patents_per_100k",
+   "published": 0.029,
+   "rederived": 0.029,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2019-2023"
+  },
+  {
+   "level": "er",
+   "id": "31",
+   "name": "Yucatán",
+   "metric": "pct_patents_per_100k",
+   "published": 0.083,
+   "rederived": 0.083,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2019-2023"
+  },
+  {
+   "level": "er",
+   "id": "32",
+   "name": "Zacatecas",
+   "metric": "pct_patents_per_100k",
+   "published": 0.0,
+   "rederived": 0.0,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2019-2023"
+  },
+  {
+   "level": "er",
+   "id": "01",
+   "name": "Aguascalientes",
+   "metric": "epo_patents_per_100k",
+   "published": 0.128,
+   "rederived": 0.128,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2018-2022"
+  },
+  {
+   "level": "er",
+   "id": "02",
+   "name": "Baja California",
+   "metric": "epo_patents_per_100k",
+   "published": 0.065,
+   "rederived": 0.065,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2018-2022"
+  },
+  {
+   "level": "er",
+   "id": "03",
+   "name": "Baja California Sur",
+   "metric": "epo_patents_per_100k",
+   "published": 0.01,
+   "rederived": 0.01,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2018-2022"
+  },
+  {
+   "level": "er",
+   "id": "04",
+   "name": "Campeche",
+   "metric": "epo_patents_per_100k",
+   "published": 0.0,
+   "rederived": 0.0,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2018-2022"
+  },
+  {
+   "level": "er",
+   "id": "05",
+   "name": "Coahuila de Zaragoza",
+   "metric": "epo_patents_per_100k",
+   "published": 0.042,
+   "rederived": 0.042,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2018-2022"
+  },
+  {
+   "level": "er",
+   "id": "06",
+   "name": "Colima",
+   "metric": "epo_patents_per_100k",
+   "published": 0.0,
+   "rederived": 0.0,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2018-2022"
+  },
+  {
+   "level": "er",
+   "id": "07",
+   "name": "Chiapas",
+   "metric": "epo_patents_per_100k",
+   "published": 0.009,
+   "rederived": 0.009,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2018-2022"
+  },
+  {
+   "level": "er",
+   "id": "08",
+   "name": "Chihuahua",
+   "metric": "epo_patents_per_100k",
+   "published": 0.117,
+   "rederived": 0.117,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2018-2022"
+  },
+  {
+   "level": "er",
+   "id": "09",
+   "name": "Ciudad de México",
+   "metric": "epo_patents_per_100k",
+   "published": 0.166,
+   "rederived": 0.166,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2018-2022"
+  },
+  {
+   "level": "er",
+   "id": "10",
+   "name": "Durango",
+   "metric": "epo_patents_per_100k",
+   "published": 0.011,
+   "rederived": 0.011,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2018-2022"
+  },
+  {
+   "level": "er",
+   "id": "11",
+   "name": "Guanajuato",
+   "metric": "epo_patents_per_100k",
+   "published": 0.035,
+   "rederived": 0.035,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2018-2022"
+  },
+  {
+   "level": "er",
+   "id": "12",
+   "name": "Guerrero",
+   "metric": "epo_patents_per_100k",
+   "published": 0.0,
+   "rederived": 0.0,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2018-2022"
+  },
+  {
+   "level": "er",
+   "id": "13",
+   "name": "Hidalgo",
+   "metric": "epo_patents_per_100k",
+   "published": 0.013,
+   "rederived": 0.013,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2018-2022"
+  },
+  {
+   "level": "er",
+   "id": "14",
+   "name": "Jalisco",
+   "metric": "epo_patents_per_100k",
+   "published": 0.126,
+   "rederived": 0.126,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2018-2022"
+  },
+  {
+   "level": "er",
+   "id": "15",
+   "name": "México",
+   "metric": "epo_patents_per_100k",
+   "published": 0.032,
+   "rederived": 0.032,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2018-2022"
+  },
+  {
+   "level": "er",
+   "id": "16",
+   "name": "Michoacán de Ocampo",
+   "metric": "epo_patents_per_100k",
+   "published": 0.014,
+   "rederived": 0.014,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2018-2022"
+  },
+  {
+   "level": "er",
+   "id": "17",
+   "name": "Morelos",
+   "metric": "epo_patents_per_100k",
+   "published": 0.029,
+   "rederived": 0.029,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2018-2022"
+  },
+  {
+   "level": "er",
+   "id": "18",
+   "name": "Nayarit",
+   "metric": "epo_patents_per_100k",
+   "published": 0.008,
+   "rederived": 0.008,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2018-2022"
+  },
+  {
+   "level": "er",
+   "id": "19",
+   "name": "Nuevo León",
+   "metric": "epo_patents_per_100k",
+   "published": 0.149,
+   "rederived": 0.149,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2018-2022"
+  },
+  {
+   "level": "er",
+   "id": "20",
+   "name": "Oaxaca",
+   "metric": "epo_patents_per_100k",
+   "published": 0.001,
+   "rederived": 0.001,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2018-2022"
+  },
+  {
+   "level": "er",
+   "id": "21",
+   "name": "Puebla",
+   "metric": "epo_patents_per_100k",
+   "published": 0.049,
+   "rederived": 0.049,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2018-2022"
+  },
+  {
+   "level": "er",
+   "id": "22",
+   "name": "Querétaro",
+   "metric": "epo_patents_per_100k",
+   "published": 0.292,
+   "rederived": 0.292,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2018-2022"
+  },
+  {
+   "level": "er",
+   "id": "23",
+   "name": "Quintana Roo",
+   "metric": "epo_patents_per_100k",
+   "published": 0.013,
+   "rederived": 0.013,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2018-2022"
+  },
+  {
+   "level": "er",
+   "id": "24",
+   "name": "San Luis Potosí",
+   "metric": "epo_patents_per_100k",
+   "published": 0.055,
+   "rederived": 0.055,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2018-2022"
+  },
+  {
+   "level": "er",
+   "id": "25",
+   "name": "Sinaloa",
+   "metric": "epo_patents_per_100k",
+   "published": 0.006,
+   "rederived": 0.006,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2018-2022"
+  },
+  {
+   "level": "er",
+   "id": "26",
+   "name": "Sonora",
+   "metric": "epo_patents_per_100k",
+   "published": 0.016,
+   "rederived": 0.016,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2018-2022"
+  },
+  {
+   "level": "er",
+   "id": "27",
+   "name": "Tabasco",
+   "metric": "epo_patents_per_100k",
+   "published": 0.008,
+   "rederived": 0.008,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2018-2022"
+  },
+  {
+   "level": "er",
+   "id": "28",
+   "name": "Tamaulipas",
+   "metric": "epo_patents_per_100k",
+   "published": 0.042,
+   "rederived": 0.042,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2018-2022"
+  },
+  {
+   "level": "er",
+   "id": "29",
+   "name": "Tlaxcala",
+   "metric": "epo_patents_per_100k",
+   "published": 0.047,
+   "rederived": 0.047,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2018-2022"
+  },
+  {
+   "level": "er",
+   "id": "30",
+   "name": "Veracruz de Ignacio de la Llave",
+   "metric": "epo_patents_per_100k",
+   "published": 0.014,
+   "rederived": 0.014,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2018-2022"
+  },
+  {
+   "level": "er",
+   "id": "31",
+   "name": "Yucatán",
+   "metric": "epo_patents_per_100k",
+   "published": 0.054,
+   "rederived": 0.054,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2018-2022"
+  },
+  {
+   "level": "er",
+   "id": "32",
+   "name": "Zacatecas",
+   "metric": "epo_patents_per_100k",
+   "published": 0.0,
+   "rederived": 0.0,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2018-2022"
+  },
+  {
+   "level": "er",
+   "id": "01",
+   "name": "Aguascalientes",
+   "metric": "research_chairs",
+   "published": 444,
+   "rederived": 444,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "01",
+   "name": "Aguascalientes",
+   "metric": "research_chairs_per_100k",
+   "published": 28.32,
+   "rederived": 28.32,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "02",
+   "name": "Baja California",
+   "metric": "research_chairs",
+   "published": 1682,
+   "rederived": 1682,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "02",
+   "name": "Baja California",
+   "metric": "research_chairs_per_100k",
+   "published": 40.15,
+   "rederived": 40.15,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "03",
+   "name": "Baja California Sur",
+   "metric": "research_chairs",
+   "published": 374,
+   "rederived": 374,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "03",
+   "name": "Baja California Sur",
+   "metric": "research_chairs_per_100k",
+   "published": 40.58,
+   "rederived": 40.58,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "04",
+   "name": "Campeche",
+   "metric": "research_chairs",
+   "published": 363,
+   "rederived": 363,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "04",
+   "name": "Campeche",
+   "metric": "research_chairs_per_100k",
+   "published": 37.73,
+   "rederived": 37.73,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "05",
+   "name": "Coahuila de Zaragoza",
+   "metric": "research_chairs",
+   "published": 911,
+   "rederived": 911,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "05",
+   "name": "Coahuila de Zaragoza",
+   "metric": "research_chairs_per_100k",
+   "published": 26.48,
+   "rederived": 26.48,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "06",
+   "name": "Colima",
+   "metric": "research_chairs",
+   "published": 401,
+   "rederived": 401,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "06",
+   "name": "Colima",
+   "metric": "research_chairs_per_100k",
+   "published": 51.97,
+   "rederived": 51.97,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "07",
+   "name": "Chiapas",
+   "metric": "research_chairs",
+   "published": 776,
+   "rederived": 776,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "07",
+   "name": "Chiapas",
+   "metric": "research_chairs_per_100k",
+   "published": 12.55,
+   "rederived": 12.55,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "08",
+   "name": "Chihuahua",
+   "metric": "research_chairs",
+   "published": 1126,
+   "rederived": 1126,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "08",
+   "name": "Chihuahua",
+   "metric": "research_chairs_per_100k",
+   "published": 27.55,
+   "rederived": 27.55,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "09",
+   "name": "Ciudad de México",
+   "metric": "research_chairs",
+   "published": 11490,
+   "rederived": 11490,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "09",
+   "name": "Ciudad de México",
+   "metric": "research_chairs_per_100k",
+   "published": 125.44,
+   "rederived": 125.44,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "10",
+   "name": "Durango",
+   "metric": "research_chairs",
+   "published": 439,
+   "rederived": 439,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "10",
+   "name": "Durango",
+   "metric": "research_chairs_per_100k",
+   "published": 22.63,
+   "rederived": 22.63,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "11",
+   "name": "Guanajuato",
+   "metric": "research_chairs",
+   "published": 1506,
+   "rederived": 1506,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "11",
+   "name": "Guanajuato",
+   "metric": "research_chairs_per_100k",
+   "published": 22.85,
+   "rederived": 22.85,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "12",
+   "name": "Guerrero",
+   "metric": "research_chairs",
+   "published": 460,
+   "rederived": 460,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "12",
+   "name": "Guerrero",
+   "metric": "research_chairs_per_100k",
+   "published": 12.76,
+   "rederived": 12.76,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "13",
+   "name": "Hidalgo",
+   "metric": "research_chairs",
+   "published": 932,
+   "rederived": 932,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "13",
+   "name": "Hidalgo",
+   "metric": "research_chairs_per_100k",
+   "published": 27.95,
+   "rederived": 27.95,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "14",
+   "name": "Jalisco",
+   "metric": "research_chairs",
+   "published": 3104,
+   "rederived": 3104,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "14",
+   "name": "Jalisco",
+   "metric": "research_chairs_per_100k",
+   "published": 34.56,
+   "rederived": 34.56,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "15",
+   "name": "México",
+   "metric": "research_chairs",
+   "published": 2956,
+   "rederived": 2956,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "15",
+   "name": "México",
+   "metric": "research_chairs_per_100k",
+   "published": 16.59,
+   "rederived": 16.59,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "16",
+   "name": "Michoacán de Ocampo",
+   "metric": "research_chairs",
+   "published": 1317,
+   "rederived": 1317,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "16",
+   "name": "Michoacán de Ocampo",
+   "metric": "research_chairs_per_100k",
+   "published": 25.88,
+   "rederived": 25.88,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "17",
+   "name": "Morelos",
+   "metric": "research_chairs",
+   "published": 1456,
+   "rederived": 1456,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "17",
+   "name": "Morelos",
+   "metric": "research_chairs_per_100k",
+   "published": 70.42,
+   "rederived": 70.42,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "18",
+   "name": "Nayarit",
+   "metric": "research_chairs",
+   "published": 297,
+   "rederived": 297,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "18",
+   "name": "Nayarit",
+   "metric": "research_chairs_per_100k",
+   "published": 22.19,
+   "rederived": 22.19,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "19",
+   "name": "Nuevo León",
+   "metric": "research_chairs",
+   "published": 2108,
+   "rederived": 2108,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "19",
+   "name": "Nuevo León",
+   "metric": "research_chairs_per_100k",
+   "published": 32.35,
+   "rederived": 32.35,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "20",
+   "name": "Oaxaca",
+   "metric": "research_chairs",
+   "published": 697,
+   "rederived": 697,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "20",
+   "name": "Oaxaca",
+   "metric": "research_chairs_per_100k",
+   "published": 15.95,
+   "rederived": 15.95,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "21",
+   "name": "Puebla",
+   "metric": "research_chairs",
+   "published": 1950,
+   "rederived": 1950,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "21",
+   "name": "Puebla",
+   "metric": "research_chairs_per_100k",
+   "published": 27.28,
+   "rederived": 27.28,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "22",
+   "name": "Querétaro",
+   "metric": "research_chairs",
+   "published": 1294,
+   "rederived": 1294,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "22",
+   "name": "Querétaro",
+   "metric": "research_chairs_per_100k",
+   "published": 47.91,
+   "rederived": 47.91,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "23",
+   "name": "Quintana Roo",
+   "metric": "research_chairs",
+   "published": 292,
+   "rederived": 292,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "23",
+   "name": "Quintana Roo",
+   "metric": "research_chairs_per_100k",
+   "published": 13.64,
+   "rederived": 13.64,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "24",
+   "name": "San Luis Potosí",
+   "metric": "research_chairs",
+   "published": 1090,
+   "rederived": 1090,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "24",
+   "name": "San Luis Potosí",
+   "metric": "research_chairs_per_100k",
+   "published": 36.3,
+   "rederived": 36.3,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "25",
+   "name": "Sinaloa",
+   "metric": "research_chairs",
+   "published": 1137,
+   "rederived": 1137,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "25",
+   "name": "Sinaloa",
+   "metric": "research_chairs_per_100k",
+   "published": 35.44,
+   "rederived": 35.44,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "26",
+   "name": "Sonora",
+   "metric": "research_chairs",
+   "published": 1326,
+   "rederived": 1326,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "26",
+   "name": "Sonora",
+   "metric": "research_chairs_per_100k",
+   "published": 41.85,
+   "rederived": 41.85,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "27",
+   "name": "Tabasco",
+   "metric": "research_chairs",
+   "published": 602,
+   "rederived": 602,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "27",
+   "name": "Tabasco",
+   "metric": "research_chairs_per_100k",
+   "published": 24.35,
+   "rederived": 24.35,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "28",
+   "name": "Tamaulipas",
+   "metric": "research_chairs",
+   "published": 713,
+   "rederived": 713,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "28",
+   "name": "Tamaulipas",
+   "metric": "research_chairs_per_100k",
+   "published": 18.88,
+   "rederived": 18.88,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "29",
+   "name": "Tlaxcala",
+   "metric": "research_chairs",
+   "published": 349,
+   "rederived": 349,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "29",
+   "name": "Tlaxcala",
+   "metric": "research_chairs_per_100k",
+   "published": 23.83,
+   "rederived": 23.83,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "30",
+   "name": "Veracruz de Ignacio de la Llave",
+   "metric": "research_chairs",
+   "published": 1889,
+   "rederived": 1889,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "30",
+   "name": "Veracruz de Ignacio de la Llave",
+   "metric": "research_chairs_per_100k",
+   "published": 23.29,
+   "rederived": 23.29,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "31",
+   "name": "Yucatán",
+   "metric": "research_chairs",
+   "published": 1112,
+   "rederived": 1112,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "31",
+   "name": "Yucatán",
+   "metric": "research_chairs_per_100k",
+   "published": 43.74,
+   "rederived": 43.74,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "32",
+   "name": "Zacatecas",
+   "metric": "research_chairs",
+   "published": 730,
+   "rederived": 730,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  },
+  {
+   "level": "er",
+   "id": "32",
+   "name": "Zacatecas",
+   "metric": "research_chairs_per_100k",
+   "published": 42.27,
+   "rederived": 42.27,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2026 (first semester)"
+  }
+ ],
+ "derived": {
+  "01": {
+   "pct": {
+    "annual_mean_fractional": 2.333333333333333,
+    "mean_pop": 1473399.6,
+    "per_100k": 0.158,
+    "window_rows": 24
+   },
+   "epo": {
+    "annual_mean_fractional": 1.8666666666666665,
+    "mean_pop": 1453832.4,
+    "per_100k": 0.128,
+    "window_rows": 10
+   },
+   "snii": {
+    "count": 444,
+    "pop2026": 1567559.0,
+    "per_100k": 28.32
+   }
+  },
+  "02": {
+   "pct": {
+    "annual_mean_fractional": 3.3133333333333335,
+    "mean_pop": 3890995.0,
+    "per_100k": 0.085,
+    "window_rows": 30
+   },
+   "epo": {
+    "annual_mean_fractional": 2.493333333333333,
+    "mean_pop": 3823779.8,
+    "per_100k": 0.065,
+    "window_rows": 37
+   },
+   "snii": {
+    "count": 1682,
+    "pop2026": 4189285.0,
+    "per_100k": 40.15
+   }
+  },
+  "03": {
+   "pct": {
+    "annual_mean_fractional": 0.08,
+    "mean_pop": 832335.6,
+    "per_100k": 0.01,
+    "window_rows": 2
+   },
+   "epo": {
+    "annual_mean_fractional": 0.08,
+    "mean_pop": 814865.6,
+    "per_100k": 0.01,
+    "window_rows": 2
+   },
+   "snii": {
+    "count": 374,
+    "pop2026": 921734.0,
+    "per_100k": 40.58
+   }
+  },
+  "04": {
+   "pct": {
+    "annual_mean_fractional": 0.2333333333333334,
+    "mean_pop": 942557.8,
+    "per_100k": 0.025,
+    "window_rows": 2
+   },
+   "epo": {
+    "annual_mean_fractional": 0.0,
+    "mean_pop": 938963.6,
+    "per_100k": 0.0,
+    "window_rows": 0
+   },
+   "snii": {
+    "count": 363,
+    "pop2026": 962014.0,
+    "per_100k": 37.73
+   }
+  },
+  "05": {
+   "pct": {
+    "annual_mean_fractional": 2.196666666666668,
+    "mean_pop": 3236566.6,
+    "per_100k": 0.068,
+    "window_rows": 37
+   },
+   "epo": {
+    "annual_mean_fractional": 1.3292857142857142,
+    "mean_pop": 3198440.4,
+    "per_100k": 0.042,
+    "window_rows": 25
+   },
+   "snii": {
+    "count": 911,
+    "pop2026": 3440385.0,
+    "per_100k": 26.48
+   }
+  },
+  "06": {
+   "pct": {
+    "annual_mean_fractional": 0.9583333333333334,
+    "mean_pop": 748843.8,
+    "per_100k": 0.128,
+    "window_rows": 8
+   },
+   "epo": {
+    "annual_mean_fractional": 0.0,
+    "mean_pop": 744711.4,
+    "per_100k": 0.0,
+    "window_rows": 0
+   },
+   "snii": {
+    "count": 401,
+    "pop2026": 771538.0,
+    "per_100k": 51.97
+   }
+  },
+  "07": {
+   "pct": {
+    "annual_mean_fractional": 0.6399999999999998,
+    "mean_pop": 5791645.2,
+    "per_100k": 0.011,
+    "window_rows": 7
+   },
+   "epo": {
+    "annual_mean_fractional": 0.5233333333333334,
+    "mean_pop": 5718964.0,
+    "per_100k": 0.009,
+    "window_rows": 9
+   },
+   "snii": {
+    "count": 776,
+    "pop2026": 6185469.0,
+    "per_100k": 12.55
+   }
+  },
+  "08": {
+   "pct": {
+    "annual_mean_fractional": 4.008571428571428,
+    "mean_pop": 3857204.6,
+    "per_100k": 0.104,
+    "window_rows": 64
+   },
+   "epo": {
+    "annual_mean_fractional": 4.457460317460318,
+    "mean_pop": 3814700.2,
+    "per_100k": 0.117,
+    "window_rows": 67
+   },
+   "snii": {
+    "count": 1126,
+    "pop2026": 4087306.0,
+    "per_100k": 27.55
+   }
+  },
+  "09": {
+   "pct": {
+    "annual_mean_fractional": 35.25111111111111,
+    "mean_pop": 9281518.8,
+    "per_100k": 0.38,
+    "window_rows": 475
+   },
+   "epo": {
+    "annual_mean_fractional": 15.469134199134194,
+    "mean_pop": 9296445.0,
+    "per_100k": 0.166,
+    "window_rows": 227
+   },
+   "snii": {
+    "count": 11490,
+    "pop2026": 9159966.0,
+    "per_100k": 125.44
+   }
+  },
+  "10": {
+   "pct": {
+    "annual_mean_fractional": 0.8666666666666659,
+    "mean_pop": 1871681.8,
+    "per_100k": 0.046,
+    "window_rows": 12
+   },
+   "epo": {
+    "annual_mean_fractional": 0.1999999999999998,
+    "mean_pop": 1858493.2,
+    "per_100k": 0.011,
+    "window_rows": 3
+   },
+   "snii": {
+    "count": 439,
+    "pop2026": 1939482.0,
+    "per_100k": 22.63
+   }
+  },
+  "11": {
+   "pct": {
+    "annual_mean_fractional": 8.346666666666666,
+    "mean_pop": 6314520.6,
+    "per_100k": 0.132,
+    "window_rows": 108
+   },
+   "epo": {
+    "annual_mean_fractional": 2.166666666666666,
+    "mean_pop": 6261392.2,
+    "per_100k": 0.035,
+    "window_rows": 30
+   },
+   "snii": {
+    "count": 1506,
+    "pop2026": 6590749.0,
+    "per_100k": 22.85
+   }
+  },
+  "12": {
+   "pct": {
+    "annual_mean_fractional": 0.0,
+    "mean_pop": 3601395.0,
+    "per_100k": 0.0,
+    "window_rows": 0
+   },
+   "epo": {
+    "annual_mean_fractional": 0.0,
+    "mean_pop": 3602790.6,
+    "per_100k": 0.0,
+    "window_rows": 0
+   },
+   "snii": {
+    "count": 460,
+    "pop2026": 3606296.0,
+    "per_100k": 12.76
+   }
+  },
+  "13": {
+   "pct": {
+    "annual_mean_fractional": 0.7149999999999999,
+    "mean_pop": 3160274.4,
+    "per_100k": 0.023,
+    "window_rows": 10
+   },
+   "epo": {
+    "annual_mean_fractional": 0.395,
+    "mean_pop": 3125423.8,
+    "per_100k": 0.013,
+    "window_rows": 5
+   },
+   "snii": {
+    "count": 932,
+    "pop2026": 3334060.0,
+    "per_100k": 27.95
+   }
+  },
+  "14": {
+   "pct": {
+    "annual_mean_fractional": 56.663830385301026,
+    "mean_pop": 8577598.6,
+    "per_100k": 0.661,
+    "window_rows": 800
+   },
+   "epo": {
+    "annual_mean_fractional": 10.735331106801691,
+    "mean_pop": 8495617.4,
+    "per_100k": 0.126,
+    "window_rows": 179
+   },
+   "snii": {
+    "count": 3104,
+    "pop2026": 8982027.0,
+    "per_100k": 34.56
+   }
+  },
+  "15": {
+   "pct": {
+    "annual_mean_fractional": 11.980714285714283,
+    "mean_pop": 17310044.0,
+    "per_100k": 0.069,
+    "window_rows": 167
+   },
+   "epo": {
+    "annual_mean_fractional": 5.541880341880342,
+    "mean_pop": 17210946.6,
+    "per_100k": 0.032,
+    "window_rows": 98
+   },
+   "snii": {
+    "count": 2956,
+    "pop2026": 17822420.0,
+    "per_100k": 16.59
+   }
+  },
+  "16": {
+   "pct": {
+    "annual_mean_fractional": 1.25,
+    "mean_pop": 4868664.6,
+    "per_100k": 0.026,
+    "window_rows": 14
+   },
+   "epo": {
+    "annual_mean_fractional": 0.6922222222222222,
+    "mean_pop": 4832420.8,
+    "per_100k": 0.014,
+    "window_rows": 9
+   },
+   "snii": {
+    "count": 1317,
+    "pop2026": 5089383.0,
+    "per_100k": 25.88
+   }
+  },
+  "17": {
+   "pct": {
+    "annual_mean_fractional": 1.7877777777777777,
+    "mean_pop": 2010372.8,
+    "per_100k": 0.089,
+    "window_rows": 25
+   },
+   "epo": {
+    "annual_mean_fractional": 0.583333333333333,
+    "mean_pop": 2000282.4,
+    "per_100k": 0.029,
+    "window_rows": 9
+   },
+   "snii": {
+    "count": 1456,
+    "pop2026": 2067472.0,
+    "per_100k": 70.42
+   }
+  },
+  "18": {
+   "pct": {
+    "annual_mean_fractional": 0.5822222222222225,
+    "mean_pop": 1266252.0,
+    "per_100k": 0.046,
+    "window_rows": 27
+   },
+   "epo": {
+    "annual_mean_fractional": 0.1,
+    "mean_pop": 1253438.8,
+    "per_100k": 0.008,
+    "window_rows": 1
+   },
+   "snii": {
+    "count": 297,
+    "pop2026": 1338499.0,
+    "per_100k": 22.19
+   }
+  },
+  "19": {
+   "pct": {
+    "annual_mean_fractional": 19.342857142857138,
+    "mean_pop": 5998586.2,
+    "per_100k": 0.322,
+    "window_rows": 255
+   },
+   "epo": {
+    "annual_mean_fractional": 8.747705627705628,
+    "mean_pop": 5889587.4,
+    "per_100k": 0.149,
+    "window_rows": 120
+   },
+   "snii": {
+    "count": 2108,
+    "pop2026": 6516202.0,
+    "per_100k": 32.35
+   }
+  },
+  "20": {
+   "pct": {
+    "annual_mean_fractional": 0.3983333333333334,
+    "mean_pop": 4225464.0,
+    "per_100k": 0.009,
+    "window_rows": 5
+   },
+   "epo": {
+    "annual_mean_fractional": 0.04,
+    "mean_pop": 4200380.0,
+    "per_100k": 0.001,
+    "window_rows": 1
+   },
+   "snii": {
+    "count": 697,
+    "pop2026": 4368997.0,
+    "per_100k": 15.95
+   }
+  },
+  "21": {
+   "pct": {
+    "annual_mean_fractional": 6.334920634920634,
+    "mean_pop": 6766635.2,
+    "per_100k": 0.094,
+    "window_rows": 87
+   },
+   "epo": {
+    "annual_mean_fractional": 3.272005772005772,
+    "mean_pop": 6696881.8,
+    "per_100k": 0.049,
+    "window_rows": 39
+   },
+   "snii": {
+    "count": 1950,
+    "pop2026": 7149139.0,
+    "per_100k": 27.28
+   }
+  },
+  "22": {
+   "pct": {
+    "annual_mean_fractional": 7.6719841269841265,
+    "mean_pop": 2462655.4,
+    "per_100k": 0.312,
+    "window_rows": 105
+   },
+   "epo": {
+    "annual_mean_fractional": 7.041760461760461,
+    "mean_pop": 2410871.0,
+    "per_100k": 0.292,
+    "window_rows": 134
+   },
+   "snii": {
+    "count": 1294,
+    "pop2026": 2700978.0,
+    "per_100k": 47.91
+   }
+  },
+  "23": {
+   "pct": {
+    "annual_mean_fractional": 1.05,
+    "mean_pop": 1934638.2,
+    "per_100k": 0.054,
+    "window_rows": 6
+   },
+   "epo": {
+    "annual_mean_fractional": 0.25,
+    "mean_pop": 1884128.4,
+    "per_100k": 0.013,
+    "window_rows": 2
+   },
+   "snii": {
+    "count": 292,
+    "pop2026": 2141082.0,
+    "per_100k": 13.64
+   }
+  },
+  "24": {
+   "pct": {
+    "annual_mean_fractional": 3.315,
+    "mean_pop": 2890007.6,
+    "per_100k": 0.115,
+    "window_rows": 50
+   },
+   "epo": {
+    "annual_mean_fractional": 1.5650000000000004,
+    "mean_pop": 2871237.4,
+    "per_100k": 0.055,
+    "window_rows": 29
+   },
+   "snii": {
+    "count": 1090,
+    "pop2026": 3002651.0,
+    "per_100k": 36.3
+   }
+  },
+  "25": {
+   "pct": {
+    "annual_mean_fractional": 4.29,
+    "mean_pop": 3100854.2,
+    "per_100k": 0.138,
+    "window_rows": 25
+   },
+   "epo": {
+    "annual_mean_fractional": 0.2,
+    "mean_pop": 3083323.2,
+    "per_100k": 0.006,
+    "window_rows": 1
+   },
+   "snii": {
+    "count": 1137,
+    "pop2026": 3208039.0,
+    "per_100k": 35.44
+   }
+  },
+  "26": {
+   "pct": {
+    "annual_mean_fractional": 2.8,
+    "mean_pop": 3028205.8,
+    "per_100k": 0.092,
+    "window_rows": 24
+   },
+   "epo": {
+    "annual_mean_fractional": 0.4738095238095238,
+    "mean_pop": 3004015.6,
+    "per_100k": 0.016,
+    "window_rows": 8
+   },
+   "snii": {
+    "count": 1326,
+    "pop2026": 3168624.0,
+    "per_100k": 41.85
+   }
+  },
+  "27": {
+   "pct": {
+    "annual_mean_fractional": 2.173333333333333,
+    "mean_pop": 2445271.6,
+    "per_100k": 0.089,
+    "window_rows": 15
+   },
+   "epo": {
+    "annual_mean_fractional": 0.2,
+    "mean_pop": 2443179.2,
+    "per_100k": 0.008,
+    "window_rows": 1
+   },
+   "snii": {
+    "count": 602,
+    "pop2026": 2472668.0,
+    "per_100k": 24.35
+   }
+  },
+  "28": {
+   "pct": {
+    "annual_mean_fractional": 0.8696825396825398,
+    "mean_pop": 3626231.2,
+    "per_100k": 0.024,
+    "window_rows": 19
+   },
+   "epo": {
+    "annual_mean_fractional": 1.5294444444444446,
+    "mean_pop": 3600385.4,
+    "per_100k": 0.042,
+    "window_rows": 36
+   },
+   "snii": {
+    "count": 713,
+    "pop2026": 3777472.0,
+    "per_100k": 18.88
+   }
+  },
+  "29": {
+   "pct": {
+    "annual_mean_fractional": 2.0733333333333333,
+    "mean_pop": 1383339.6,
+    "per_100k": 0.15,
+    "window_rows": 25
+   },
+   "epo": {
+    "annual_mean_fractional": 0.65,
+    "mean_pop": 1369764.8,
+    "per_100k": 0.047,
+    "window_rows": 9
+   },
+   "snii": {
+    "count": 349,
+    "pop2026": 1464515.0,
+    "per_100k": 23.83
+   }
+  },
+  "30": {
+   "pct": {
+    "annual_mean_fractional": 2.3566666666666665,
+    "mean_pop": 8153674.0,
+    "per_100k": 0.029,
+    "window_rows": 32
+   },
+   "epo": {
+    "annual_mean_fractional": 1.1366666666666667,
+    "mean_pop": 8168116.8,
+    "per_100k": 0.014,
+    "window_rows": 17
+   },
+   "snii": {
+    "count": 1889,
+    "pop2026": 8111813.0,
+    "per_100k": 23.29
+   }
+  },
+  "31": {
+   "pct": {
+    "annual_mean_fractional": 1.983333333333333,
+    "mean_pop": 2390710.0,
+    "per_100k": 0.083,
+    "window_rows": 19
+   },
+   "epo": {
+    "annual_mean_fractional": 1.2666666666666664,
+    "mean_pop": 2356786.8,
+    "per_100k": 0.054,
+    "window_rows": 14
+   },
+   "snii": {
+    "count": 1112,
+    "pop2026": 2542536.0,
+    "per_100k": 43.74
+   }
+  },
+  "32": {
+   "pct": {
+    "annual_mean_fractional": 0.0,
+    "mean_pop": 1658598.6,
+    "per_100k": 0.0,
+    "window_rows": 0
+   },
+   "epo": {
+    "annual_mean_fractional": 0.0,
+    "mean_pop": 1648674.0,
+    "per_100k": 0.0,
+    "window_rows": 0
+   },
+   "snii": {
+    "count": 730,
+    "pop2026": 1726898.0,
+    "per_100k": 42.27
+   }
+  }
+ },
+ "snii_unmapped": {
+  "Sin Institucion": 2676
+ },
+ "national": {
+  "pct": {
+   "mx_window": 1020.4191519265037,
+   "unplaced_window": 91.08412698412697,
+   "unplaced_share_pct": 8.926148319753151
+  },
+  "epo": {
+   "mx_window": 382.5109129432661,
+   "unplaced_window": 17.477380952380955,
+   "unplaced_share_pct": 4.5691195626027
+  }
+ },
+ "metro_na": {
+  "checks": 368,
+  "fail": []
+ },
+ "published_zeros": [
+  {
+   "level": "er",
+   "id": "12",
+   "name": "Guerrero",
+   "metric": "pct_patents_per_100k",
+   "published": 0.0,
+   "rederived": 0.0,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2019-2023"
+  },
+  {
+   "level": "er",
+   "id": "32",
+   "name": "Zacatecas",
+   "metric": "pct_patents_per_100k",
+   "published": 0.0,
+   "rederived": 0.0,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2019-2023"
+  },
+  {
+   "level": "er",
+   "id": "04",
+   "name": "Campeche",
+   "metric": "epo_patents_per_100k",
+   "published": 0.0,
+   "rederived": 0.0,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2018-2022"
+  },
+  {
+   "level": "er",
+   "id": "06",
+   "name": "Colima",
+   "metric": "epo_patents_per_100k",
+   "published": 0.0,
+   "rederived": 0.0,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2018-2022"
+  },
+  {
+   "level": "er",
+   "id": "12",
+   "name": "Guerrero",
+   "metric": "epo_patents_per_100k",
+   "published": 0.0,
+   "rederived": 0.0,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2018-2022"
+  },
+  {
+   "level": "er",
+   "id": "32",
+   "name": "Zacatecas",
+   "metric": "epo_patents_per_100k",
+   "published": 0.0,
+   "rederived": 0.0,
+   "verdict": "PASS",
+   "status": "ok",
+   "year": "2018-2022"
+  }
+ ],
+ "pr_metric_keys": [
+  "gdp_mmxn",
+  "gdp_per_capita",
+  "gerd_pct_gdp",
+  "mining_share_vab_pct",
+  "population",
+  "vc_per_capita"
+ ],
+ "is_estimated_true": []
+}

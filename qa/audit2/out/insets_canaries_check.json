@@ -1,0 +1,377 @@
+{
+ "centro": {
+  "meta_count": 2759,
+  "rows": 2759,
+  "unique": 2759,
+  "missing_labels": 0,
+  "cd_not_in_pr": 0,
+  "bad_biome": 0,
+  "biome_missing": 0
+ },
+ "bajio": {
+  "meta_count": 2724,
+  "rows": 2724,
+  "unique": 2724,
+  "missing_labels": 0,
+  "cd_not_in_pr": 0,
+  "bad_biome": 0,
+  "biome_missing": 0
+ },
+ "noreste": {
+  "meta_count": 2093,
+  "rows": 2093,
+  "unique": 2093,
+  "missing_labels": 0,
+  "cd_not_in_pr": 0,
+  "bad_biome": 0,
+  "biome_missing": 0
+ },
+ "occidente": {
+  "meta_count": 549,
+  "rows": 549,
+  "unique": 549,
+  "missing_labels": 0,
+  "cd_not_in_pr": 0,
+  "bad_biome": 0,
+  "biome_missing": 0
+ },
+ "canaries": [
+  {
+   "name": "Monterrey",
+   "id": "19.1.01",
+   "n_matches": 1,
+   "type_golden": "ZM",
+   "type_pub": "ZM",
+   "states_golden": [
+    "19"
+   ],
+   "states_pub": [
+    "19"
+   ],
+   "states_pdf": [
+    "19"
+   ],
+   "has_capital_pub": true,
+   "ok": true
+  },
+  {
+   "name": "Guadalajara",
+   "id": "14.1.01",
+   "n_matches": 1,
+   "type_golden": "ZM",
+   "type_pub": "ZM",
+   "states_golden": [
+    "14"
+   ],
+   "states_pub": [
+    "14"
+   ],
+   "states_pdf": [
+    "14"
+   ],
+   "has_capital_pub": true,
+   "ok": true
+  },
+  {
+   "name": "Ciudad de México",
+   "id": "09.1.01",
+   "n_matches": 1,
+   "type_golden": "ZM",
+   "type_pub": "ZM",
+   "states_golden": [
+    "09",
+    "13",
+    "15"
+   ],
+   "states_pub": [
+    "09",
+    "13",
+    "15"
+   ],
+   "states_pdf": [
+    "09",
+    "13",
+    "15"
+   ],
+   "has_capital_pub": true,
+   "ok": true
+  },
+  {
+   "name": "Tijuana",
+   "id": "02.1.01",
+   "n_matches": 1,
+   "type_golden": "ZM",
+   "type_pub": "ZM",
+   "states_golden": [
+    "02"
+   ],
+   "states_pub": [
+    "02"
+   ],
+   "states_pdf": [
+    "02"
+   ],
+   "has_capital_pub": false,
+   "ok": true
+  },
+  {
+   "name": "Mérida",
+   "id": "31.1.01",
+   "n_matches": 1,
+   "type_golden": "ZM",
+   "type_pub": "ZM",
+   "states_golden": [
+    "31"
+   ],
+   "states_pub": [
+    "31"
+   ],
+   "states_pdf": [
+    "31"
+   ],
+   "has_capital_pub": true,
+   "ok": true
+  },
+  {
+   "name": "León",
+   "id": "11.1.02",
+   "n_matches": 1,
+   "type_golden": "ZM",
+   "type_pub": "ZM",
+   "states_golden": [
+    "11"
+   ],
+   "states_pub": [
+    "11"
+   ],
+   "states_pdf": [
+    "11"
+   ],
+   "has_capital_pub": false,
+   "ok": true
+  },
+  {
+   "name": "Puebla-Tlaxcala",
+   "id": "21.1.01",
+   "n_matches": 1,
+   "type_golden": "ZM",
+   "type_pub": "ZM",
+   "states_golden": [
+    "21",
+    "29"
+   ],
+   "states_pub": [
+    "21",
+    "29"
+   ],
+   "states_pdf": [
+    "21",
+    "29"
+   ],
+   "has_capital_pub": true,
+   "ok": true
+  },
+  {
+   "name": "Querétaro",
+   "id": "22.1.01",
+   "n_matches": 1,
+   "type_golden": "ZM",
+   "type_pub": "ZM",
+   "states_golden": [
+    "22"
+   ],
+   "states_pub": [
+    "22"
+   ],
+   "states_pdf": [
+    "22"
+   ],
+   "has_capital_pub": true,
+   "ok": true
+  },
+  {
+   "name": "Hermosillo",
+   "id": "26.2.03",
+   "n_matches": 1,
+   "type_golden": "MM",
+   "type_pub": "MM",
+   "states_golden": [
+    "26"
+   ],
+   "states_pub": [
+    "26"
+   ],
+   "states_pdf": [
+    "26"
+   ],
+   "has_capital_pub": true,
+   "ok": true
+  },
+  {
+   "name": "Juárez",
+   "id": "08.2.03",
+   "n_matches": 1,
+   "type_golden": "MM",
+   "type_pub": "MM",
+   "states_golden": [
+    "08"
+   ],
+   "states_pub": [
+    "08"
+   ],
+   "states_pdf": [
+    "08"
+   ],
+   "has_capital_pub": false,
+   "ok": true
+  },
+  {
+   "name": "Cancún",
+   "id": "23.1.01",
+   "n_matches": 1,
+   "type_golden": "ZM",
+   "type_pub": "ZM",
+   "states_golden": [
+    "23"
+   ],
+   "states_pub": [
+    "23"
+   ],
+   "states_pdf": [
+    "23"
+   ],
+   "has_capital_pub": false,
+   "ok": true
+  },
+  {
+   "name": "Oaxaca",
+   "id": "20.1.01",
+   "n_matches": 1,
+   "type_golden": "ZM",
+   "type_pub": "ZM",
+   "states_golden": [
+    "20"
+   ],
+   "states_pub": [
+    "20"
+   ],
+   "states_pdf": [
+    "20"
+   ],
+   "has_capital_pub": true,
+   "ok": true
+  },
+  {
+   "name": "Tuxtla Gutiérrez",
+   "id": "07.1.02",
+   "n_matches": 1,
+   "type_golden": "ZM",
+   "type_pub": "ZM",
+   "states_golden": [
+    "07"
+   ],
+   "states_pub": [
+    "07"
+   ],
+   "states_pdf": [
+    "07"
+   ],
+   "has_capital_pub": true,
+   "ok": true
+  },
+  {
+   "name": "La Paz",
+   "id": "03.2.01",
+   "n_matches": 1,
+   "type_golden": "MM",
+   "type_pub": "MM",
+   "states_golden": [
+    "03"
+   ],
+   "states_pub": [
+    "03"
+   ],
+   "states_pdf": [
+    "03"
+   ],
+   "has_capital_pub": true,
+   "ok": true
+  },
+  {
+   "name": "La Laguna",
+   "id": "05.1.01",
+   "n_matches": 1,
+   "type_golden": "ZM",
+   "type_pub": "ZM",
+   "states_golden": [
+    "05",
+    "10"
+   ],
+   "states_pub": [
+    "05",
+    "10"
+   ],
+   "states_pdf": [
+    "05",
+    "10"
+   ],
+   "has_capital_pub": false,
+   "ok": true
+  },
+  {
+   "name": "Tampico",
+   "id": "28.1.02",
+   "n_matches": 1,
+   "type_golden": "ZM",
+   "type_pub": "ZM",
+   "states_golden": [
+    "28",
+    "30"
+   ],
+   "states_pub": [
+    "28",
+    "30"
+   ],
+   "states_pdf": [
+    "28",
+    "30"
+   ],
+   "has_capital_pub": false,
+   "ok": true
+  }
+ ],
+ "has_capital_true": [
+  "Aguascalientes 01.1.01",
+  "Campeche 04.2.01",
+  "Chetumal 23.2.02",
+  "Chihuahua 08.1.01",
+  "Chilpancingo 12.1.01",
+  "Ciudad Victoria 28.2.03",
+  "Ciudad de México 09.1.01",
+  "Colima-Villa de Álvarez 06.1.01",
+  "Cuernavaca 17.1.02",
+  "Culiacán 25.2.01",
+  "Durango 10.2.01",
+  "Guadalajara 14.1.01",
+  "Guanajuato 11.2.03",
+  "Hermosillo 26.2.03",
+  "La Paz 03.2.01",
+  "Mexicali 02.2.03",
+  "Monterrey 19.1.01",
+  "Morelia 16.1.02",
+  "Mérida 31.1.01",
+  "Oaxaca 20.1.01",
+  "Pachuca 13.1.01",
+  "Puebla-Tlaxcala 21.1.01",
+  "Querétaro 22.1.01",
+  "Saltillo 05.1.04",
+  "San Luis Potosí 24.1.01",
+  "Tepic 18.1.01",
+  "Tlaxcala-Apizaco 29.1.01",
+  "Toluca 15.1.01",
+  "Tuxtla Gutiérrez 07.1.02",
+  "Villahermosa 27.1.01",
+  "Xalapa 30.1.07",
+  "Zacatecas-Guadalupe 32.1.01"
+ ]
+}

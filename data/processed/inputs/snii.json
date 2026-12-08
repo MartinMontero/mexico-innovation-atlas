@@ -1,0 +1,417 @@
+{
+ "er": {
+  "01": {
+   "num": 444,
+   "year": "2026",
+   "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+   "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed",
+   "by_level": {
+    "1": 248,
+    "2": 57,
+    "3": 9,
+    "C": 130
+   }
+  },
+  "02": {
+   "num": 1682,
+   "year": "2026",
+   "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+   "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed",
+   "by_level": {
+    "1": 878,
+    "2": 244,
+    "3": 83,
+    "C": 453,
+    "E": 24
+   }
+  },
+  "03": {
+   "num": 374,
+   "year": "2026",
+   "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+   "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed",
+   "by_level": {
+    "1": 186,
+    "2": 58,
+    "3": 40,
+    "C": 86,
+    "E": 4
+   }
+  },
+  "04": {
+   "num": 363,
+   "year": "2026",
+   "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+   "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed",
+   "by_level": {
+    "1": 198,
+    "2": 40,
+    "3": 3,
+    "C": 122
+   }
+  },
+  "05": {
+   "num": 911,
+   "year": "2026",
+   "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+   "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed",
+   "by_level": {
+    "1": 534,
+    "2": 122,
+    "3": 30,
+    "C": 221,
+    "E": 4
+   }
+  },
+  "06": {
+   "num": 401,
+   "year": "2026",
+   "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+   "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed",
+   "by_level": {
+    "1": 208,
+    "2": 57,
+    "3": 14,
+    "C": 119,
+    "E": 3
+   }
+  },
+  "07": {
+   "num": 776,
+   "year": "2026",
+   "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+   "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed",
+   "by_level": {
+    "1": 401,
+    "2": 94,
+    "3": 14,
+    "C": 262,
+    "E": 5
+   }
+  },
+  "08": {
+   "num": 1126,
+   "year": "2026",
+   "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+   "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed",
+   "by_level": {
+    "1": 635,
+    "2": 108,
+    "3": 27,
+    "C": 354,
+    "E": 2
+   }
+  },
+  "09": {
+   "num": 11490,
+   "year": "2026",
+   "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+   "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed",
+   "by_level": {
+    "1": 5251,
+    "2": 2305,
+    "3": 1042,
+    "C": 2411,
+    "E": 481
+   }
+  },
+  "10": {
+   "num": 439,
+   "year": "2026",
+   "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+   "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed",
+   "by_level": {
+    "1": 241,
+    "2": 43,
+    "3": 11,
+    "C": 143,
+    "E": 1
+   }
+  },
+  "11": {
+   "num": 1506,
+   "year": "2026",
+   "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+   "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed",
+   "by_level": {
+    "1": 810,
+    "2": 250,
+    "3": 104,
+    "C": 325,
+    "E": 17
+   }
+  },
+  "12": {
+   "num": 460,
+   "year": "2026",
+   "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+   "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed",
+   "by_level": {
+    "1": 250,
+    "2": 32,
+    "3": 5,
+    "C": 173
+   }
+  },
+  "13": {
+   "num": 932,
+   "year": "2026",
+   "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+   "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed",
+   "by_level": {
+    "1": 522,
+    "2": 112,
+    "3": 24,
+    "C": 272,
+    "E": 2
+   }
+  },
+  "14": {
+   "num": 3104,
+   "year": "2026",
+   "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+   "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed",
+   "by_level": {
+    "1": 1715,
+    "2": 417,
+    "3": 101,
+    "C": 852,
+    "E": 19
+   }
+  },
+  "15": {
+   "num": 2956,
+   "year": "2026",
+   "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+   "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed",
+   "by_level": {
+    "1": 1518,
+    "2": 418,
+    "3": 84,
+    "C": 906,
+    "E": 30
+   }
+  },
+  "16": {
+   "num": 1317,
+   "year": "2026",
+   "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+   "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed",
+   "by_level": {
+    "1": 647,
+    "2": 230,
+    "3": 84,
+    "C": 340,
+    "E": 16
+   }
+  },
+  "17": {
+   "num": 1456,
+   "year": "2026",
+   "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+   "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed",
+   "by_level": {
+    "1": 630,
+    "2": 294,
+    "3": 133,
+    "C": 343,
+    "E": 56
+   }
+  },
+  "18": {
+   "num": 297,
+   "year": "2026",
+   "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+   "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed",
+   "by_level": {
+    "1": 159,
+    "2": 29,
+    "3": 8,
+    "C": 100,
+    "E": 1
+   }
+  },
+  "19": {
+   "num": 2108,
+   "year": "2026",
+   "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+   "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed",
+   "by_level": {
+    "1": 1156,
+    "2": 344,
+    "3": 95,
+    "C": 505,
+    "E": 8
+   }
+  },
+  "20": {
+   "num": 697,
+   "year": "2026",
+   "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+   "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed",
+   "by_level": {
+    "1": 394,
+    "2": 73,
+    "3": 11,
+    "C": 217,
+    "E": 2
+   }
+  },
+  "21": {
+   "num": 1950,
+   "year": "2026",
+   "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+   "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed",
+   "by_level": {
+    "1": 1007,
+    "2": 299,
+    "3": 93,
+    "C": 528,
+    "E": 23
+   }
+  },
+  "22": {
+   "num": 1294,
+   "year": "2026",
+   "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+   "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed",
+   "by_level": {
+    "1": 635,
+    "2": 200,
+    "3": 103,
+    "C": 333,
+    "E": 23
+   }
+  },
+  "23": {
+   "num": 292,
+   "year": "2026",
+   "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+   "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed",
+   "by_level": {
+    "1": 151,
+    "2": 44,
+    "3": 8,
+    "C": 83,
+    "E": 6
+   }
+  },
+  "24": {
+   "num": 1090,
+   "year": "2026",
+   "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+   "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed",
+   "by_level": {
+    "1": 569,
+    "2": 193,
+    "3": 64,
+    "C": 246,
+    "E": 18
+   }
+  },
+  "25": {
+   "num": 1137,
+   "year": "2026",
+   "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+   "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed",
+   "by_level": {
+    "1": 544,
+    "2": 119,
+    "3": 26,
+    "C": 443,
+    "E": 5
+   }
+  },
+  "26": {
+   "num": 1326,
+   "year": "2026",
+   "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+   "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed",
+   "by_level": {
+    "1": 708,
+    "2": 187,
+    "3": 50,
+    "C": 371,
+    "E": 10
+   }
+  },
+  "27": {
+   "num": 602,
+   "year": "2026",
+   "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+   "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed",
+   "by_level": {
+    "1": 328,
+    "2": 54,
+    "3": 4,
+    "C": 215,
+    "E": 1
+   }
+  },
+  "28": {
+   "num": 713,
+   "year": "2026",
+   "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+   "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed",
+   "by_level": {
+    "1": 391,
+    "2": 61,
+    "3": 16,
+    "C": 244,
+    "E": 1
+   }
+  },
+  "29": {
+   "num": 349,
+   "year": "2026",
+   "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+   "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed",
+   "by_level": {
+    "1": 184,
+    "2": 43,
+    "3": 15,
+    "C": 105,
+    "E": 2
+   }
+  },
+  "30": {
+   "num": 1889,
+   "year": "2026",
+   "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+   "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed",
+   "by_level": {
+    "1": 943,
+    "2": 231,
+    "3": 61,
+    "C": 639,
+    "E": 15
+   }
+  },
+  "31": {
+   "num": 1112,
+   "year": "2026",
+   "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+   "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed",
+   "by_level": {
+    "1": 574,
+    "2": 198,
+    "3": 69,
+    "C": 257,
+    "E": 14
+   }
+  },
+  "32": {
+   "num": 730,
+   "year": "2026",
+   "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
+   "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed",
+   "by_level": {
+    "1": 377,
+    "2": 51,
+    "3": 13,
+    "C": 286,
+    "E": 3
+   }
+  }
+ }
+}

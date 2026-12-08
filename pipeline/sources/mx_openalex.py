@@ -92,12 +92,20 @@ def works_2021_2025(i):
     return sum(c.get("works_count", 0) for c in i.get("counts_by_year", []) if 2021 <= c["year"] <= 2025)
 
 
+# Audit m7: OpenAlex has no table ids; name the endpoint and query each file comes from (CLAUDE.md rule 1).
+TABLE_IDS = {
+    "openalex/institutions_mx.json": "OpenAlex /institutions (country_code:mx)",
+    "openalex/metro_distinct_works_2021_2025.json": "OpenAlex /works (distinct, institution groups by metropolis)",
+    "openalex/state_distinct_works_2021_2025.json": "OpenAlex /works (distinct, institution groups by state)",
+}
+
+
 def save_json(rel, obj, *, source, url, notes=None, data_year=None):
     path = os.path.join(RAW, rel)
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w", encoding="utf-8") as fh:
         json.dump(obj, fh, indent=1, ensure_ascii=False)
-    record({"local_path": "data/raw/" + rel, "source": source, "source_url": url, "table_id": None,
+    record({"local_path": "data/raw/" + rel, "source": source, "source_url": url, "table_id": TABLE_IDS.get(rel),
             "data_year": data_year, "fetched_at": now_iso(), "http_status": 200, "sha256": None,
             "bytes": os.path.getsize(path), "is_estimated": False, "worker": WORKER, "notes": notes})
     return path

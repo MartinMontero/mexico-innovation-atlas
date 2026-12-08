@@ -1,0 +1,57 @@
+{
+ "pct": {
+  "window": [
+   2019,
+   2023
+  ],
+  "mx_rows": 13323,
+  "mxzzz_rows_in_window": 249,
+  "unplaced_rows_matching_state_tokens": {},
+  "placed_rows_matching_state_tokens": {
+   "06 Colima -> ME06": 2,
+   "06 Colima -> ME01": 1
+  }
+ },
+ "epo": {
+  "window": [
+   2018,
+   2022
+  ],
+  "mx_rows": 5627,
+  "mxzzz_rows_in_window": 52,
+  "unplaced_rows_matching_state_tokens": {},
+  "placed_rows_matching_state_tokens": {
+   "12 Guerrero -> ME14": 1,
+   "06 Colima -> ME14": 1,
+   "06 Colima -> ME01": 1
+  }
+ },
+ "tokens": {
+  "04 Campeche": [
+   "CAMPECHE",
+   "CIUDAD DEL CARMEN",
+   "CD DEL CARMEN"
+  ],
+  "06 Colima": [
+   "COLIMA",
+   "MANZANILLO",
+   "TECOMAN"
+  ],
+  "12 Guerrero": [
+   "ACAPULCO",
+   "CHILPANCINGO",
+   "IGUALA",
+   "ZIHUATANEJO",
+   "TAXCO",
+   "EDO DE GUERRERO",
+   "ESTADO DE GUERRERO",
+   "GRO"
+  ],
+  "32 Zacatecas": [
+   "ZACATECAS",
+   "FRESNILLO",
+   "GUADALUPE ZAC",
+   "ZAC"
+  ]
+ }
+}

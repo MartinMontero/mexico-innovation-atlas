@@ -1,0 +1,18 @@
+{
+ "cities": 92,
+ "metros_without_city": [],
+ "yield_metrics": {
+  "gold:vacb_mmxn": 92,
+  "science:science_works_2021_2025": 92,
+  "industry:business_locations_per_1k": 92,
+  "growth:large_employer_locations_per_10k": 92
+ },
+ "yield_mismatches": [],
+ "wonders_published": 25,
+ "wonders_same_order": true,
+ "wonders_set_diff": {
+  "only_mine": [],
+  "only_published": []
+ },
+ "wonder_citation_mismatch": []
+}

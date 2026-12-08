@@ -73,17 +73,17 @@ const STATE_LENSES := {
 	"economy_gdp": "gdp_per_capita",
 	"science": "science_works_per_100k",
 	"venture_capital": "vc_per_capita",
+	"research_chairs": "research_chairs_per_100k",
+	"intl_patents": "pct_patents_per_100k",
 }
 ## Lenses that colour metropolises by one metric, as lens.ts MEASURE_LENSES (plus business_density).
 const MEASURE_LENSES := {
 	"business_density": "business_locations_per_1k",
 	"stem_workforce": "stem_share_pct",
-	"research_chairs": "research_chairs_per_100k",
 	"ai_talent": "ai_works_share_pct",
 	"digital_access": "household_internet_pct",
 	"tech_funding": "tech_funding_per_capita",
 	"patents_ip": "patents_per_100k",
-	"intl_patents": "pct_patents_per_100k",
 	"federal_reach": "federal_reach",
 }
 var _strict_cma: bool = false ## business_density: conurbations are grey (lens.ts)

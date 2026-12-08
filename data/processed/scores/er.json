@@ -18,7 +18,7 @@
   "ki_business_locations_per_1k": 32,
   "large_employer_locations_per_10k": 32,
   "patents_per_100k": 0,
-  "research_chairs_per_100k": 0,
+  "research_chairs_per_100k": 32,
   "research_funding_per_capita": 0,
   "science_top10_share_pct": 32,
   "science_works_per_100k": 32,
@@ -31,14 +31,14 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 53.12,
+     "score": 53.65,
      "indicators": {
       "science_works_per_100k": 48.44,
-      "science_top10_share_pct": 57.81
+      "science_top10_share_pct": 57.81,
+      "research_chairs_per_100k": 54.69
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_funding_per_capita": "blocked"
      },
      "strong": false
     },
@@ -56,7 +56,7 @@
       "ki_business_locations_per_1k": 92.19
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": true
     },
@@ -88,7 +88,7 @@
     }
    },
    "track2": {
-    "base": 72.66,
+    "base": 72.92,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -105,14 +105,14 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 79.69,
+     "score": 77.61,
      "indicators": {
       "science_works_per_100k": 73.44,
-      "science_top10_share_pct": 85.94
+      "science_top10_share_pct": 85.94,
+      "research_chairs_per_100k": 73.44
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_funding_per_capita": "blocked"
      },
      "strong": true
     },
@@ -130,7 +130,7 @@
       "ki_business_locations_per_1k": 85.94
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": true
     },
@@ -156,7 +156,7 @@
     }
    },
    "track2": {
-    "base": 82.81,
+    "base": 81.78,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -173,14 +173,14 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 75.0,
+     "score": 75.52,
      "indicators": {
       "science_works_per_100k": 79.69,
-      "science_top10_share_pct": 70.31
+      "science_top10_share_pct": 70.31,
+      "research_chairs_per_100k": 76.56
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_funding_per_capita": "blocked"
      },
      "strong": true
     },
@@ -198,7 +198,7 @@
       "ki_business_locations_per_1k": 98.44
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": true
     },
@@ -224,7 +224,7 @@
     }
    },
    "track2": {
-    "base": 86.72,
+    "base": 86.98,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -241,14 +241,14 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 93.75,
+     "score": 85.94,
      "indicators": {
       "science_works_per_100k": 95.31,
-      "science_top10_share_pct": 92.19
+      "science_top10_share_pct": 92.19,
+      "research_chairs_per_100k": 70.31
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_funding_per_capita": "blocked"
      },
      "strong": true
     },
@@ -261,12 +261,12 @@
      "strong": false
     },
     "startups": {
-     "score": 53.12,
+     "score": 51.56,
      "indicators": {
-      "ki_business_locations_per_1k": 53.12
+      "ki_business_locations_per_1k": 51.56
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": false
     },
@@ -292,7 +292,7 @@
     }
    },
    "track2": {
-    "base": 73.44,
+    "base": 68.75,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -309,14 +309,14 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 29.69,
+     "score": 33.85,
      "indicators": {
       "science_works_per_100k": 32.81,
-      "science_top10_share_pct": 26.56
+      "science_top10_share_pct": 26.56,
+      "research_chairs_per_100k": 42.19
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_funding_per_capita": "blocked"
      },
      "strong": false
     },
@@ -334,7 +334,7 @@
       "ki_business_locations_per_1k": 60.94
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": true
     },
@@ -360,7 +360,7 @@
     }
    },
    "track2": {
-    "base": 45.31,
+    "base": 47.39,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -377,14 +377,14 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 89.06,
+     "score": 90.1,
      "indicators": {
       "science_works_per_100k": 89.06,
-      "science_top10_share_pct": 89.06
+      "science_top10_share_pct": 89.06,
+      "research_chairs_per_100k": 92.19
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_funding_per_capita": "blocked"
      },
      "strong": true
     },
@@ -402,7 +402,7 @@
       "ki_business_locations_per_1k": 89.06
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": true
     },
@@ -434,7 +434,7 @@
     }
    },
    "track2": {
-    "base": 89.06,
+    "base": 89.58,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -451,14 +451,14 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 34.38,
+     "score": 23.44,
      "indicators": {
       "science_works_per_100k": 1.56,
-      "science_top10_share_pct": 67.19
+      "science_top10_share_pct": 67.19,
+      "research_chairs_per_100k": 1.56
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_funding_per_capita": "blocked"
      },
      "strong": false
     },
@@ -476,7 +476,7 @@
       "ki_business_locations_per_1k": 4.69
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": false
     },
@@ -502,7 +502,7 @@
     }
    },
    "track2": {
-    "base": 19.54,
+    "base": 14.07,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -519,14 +519,14 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 42.19,
+     "score": 44.27,
      "indicators": {
       "science_works_per_100k": 42.19,
-      "science_top10_share_pct": 42.19
+      "science_top10_share_pct": 42.19,
+      "research_chairs_per_100k": 48.44
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_funding_per_capita": "blocked"
      },
      "strong": false
     },
@@ -544,7 +544,7 @@
       "ki_business_locations_per_1k": 26.56
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": false
     },
@@ -570,7 +570,7 @@
     }
    },
    "track2": {
-    "base": 34.38,
+    "base": 35.41,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -587,14 +587,14 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 90.62,
+     "score": 93.23,
      "indicators": {
       "science_works_per_100k": 98.44,
-      "science_top10_share_pct": 82.81
+      "science_top10_share_pct": 82.81,
+      "research_chairs_per_100k": 98.44
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_funding_per_capita": "blocked"
      },
      "strong": true
     },
@@ -612,7 +612,7 @@
       "ki_business_locations_per_1k": 95.31
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": true
     },
@@ -638,7 +638,7 @@
     }
    },
    "track2": {
-    "base": 92.97,
+    "base": 94.27,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -655,14 +655,14 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 26.56,
+     "score": 25.52,
      "indicators": {
       "science_works_per_100k": 17.19,
-      "science_top10_share_pct": 35.94
+      "science_top10_share_pct": 35.94,
+      "research_chairs_per_100k": 23.44
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_funding_per_capita": "blocked"
      },
      "strong": false
     },
@@ -680,7 +680,7 @@
       "ki_business_locations_per_1k": 20.31
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": false
     },
@@ -706,7 +706,7 @@
     }
    },
    "track2": {
-    "base": 23.43,
+    "base": 22.91,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -723,14 +723,14 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 50.0,
+     "score": 42.19,
      "indicators": {
       "science_works_per_100k": 54.69,
-      "science_top10_share_pct": 45.31
+      "science_top10_share_pct": 45.31,
+      "research_chairs_per_100k": 26.56
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_funding_per_capita": "blocked"
      },
      "strong": false
     },
@@ -748,7 +748,7 @@
       "ki_business_locations_per_1k": 42.19
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": false
     },
@@ -774,7 +774,7 @@
     }
    },
    "track2": {
-    "base": 46.09,
+    "base": 42.19,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -791,14 +791,14 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 31.25,
+     "score": 22.4,
      "indicators": {
       "science_works_per_100k": 10.94,
-      "science_top10_share_pct": 51.56
+      "science_top10_share_pct": 51.56,
+      "research_chairs_per_100k": 4.69
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_funding_per_capita": "blocked"
      },
      "strong": false
     },
@@ -816,7 +816,7 @@
       "ki_business_locations_per_1k": 1.56
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": false
     },
@@ -842,7 +842,7 @@
     }
    },
    "track2": {
-    "base": 16.41,
+    "base": 11.98,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -859,14 +859,14 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 46.88,
+     "score": 48.44,
      "indicators": {
       "science_works_per_100k": 82.81,
-      "science_top10_share_pct": 10.94
+      "science_top10_share_pct": 10.94,
+      "research_chairs_per_100k": 51.56
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_funding_per_capita": "blocked"
      },
      "strong": false
     },
@@ -884,7 +884,7 @@
       "ki_business_locations_per_1k": 57.81
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": false
     },
@@ -916,7 +916,7 @@
     }
    },
    "track2": {
-    "base": 52.34,
+    "base": 53.12,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -933,14 +933,14 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 50.0,
+     "score": 53.65,
      "indicators": {
       "science_works_per_100k": 60.94,
-      "science_top10_share_pct": 39.06
+      "science_top10_share_pct": 39.06,
+      "research_chairs_per_100k": 60.94
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_funding_per_capita": "blocked"
      },
      "strong": false
     },
@@ -953,12 +953,12 @@
      "strong": false
     },
     "startups": {
-     "score": 53.12,
+     "score": 54.69,
      "indicators": {
-      "ki_business_locations_per_1k": 53.12
+      "ki_business_locations_per_1k": 54.69
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": false
     },
@@ -984,7 +984,7 @@
     }
    },
    "track2": {
-    "base": 51.56,
+    "base": 54.17,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -1001,14 +1001,14 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 42.19,
+     "score": 32.81,
      "indicators": {
       "science_works_per_100k": 23.44,
-      "science_top10_share_pct": 60.94
+      "science_top10_share_pct": 60.94,
+      "research_chairs_per_100k": 14.06
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_funding_per_capita": "blocked"
      },
      "strong": false
     },
@@ -1026,7 +1026,7 @@
       "ki_business_locations_per_1k": 10.94
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": false
     },
@@ -1052,7 +1052,7 @@
     }
    },
    "track2": {
-    "base": 26.56,
+    "base": 21.88,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -1069,14 +1069,14 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 23.44,
+     "score": 28.65,
      "indicators": {
       "science_works_per_100k": 29.69,
-      "science_top10_share_pct": 17.19
+      "science_top10_share_pct": 17.19,
+      "research_chairs_per_100k": 39.06
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_funding_per_capita": "blocked"
      },
      "strong": false
     },
@@ -1094,7 +1094,7 @@
       "ki_business_locations_per_1k": 73.44
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": true
     },
@@ -1126,7 +1126,7 @@
     }
    },
    "track2": {
-    "base": 48.44,
+    "base": 51.05,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -1143,16 +1143,16 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 59.38,
+     "score": 71.35,
      "indicators": {
       "science_works_per_100k": 85.94,
-      "science_top10_share_pct": 32.81
+      "science_top10_share_pct": 32.81,
+      "research_chairs_per_100k": 95.31
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_funding_per_capita": "blocked"
      },
-     "strong": false
+     "strong": true
     },
     "patents": {
      "score": null,
@@ -1168,7 +1168,7 @@
       "ki_business_locations_per_1k": 67.19
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": true
     },
@@ -1200,7 +1200,7 @@
     }
    },
    "track2": {
-    "base": 63.28,
+    "base": 69.27,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -1217,14 +1217,14 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 23.44,
+     "score": 22.39,
      "indicators": {
       "science_works_per_100k": 39.06,
-      "science_top10_share_pct": 7.81
+      "science_top10_share_pct": 7.81,
+      "research_chairs_per_100k": 20.31
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_funding_per_capita": "blocked"
      },
      "strong": false
     },
@@ -1242,7 +1242,7 @@
       "ki_business_locations_per_1k": 70.31
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": true
     },
@@ -1274,7 +1274,7 @@
     }
    },
    "track2": {
-    "base": 46.88,
+    "base": 46.35,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -1291,14 +1291,14 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 95.31,
+     "score": 82.81,
      "indicators": {
       "science_works_per_100k": 92.19,
-      "science_top10_share_pct": 98.44
+      "science_top10_share_pct": 98.44,
+      "research_chairs_per_100k": 57.81
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_funding_per_capita": "blocked"
      },
      "strong": true
     },
@@ -1311,12 +1311,12 @@
      "strong": false
     },
     "startups": {
-     "score": 45.31,
+     "score": 48.44,
      "indicators": {
-      "ki_business_locations_per_1k": 45.31
+      "ki_business_locations_per_1k": 48.44
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": false
     },
@@ -1342,7 +1342,7 @@
     }
    },
    "track2": {
-    "base": 70.31,
+    "base": 65.62,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -1359,14 +1359,14 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 14.06,
+     "score": 13.02,
      "indicators": {
       "science_works_per_100k": 7.81,
-      "science_top10_share_pct": 20.31
+      "science_top10_share_pct": 20.31,
+      "research_chairs_per_100k": 10.94
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_funding_per_capita": "blocked"
      },
      "strong": false
     },
@@ -1384,7 +1384,7 @@
       "ki_business_locations_per_1k": 29.69
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": false
     },
@@ -1410,7 +1410,7 @@
     }
    },
    "track2": {
-    "base": 21.88,
+    "base": 21.36,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -1427,14 +1427,14 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 71.88,
+     "score": 63.02,
      "indicators": {
       "science_works_per_100k": 64.06,
-      "science_top10_share_pct": 79.69
+      "science_top10_share_pct": 79.69,
+      "research_chairs_per_100k": 45.31
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_funding_per_capita": "blocked"
      },
      "strong": true
     },
@@ -1447,12 +1447,12 @@
      "strong": false
     },
     "startups": {
-     "score": 48.44,
+     "score": 45.31,
      "indicators": {
-      "ki_business_locations_per_1k": 48.44
+      "ki_business_locations_per_1k": 45.31
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": false
     },
@@ -1478,7 +1478,7 @@
     }
    },
    "track2": {
-    "base": 60.16,
+    "base": 54.17,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -1495,14 +1495,14 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 75.0,
+     "score": 79.69,
      "indicators": {
       "science_works_per_100k": 76.56,
-      "science_top10_share_pct": 73.44
+      "science_top10_share_pct": 73.44,
+      "research_chairs_per_100k": 89.06
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_funding_per_capita": "blocked"
      },
      "strong": true
     },
@@ -1515,12 +1515,12 @@
      "strong": false
     },
     "startups": {
-     "score": 79.69,
+     "score": 82.81,
      "indicators": {
-      "ki_business_locations_per_1k": 79.69
+      "ki_business_locations_per_1k": 82.81
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": true
     },
@@ -1546,7 +1546,7 @@
     }
    },
    "track2": {
-    "base": 77.34,
+    "base": 81.25,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -1563,14 +1563,14 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 26.56,
+     "score": 20.31,
      "indicators": {
       "science_works_per_100k": 4.69,
-      "science_top10_share_pct": 48.44
+      "science_top10_share_pct": 48.44,
+      "research_chairs_per_100k": 7.81
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_funding_per_capita": "blocked"
      },
      "strong": false
     },
@@ -1588,7 +1588,7 @@
       "ki_business_locations_per_1k": 7.81
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": false
     },
@@ -1614,7 +1614,7 @@
     }
    },
    "track2": {
-    "base": 17.18,
+    "base": 14.06,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -1631,14 +1631,14 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 46.88,
+     "score": 53.65,
      "indicators": {
       "science_works_per_100k": 70.31,
-      "science_top10_share_pct": 23.44
+      "science_top10_share_pct": 23.44,
+      "research_chairs_per_100k": 67.19
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_funding_per_capita": "blocked"
      },
      "strong": false
     },
@@ -1656,7 +1656,7 @@
       "ki_business_locations_per_1k": 39.06
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": false
     },
@@ -1682,7 +1682,7 @@
     }
    },
    "track2": {
-    "base": 42.97,
+    "base": 46.36,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -1699,14 +1699,14 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 60.94,
+     "score": 61.98,
      "indicators": {
       "science_works_per_100k": 45.31,
-      "science_top10_share_pct": 76.56
+      "science_top10_share_pct": 76.56,
+      "research_chairs_per_100k": 64.06
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_funding_per_capita": "blocked"
      },
      "strong": true
     },
@@ -1724,7 +1724,7 @@
       "ki_business_locations_per_1k": 64.06
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": true
     },
@@ -1750,7 +1750,7 @@
     }
    },
    "track2": {
-    "base": 62.5,
+    "base": 63.02,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -1767,14 +1767,14 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 76.56,
+     "score": 77.6,
      "indicators": {
       "science_works_per_100k": 57.81,
-      "science_top10_share_pct": 95.31
+      "science_top10_share_pct": 95.31,
+      "research_chairs_per_100k": 79.69
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_funding_per_capita": "blocked"
      },
      "strong": true
     },
@@ -1787,12 +1787,12 @@
      "strong": false
     },
     "startups": {
-     "score": 82.81,
+     "score": 79.69,
      "indicators": {
-      "ki_business_locations_per_1k": 82.81
+      "ki_business_locations_per_1k": 79.69
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": true
     },
@@ -1818,7 +1818,7 @@
     }
    },
    "track2": {
-    "base": 79.69,
+    "base": 78.64,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -1835,14 +1835,14 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 14.06,
+     "score": 21.35,
      "indicators": {
       "science_works_per_100k": 26.56,
-      "science_top10_share_pct": 1.56
+      "science_top10_share_pct": 1.56,
+      "research_chairs_per_100k": 35.94
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_funding_per_capita": "blocked"
      },
      "strong": false
     },
@@ -1860,7 +1860,7 @@
       "ki_business_locations_per_1k": 17.19
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": false
     },
@@ -1886,7 +1886,7 @@
     }
    },
    "track2": {
-    "base": 15.62,
+    "base": 19.27,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -1903,14 +1903,14 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 25.0,
+     "score": 22.4,
      "indicators": {
       "science_works_per_100k": 20.31,
-      "science_top10_share_pct": 29.69
+      "science_top10_share_pct": 29.69,
+      "research_chairs_per_100k": 17.19
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_funding_per_capita": "blocked"
      },
      "strong": false
     },
@@ -1928,7 +1928,7 @@
       "ki_business_locations_per_1k": 23.44
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": false
     },
@@ -1954,7 +1954,7 @@
     }
    },
    "track2": {
-    "base": 24.22,
+    "base": 22.92,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -1971,14 +1971,14 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 14.06,
+     "score": 20.31,
      "indicators": {
       "science_works_per_100k": 14.06,
-      "science_top10_share_pct": 14.06
+      "science_top10_share_pct": 14.06,
+      "research_chairs_per_100k": 32.81
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_funding_per_capita": "blocked"
      },
      "strong": false
     },
@@ -1996,7 +1996,7 @@
       "ki_business_locations_per_1k": 32.81
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": false
     },
@@ -2022,7 +2022,7 @@
     }
    },
    "track2": {
-    "base": 23.44,
+    "base": 26.56,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -2039,14 +2039,14 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 45.31,
+     "score": 40.11,
      "indicators": {
       "science_works_per_100k": 35.94,
-      "science_top10_share_pct": 54.69
+      "science_top10_share_pct": 54.69,
+      "research_chairs_per_100k": 29.69
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_funding_per_capita": "blocked"
      },
      "strong": false
     },
@@ -2064,7 +2064,7 @@
       "ki_business_locations_per_1k": 14.06
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": false
     },
@@ -2090,7 +2090,7 @@
     }
    },
    "track2": {
-    "base": 29.69,
+    "base": 27.09,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -2107,14 +2107,14 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 65.62,
+     "score": 72.4,
      "indicators": {
       "science_works_per_100k": 67.19,
-      "science_top10_share_pct": 64.06
+      "science_top10_share_pct": 64.06,
+      "research_chairs_per_100k": 85.94
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_funding_per_capita": "blocked"
      },
      "strong": true
     },
@@ -2132,7 +2132,7 @@
       "ki_business_locations_per_1k": 76.56
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": true
     },
@@ -2164,7 +2164,7 @@
     }
    },
    "track2": {
-    "base": 71.09,
+    "base": 74.48,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -2181,14 +2181,14 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 28.12,
+     "score": 46.35,
      "indicators": {
       "science_works_per_100k": 51.56,
-      "science_top10_share_pct": 4.69
+      "science_top10_share_pct": 4.69,
+      "research_chairs_per_100k": 82.81
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
-      "research_chairs_per_100k": "blocked"
+      "research_funding_per_capita": "blocked"
      },
      "strong": false
     },
@@ -2206,7 +2206,7 @@
       "ki_business_locations_per_1k": 35.94
      },
      "missing": {
-      "business_opening_rate": "blocked"
+      "business_opening_rate": "na"
      },
      "strong": false
     },
@@ -2232,7 +2232,7 @@
     }
    },
    "track2": {
-    "base": 32.03,
+    "base": 41.14,
     "base_partial": true,
     "reach": null,
     "category": {

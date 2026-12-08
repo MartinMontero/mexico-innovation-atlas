@@ -1,0 +1,548 @@
+{
+ "er": {
+  "01": {
+   "pct_per_year": 2.333,
+   "pct_total": 11.667,
+   "pct_window": [
+    2019,
+    2023
+   ],
+   "pct_note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "epo_per_year": 1.867,
+   "epo_total": 9.333,
+   "epo_window": [
+    2018,
+    2022
+   ],
+   "epo_note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "source": "OECD, REGPAT database, August 2026"
+  },
+  "02": {
+   "pct_per_year": 3.313,
+   "pct_total": 16.567,
+   "pct_window": [
+    2019,
+    2023
+   ],
+   "pct_note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "epo_per_year": 2.493,
+   "epo_total": 12.467,
+   "epo_window": [
+    2018,
+    2022
+   ],
+   "epo_note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "source": "OECD, REGPAT database, August 2026"
+  },
+  "03": {
+   "pct_per_year": 0.08,
+   "pct_total": 0.4,
+   "pct_window": [
+    2019,
+    2023
+   ],
+   "pct_note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "epo_per_year": 0.08,
+   "epo_total": 0.4,
+   "epo_window": [
+    2018,
+    2022
+   ],
+   "epo_note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "source": "OECD, REGPAT database, August 2026"
+  },
+  "04": {
+   "pct_per_year": 0.233,
+   "pct_total": 1.167,
+   "pct_window": [
+    2019,
+    2023
+   ],
+   "pct_note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "epo_per_year": 0.0,
+   "epo_total": 0.0,
+   "epo_window": [
+    2018,
+    2022
+   ],
+   "epo_note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "source": "OECD, REGPAT database, August 2026"
+  },
+  "05": {
+   "pct_per_year": 2.197,
+   "pct_total": 10.983,
+   "pct_window": [
+    2019,
+    2023
+   ],
+   "pct_note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "epo_per_year": 1.329,
+   "epo_total": 6.646,
+   "epo_window": [
+    2018,
+    2022
+   ],
+   "epo_note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "source": "OECD, REGPAT database, August 2026"
+  },
+  "06": {
+   "pct_per_year": 0.958,
+   "pct_total": 4.792,
+   "pct_window": [
+    2019,
+    2023
+   ],
+   "pct_note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "epo_per_year": 0.0,
+   "epo_total": 0.0,
+   "epo_window": [
+    2018,
+    2022
+   ],
+   "epo_note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "source": "OECD, REGPAT database, August 2026"
+  },
+  "07": {
+   "pct_per_year": 0.64,
+   "pct_total": 3.2,
+   "pct_window": [
+    2019,
+    2023
+   ],
+   "pct_note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "epo_per_year": 0.523,
+   "epo_total": 2.617,
+   "epo_window": [
+    2018,
+    2022
+   ],
+   "epo_note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "source": "OECD, REGPAT database, August 2026"
+  },
+  "08": {
+   "pct_per_year": 4.009,
+   "pct_total": 20.043,
+   "pct_window": [
+    2019,
+    2023
+   ],
+   "pct_note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "epo_per_year": 4.457,
+   "epo_total": 22.287,
+   "epo_window": [
+    2018,
+    2022
+   ],
+   "epo_note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "source": "OECD, REGPAT database, August 2026"
+  },
+  "09": {
+   "pct_per_year": 35.251,
+   "pct_total": 176.256,
+   "pct_window": [
+    2019,
+    2023
+   ],
+   "pct_note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "epo_per_year": 15.469,
+   "epo_total": 77.346,
+   "epo_window": [
+    2018,
+    2022
+   ],
+   "epo_note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "source": "OECD, REGPAT database, August 2026"
+  },
+  "10": {
+   "pct_per_year": 0.867,
+   "pct_total": 4.333,
+   "pct_window": [
+    2019,
+    2023
+   ],
+   "pct_note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "epo_per_year": 0.2,
+   "epo_total": 1.0,
+   "epo_window": [
+    2018,
+    2022
+   ],
+   "epo_note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "source": "OECD, REGPAT database, August 2026"
+  },
+  "11": {
+   "pct_per_year": 8.347,
+   "pct_total": 41.733,
+   "pct_window": [
+    2019,
+    2023
+   ],
+   "pct_note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "epo_per_year": 2.167,
+   "epo_total": 10.833,
+   "epo_window": [
+    2018,
+    2022
+   ],
+   "epo_note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "source": "OECD, REGPAT database, August 2026"
+  },
+  "12": {
+   "pct_per_year": 0.0,
+   "pct_total": 0.0,
+   "pct_window": [
+    2019,
+    2023
+   ],
+   "pct_note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "epo_per_year": 0.0,
+   "epo_total": 0.0,
+   "epo_window": [
+    2018,
+    2022
+   ],
+   "epo_note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "source": "OECD, REGPAT database, August 2026"
+  },
+  "13": {
+   "pct_per_year": 0.715,
+   "pct_total": 3.575,
+   "pct_window": [
+    2019,
+    2023
+   ],
+   "pct_note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "epo_per_year": 0.395,
+   "epo_total": 1.975,
+   "epo_window": [
+    2018,
+    2022
+   ],
+   "epo_note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "source": "OECD, REGPAT database, August 2026"
+  },
+  "14": {
+   "pct_per_year": 56.664,
+   "pct_total": 283.319,
+   "pct_window": [
+    2019,
+    2023
+   ],
+   "pct_note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "epo_per_year": 10.735,
+   "epo_total": 53.677,
+   "epo_window": [
+    2018,
+    2022
+   ],
+   "epo_note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "source": "OECD, REGPAT database, August 2026"
+  },
+  "15": {
+   "pct_per_year": 11.981,
+   "pct_total": 59.904,
+   "pct_window": [
+    2019,
+    2023
+   ],
+   "pct_note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "epo_per_year": 5.542,
+   "epo_total": 27.709,
+   "epo_window": [
+    2018,
+    2022
+   ],
+   "epo_note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "source": "OECD, REGPAT database, August 2026"
+  },
+  "16": {
+   "pct_per_year": 1.25,
+   "pct_total": 6.25,
+   "pct_window": [
+    2019,
+    2023
+   ],
+   "pct_note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "epo_per_year": 0.692,
+   "epo_total": 3.461,
+   "epo_window": [
+    2018,
+    2022
+   ],
+   "epo_note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "source": "OECD, REGPAT database, August 2026"
+  },
+  "17": {
+   "pct_per_year": 1.788,
+   "pct_total": 8.939,
+   "pct_window": [
+    2019,
+    2023
+   ],
+   "pct_note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "epo_per_year": 0.583,
+   "epo_total": 2.917,
+   "epo_window": [
+    2018,
+    2022
+   ],
+   "epo_note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "source": "OECD, REGPAT database, August 2026"
+  },
+  "18": {
+   "pct_per_year": 0.582,
+   "pct_total": 2.911,
+   "pct_window": [
+    2019,
+    2023
+   ],
+   "pct_note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "epo_per_year": 0.1,
+   "epo_total": 0.5,
+   "epo_window": [
+    2018,
+    2022
+   ],
+   "epo_note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "source": "OECD, REGPAT database, August 2026"
+  },
+  "19": {
+   "pct_per_year": 19.343,
+   "pct_total": 96.714,
+   "pct_window": [
+    2019,
+    2023
+   ],
+   "pct_note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "epo_per_year": 8.748,
+   "epo_total": 43.739,
+   "epo_window": [
+    2018,
+    2022
+   ],
+   "epo_note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "source": "OECD, REGPAT database, August 2026"
+  },
+  "20": {
+   "pct_per_year": 0.398,
+   "pct_total": 1.992,
+   "pct_window": [
+    2019,
+    2023
+   ],
+   "pct_note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "epo_per_year": 0.04,
+   "epo_total": 0.2,
+   "epo_window": [
+    2018,
+    2022
+   ],
+   "epo_note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "source": "OECD, REGPAT database, August 2026"
+  },
+  "21": {
+   "pct_per_year": 6.335,
+   "pct_total": 31.675,
+   "pct_window": [
+    2019,
+    2023
+   ],
+   "pct_note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "epo_per_year": 3.272,
+   "epo_total": 16.36,
+   "epo_window": [
+    2018,
+    2022
+   ],
+   "epo_note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "source": "OECD, REGPAT database, August 2026"
+  },
+  "22": {
+   "pct_per_year": 7.672,
+   "pct_total": 38.36,
+   "pct_window": [
+    2019,
+    2023
+   ],
+   "pct_note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "epo_per_year": 7.042,
+   "epo_total": 35.209,
+   "epo_window": [
+    2018,
+    2022
+   ],
+   "epo_note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "source": "OECD, REGPAT database, August 2026"
+  },
+  "23": {
+   "pct_per_year": 1.05,
+   "pct_total": 5.25,
+   "pct_window": [
+    2019,
+    2023
+   ],
+   "pct_note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "epo_per_year": 0.25,
+   "epo_total": 1.25,
+   "epo_window": [
+    2018,
+    2022
+   ],
+   "epo_note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "source": "OECD, REGPAT database, August 2026"
+  },
+  "24": {
+   "pct_per_year": 3.315,
+   "pct_total": 16.575,
+   "pct_window": [
+    2019,
+    2023
+   ],
+   "pct_note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "epo_per_year": 1.565,
+   "epo_total": 7.825,
+   "epo_window": [
+    2018,
+    2022
+   ],
+   "epo_note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "source": "OECD, REGPAT database, August 2026"
+  },
+  "25": {
+   "pct_per_year": 4.29,
+   "pct_total": 21.45,
+   "pct_window": [
+    2019,
+    2023
+   ],
+   "pct_note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "epo_per_year": 0.2,
+   "epo_total": 1.0,
+   "epo_window": [
+    2018,
+    2022
+   ],
+   "epo_note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "source": "OECD, REGPAT database, August 2026"
+  },
+  "26": {
+   "pct_per_year": 2.8,
+   "pct_total": 14.0,
+   "pct_window": [
+    2019,
+    2023
+   ],
+   "pct_note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "epo_per_year": 0.474,
+   "epo_total": 2.369,
+   "epo_window": [
+    2018,
+    2022
+   ],
+   "epo_note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "source": "OECD, REGPAT database, August 2026"
+  },
+  "27": {
+   "pct_per_year": 2.173,
+   "pct_total": 10.867,
+   "pct_window": [
+    2019,
+    2023
+   ],
+   "pct_note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "epo_per_year": 0.2,
+   "epo_total": 1.0,
+   "epo_window": [
+    2018,
+    2022
+   ],
+   "epo_note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "source": "OECD, REGPAT database, August 2026"
+  },
+  "28": {
+   "pct_per_year": 0.87,
+   "pct_total": 4.348,
+   "pct_window": [
+    2019,
+    2023
+   ],
+   "pct_note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "epo_per_year": 1.529,
+   "epo_total": 7.647,
+   "epo_window": [
+    2018,
+    2022
+   ],
+   "epo_note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "source": "OECD, REGPAT database, August 2026"
+  },
+  "29": {
+   "pct_per_year": 2.073,
+   "pct_total": 10.367,
+   "pct_window": [
+    2019,
+    2023
+   ],
+   "pct_note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "epo_per_year": 0.65,
+   "epo_total": 3.25,
+   "epo_window": [
+    2018,
+    2022
+   ],
+   "epo_note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "source": "OECD, REGPAT database, August 2026"
+  },
+  "30": {
+   "pct_per_year": 2.357,
+   "pct_total": 11.783,
+   "pct_window": [
+    2019,
+    2023
+   ],
+   "pct_note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "epo_per_year": 1.137,
+   "epo_total": 5.683,
+   "epo_window": [
+    2018,
+    2022
+   ],
+   "epo_note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "source": "OECD, REGPAT database, August 2026"
+  },
+  "31": {
+   "pct_per_year": 1.983,
+   "pct_total": 9.917,
+   "pct_window": [
+    2019,
+    2023
+   ],
+   "pct_note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "epo_per_year": 1.267,
+   "epo_total": 6.333,
+   "epo_window": [
+    2018,
+    2022
+   ],
+   "epo_note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "source": "OECD, REGPAT database, August 2026"
+  },
+  "32": {
+   "pct_per_year": 0.0,
+   "pct_total": 0.0,
+   "pct_window": [
+    2019,
+    2023
+   ],
+   "pct_note": "PCT international applications, priority years 2019-2023, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "epo_per_year": 0.0,
+   "epo_total": 0.0,
+   "epo_window": [
+    2018,
+    2022
+   ],
+   "epo_note": "EPO applications, priority years 2018-2022, fractional by inventor (REGPAT inv_share x reg_share), inventors placed by state (REGPAT MEss regions); annual mean",
+   "source": "OECD, REGPAT database, August 2026"
+  }
+ }
+}

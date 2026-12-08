@@ -1,0 +1,7 @@
+202608_PCT_Inv_reg.7z ['pct_nbr', 'internat_appln_nr', 'appln_id', 'inv_name', 'address', 'city', 'postal_code', 'reg_code', 'ctry_code', 'reg_share', 'inv_share']
+202608_PCT_IPC.7z ['pct_nbr', 'prio_year', 'app_year', 'IPC']
+PCT done 44 s
+202608_EPO_Inv_reg.7z ['app_nbr', 'appln_id', 'pub_nbr', 'person_id', 'inv_name', 'address', 'city', 'postal_code', 'reg_code', 'ctry_code', 'reg_share', 'inv_share']
+202608_EPO_IPC.7z ['appln_id', 'prio_year', 'app_year', 'IPC']
+EPO done 54 s
+wrote C:\Users\User\dev\mexico-innovation-atlas\qa\audit2\out\regpat_counts.json
