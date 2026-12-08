@@ -53,3 +53,9 @@ The form is built and deployed but **off**: without the steps below the panel sa
 
 Each PR is labelled in its title (Sugerencia, Contribución, Corrección, Solicitud). Close or merge it as with any PR;
 merging only adds the Markdown file under `contributions/`. Acting on it (a new source, a fix) is a separate change.
+
+## State (2026-12-08)
+
+Live. The Turnstile widget is "Mexico Innovation Atlas suggest form" (its own widget, not shared with other
+projects; allowed hostname `mexico-innovation-atlas.these3remain.workers.dev`). Deploy with
+`--var SUGGEST_ENABLED:true` every time, or the route answers 404. Run wrangler commands from `web/`.
