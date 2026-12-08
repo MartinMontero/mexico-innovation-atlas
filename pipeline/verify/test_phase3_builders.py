@@ -412,14 +412,27 @@ def test_track2_categories():
     assert track2({"science": 50, "patents": None, "startups": 70}, 55)["base_partial"] is True
 
 
-def test_chain_is_not_computable_while_patents_are_blocked():
-    """No Mexican Patents stage yet, so no place gets a diagnosis (never a 50 or a 0 in its place)."""
+def test_chain_patents_stage_uses_pct_only_by_state():
+    """O17: PCT stands in for IMPI at state level; metros have no Patents value, so no metro gets a diagnosis."""
     scores = load(os.path.join(WEB, "scores.json"))
+    for r in scores["cma"]["regions"]:
+        assert r["track1"]["outcome"]["label"] == "not computable", r["id"]
+        assert "patents" in r["track1"]["outcome"]["missing_stages"], r["id"]
     if "IMPI" not in emit.closed_conditions():
-        for level in ("cma", "er"):
-            for r in scores[level]["regions"]:
-                assert r["track1"]["outcome"]["label"] == "not computable", r["id"]
-                assert "patents" in r["track1"]["outcome"]["missing_stages"], r["id"]
+        for r in scores["er"]["regions"]:
+            pat = r["stages"]["patents"]
+            assert set(pat["indicators"]) == {"pct_patents_per_100k"}, r["id"]
+            assert pat["stand_in"] == {"pct_patents_per_100k": "patents_per_100k"}, r["id"]
+            assert pat["missing"]["patents_per_100k"] == "blocked", r["id"]
+
+
+def test_stand_in_yields_to_the_preferred_indicator():
+    from pipeline.builders.score_pipeline import stage_scores
+    pct = {"patents_per_100k": {"a": 80.0}, "pct_patents_per_100k": {"a": 20.0, "b": 30.0}}
+    scores, detail = stage_scores("a", pct, {})
+    assert scores["patents"] == 80.0 and "stand_in" not in detail["patents"]
+    scores, detail = stage_scores("b", pct, {})
+    assert scores["patents"] == 30.0 and detail["patents"]["stand_in"] == {"pct_patents_per_100k": "patents_per_100k"}
 
 
 # ---------------------------------------------------------------- bundle
@@ -514,3 +527,90 @@ def test_endutih_2024_matches_the_published_state_table(er, cma):
         assert v["value"] == round(pct[fold(r["name"])], 1), r["name"]
         assert "CV" in v["note"] and "90% interval" in v["note"]
     assert all(r["metrics"]["household_internet_pct_2024"]["status"] == "na" for r in cma.values())
+
+
+def test_impi_state_patents_match_the_published_table():
+    """E3: Inv 3 of IMPI en cifras, re-read independently of the builder; totals reconcile every year."""
+    import openpyxl
+
+    from pipeline.builders import impi
+    if not impi.present():
+        pytest.skip("IMPI workbook not downloaded")
+    ws = openpyxl.load_workbook(impi.RAW, read_only=True, data_only=True)["Inv 3"]
+    rows = list(ws.iter_rows(values_only=True))
+    hdr = next(r for r in rows if r and r[1] == "Entidad Federativa /\nState")
+    col = {y: hdr.index(y) for y in range(2021, 2026)}
+    jal = next(r for r in rows if r and r[1] == "Jalisco")
+    num = lambda v: 0 if v == "-" else int(v)
+    want = sum(num(jal[c]) for c in col.values()) / 5
+    ip = load(os.path.join(PROC, "inputs", "patents.json"))
+    assert ip["er"]["14"]["per_year"] == want
+    er = {r["id"]: r for r in load(os.path.join(PROC, "metrics", "er.json"))}
+    v = er["14"]["metrics"]["patents_per_100k"]
+    assert v["status"] == "ok" and v["year"] == "2021-2025"
+    audit = load(os.path.join(PROC, "inputs", "patents_audit.json"))
+    assert all(c["states_plus_abroad"] == c["published_total"] for c in audit["years"].values())
+    cma = load(os.path.join(PROC, "metrics", "cma.json"))
+    assert all(r["metrics"]["patents_per_100k"]["status"] == "na" for r in cma)
+
+
+def test_secihti_funding_matches_the_published_tables():
+    """O7: Morelos's paid amounts re-read from the raw F002/F003 tables, independently of the builder."""
+    from pipeline.builders import secihti_funding as sf
+    if not sf.present():
+        pytest.skip("F002/F003 tables not downloaded")
+    want = {}
+    for y, (name, scol, acol, _, _) in sf.TABLES.items():
+        with open(os.path.join(sf.RAW, "funding", name), encoding="utf-8-sig", newline="") as fh:
+            want[y] = sum(float(r[acol]) for r in csv.DictReader(fh)
+                          if r[scol].strip().upper() in ("MORELOS", "CUERNAVACA") and r[acol].strip())
+    fund = load(os.path.join(PROC, "inputs", "secihti_funding.json"))
+    assert fund["window"] == [2021, 2023]
+    got = fund["er"]["17"]
+    for y in (2021, 2022, 2023):
+        assert abs(got["paid"][str(y)] - want[y]) < 0.01
+    assert abs(got["per_year"] - round((want[2021] + want[2022] + want[2023]) / 3, 2)) < 0.01
+    er = {r["id"]: r for r in load(os.path.join(PROC, "metrics", "er.json"))}
+    v = er["17"]["metrics"]["research_funding_per_capita"]
+    assert v["status"] == "ok" and v["year"] == "2021-2023"
+    cma = load(os.path.join(PROC, "metrics", "cma.json"))
+    assert all(r["metrics"]["research_funding_per_capita"]["status"] == "na" for r in cma)
+
+
+def test_secihti_funding_leaves_out_2024_and_multi_state_rows():
+    """O7: the 2024 table's repeat of 2023 is recorded; no row naming several states is credited to one."""
+    from pipeline.builders import secihti_funding as sf
+    if not sf.present():
+        pytest.skip("F002/F003 tables not downloaded")
+    audit = load(os.path.join(PROC, "inputs", "secihti_funding_audit.json"))
+    assert audit["repeats_previous_year"]["2024"]["share_of_amount_pct"] > sf.REPEAT_LIMIT_PCT
+    assert all(audit["repeats_previous_year"][y]["share_of_amount_pct"] <= sf.REPEAT_LIMIT_PCT for y in ("2022", "2023"))
+    assert "unmatched" not in audit["tables"]["2022"]["paid_left_out"]
+    assert audit["tables"]["2021"]["paid_left_out"]["several states"] > 0
+    pdf = {p["project"]: p for f in audit["pdf_lists"] for p in f.get("projects", [])}
+    assert pdf["C-10/2022"]["in_tables"] == [2022]
+
+
+def test_geo_corrections_place_cenam_and_coveicydet_in_their_states():
+    """Audit 4 M2: CENAM is queried for Querétaro, COVEICYDET for Veracruz, never where OpenAlex's coordinates put them."""
+    import json, os
+    raw = os.path.join(os.path.dirname(__file__), "..", "..", "data", "raw", "openalex")
+    st = json.load(open(os.path.join(raw, "state_distinct_works_2021_2025.json"), encoding="utf-8"))
+    mt = json.load(open(os.path.join(raw, "metro_distinct_works_2021_2025.json"), encoding="utf-8"))
+    q = {r["state_id"]: set(r["queried_ids"]) for r in st["states"]}
+    qm = {r["metro_id"]: set(r["queried_ids"]) for r in mt["metros"]}
+    assert "I4387153439" in q["22"] and "I4387153439" not in q["12"]
+    assert "I4387153439" in qm["22.1.01"] and "I4387153439" not in qm.get("12.2.02", set())
+    assert "I4405259205" in q["30"] and "I4405259205" not in q["08"]
+    assert set(st["geo_corrections"]) == {"I4387153439", "I4405259205"}
+
+
+def test_openalex_unstable_places_carry_a_note():
+    """Audit 4 M1: León's count breaks OpenAlex's own institution bound, so its value says so."""
+    import json, os
+    cma = json.load(open(os.path.join(os.path.dirname(__file__), "..", "..", "data", "processed", "metrics", "cma.json"),
+                         encoding="utf-8"))
+    regions = cma["regions"] if isinstance(cma, dict) and "regions" in cma else cma
+    leon = next(r for r in (regions.values() if isinstance(regions, dict) else regions)
+                if (r.get("id") or r.get("metro_id")) == "11.1.02")
+    assert "audit 4 M1" in leon["metrics"]["science_works_per_100k"]["note"]

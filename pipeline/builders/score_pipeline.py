@@ -51,7 +51,8 @@ SMALL_BASE = 40
 # Indicators per stage, the Canadian chain with Mexican sources (docs/SYSTEM_DESIGN.md §5):
 #   science   OpenAlex distinct works per 100k and top-10% share; SECIHTI project funding and SNII researchers
 #             per 100k (both blocked until the owner registers the repodatos downloads)
-#   patents   IMPI applications per 100k (blocked)
+#   patents   IMPI applications per 100k (blocked); until IMPI publishes by place, OECD REGPAT PCT applications
+#             per 100k stand in at state level (owner ruling O17, 2026-12-08). Metros have no PCT value.
 #   startups  knowledge-intensive economic units (CE 2024) and business births (EDN: national only, N/A)
 #   scaleup   VC (blocked) and establishments with 101+ people outside education/health/government (DENUE)
 STAGES = [
@@ -75,8 +76,14 @@ def percentiles(values):
     return out
 
 
+# Stand-ins (owner ruling O17, 2026-12-08): when the preferred indicator has no ranked value for a region, the
+# stand-in's percentile is used in its place and the stage detail says so. IMPI data, once built as
+# patents_per_100k, takes over automatically; no other change is needed.
+STAND_INS = {"patents_per_100k": "pct_patents_per_100k"}
+
 # Indicators that have their own display layer: a hidden layer's values never enter a score (audit 2, MJ2).
-GATED = {"research_chairs_per_100k": "research_chairs"}
+GATED = {"research_chairs_per_100k": "research_chairs", "pct_patents_per_100k": "intl_patents",
+         "patents_per_100k": "patents_ip"}  # audit 4 M3
 
 
 def hidden_indicators():
@@ -88,7 +95,7 @@ def hidden_indicators():
 def indicator_percentiles(regions, hidden=frozenset()):
     """{indicator: {region_id: percentile}} over the peer set, using only status 'ok' values."""
     peers = [r for r in regions if r.get("peer_set")]
-    names = {k for _, inds in STAGES for k in inds} | {"ip_retention_pct", "federal_reach"}
+    names = {k for _, inds in STAGES for k in inds} | set(STAND_INS.values()) | {"ip_retention_pct", "federal_reach"}
     out = {}
     for ind in sorted(names):  # sorted: set order varies per run (hash seed), which made rebuilds differ
         vals = {r["id"]: r["metrics"][ind]["value"] for r in peers
@@ -103,9 +110,17 @@ def stage_scores(rid, pct, metrics):
         used = {i: pct[i][rid] for i in inds if rid in pct.get(i, {})}
         missing = {i: ("layer hidden" if (metrics.get(i) or {}).get("status") == "ok" else
                        (metrics.get(i) or {}).get("status", "not built")) for i in inds if i not in used}
+        stand_in = {}
+        for i in list(missing):
+            alt = STAND_INS.get(i)
+            if alt and rid in pct.get(alt, {}):
+                used[alt] = pct[alt][rid]
+                stand_in[alt] = i
         scores[stage] = round(sum(used.values()) / len(used), 2) if used else None
         detail[stage] = {"score": scores[stage], "indicators": used, "missing": missing,
                          "strong": scores[stage] is not None and scores[stage] > STRONG}
+        if stand_in:
+            detail[stage]["stand_in"] = stand_in
     return scores, detail
 
 

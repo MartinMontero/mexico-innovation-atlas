@@ -35,6 +35,7 @@ Full specification: [docs/SPEC.md](docs/SPEC.md). Read it before any pipeline or
 - Frontend (Phase 4+): Vite + React + TypeScript, reading precompiled JSON from `web/public/data/`. No backend, no runtime API keys.
   One owner-approved exception: the Cesium ion token for the 3D globe view (read-only scope, restricted to the site URLs, kept in git-ignored `web/.env.local`, loaded only by the lazy globe chunk; never commit or print it). See [docs/CESIUM.md](docs/CESIUM.md).
   Second owner-approved exception (2026-12-03): an "Ask the atlas" chat backend as a Cloudflare Worker, retrieval-augmented over the atlas's own published data and docs, modelled on AbandonaBA's production path. Cloudflare bindings only (Workers AI, Vectorize, D1, KV, rate limiter), no third-party API keys. It must not invent figures: every number in an answer has to come from a retrieved source and is checked before display; when retrieval or the check fails it shows sources only. No logging of questions or answers.
+  Third owner-approved exception (2026-12-08, decision O2): the suggestion form (`POST /api/suggest` in the same Worker) opens a public pull request per submission. It uses two owner-set Worker secrets, `GITHUB_TOKEN` (fine-grained, this repository only, Contents and Pull requests read/write) and `TURNSTILE_SECRET`; never commit, print or log them. Off unless `SUGGEST_ENABLED` is `true`. A submission never changes data: figures still need a primary source in `data/raw/`. See [docs/SUGGESTIONS.md](docs/SUGGESTIONS.md).
 - Bilingual ES/EN, Spanish first: keep official Spanish names (Ciudad de México, Nuevo León, San Luis Potosí, Querétaro) unchanged in the data, accents included.
 
 ## Commands
@@ -48,7 +49,9 @@ python -m venv .venv; .venv\Scripts\python -m pip install -r requirements-dev.tx
 .venv\Scripts\python -m pipeline.sources.mx_openalex    # Worker D: OpenAlex distinct works per metropolis and state (network + key)
 .venv\Scripts\python -m pipeline.sources.worldbank      # national context series (network; never a subnational substitute)
 .venv\Scripts\python -m pipeline.sources.mx_endutih     # ENDUTIH 2024 state tables, households with internet (network)
-.venv\Scripts\python -m pipeline.sources.owner_files <file> ...   # register owner-downloaded datos.gob.mx files: SNII, SECIHTI F002/F003, CONAPO municipal (no network)
+.venv\Scripts\python -m pipeline.sources.mx_impi         # IMPI en cifras workbook, patent applications by state (network)
+.venv\Scripts\python -m pipeline.sources.mx_secihti_pdfs # SECIHTI project-list PDFs (network; ruling O7)
+.venv\Scripts\python -m pipeline.sources.owner_files <file> ...   # register owner-downloaded datos.gob.mx files: SNII, SECIHTI F002/F003 and 2025 results, RENIECYT, SEP CNCT, CONAPO municipal (no network)
 .venv\Scripts\python -m pipeline.sources.oecd_files <7z> <7z>   # OECD patent archives the owner downloaded in a browser (server answers 403 to scripts; no network)
 .venv\Scripts\python -m pipeline.builders.run_phase3    # Phase 3: boundaries, metro crosswalk, hex grids, metrics, scores, findings, web bundle, preservation, chat corpus (no network)
 .venv\Scripts\python -m pipeline.builders.preservation --check   # re-verify fixity of data/raw and the published bundle (docs/PRESERVATION.md)

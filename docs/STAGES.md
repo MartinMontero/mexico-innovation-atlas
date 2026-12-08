@@ -7,8 +7,8 @@ municipales of *Metrópolis de México 2020*) and the 32 states. Zonas conurbada
 
 | Stage | Indicators | Source | Geography | State of the build |
 | --- | --- | --- | --- | --- |
-| Science | research works per 100k; top-10% cited share; SECIHTI project funding per person; SNII researchers per 100k | OpenAlex (distinct works 2021-2025); SECIHTI F002/F003; SNII register | metropolis, state (SNII: state) | works, per-100k and share built for metropolises and states; SNII members per 100k built by state (register gives no municipality); SECIHTI funding has no open dataset (MISSING_WORK O7) |
-| Patents & IP | invention applications per 100k | IMPI | state | blocked: IMPI publishes no machine-readable table by inventor place |
+| Science | research works per 100k; top-10% cited share; SECIHTI project funding per person; SNII researchers per 100k | OpenAlex (distinct works 2021-2025); SECIHTI F002/F003; SNII register | metropolis, state (SNII: state) | works, per-100k and share built for metropolises and states; SNII members per 100k built by state (register gives no municipality); SECIHTI project funding per person built by state, annual mean 2021-2023 (F002/F003 open data, ruling O7; the tables give no municipality) |
+| Patents & IP | invention applications per 100k | IMPI | state | built by state from IMPI en cifras (Inv 3, applications by Mexican applicants by the applicant's state, 2021-2025); IMPI publishes nothing by municipality |
 | Startups | knowledge-intensive economic units per 1,000; business births | Censos Económicos 2024 (SCIAN 51, 54 and subsector 334); EDN | metropolis, state | economic units built; births (EDN) not fetched |
 | Scale-up | VC per person; establishments with 101+ people per 10k, excluding SCIAN 61, 62 and 93 | DENUE (November 2026 edition) | metropolis, state | DENUE measure built; VC has no public series by place |
 | International patents (lens, not scored) | PCT and EPO applications per 100k by inventor region | OECD REGPAT | state | built from the August 2026 edition (PCT 2019-2023, EPO 2018-2022); metros N/A (REGPAT's Mexican regions are states and non-metropolitan sub-state regions) |
@@ -60,11 +60,12 @@ The chain diagnosis is shown only when all four stages have a score. Until IMPI 
   municipalities) for metropolises: census economic units (reference year 2023) per 2023 population (F12),
   DENUE (November 2026) per 2026 population, 5-year flows per the 2021-2025 mean. The metro "population" figure
   shown is the 2020 Census count (ITER), with a 2025 projection beside it; every value says which year it uses.
-- **Patents.** IMPI publishes statistics (*IMPI en cifras*) but no open table of applications by inventor
-  municipality or state. The Patents stage and the `patents_ip` lens stay blocked. OECD REGPAT (August 2026)
+- **Patents.** IMPI's statistics workbook (*IMPI en cifras*, sheet Inv 3) gives patent applications by Mexican
+  applicants by the applicant's state. The Patents stage and the `patents_ip` lens use it by state (audit 4);
+  metropolises are not computable, since IMPI publishes nothing by municipality. OECD REGPAT (August 2026)
   places Mexican inventors in OECD regions: states, and sub-state regions that are not metropolitan areas. The
   `intl_patents` lens shows PCT applications per 100k by state, a separate lens as in Canada; it does not fill
-  the chain's Patents stage (using it there would change the method; MISSING_WORK O17).
+  the chain's Patents stage except for a state with no IMPI value (owner ruling O17; today none needs it).
 - **Research chairs.** The Canadian layer counted Canada Research Chairs. The Mexican equivalent is the SNII
   register of researchers (SECIHTI), first semester 2026: members at every level (candidates, levels I-III,
   emeritus) by the state of their accrediting institution, per 100k 2026 population. The register gives no

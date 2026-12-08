@@ -1,0 +1,31 @@
+{
+ "sheet": "Inv 3",
+ "years": {
+  "2021": {
+   "states_plus_abroad": 1117,
+   "published_total": 1117,
+   "abroad": 5
+  },
+  "2022": {
+   "states_plus_abroad": 983,
+   "published_total": 983,
+   "abroad": 2
+  },
+  "2023": {
+   "states_plus_abroad": 978,
+   "published_total": 978,
+   "abroad": 3
+  },
+  "2024": {
+   "states_plus_abroad": 1172,
+   "published_total": 1172,
+   "abroad": 4
+  },
+  "2025": {
+   "states_plus_abroad": 1150,
+   "published_total": 1150,
+   "abroad": 3
+  }
+ },
+ "abroad_share_pct": 0.31
+}

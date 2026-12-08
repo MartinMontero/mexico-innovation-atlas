@@ -6,6 +6,7 @@ interface ImportMetaEnv {
   readonly VITE_CESIUM_ION_TOKEN?: string;
   /** "1" builds the Ask the atlas panel in; unset leaves it out and adds no network call. */
   readonly VITE_ASK?: string;
+  readonly VITE_TURNSTILE_SITE_KEY?: string;
 }
 
 interface ImportMeta {

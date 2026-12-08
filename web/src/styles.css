@@ -161,3 +161,12 @@ td.flagged { color: var(--warn); }
 .howto p, .howto li { font-size: 14px; line-height: 1.5; }
 .disclaimer { font-weight: 600; }
 .vintages td, .vintages th { text-align: left; white-space: normal; }
+
+/* Suggestion form (O2) */
+.suggest-form { display: grid; gap: 0.5rem; }
+.suggest-form label { display: grid; gap: 0.2rem; font-size: 0.9rem; }
+.suggest-form input, .suggest-form select, .suggest-form textarea { font: inherit; padding: 0.35rem 0.45rem; }
+.suggest-form .suggest-consent { display: flex; gap: 0.4rem; align-items: flex-start; }
+.suggest-form .suggest-hp { position: absolute; left: -10000px; width: 1px; height: 1px; opacity: 0; }
+.suggest-form .suggest-error { color: #b3261e; }
+.suggest-form button { justify-self: start; }

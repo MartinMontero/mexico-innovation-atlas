@@ -15,4 +15,6 @@ export type AskResponse = ({ mode: "answer"; text: string; citations: Source[]; 
 export interface Env {
   ASSETS: Fetcher; AI: Ai; VEC: VectorizeIndex; DB: D1Database; KV: KVNamespace; ASK_LIMITER: RateLimit;
   ASK_ENABLED: string; GEN_MODEL: string; MIN_SCORE: string; EVAL?: string;
+  // Suggestion form (O2). GITHUB_TOKEN and TURNSTILE_SECRET are secrets set by the owner (wrangler secret put).
+  SUGGEST_LIMITER: RateLimit; SUGGEST_ENABLED?: string; GITHUB_REPO?: string; GITHUB_TOKEN?: string; TURNSTILE_SECRET?: string;
 }

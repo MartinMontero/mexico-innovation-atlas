@@ -1,0 +1,132 @@
+{
+ "er_regions": 32,
+ "er_mismatches": [],
+ "er_outcomes": {
+  "Startups ahead of scaleups": 6,
+  "Science ahead of startups": 10,
+  "Low across stages / No clear break": 11,
+  "Growth ahead of research": 3,
+  "Chain works": 2
+ },
+ "detail": {
+  "01": {
+   "name": "Aguascalientes",
+   "scores": {
+    "science": 64.84,
+    "patents": 70.31,
+    "startups": 92.19,
+    "scaleup": 70.31
+   },
+   "breaks": [
+    [
+     "startups",
+     "scaleup",
+     21.88
+    ]
+   ],
+   "outcome": "Startups ahead of scaleups",
+   "missing": [],
+   "pct": {
+    "science_works_per_100k": 51.56,
+    "science_top10_share_pct": 57.81,
+    "research_funding_per_capita": 95.31,
+    "research_chairs_per_100k": 54.69,
+    "patents_per_100k": 70.31,
+    "ki_business_locations_per_1k": 92.19,
+    "large_employer_locations_per_10k": 70.31
+   }
+  },
+  "14": {
+   "name": "Jalisco",
+   "scores": {
+    "science": 53.91,
+    "patents": 98.44,
+    "startups": 54.69,
+    "scaleup": 64.06
+   },
+   "breaks": [
+    [
+     "patents",
+     "startups",
+     43.75
+    ]
+   ],
+   "outcome": "Science ahead of startups",
+   "missing": [],
+   "pct": {
+    "science_works_per_100k": 60.94,
+    "science_top10_share_pct": 45.31,
+    "research_funding_per_capita": 48.44,
+    "research_chairs_per_100k": 60.94,
+    "patents_per_100k": 98.44,
+    "ki_business_locations_per_1k": 54.69,
+    "large_employer_locations_per_10k": 64.06
+   }
+  },
+  "09": {
+   "name": "Ciudad de México",
+   "scores": {
+    "science": 93.75,
+    "patents": 95.31,
+    "startups": 95.31,
+    "scaleup": 95.31
+   },
+   "breaks": [],
+   "outcome": "Chain works",
+   "missing": [],
+   "pct": {
+    "science_works_per_100k": 98.44,
+    "science_top10_share_pct": 79.69,
+    "research_funding_per_capita": 98.44,
+    "research_chairs_per_100k": 98.44,
+    "patents_per_100k": 95.31,
+    "ki_business_locations_per_1k": 95.31,
+    "large_employer_locations_per_10k": 95.31
+   }
+  },
+  "07": {
+   "name": "Chiapas",
+   "scores": {
+    "science": 24.22,
+    "patents": 1.56,
+    "startups": 4.69,
+    "scaleup": 1.56
+   },
+   "breaks": [],
+   "outcome": "Low across stages / No clear break",
+   "missing": [],
+   "pct": {
+    "science_works_per_100k": 1.56,
+    "science_top10_share_pct": 64.06,
+    "research_funding_per_capita": 29.69,
+    "research_chairs_per_100k": 1.56,
+    "patents_per_100k": 1.56,
+    "ki_business_locations_per_1k": 4.69,
+    "large_employer_locations_per_10k": 1.56
+   }
+  }
+ },
+ "stand_in_used": [],
+ "cma_regions": 70,
+ "cma_mismatches": [],
+ "cma_outcomes": {
+  "not computable": 70
+ },
+ "cma_patents_stage": [
+  "{\"score\": null, \"indicators\": {}, \"missing\": {\"patents_per_100k\": \"na\"}, \"strong\": false}"
+ ],
+ "cma_missing_stages": [
+  "{\"label\": \"not computable\", \"missing_stages\": [\"patents\"]}",
+  "{\"label\": \"not computable\", \"missing_stages\": [\"science\", \"patents\"]}"
+ ],
+ "outcome_changes_without_funding": {
+  "03": [
+   "Low across stages / No clear break",
+   "Science ahead of startups"
+  ],
+  "10": [
+   "Low across stages / No clear break",
+   "Growth ahead of research"
+  ]
+ }
+}

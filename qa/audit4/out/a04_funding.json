@@ -1,0 +1,2000 @@
+{
+ "headers": {
+  "2021": [
+   "convocatoria",
+   "hipervinculo_a_la_convocatoria",
+   "id_del_proyecto",
+   "titulo_del_proyecto",
+   "objetivo_del_proyecto",
+   "area_de_conocimiento",
+   "modalidad",
+   "beneficiario_de_los_recursos",
+   "entidad_federativa_de_desarrollo",
+   "sexo_de_responsable_tecnico",
+   "etapas_de_desarrollo_del_proyecto",
+   "monto_total_solicitado",
+   "monto_total_aprobado",
+   "etapa_a_desarrollar_en_ejercicio_fiscal",
+   "monto_ministrado_en_ejercicio_fiscal",
+   "monto_reintegrado_en_ejercicio_fiscal",
+   "estado_de_desarrollo_al_cierre_fiscal",
+   "hipervinculo_informe_tecnico_etapa_desarrollada",
+   "hipervinculo_informe_financiero_etapa_desarrollada",
+   "concluidas_todas_las_etapas",
+   "nota",
+   "fn_id_del_proyecto",
+   "fn_modalidad",
+   "fn_etapa_a_desarrollar_en_ejercicio_fiscal"
+  ],
+  "2022": [
+   "convocatoria",
+   "hipervinculo_a_la_convocatoria",
+   "id_del_proyecto",
+   "titulo_del_proyecto",
+   "objetivo_del_proyecto",
+   "area_de_conocimiento",
+   "modalidad",
+   "beneficiario_de_los_recursos",
+   "entidad_federativa_de_desarrollo",
+   "sexo_de_responsable_tecnico",
+   "etapas_de_desarrollo_del_proyecto",
+   "monto_total_solicitado",
+   "monto_total_aprobado",
+   "etapa_a_desarrollar_en_ejercicio_fiscal",
+   "monto_ministrado_en_ejercicio_fiscal",
+   "monto_reintegrado_en_ejercicio_fiscal",
+   "estado_de_desarrollo_al_cierre_fiscal",
+   "hipervinculo_informe_tecnico_etapa_desarrollada",
+   "hipervinculo_informe_financiero_etapa_desarrollada",
+   "concluidas_todas_las_etapas",
+   "nota",
+   "fn_id_del_proyecto",
+   "fn_modalidad",
+   "fn_etapa_a_desarrollar_en_ejercicio_fiscal"
+  ],
+  "2023": [
+   "anio_reporte",
+   "anio_ref_conv",
+   "num_conv",
+   "link_conv",
+   "num_proy",
+   "inicio_proy",
+   "nom_proy",
+   "obj_proy",
+   "area_conoc",
+   "modalidad",
+   "nom_benef",
+   "ent_fed_benef",
+   "resp_tec",
+   "num_etapas_proy",
+   "monto_sol_etapas",
+   "mont_aprob_etapas",
+   "etapa_des_ejer_fisc",
+   "mont_minis_etapa",
+   "monto_reint_etapa",
+   "estatus_proy",
+   "link_it",
+   "link_if",
+   "concl_etapa",
+   "nota"
+  ],
+  "2024": [
+   "anio_reporte",
+   "anio_ref_conv",
+   "num_conv",
+   "link_conv",
+   "num_proy",
+   "inicio_proy",
+   "nom_proy",
+   "obj_proy",
+   "area_conoc",
+   "modalidad",
+   "nom_benef",
+   "ent_fed_benef",
+   "resp_tec",
+   "num_etapas_proy",
+   "monto_sol_etapas",
+   "mont_aprob_etapas",
+   "etapa_des_ejer_fisc",
+   "mont_minis_etapa",
+   "monto_reint_etapa",
+   "estatus_proy",
+   "link_it",
+   "link_if",
+   "concl_etapa",
+   "nota"
+  ]
+ },
+ "rows": {
+  "2021": 1476,
+  "2022": 4932,
+  "2023": 4052,
+  "2024": 3272
+ },
+ "non_numeric_amounts": {
+  "2021": [],
+  "2022": [],
+  "2023": [],
+  "2024": []
+ },
+ "negative_amounts": {
+  "2021": 0,
+  "2022": 0,
+  "2023": 0,
+  "2024": 0
+ },
+ "anio_reporte_values": {
+  "2023": {
+   "2023": 4052
+  },
+  "2024": {
+   "2024": 3272
+  }
+ },
+ "non_exact_state_cells": {
+  "2021": [
+   [
+    "COAHUILA",
+    24,
+    82047000.0
+   ],
+   [
+    "ESTADO DE MEXICO",
+    26,
+    73893389.6
+   ],
+   [
+    "CDMX, COAHUILA",
+    1,
+    30500000.0
+   ],
+   [
+    "CDMX, SAN LUIS POTOSI",
+    2,
+    26614000.0
+   ],
+   [
+    "GUANAJUATO, QUERETARO, CHIHUAHUA, COAHUILA",
+    1,
+    26392918.67
+   ],
+   [
+    "Campeche, Chiapas, Ciudad de México, Colima, Estado de México, Guerrero, Hidalgo, Morelos, Michoacán, Nayarit,  Jalisco, Oaxaca, Puebla, Quintana Roo, Tabasco, Tlaxcala, Veracuz, Yucatán.",
+    1,
+    23146300.0
+   ],
+   [
+    "VERACRUZ",
+    30,
+    13761965.8
+   ],
+   [
+    "CDMX, PUEBLA",
+    1,
+    11000000.0
+   ],
+   [
+    "MICHOACAN",
+    15,
+    7750000.0
+   ],
+   [
+    "CHIHUAHUA, OAXACA, CIUDAD DE MEXICO",
+    1,
+    3500000.0
+   ],
+   [
+    "CIUDAD DE MEXICO, PUEBLA, DURANGO",
+    1,
+    3500000.0
+   ],
+   [
+    "CIUDAD DE MEXICO, SONORA, YUCATAN, TABASCO",
+    1,
+    3500000.0
+   ],
+   [
+    "CIUDAD DE MEXICO, NUEVO LEON, GUADALAJARA, SAN LUIS POTOSI",
+    1,
+    3500000.0
+   ],
+   [
+    "SONORA, YUCATAN",
+    1,
+    3500000.0
+   ],
+   [
+    "ESTADO DE MEXICO, CIUDAD DE MEXICO",
+    2,
+    2592285.0
+   ],
+   [
+    "CIUDAD DE MEXICO, COLIMA, NUEVO LEON",
+    1,
+    2337000.0
+   ],
+   [
+    "CDMX",
+    2,
+    2300000.0
+   ],
+   [
+    "QUERETARO, COAHUILA, CIUDAD DE MEXICO",
+    2,
+    1800000.0
+   ],
+   [
+    "CIUDAD DE MEXICO, SONORA, GUANAJUATO",
+    2,
+    1800000.0
+   ],
+   [
+    "CIUDAD DE MEXICO, YUCATAN, NUEVO LEÓN",
+    1,
+    1750000.0
+   ],
+   [
+    "NUEVO LEON, COAHUILA",
+    1,
+    1750000.0
+   ],
+   [
+    "GUERRERO, JALISCO, TLAXCALA          ",
+    1,
+    1750000.0
+   ],
+   [
+    "MORELOS, PUEBLA",
+    1,
+    1750000.0
+   ],
+   [
+    "AGUASCALIENTES, COAHUILA           ",
+    1,
+    1750000.0
+   ],
+   [
+    "GUANAJUATO, QUERETARO",
+    1,
+    1410000.0
+   ],
+   [
+    "ESTADO DE MEXICO, VERACRUZ, HIDALGO          ",
+    1,
+    1201568.0
+   ],
+   [
+    "VERACRUZ, YUCATAN        ",
+    1,
+    1177323.6
+   ],
+   [
+    "Veracruz",
+    2,
+    1055000.0
+   ],
+   [
+    "CIUDAD DE MEXICO, NUEVO LEON",
+    1,
+    900000.0
+   ],
+   [
+    "GUANAJUATO, COAHUILA, QUERETARO, CHIHUAHUA",
+    1,
+    900000.0
+   ],
+   [
+    "MICHOACAN, QUERETARO",
+    1,
+    900000.0
+   ],
+   [
+    "MICHOACAN, GUERRERO, CIUDAD DE MEXICO",
+    1,
+    900000.0
+   ],
+   [
+    "MORELOS, CIUDAD DE MEXICO, BAJA CALIFORNIA",
+    1,
+    900000.0
+   ],
+   [
+    "MICHOACAN, CAMPECHE",
+    1,
+    900000.0
+   ],
+   [
+    "MICHOACAN, NUEVO LEON",
+    1,
+    900000.0
+   ],
+   [
+    "CIUDAD DE MEXICO, ESTADO DE MEXICO, YUCATAN, VERACRUZ, TAMAULIPAS, CHIHUAHUA, NUEVO LEON, HIDALGO",
+    1,
+    900000.0
+   ],
+   [
+    "SONORA, GUADALAJARA, CHIAPAS, CHIHUAHUA, CIUDAD DE MEXICO",
+    1,
+    900000.0
+   ],
+   [
+    "QUERETARO, SAN LUIS POTOSI",
+    1,
+    900000.0
+   ],
+   [
+    "CIUDAD DE MEXICO, GUANAJUATO, BAJA CALIFORNIA, SINALOA, SAN LUIS POTOSI",
+    1,
+    900000.0
+   ],
+   [
+    "CIUDAD DE MEXICO, GUANAJUATO",
+    1,
+    900000.0
+   ],
+   [
+    "MICHOACAN, SINALOA",
+    1,
+    900000.0
+   ],
+   [
+    "PUEBLA, CIUDAD DE MEXICO, GUADALAJARA, CHIHUAHUA, HIDALGO, NUEVO LEON",
+    1,
+    900000.0
+   ],
+   [
+    "ESTADO DE MEXICO, CIUDAD DE MEXICO, CAMPECHE",
+    1,
+    900000.0
+   ],
+   [
+    "CHIAPAS, PUEBLA",
+    1,
+    900000.0
+   ],
+   [
+    "CIUDAD DE MEXICO, TIJUANA",
+    1,
+    900000.0
+   ],
+   [
+    "PUEBLA, GUANAJUATO",
+    1,
+    900000.0
+   ],
+   [
+    "MONTERREY, NUEVO LEON, CHIHUAHUA, YUCATAN",
+    1,
+    900000.0
+   ],
+   [
+    "NUEVO LEON , GUADADALAJARA",
+    1,
+    900000.0
+   ],
+   [
+    "BAJA CALIFORNIA, CIUDAD DE MEXICO",
+    1,
+    900000.0
+   ],
+   [
+    "QUERETARO, HIDALGO, QUINTANA ROO",
+    1,
+    900000.0
+   ],
+   [
+    "CHIAPAS|CAMPECHE|QUINTANA ROO|TABASCO|YUCATAN",
+    1,
+    845000.0
+   ],
+   [
+    "MICHOACAN|NAYARIT|JALISCO|GUANAJUATO|COLIMA|AGUASCALIENTES|BAJA CALIFORNIA|SINALOA|ZACATECAS|CHIHUAHUA|COAHUILA|CIUDAD DE MEXICO|VERACRUZ|LOS ANGELES|STOCKTON|FRESNO EN CALIFORNIA|CHICAGO|AURORA EN ILLINOIS",
+    1,
+    800000.0
+   ],
+   [
+    "YUCATAN|VERACRUZ|OAXACA",
+    1,
+    800000.0
+   ],
+   [
+    "COAHUILA|ZACATECAS|CHIAPAS",
+    1,
+    700000.0
+   ],
+   [
+    "ESTADO DE MEXICO, MICHOACAN, MORELOS, SAN LUIS POTOSI, TLAXCALA       ",
+    1,
+    424980.0
+   ],
+   [
+    "Michoacán",
+    4,
+    291000.0
+   ],
+   [
+    "Estado de México",
+    1,
+    97000.0
+   ],
+   [
+    "Coahuila",
+    1,
+    97000.0
+   ],
+   [
+    "Colima y Jalisco",
+    1,
+    0.0
+   ],
+   [
+    "Cuernavaca",
+    1,
+    0.0
+   ],
+   [
+    "MICHOACÁN",
+    9,
+    0.0
+   ],
+   [
+    "CUIDAD DE MÉXICO",
+    1,
+    0.0
+   ]
+  ],
+  "2022": [
+   [
+    "CDMX, COAHUILA",
+    1,
+    89998000.0
+   ],
+   [
+    "VERACRUZ",
+    19,
+    73806900.11
+   ],
+   [
+    "CDMX, AGS",
+    1,
+    66466218.95
+   ],
+   [
+    "COAHUILA",
+    15,
+    34801965.03
+   ],
+   [
+    "CAMPECHE, CHIAPAS, CHIHUAHUA, ESTADO DE MEXICO, GUANAJUATO, JALISCO, MICHOACAN, NAYARIT, OAXACA, SINALOA, SONORA, TAMAULIPAS, VERACRUZ",
+    1,
+    33492845.0
+   ],
+   [
+    "",
+    5,
+    26242800.0
+   ],
+   [
+    "Baja California y Ciudad de México",
+    1,
+    12227261.94
+   ],
+   [
+    "ESTADO DE MEXICO",
+    12,
+    11720370.0
+   ],
+   [
+    "Michoacán",
+    38,
+    8094520.0
+   ],
+   [
+    "CHIAPAS|VERACRUZ|COAHUILA|CIUDAD DE MEXICO|AGUASCALIENTES|PUEBLA|NUEVO LEON|BAJA CALIFORNIA SUR|QUERETARO|TLAXCALA|JALISCO|COLIMA|SONORA|CHIHUAHUA|MICHOACAN|MORELOS|ZACATECAS|DURANGO|GUANAJUATO",
+    1,
+    7800000.0
+   ],
+   [
+    "Cuernavaca",
+    1,
+    7029418.88
+   ],
+   [
+    "Veracruz",
+    29,
+    3575000.0
+   ],
+   [
+    "VERACRUZ, YUCATAN        ",
+    2,
+    3217856.0
+   ],
+   [
+    "CHIAPAS, NAYARIT, JALISCO",
+    1,
+    2866000.0
+   ],
+   [
+    "MICHOACAN, MORELOS, ESTADO DE MEXICO, TLAXCALA, SAN LUIS POTOSI",
+    1,
+    2627434.0
+   ],
+   [
+    "Campeche, Chiapas, Ciudad de México, Colima, Estado de México, Guerrero, Hidalgo, Morelos, Michoacán, Nayarit,  Jalisco, Oaxaca, Puebla, Quintana Roo, Tabasco, Tlaxcala, Veracuz, Yucatán.",
+    1,
+    2500000.0
+   ],
+   [
+    "SONORA, BAJA CALIFORNIA",
+    1,
+    1999220.0
+   ],
+   [
+    "JALISCO, NAYARIT, COLIMA, CIUDAD DE MEXICO, VERACRUZ, CAMPECHE, YUCATAN, QUINTANA ROO",
+    1,
+    1719292.5
+   ],
+   [
+    "Estado de México",
+    30,
+    947264.0
+   ],
+   [
+    "Cuba",
+    4,
+    509073.8
+   ],
+   [
+    "ESTADO DE MÉXICO",
+    9,
+    412000.0
+   ],
+   [
+    "MICHOACAN",
+    8,
+    252469.0
+   ],
+   [
+    "Coahuila",
+    12,
+    0.0
+   ],
+   [
+    "CIUDAD DE MEXICO, NUEVO LEON",
+    1,
+    0.0
+   ],
+   [
+    "GUANAJUATO, COAHUILA, QUERETARO, CHIHUAHUA",
+    1,
+    0.0
+   ],
+   [
+    "QUERETARO, COAHUILA, CIUDAD DE MEXICO",
+    2,
+    0.0
+   ],
+   [
+    "CIUDAD DE MEXICO, COLIMA, NUEVO LEON",
+    1,
+    0.0
+   ],
+   [
+    "CHIHUAHUA, OAXACA, CIUDAD DE MEXICO",
+    1,
+    0.0
+   ],
+   [
+    "MICHOACAN, QUERETARO",
+    1,
+    0.0
+   ],
+   [
+    "MICHOACAN, GUERRERO, CIUDAD DE MEXICO",
+    1,
+    0.0
+   ],
+   [
+    "MORELOS, CIUDAD DE MEXICO, BAJA CALIFORNIA",
+    1,
+    0.0
+   ],
+   [
+    "ESTADO DE MEXICO, CIUDAD DE MEXICO",
+    2,
+    0.0
+   ],
+   [
+    "MICHOACAN, CAMPECHE",
+    1,
+    0.0
+   ],
+   [
+    "CIUDAD DE MEXICO, YUCATAN, NUEVO LEÓN",
+    1,
+    0.0
+   ],
+   [
+    "MICHOACAN, NUEVO LEON",
+    1,
+    0.0
+   ],
+   [
+    "CIUDAD DE MEXICO, ESTADO DE MEXICO, YUCATAN, VERACRUZ, TAMAULIPAS, CHIHUAHUA, NUEVO LEON, HIDALGO",
+    1,
+    0.0
+   ],
+   [
+    "SONORA, GUADALAJARA, CHIAPAS, CHIHUAHUA, CIUDAD DE MEXICO",
+    1,
+    0.0
+   ],
+   [
+    "QUERETARO, SAN LUIS POTOSI",
+    1,
+    0.0
+   ],
+   [
+    "CIUDAD DE MEXICO, GUANAJUATO, BAJA CALIFORNIA, SINALOA, SAN LUIS POTOSI",
+    1,
+    0.0
+   ],
+   [
+    "CIUDAD DE MEXICO, GUANAJUATO",
+    1,
+    0.0
+   ],
+   [
+    "CIUDAD DE MEXICO, SONORA, GUANAJUATO",
+    2,
+    0.0
+   ],
+   [
+    "MICHOACAN, SINALOA",
+    1,
+    0.0
+   ],
+   [
+    "PUEBLA, CIUDAD DE MEXICO, GUADALAJARA, CHIHUAHUA, HIDALGO, NUEVO LEON",
+    1,
+    0.0
+   ],
+   [
+    "NUEVO LEON, COAHUILA",
+    1,
+    0.0
+   ],
+   [
+    "GUANAJUATO, QUERETARO",
+    1,
+    0.0
+   ],
+   [
+    "ESTADO DE MEXICO, CIUDAD DE MEXICO, CAMPECHE",
+    1,
+    0.0
+   ],
+   [
+    "CIUDAD DE MEXICO, PUEBLA, DURANGO",
+    1,
+    0.0
+   ],
+   [
+    "CHIAPAS, PUEBLA",
+    1,
+    0.0
+   ],
+   [
+    "CIUDAD DE MEXICO, TIJUANA",
+    1,
+    0.0
+   ],
+   [
+    "PUEBLA, GUANAJUATO",
+    1,
+    0.0
+   ],
+   [
+    "CIUDAD DE MEXICO, SONORA, YUCATAN, TABASCO",
+    1,
+    0.0
+   ],
+   [
+    "MONTERREY, NUEVO LEON, CHIHUAHUA, YUCATAN",
+    1,
+    0.0
+   ],
+   [
+    "NUEVO LEON , GUADADALAJARA",
+    1,
+    0.0
+   ],
+   [
+    "BAJA CALIFORNIA, CIUDAD DE MEXICO",
+    1,
+    0.0
+   ],
+   [
+    "CIUDAD DE MEXICO, NUEVO LEON, GUADALAJARA, SAN LUIS POTOSI",
+    1,
+    0.0
+   ],
+   [
+    "QUERETARO, HIDALGO, QUINTANA ROO",
+    1,
+    0.0
+   ],
+   [
+    "GUERRERO, JALISCO, TLAXCALA          ",
+    1,
+    0.0
+   ],
+   [
+    "MORELOS, PUEBLA",
+    1,
+    0.0
+   ],
+   [
+    "ESTADO DE MEXICO, VERACRUZ, HIDALGO          ",
+    1,
+    0.0
+   ],
+   [
+    "HERMOSILLO",
+    1,
+    0.0
+   ],
+   [
+    "AGUASCALIENTES, COAHUILA           ",
+    1,
+    0.0
+   ],
+   [
+    "ESTADO DE MEXICO, MICHOACAN, MORELOS, SAN LUIS POTOSI, TLAXCALA       ",
+    1,
+    0.0
+   ],
+   [
+    "SONORA, YUCATAN",
+    1,
+    0.0
+   ],
+   [
+    "GUANAJUATO, QUERETARO, CHIHUAHUA, COAHUILA",
+    1,
+    0.0
+   ],
+   [
+    "No aplica",
+    11,
+    0.0
+   ],
+   [
+    "Aguacalientes",
+    1,
+    0.0
+   ],
+   [
+    "Colima y Jalisco",
+    1,
+    0.0
+   ],
+   [
+    "CUIDAD DE MÉXICO",
+    1,
+    0.0
+   ],
+   [
+    "CDMX",
+    2,
+    0.0
+   ],
+   [
+    "HODALGO",
+    1,
+    0.0
+   ]
+  ],
+  "2023": [
+   [
+    "Veracruz",
+    106,
+    89248003.53
+   ],
+   [
+    "Estado de México",
+    127,
+    61862539.6
+   ],
+   [
+    "Sin Datos",
+    57,
+    57602655.18
+   ],
+   [
+    "Michoacán",
+    107,
+    31076608.67
+   ],
+   [
+    "Coahuila",
+    68,
+    25864505.26
+   ],
+   [
+    "Extranjero",
+    36,
+    5428676.6
+   ],
+   [
+    "San Luis",
+    1,
+    0.0
+   ]
+  ],
+  "2024": [
+   [
+    "Veracruz",
+    63,
+    79941933.53
+   ],
+   [
+    "Estado de México",
+    100,
+    55794838.63
+   ],
+   [
+    "Sin Datos",
+    50,
+    54613962.57
+   ],
+   [
+    "Michoacán",
+    90,
+    29212093.66
+   ],
+   [
+    "Coahuila",
+    57,
+    14634837.06
+   ],
+   [
+    "Extranjero",
+    7,
+    5428676.6
+   ]
+  ]
+ },
+ "left_out": {
+  "2021": {
+   "total": 841002821.18,
+   "(kept) alias_short": 181292355.4,
+   "several": 179591375.27,
+   "(kept) alias_capital": 0.0,
+   "left_out_share_pct": 21.35
+  },
+  "2022": {
+   "total": 1135593909.02,
+   "(kept) alias_short": 133610488.14,
+   "several": 224914128.39,
+   "(kept) alias_capital": 7029418.88,
+   "blank": 26242800.0,
+   "abroad": 509073.8,
+   "left_out_share_pct": 22.16
+  },
+  "2023": {
+   "total": 1389760197.85,
+   "(kept) alias_short": 208051657.06,
+   "blank": 57602655.18,
+   "abroad": 5428676.6,
+   "left_out_share_pct": 4.54
+  },
+  "2024": {
+   "total": 1266719551.11,
+   "blank": 54613962.57,
+   "(kept) alias_short": 179583702.88,
+   "abroad": 5428676.6,
+   "left_out_share_pct": 4.74
+  }
+ },
+ "unmatched_cells": {},
+ "capital_alias_rows": [
+  {
+   "year": 2021,
+   "cell": "Cuernavaca",
+   "beneficiary": "Instituto Nacional de Salud Pública",
+   "amount": 0.0
+  },
+  {
+   "year": 2022,
+   "cell": "HERMOSILLO",
+   "beneficiary": "CENTRO DE INVESTIGACION EN ALIMENTACION Y DESARROLLO, A.C.",
+   "amount": 0.0
+  },
+  {
+   "year": 2022,
+   "cell": "Cuernavaca",
+   "beneficiary": "Instituto Nacional de Salud Pública",
+   "amount": 7029418.88
+  }
+ ],
+ "repeats": {
+  "2022": {
+   "projects": 4922,
+   "projects_also_in_prev": 712,
+   "projects_identical_rows": 0,
+   "share_amount_identical_projects_pct": 0.0,
+   "share_amount_row_tuple_repeats_pct": 0.0,
+   "amount_total": 1135593909.02
+  },
+  "2023": {
+   "projects": 4045,
+   "projects_also_in_prev": 2738,
+   "projects_identical_rows": 0,
+   "share_amount_identical_projects_pct": 0.0,
+   "share_amount_row_tuple_repeats_pct": 0.0,
+   "amount_total": 1389760197.85
+  },
+  "2024": {
+   "projects": 3272,
+   "projects_also_in_prev": 2513,
+   "projects_identical_rows": 942,
+   "share_amount_identical_projects_pct": 82.33,
+   "share_amount_row_tuple_repeats_pct": 82.33,
+   "amount_total": 1266719551.11
+  }
+ },
+ "shared_projects_2024_vs_2023_stage": {
+  "same stage": 2509,
+  "different stage": 4
+ },
+ "within_year_duplicates": {
+  "2021": {
+   "tuples": 0,
+   "extra_amount": 0
+  },
+  "2022": {
+   "tuples": 0,
+   "extra_amount": 0
+  },
+  "2023": {
+   "tuples": 0,
+   "extra_amount": 0
+  },
+  "2024": {
+   "tuples": 0,
+   "extra_amount": 0
+  }
+ },
+ "paid_mismatches_vs_processed": [],
+ "per_person_mismatches": [],
+ "per_person_sample": [
+  {
+   "state": "01",
+   "name": "Aguascalientes",
+   "mean_paid": 29781424.42,
+   "pop_mean_2021_2023": 1491536.6666666667,
+   "pesos_per_person": 19.97,
+   "published": 19.97,
+   "web": 19.97,
+   "status": "ok",
+   "paid_by_year": {
+    "2021": 4631709.0,
+    "2022": 1658964.0,
+    "2023": 83053600.26
+   },
+   "projects_by_year": {
+    "2021": 2,
+    "2022": 2,
+    "2023": 9
+   }
+  },
+  {
+   "state": "07",
+   "name": "Chiapas",
+   "mean_paid": 13457097.88,
+   "pop_mean_2021_2023": 5864929.0,
+   "pesos_per_person": 2.29,
+   "published": 2.29,
+   "web": 2.29,
+   "status": "ok",
+   "paid_by_year": {
+    "2021": 11526000.0,
+    "2022": 4887775.6,
+    "2023": 23957518.04
+   },
+   "projects_by_year": {
+    "2021": 5,
+    "2022": 6,
+    "2023": 17
+   }
+  },
+  {
+   "state": "09",
+   "name": "Ciudad de México",
+   "mean_paid": 331386686.3,
+   "pop_mean_2021_2023": 9243976.666666666,
+   "pesos_per_person": 35.85,
+   "published": 35.85,
+   "web": 35.85,
+   "status": "ok",
+   "paid_by_year": {
+    "2021": 231835606.6,
+    "2022": 373704079.87,
+    "2023": 388620372.42
+   },
+   "projects_by_year": {
+    "2021": 53,
+    "2022": 167,
+    "2023": 358
+   }
+  },
+  {
+   "state": "14",
+   "name": "Jalisco",
+   "mean_paid": 34305863.96,
+   "pop_mean_2021_2023": 8652314.666666666,
+   "pesos_per_person": 3.96,
+   "published": 3.96,
+   "web": 3.96,
+   "status": "ok",
+   "paid_by_year": {
+    "2021": 8414221.0,
+    "2022": 16346698.0,
+    "2023": 78156672.88
+   },
+   "projects_by_year": {
+    "2021": 10,
+    "2022": 19,
+    "2023": 47
+   }
+  },
+  {
+   "state": "19",
+   "name": "Nuevo León",
+   "mean_paid": 10811609.17,
+   "pop_mean_2021_2023": 6098185.666666667,
+   "pesos_per_person": 1.77,
+   "published": 1.77,
+   "web": 1.77,
+   "status": "ok",
+   "paid_by_year": {
+    "2021": 3906954.0,
+    "2022": 8888715.19,
+    "2023": 19639158.33
+   },
+   "projects_by_year": {
+    "2021": 10,
+    "2022": 19,
+    "2023": 54
+   }
+  },
+  {
+   "state": "31",
+   "name": "Yucatán",
+   "mean_paid": 14369113.78,
+   "pop_mean_2021_2023": 2421193.6666666665,
+   "pesos_per_person": 5.93,
+   "published": 5.93,
+   "web": 5.93,
+   "status": "ok",
+   "paid_by_year": {
+    "2021": 10934580.0,
+    "2022": 13800343.0,
+    "2023": 18372418.34
+   },
+   "projects_by_year": {
+    "2021": 8,
+    "2022": 13,
+    "2023": 24
+   }
+  }
+ ],
+ "per_person_all": [
+  {
+   "state": "01",
+   "name": "Aguascalientes",
+   "mean_paid": 29781424.42,
+   "pop_mean_2021_2023": 1491536.6666666667,
+   "pesos_per_person": 19.97,
+   "published": 19.97,
+   "web": 19.97,
+   "status": "ok",
+   "paid_by_year": {
+    "2021": 4631709.0,
+    "2022": 1658964.0,
+    "2023": 83053600.26
+   },
+   "projects_by_year": {
+    "2021": 2,
+    "2022": 2,
+    "2023": 9
+   }
+  },
+  {
+   "state": "02",
+   "name": "Baja California",
+   "mean_paid": 26496315.7,
+   "pop_mean_2021_2023": 3949545.3333333335,
+   "pesos_per_person": 6.71,
+   "published": 6.71,
+   "web": 6.71,
+   "status": "ok",
+   "paid_by_year": {
+    "2021": 3943470.0,
+    "2022": 9268778.24,
+    "2023": 66276698.86
+   },
+   "projects_by_year": {
+    "2021": 4,
+    "2022": 17,
+    "2023": 42
+   }
+  },
+  {
+   "state": "03",
+   "name": "Baja California Sur",
+   "mean_paid": 3973709.13,
+   "pop_mean_2021_2023": 849607.3333333334,
+   "pesos_per_person": 4.68,
+   "published": 4.68,
+   "web": 4.68,
+   "status": "ok",
+   "paid_by_year": {
+    "2021": 0.0,
+    "2022": 3422717.24,
+    "2023": 8498410.14
+   },
+   "projects_by_year": {
+    "2021": 0,
+    "2022": 6,
+    "2023": 12
+   }
+  },
+  {
+   "state": "04",
+   "name": "Campeche",
+   "mean_paid": 8775863.31,
+   "pop_mean_2021_2023": 945806.6666666666,
+   "pesos_per_person": 9.28,
+   "published": 9.28,
+   "web": 9.28,
+   "status": "ok",
+   "paid_by_year": {
+    "2021": 2193758.0,
+    "2022": 4383676.06,
+    "2023": 19750155.87
+   },
+   "projects_by_year": {
+    "2021": 3,
+    "2022": 2,
+    "2023": 9
+   }
+  },
+  {
+   "state": "05",
+   "name": "Coahuila de Zaragoza",
+   "mean_paid": 48292590.1,
+   "pop_mean_2021_2023": 3274415.3333333335,
+   "pesos_per_person": 14.75,
+   "published": 14.75,
+   "web": 14.75,
+   "status": "ok",
+   "paid_by_year": {
+    "2021": 82654000.0,
+    "2022": 36359265.03,
+    "2023": 25864505.26
+   },
+   "projects_by_year": {
+    "2021": 10,
+    "2022": 10,
+    "2023": 29
+   }
+  },
+  {
+   "state": "06",
+   "name": "Colima",
+   "mean_paid": 6604710.74,
+   "pop_mean_2021_2023": 752655.6666666666,
+   "pesos_per_person": 8.78,
+   "published": 8.78,
+   "web": 8.78,
+   "status": "ok",
+   "paid_by_year": {
+    "2021": 0.0,
+    "2022": 3657688.48,
+    "2023": 16156443.74
+   },
+   "projects_by_year": {
+    "2021": 0,
+    "2022": 8,
+    "2023": 15
+   }
+  },
+  {
+   "state": "07",
+   "name": "Chiapas",
+   "mean_paid": 13457097.88,
+   "pop_mean_2021_2023": 5864929.0,
+   "pesos_per_person": 2.29,
+   "published": 2.29,
+   "web": 2.29,
+   "status": "ok",
+   "paid_by_year": {
+    "2021": 11526000.0,
+    "2022": 4887775.6,
+    "2023": 23957518.04
+   },
+   "projects_by_year": {
+    "2021": 5,
+    "2022": 6,
+    "2023": 17
+   }
+  },
+  {
+   "state": "08",
+   "name": "Chihuahua",
+   "mean_paid": 8507938.97,
+   "pop_mean_2021_2023": 3899367.0,
+   "pesos_per_person": 2.18,
+   "published": 2.18,
+   "web": 2.18,
+   "status": "ok",
+   "paid_by_year": {
+    "2021": 1823389.88,
+    "2022": 803666.66,
+    "2023": 22896760.37
+   },
+   "projects_by_year": {
+    "2021": 4,
+    "2022": 4,
+    "2023": 13
+   }
+  },
+  {
+   "state": "09",
+   "name": "Ciudad de México",
+   "mean_paid": 331386686.3,
+   "pop_mean_2021_2023": 9243976.666666666,
+   "pesos_per_person": 35.85,
+   "published": 35.85,
+   "web": 35.85,
+   "status": "ok",
+   "paid_by_year": {
+    "2021": 231835606.6,
+    "2022": 373704079.87,
+    "2023": 388620372.42
+   },
+   "projects_by_year": {
+    "2021": 53,
+    "2022": 167,
+    "2023": 358
+   }
+  },
+  {
+   "state": "10",
+   "name": "Durango",
+   "mean_paid": 5480673.4,
+   "pop_mean_2021_2023": 1884643.0,
+   "pesos_per_person": 2.91,
+   "published": 2.91,
+   "web": 2.91,
+   "status": "ok",
+   "paid_by_year": {
+    "2021": 97000.0,
+    "2022": 2000000.0,
+    "2023": 14345020.2
+   },
+   "projects_by_year": {
+    "2021": 1,
+    "2022": 1,
+    "2023": 8
+   }
+  },
+  {
+   "state": "11",
+   "name": "Guanajuato",
+   "mean_paid": 14633268.97,
+   "pop_mean_2021_2023": 6364087.0,
+   "pesos_per_person": 2.3,
+   "published": 2.3,
+   "web": 2.3,
+   "status": "ok",
+   "paid_by_year": {
+    "2021": 9792416.63,
+    "2022": 14728104.47,
+    "2023": 19379285.82
+   },
+   "projects_by_year": {
+    "2021": 12,
+    "2022": 19,
+    "2023": 37
+   }
+  },
+  {
+   "state": "12",
+   "name": "Guerrero",
+   "mean_paid": 5619495.32,
+   "pop_mean_2021_2023": 3600832.6666666665,
+   "pesos_per_person": 1.56,
+   "published": 1.56,
+   "web": 1.56,
+   "status": "ok",
+   "paid_by_year": {
+    "2021": 1000000.0,
+    "2022": 4002342.68,
+    "2023": 11856143.28
+   },
+   "projects_by_year": {
+    "2021": 1,
+    "2022": 4,
+    "2023": 10
+   }
+  },
+  {
+   "state": "13",
+   "name": "Hidalgo",
+   "mean_paid": 4926131.6,
+   "pop_mean_2021_2023": 3192026.3333333335,
+   "pesos_per_person": 1.54,
+   "published": 1.54,
+   "web": 1.54,
+   "status": "ok",
+   "paid_by_year": {
+    "2021": 2948686.8,
+    "2022": 4959300.0,
+    "2023": 6870408.0
+   },
+   "projects_by_year": {
+    "2021": 5,
+    "2022": 7,
+    "2023": 8
+   }
+  },
+  {
+   "state": "14",
+   "name": "Jalisco",
+   "mean_paid": 34305863.96,
+   "pop_mean_2021_2023": 8652314.666666666,
+   "pesos_per_person": 3.96,
+   "published": 3.96,
+   "web": 3.96,
+   "status": "ok",
+   "paid_by_year": {
+    "2021": 8414221.0,
+    "2022": 16346698.0,
+    "2023": 78156672.88
+   },
+   "projects_by_year": {
+    "2021": 10,
+    "2022": 19,
+    "2023": 47
+   }
+  },
+  {
+   "state": "15",
+   "name": "México",
+   "mean_paid": 49844187.73,
+   "pop_mean_2021_2023": 17390638.0,
+   "pesos_per_person": 2.87,
+   "published": 2.87,
+   "web": 2.87,
+   "status": "ok",
+   "paid_by_year": {
+    "2021": 73990389.6,
+    "2022": 13679634.0,
+    "2023": 61862539.6
+   },
+   "projects_by_year": {
+    "2021": 6,
+    "2022": 9,
+    "2023": 43
+   }
+  },
+  {
+   "state": "16",
+   "name": "Michoacán de Ocampo",
+   "mean_paid": 16719974.1,
+   "pop_mean_2021_2023": 4904901.333333333,
+   "pesos_per_person": 3.41,
+   "published": 3.41,
+   "web": 3.41,
+   "status": "ok",
+   "paid_by_year": {
+    "2021": 8179000.0,
+    "2022": 10904313.64,
+    "2023": 31076608.67
+   },
+   "projects_by_year": {
+    "2021": 9,
+    "2022": 14,
+    "2023": 39
+   }
+  },
+  {
+   "state": "17",
+   "name": "Morelos",
+   "mean_paid": 30844705.63,
+   "pop_mean_2021_2023": 2018736.3333333333,
+   "pesos_per_person": 15.28,
+   "published": 15.28,
+   "web": 15.28,
+   "status": "ok",
+   "paid_by_year": {
+    "2021": 17010303.76,
+    "2022": 36850993.3,
+    "2023": 38672819.84
+   },
+   "projects_by_year": {
+    "2021": 10,
+    "2022": 20,
+    "2023": 55
+   }
+  },
+  {
+   "state": "18",
+   "name": "Nayarit",
+   "mean_paid": 5315108.33,
+   "pop_mean_2021_2023": 1279220.3333333333,
+   "pesos_per_person": 4.15,
+   "published": 4.15,
+   "web": 4.15,
+   "status": "ok",
+   "paid_by_year": {
+    "2021": 4266000.0,
+    "2022": 4059400.0,
+    "2023": 7619925.0
+   },
+   "projects_by_year": {
+    "2021": 4,
+    "2022": 4,
+    "2023": 7
+   }
+  },
+  {
+   "state": "19",
+   "name": "Nuevo León",
+   "mean_paid": 10811609.17,
+   "pop_mean_2021_2023": 6098185.666666667,
+   "pesos_per_person": 1.77,
+   "published": 1.77,
+   "web": 1.77,
+   "status": "ok",
+   "paid_by_year": {
+    "2021": 3906954.0,
+    "2022": 8888715.19,
+    "2023": 19639158.33
+   },
+   "projects_by_year": {
+    "2021": 10,
+    "2022": 19,
+    "2023": 54
+   }
+  },
+  {
+   "state": "20",
+   "name": "Oaxaca",
+   "mean_paid": 6767645.62,
+   "pop_mean_2021_2023": 4247548.333333333,
+   "pesos_per_person": 1.59,
+   "published": 1.59,
+   "web": 1.59,
+   "status": "ok",
+   "paid_by_year": {
+    "2021": 0.0,
+    "2022": 5014840.09,
+    "2023": 15288096.77
+   },
+   "projects_by_year": {
+    "2021": 0,
+    "2022": 8,
+    "2023": 20
+   }
+  },
+  {
+   "state": "21",
+   "name": "Puebla",
+   "mean_paid": 83309533.12,
+   "pop_mean_2021_2023": 6830285.333333333,
+   "pesos_per_person": 12.2,
+   "published": 12.2,
+   "web": 12.2,
+   "status": "ok",
+   "paid_by_year": {
+    "2021": 122686003.24,
+    "2022": 90113260.0,
+    "2023": 37129336.12
+   },
+   "projects_by_year": {
+    "2021": 13,
+    "2022": 15,
+    "2023": 34
+   }
+  },
+  {
+   "state": "22",
+   "name": "Querétaro",
+   "mean_paid": 38214582.27,
+   "pop_mean_2021_2023": 2509604.3333333335,
+   "pesos_per_person": 15.23,
+   "published": 15.23,
+   "web": 15.23,
+   "status": "ok",
+   "paid_by_year": {
+    "2021": 14812148.0,
+    "2022": 22499344.06,
+    "2023": 77332254.75
+   },
+   "projects_by_year": {
+    "2021": 11,
+    "2022": 12,
+    "2023": 38
+   }
+  },
+  {
+   "state": "23",
+   "name": "Quintana Roo",
+   "mean_paid": 7286845.7,
+   "pop_mean_2021_2023": 1977826.6666666667,
+   "pesos_per_person": 3.68,
+   "published": 3.68,
+   "web": 3.68,
+   "status": "ok",
+   "paid_by_year": {
+    "2021": 91000.0,
+    "2022": 12980410.11,
+    "2023": 8789127.0
+   },
+   "projects_by_year": {
+    "2021": 1,
+    "2022": 4,
+    "2023": 6
+   }
+  },
+  {
+   "state": "24",
+   "name": "San Luis Potosí",
+   "mean_paid": 40404625.01,
+   "pop_mean_2021_2023": 2907535.0,
+   "pesos_per_person": 13.9,
+   "published": 13.9,
+   "web": 13.9,
+   "status": "ok",
+   "paid_by_year": {
+    "2021": 17376456.0,
+    "2022": 68203125.36,
+    "2023": 35634293.68
+   },
+   "projects_by_year": {
+    "2021": 9,
+    "2022": 13,
+    "2023": 53
+   }
+  },
+  {
+   "state": "25",
+   "name": "Sinaloa",
+   "mean_paid": 4595224.84,
+   "pop_mean_2021_2023": 3119364.0,
+   "pesos_per_person": 1.47,
+   "published": 1.47,
+   "web": 1.47,
+   "status": "ok",
+   "paid_by_year": {
+    "2021": 3235000.0,
+    "2022": 3303770.0,
+    "2023": 7246904.53
+   },
+   "projects_by_year": {
+    "2021": 3,
+    "2022": 7,
+    "2023": 15
+   }
+  },
+  {
+   "state": "26",
+   "name": "Sonora",
+   "mean_paid": 25399639.03,
+   "pop_mean_2021_2023": 3052356.3333333335,
+   "pesos_per_person": 8.32,
+   "published": 8.32,
+   "web": 8.32,
+   "status": "ok",
+   "paid_by_year": {
+    "2021": 3607387.6,
+    "2022": 18659316.64,
+    "2023": 53932212.85
+   },
+   "projects_by_year": {
+    "2021": 7,
+    "2022": 18,
+    "2023": 30
+   }
+  },
+  {
+   "state": "27",
+   "name": "Tabasco",
+   "mean_paid": 5439342.33,
+   "pop_mean_2021_2023": 2447911.0,
+   "pesos_per_person": 2.22,
+   "published": 2.22,
+   "web": 2.22,
+   "status": "ok",
+   "paid_by_year": {
+    "2021": 722000.0,
+    "2022": 3597677.0,
+    "2023": 11998350.0
+   },
+   "projects_by_year": {
+    "2021": 2,
+    "2022": 4,
+    "2023": 12
+   }
+  },
+  {
+   "state": "28",
+   "name": "Tamaulipas",
+   "mean_paid": 3124314.05,
+   "pop_mean_2021_2023": 3653397.6666666665,
+   "pesos_per_person": 0.86,
+   "published": 0.86,
+   "web": 0.86,
+   "status": "ok",
+   "paid_by_year": {
+    "2021": 3355000.0,
+    "2022": 629684.0,
+    "2023": 5388258.16
+   },
+   "projects_by_year": {
+    "2021": 2,
+    "2022": 5,
+    "2023": 9
+   }
+  },
+  {
+   "state": "29",
+   "name": "Tlaxcala",
+   "mean_paid": 8145548.67,
+   "pop_mean_2021_2023": 1396183.3333333333,
+   "pesos_per_person": 5.83,
+   "published": 5.83,
+   "web": 5.83,
+   "status": "ok",
+   "paid_by_year": {
+    "2021": 1052000.0,
+    "2022": 7373152.0,
+    "2023": 16011494.0
+   },
+   "projects_by_year": {
+    "2021": 2,
+    "2022": 3,
+    "2023": 12
+   }
+  },
+  {
+   "state": "30",
+   "name": "Veracruz de Ignacio de la Llave",
+   "mean_paid": 61687280.48,
+   "pop_mean_2021_2023": 8137000.333333333,
+   "pesos_per_person": 7.58,
+   "published": 7.58,
+   "web": 7.58,
+   "status": "ok",
+   "paid_by_year": {
+    "2021": 15326965.8,
+    "2022": 80486872.11,
+    "2023": 89248003.53
+   },
+   "projects_by_year": {
+    "2021": 7,
+    "2022": 15,
+    "2023": 28
+   }
+  },
+  {
+   "state": "31",
+   "name": "Yucatán",
+   "mean_paid": 14369113.78,
+   "pop_mean_2021_2023": 2421193.6666666665,
+   "pesos_per_person": 5.93,
+   "published": 5.93,
+   "web": 5.93,
+   "status": "ok",
+   "paid_by_year": {
+    "2021": 10934580.0,
+    "2022": 13800343.0,
+    "2023": 18372418.34
+   },
+   "projects_by_year": {
+    "2021": 8,
+    "2022": 13,
+    "2023": 24
+   }
+  },
+  {
+   "state": "32",
+   "name": "Zacatecas",
+   "mean_paid": 2835023.25,
+   "pop_mean_2021_2023": 1668661.0,
+   "pesos_per_person": 1.7,
+   "published": 1.7,
+   "web": 1.7,
+   "status": "ok",
+   "paid_by_year": {
+    "2021": 0.0,
+    "2022": 2700000.0,
+    "2023": 5805069.76
+   },
+   "projects_by_year": {
+    "2021": 0,
+    "2022": 1,
+    "2023": 7
+   }
+  }
+ ],
+ "concentration": [
+  {
+   "state": "01",
+   "name": "Aguascalientes",
+   "sum_3y": 89344273.26,
+   "largest_row_share_pct": 78.7,
+   "largest_row_year": 2023,
+   "largest_row_beneficiary": "Infotec Centro de Investigación e Innovación en Tecnologías de la Info"
+  },
+  {
+   "state": "02",
+   "name": "Baja California",
+   "sum_3y": 79488947.1,
+   "largest_row_share_pct": 63.5,
+   "largest_row_year": 2023,
+   "largest_row_beneficiary": "Centro de Investigación Científica y de Educación Superior de Ensenada"
+  },
+  {
+   "state": "08",
+   "name": "Chihuahua",
+   "sum_3y": 25523816.91,
+   "largest_row_share_pct": 59.0,
+   "largest_row_year": 2023,
+   "largest_row_beneficiary": "Centro de Investigación en Materiales Avanzados, S. C."
+  },
+  {
+   "state": "05",
+   "name": "Coahuila de Zaragoza",
+   "sum_3y": 144877770.29,
+   "largest_row_share_pct": 48.9,
+   "largest_row_year": 2021,
+   "largest_row_beneficiary": "CORPORACION MEXICANA DE INVESTIGACION EN MATERIALES S.A. DE C.V."
+  },
+  {
+   "state": "23",
+   "name": "Quintana Roo",
+   "sum_3y": 21860537.11,
+   "largest_row_share_pct": 44.1,
+   "largest_row_year": 2022,
+   "largest_row_beneficiary": "CENTRO DE INVESTIGACION CIENTIFICA Y DE EDUCACION SUPERIOR DE ENSENADA"
+  },
+  {
+   "state": "21",
+   "name": "Puebla",
+   "sum_3y": 249928599.36,
+   "largest_row_share_pct": 42.3,
+   "largest_row_year": 2021,
+   "largest_row_beneficiary": "INSTITUTO NACIONAL DE ASTROFÍSICA, ÓPTICA Y ELECTRÓNICA"
+  },
+  {
+   "state": "26",
+   "name": "Sonora",
+   "sum_3y": 76198917.09,
+   "largest_row_share_pct": 42.1,
+   "largest_row_year": 2023,
+   "largest_row_beneficiary": "Centro de Investigación en Alimentación y Desarrollo, A. C. -hermosill"
+  },
+  {
+   "state": "10",
+   "name": "Durango",
+   "sum_3y": 16442020.2,
+   "largest_row_share_pct": 37.1,
+   "largest_row_year": 2023,
+   "largest_row_beneficiary": "Universidad Juárez del Estado de Durango"
+  },
+  {
+   "state": "24",
+   "name": "San Luis Potosí",
+   "sum_3y": 121213875.04,
+   "largest_row_share_pct": 33.0,
+   "largest_row_year": 2022,
+   "largest_row_beneficiary": "UNIVERSIDAD AUTONOMA DE SAN LUIS POTOSI"
+  },
+  {
+   "state": "32",
+   "name": "Zacatecas",
+   "sum_3y": 8505069.76,
+   "largest_row_share_pct": 31.7,
+   "largest_row_year": 2022,
+   "largest_row_beneficiary": "Instituto Nacional de Investigaciones Forestales, Agrícolas y Pecuaria"
+  },
+  {
+   "state": "12",
+   "name": "Guerrero",
+   "sum_3y": 16858485.96,
+   "largest_row_share_pct": 29.2,
+   "largest_row_year": 2023,
+   "largest_row_beneficiary": "Universidad Autónoma de Guerrero"
+  },
+  {
+   "state": "22",
+   "name": "Querétaro",
+   "sum_3y": 114643746.81,
+   "largest_row_share_pct": 26.9,
+   "largest_row_year": 2023,
+   "largest_row_beneficiary": "Centro de Ingeniería y Desarrollo Industrial"
+  },
+  {
+   "state": "13",
+   "name": "Hidalgo",
+   "sum_3y": 14778394.8,
+   "largest_row_share_pct": 24.7,
+   "largest_row_year": 2022,
+   "largest_row_beneficiary": "Universidad Autónoma del Estado de Hidalgo"
+  },
+  {
+   "state": "14",
+   "name": "Jalisco",
+   "sum_3y": 102917591.88,
+   "largest_row_share_pct": 23.9,
+   "largest_row_year": 2023,
+   "largest_row_beneficiary": "Centro de Investigación y Asistencia en Tecnología y Diseño del Estado"
+  },
+  {
+   "state": "06",
+   "name": "Colima",
+   "sum_3y": 19814132.22,
+   "largest_row_share_pct": 22.4,
+   "largest_row_year": 2023,
+   "largest_row_beneficiary": "Universidad de Colima"
+  },
+  {
+   "state": "29",
+   "name": "Tlaxcala",
+   "sum_3y": 24436646.0,
+   "largest_row_share_pct": 21.7,
+   "largest_row_year": 2022,
+   "largest_row_beneficiary": "Centro de Investigación y de Estudios Avanzados del Instituto Politécn"
+  },
+  {
+   "state": "27",
+   "name": "Tabasco",
+   "sum_3y": 16318027.0,
+   "largest_row_share_pct": 20.8,
+   "largest_row_year": 2023,
+   "largest_row_beneficiary": "Universidad Popular de la Chontalpa"
+  },
+  {
+   "state": "30",
+   "name": "Veracruz de Ignacio de la Llave",
+   "sum_3y": 185061841.44,
+   "largest_row_share_pct": 20.4,
+   "largest_row_year": 2022,
+   "largest_row_beneficiary": "TECNOLOGICO NACIONAL DE MEXICO"
+  },
+  {
+   "state": "09",
+   "name": "Ciudad de México",
+   "sum_3y": 994160058.89,
+   "largest_row_share_pct": 19.9,
+   "largest_row_year": 2022,
+   "largest_row_beneficiary": "LABORATORIO AVI MEX S.A. DE C.V."
+  },
+  {
+   "state": "03",
+   "name": "Baja California Sur",
+   "sum_3y": 11921127.38,
+   "largest_row_share_pct": 19.2,
+   "largest_row_year": 2023,
+   "largest_row_beneficiary": "Centro de Investigaciones Biológicas del Noroeste, S. C."
+  },
+  {
+   "state": "15",
+   "name": "México",
+   "sum_3y": 149532563.2,
+   "largest_row_share_pct": 18.8,
+   "largest_row_year": 2021,
+   "largest_row_beneficiary": "DTM TECNOLOGIAS SA DE CV"
+  },
+  {
+   "state": "04",
+   "name": "Campeche",
+   "sum_3y": 26327589.93,
+   "largest_row_share_pct": 18.7,
+   "largest_row_year": 2023,
+   "largest_row_beneficiary": "Colegio de Postgraduados"
+  },
+  {
+   "state": "28",
+   "name": "Tamaulipas",
+   "sum_3y": 9372942.16,
+   "largest_row_share_pct": 18.7,
+   "largest_row_year": 2021,
+   "largest_row_beneficiary": "UNIVERSIDAD AUTONOMA DE COAHUILA"
+  },
+  {
+   "state": "17",
+   "name": "Morelos",
+   "sum_3y": 92534116.9,
+   "largest_row_share_pct": 16.3,
+   "largest_row_year": 2022,
+   "largest_row_beneficiary": "UNIVERSIDAD NACIONAL AUTONOMA DE MEXICO"
+  },
+  {
+   "state": "07",
+   "name": "Chiapas",
+   "sum_3y": 40371293.64,
+   "largest_row_share_pct": 15.3,
+   "largest_row_year": 2021,
+   "largest_row_beneficiary": "TECNOLOGICO NACIONAL DE MEXICO / INSTITUTO TECNOLOGICO DE TUXTLA GUTIE"
+  },
+  {
+   "state": "25",
+   "name": "Sinaloa",
+   "sum_3y": 13785674.53,
+   "largest_row_share_pct": 13.8,
+   "largest_row_year": 2023,
+   "largest_row_beneficiary": "Sociedad Jardin Botanico de los Mochis I. A. P"
+  },
+  {
+   "state": "31",
+   "name": "Yucatán",
+   "sum_3y": 43107341.34,
+   "largest_row_share_pct": 12.9,
+   "largest_row_year": 2021,
+   "largest_row_beneficiary": "CENTRO DE INVESTIGACIÓN Y DE ESTUDIOS AVANZADOS DEL INSTITUTO POLITÉCN"
+  },
+  {
+   "state": "18",
+   "name": "Nayarit",
+   "sum_3y": 15945325.0,
+   "largest_row_share_pct": 12.5,
+   "largest_row_year": 2023,
+   "largest_row_beneficiary": "Municipio de Tepic Nayarit"
+  },
+  {
+   "state": "20",
+   "name": "Oaxaca",
+   "sum_3y": 20302936.86,
+   "largest_row_share_pct": 9.9,
+   "largest_row_year": 2023,
+   "largest_row_beneficiary": "Centro de Investigaciones y Estudios Superiores en Antropología Social"
+  },
+  {
+   "state": "11",
+   "name": "Guanajuato",
+   "sum_3y": 43899806.92,
+   "largest_row_share_pct": 9.7,
+   "largest_row_year": 2022,
+   "largest_row_beneficiary": "CENTRO DE INVESTIGACIONES EN OPTICA A.C."
+  },
+  {
+   "state": "16",
+   "name": "Michoacán de Ocampo",
+   "sum_3y": 50159922.31,
+   "largest_row_share_pct": 6.3,
+   "largest_row_year": 2023,
+   "largest_row_beneficiary": "Corporativo de Desarrollo Sustentable Sa de Cv"
+  },
+  {
+   "state": "19",
+   "name": "Nuevo León",
+   "sum_3y": 32434827.52,
+   "largest_row_share_pct": 6.2,
+   "largest_row_year": 2022,
+   "largest_row_beneficiary": "UNIVERSIDAD AUTONOMA DE NUEVO LEON"
+  }
+ ],
+ "national_by_year_kept": {
+  "2021": 661411445.91,
+  "2022": 883927906.83,
+  "2023": 1326728866.07,
+  "2024": 1206676911.94
+ }
+}

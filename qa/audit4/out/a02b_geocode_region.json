@@ -1,0 +1,401 @@
+{
+ "mismatches": [
+  {
+   "id": "I4210157569",
+   "name": "Centro Universitário Internacional",
+   "type": "education",
+   "geo_city": "Benito Juárez",
+   "geo_region_text": "Veracruz",
+   "region_state": "30",
+   "coordinate_state": "09",
+   "own_2021_2025": 154,
+   "counted_in": [
+    [
+     "metro",
+     "09.1.01",
+     "Ciudad de México",
+     143912
+    ],
+    [
+     "state",
+     "09",
+     "Ciudad de México",
+     134369
+    ]
+   ]
+  },
+  {
+   "id": "I4210136942",
+   "name": "Instituto Tecnológico de Matamoros",
+   "type": "education",
+   "geo_city": "Matamoros",
+   "geo_region_text": "Coahuila",
+   "region_state": "05",
+   "coordinate_state": "28",
+   "own_2021_2025": 100,
+   "counted_in": [
+    [
+     "metro",
+     "28.2.04",
+     "Matamoros",
+     157
+    ],
+    [
+     "state",
+     "28",
+     "Tamaulipas",
+     4414
+    ]
+   ]
+  },
+  {
+   "id": "I4210118171",
+   "name": "Universidad Interamericana",
+   "type": "education",
+   "geo_city": "Cuernavaca",
+   "geo_region_text": "Morelos",
+   "region_state": "17",
+   "coordinate_state": "21",
+   "own_2021_2025": 77,
+   "counted_in": [
+    [
+     "metro",
+     "21.1.01",
+     "Puebla-Tlaxcala",
+     15410
+    ],
+    [
+     "state",
+     "21",
+     "Puebla",
+     16189
+    ]
+   ]
+  },
+  {
+   "id": "I210606318",
+   "name": "Universidad Anáhuac México Sur",
+   "type": "education",
+   "geo_city": "Mexico City",
+   "geo_region_text": "Mexico City",
+   "region_state": "09",
+   "coordinate_state": "15",
+   "own_2021_2025": 77,
+   "counted_in": [
+    [
+     "state",
+     "15",
+     "México",
+     25813
+    ]
+   ]
+  },
+  {
+   "id": "I48724746",
+   "name": "Universidad Latinoamericana",
+   "type": "education",
+   "geo_city": "Benito Juárez",
+   "geo_region_text": "Veracruz",
+   "region_state": "30",
+   "coordinate_state": "13",
+   "own_2021_2025": 66,
+   "counted_in": [
+    [
+     "metro",
+     "13.1.01",
+     "Pachuca",
+     8321
+    ],
+    [
+     "state",
+     "13",
+     "Hidalgo",
+     9253
+    ]
+   ]
+  },
+  {
+   "id": "I4210143033",
+   "name": "Hospital Pediátrico Moctezuma",
+   "type": "healthcare",
+   "geo_city": "Moctezuma (Sonora)",
+   "geo_region_text": "Sonora",
+   "region_state": "26",
+   "coordinate_state": "09",
+   "own_2021_2025": 49,
+   "counted_in": [
+    [
+     "state",
+     "09",
+     "Ciudad de México",
+     134369
+    ]
+   ]
+  },
+  {
+   "id": "I281246009",
+   "name": "Justo Sierra University",
+   "type": "education",
+   "geo_city": "Mexico City",
+   "geo_region_text": "Mexico City",
+   "region_state": "09",
+   "coordinate_state": "15",
+   "own_2021_2025": 43,
+   "counted_in": [
+    [
+     "state",
+     "15",
+     "México",
+     25813
+    ]
+   ]
+  },
+  {
+   "id": "I4210098741",
+   "name": "Laboratorios Sophia (Mexico)",
+   "type": "company",
+   "geo_city": "Azcapotzalco",
+   "geo_region_text": "Mexico City",
+   "region_state": "09",
+   "coordinate_state": "14",
+   "own_2021_2025": 25,
+   "counted_in": [
+    [
+     "metro",
+     "14.1.01",
+     "Guadalajara",
+     19298
+    ],
+    [
+     "state",
+     "14",
+     "Jalisco",
+     19610
+    ]
+   ]
+  },
+  {
+   "id": "I4210101152",
+   "name": "Hospital General Dr Aurelio Valdivieso",
+   "type": "healthcare",
+   "geo_city": "Reforma y Planada",
+   "geo_region_text": "Chiapas",
+   "region_state": "07",
+   "coordinate_state": "20",
+   "own_2021_2025": 17,
+   "counted_in": [
+    [
+     "metro",
+     "20.1.01",
+     "Oaxaca",
+     1534
+    ],
+    [
+     "state",
+     "20",
+     "Oaxaca",
+     3659
+    ]
+   ]
+  },
+  {
+   "id": "I4210113921",
+   "name": "Centro Universitario Siglo XXI",
+   "type": "education",
+   "geo_city": "Zinacantepec",
+   "geo_region_text": "México",
+   "region_state": "15",
+   "coordinate_state": "13",
+   "own_2021_2025": 16,
+   "counted_in": [
+    [
+     "metro",
+     "13.1.01",
+     "Pachuca",
+     8321
+    ],
+    [
+     "state",
+     "13",
+     "Hidalgo",
+     9253
+    ]
+   ]
+  },
+  {
+   "id": "I4210152556",
+   "name": "Universidad del Desarrollo Empresarial y Pedagógico",
+   "type": "education",
+   "geo_city": "Mexico City",
+   "geo_region_text": "Mexico City",
+   "region_state": "09",
+   "coordinate_state": "15",
+   "own_2021_2025": 13,
+   "counted_in": [
+    [
+     "state",
+     "15",
+     "México",
+     25813
+    ]
+   ]
+  },
+  {
+   "id": "I4210111428",
+   "name": "Colegio Libre de Estudios Universitarios",
+   "type": "education",
+   "geo_city": "Puebla City",
+   "geo_region_text": "Puebla",
+   "region_state": "21",
+   "coordinate_state": "17",
+   "own_2021_2025": 13,
+   "counted_in": [
+    [
+     "state",
+     "17",
+     "Morelos",
+     6189
+    ]
+   ]
+  },
+  {
+   "id": "I4210138698",
+   "name": "Instituto Universitario Puebla",
+   "type": "education",
+   "geo_city": "Puebla City",
+   "geo_region_text": "Puebla",
+   "region_state": "21",
+   "coordinate_state": "30",
+   "own_2021_2025": 11,
+   "counted_in": [
+    [
+     "metro",
+     "30.1.07",
+     "Xalapa",
+     12364
+    ],
+    [
+     "state",
+     "30",
+     "Veracruz de Ignacio de la Llave",
+     13885
+    ]
+   ]
+  },
+  {
+   "id": "I4210145672",
+   "name": "Cemex (Mexico)",
+   "type": "company",
+   "geo_city": "Mexico City",
+   "geo_region_text": "Mexico City",
+   "region_state": "09",
+   "coordinate_state": "19",
+   "own_2021_2025": 8,
+   "counted_in": [
+    [
+     "metro",
+     "19.1.01",
+     "Monterrey",
+     29812
+    ],
+    [
+     "state",
+     "19",
+     "Nuevo León",
+     30052
+    ]
+   ]
+  },
+  {
+   "id": "I4210098252",
+   "name": "Centro de Estudios Universitarios de Baja California",
+   "type": "education",
+   "geo_city": "Tepic",
+   "geo_region_text": "Nayarit",
+   "region_state": "18",
+   "coordinate_state": "02",
+   "own_2021_2025": 5,
+   "counted_in": [
+    [
+     "metro",
+     "02.1.01",
+     "Tijuana",
+     1941
+    ],
+    [
+     "state",
+     "02",
+     "Baja California",
+     10610
+    ]
+   ]
+  },
+  {
+   "id": "I4210146776",
+   "name": "Centro Universitario del Noreste",
+   "type": "education",
+   "geo_city": "Matamoros",
+   "geo_region_text": "Coahuila",
+   "region_state": "05",
+   "coordinate_state": "28",
+   "own_2021_2025": 3,
+   "counted_in": [
+    [
+     "metro",
+     "28.2.04",
+     "Matamoros",
+     157
+    ],
+    [
+     "state",
+     "28",
+     "Tamaulipas",
+     4414
+    ]
+   ]
+  },
+  {
+   "id": "I4210136782",
+   "name": "Universidad Internacional de Profesiones y Escuela Internacional de Turismo",
+   "type": "education",
+   "geo_city": "Mexico City",
+   "geo_region_text": "Mexico City",
+   "region_state": "09",
+   "coordinate_state": "15",
+   "own_2021_2025": 1,
+   "counted_in": [
+    [
+     "metro",
+     "15.1.01",
+     "Toluca",
+     8729
+    ],
+    [
+     "state",
+     "15",
+     "México",
+     25813
+    ]
+   ]
+  },
+  {
+   "id": "I4210167269",
+   "name": "Universidad Nuevo Mundo",
+   "type": "education",
+   "geo_city": "La Herradura",
+   "geo_region_text": "San Luis Potosí",
+   "region_state": "24",
+   "coordinate_state": "15",
+   "own_2021_2025": 1,
+   "counted_in": [
+    [
+     "state",
+     "15",
+     "México",
+     25813
+    ]
+   ]
+  }
+ ],
+ "unknown_regions": []
+}

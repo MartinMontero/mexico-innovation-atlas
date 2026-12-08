@@ -1,0 +1,585 @@
+{
+ "source": "SECIHTI, proyectos apoyados por los programas presupuestarios F002 y F003 (datos abiertos), 2021-2023",
+ "window": [
+  2021,
+  2023
+ ],
+ "er": {
+  "01": {
+   "per_year": 29781424.42,
+   "paid": {
+    "2021": 4631709.0,
+    "2022": 1658964.0,
+    "2023": 83053600.26
+   },
+   "projects_paid": {
+    "2021": 2,
+    "2022": 2,
+    "2023": 9
+   },
+   "window": [
+    2021,
+    2023
+   ],
+   "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023)"
+  },
+  "02": {
+   "per_year": 26496315.7,
+   "paid": {
+    "2021": 3943470.0,
+    "2022": 9268778.24,
+    "2023": 66276698.86
+   },
+   "projects_paid": {
+    "2021": 4,
+    "2022": 17,
+    "2023": 42
+   },
+   "window": [
+    2021,
+    2023
+   ],
+   "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023)"
+  },
+  "03": {
+   "per_year": 3973709.13,
+   "paid": {
+    "2021": 0.0,
+    "2022": 3422717.24,
+    "2023": 8498410.14
+   },
+   "projects_paid": {
+    "2021": 0,
+    "2022": 6,
+    "2023": 12
+   },
+   "window": [
+    2021,
+    2023
+   ],
+   "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023)"
+  },
+  "04": {
+   "per_year": 8775863.31,
+   "paid": {
+    "2021": 2193758.0,
+    "2022": 4383676.06,
+    "2023": 19750155.87
+   },
+   "projects_paid": {
+    "2021": 3,
+    "2022": 2,
+    "2023": 9
+   },
+   "window": [
+    2021,
+    2023
+   ],
+   "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023)"
+  },
+  "05": {
+   "per_year": 48292590.1,
+   "paid": {
+    "2021": 82654000.0,
+    "2022": 36359265.03,
+    "2023": 25864505.26
+   },
+   "projects_paid": {
+    "2021": 10,
+    "2022": 10,
+    "2023": 29
+   },
+   "window": [
+    2021,
+    2023
+   ],
+   "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023)"
+  },
+  "06": {
+   "per_year": 6604710.74,
+   "paid": {
+    "2021": 0.0,
+    "2022": 3657688.48,
+    "2023": 16156443.74
+   },
+   "projects_paid": {
+    "2021": 0,
+    "2022": 8,
+    "2023": 15
+   },
+   "window": [
+    2021,
+    2023
+   ],
+   "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023)"
+  },
+  "07": {
+   "per_year": 13457097.88,
+   "paid": {
+    "2021": 11526000.0,
+    "2022": 4887775.6,
+    "2023": 23957518.04
+   },
+   "projects_paid": {
+    "2021": 5,
+    "2022": 6,
+    "2023": 17
+   },
+   "window": [
+    2021,
+    2023
+   ],
+   "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023)"
+  },
+  "08": {
+   "per_year": 8507938.97,
+   "paid": {
+    "2021": 1823389.88,
+    "2022": 803666.66,
+    "2023": 22896760.37
+   },
+   "projects_paid": {
+    "2021": 4,
+    "2022": 4,
+    "2023": 13
+   },
+   "window": [
+    2021,
+    2023
+   ],
+   "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023)"
+  },
+  "09": {
+   "per_year": 331386686.3,
+   "paid": {
+    "2021": 231835606.6,
+    "2022": 373704079.87,
+    "2023": 388620372.42
+   },
+   "projects_paid": {
+    "2021": 53,
+    "2022": 167,
+    "2023": 358
+   },
+   "window": [
+    2021,
+    2023
+   ],
+   "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023)"
+  },
+  "10": {
+   "per_year": 5480673.4,
+   "paid": {
+    "2021": 97000.0,
+    "2022": 2000000.0,
+    "2023": 14345020.2
+   },
+   "projects_paid": {
+    "2021": 1,
+    "2022": 1,
+    "2023": 8
+   },
+   "window": [
+    2021,
+    2023
+   ],
+   "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023)"
+  },
+  "11": {
+   "per_year": 14633268.97,
+   "paid": {
+    "2021": 9792416.63,
+    "2022": 14728104.47,
+    "2023": 19379285.82
+   },
+   "projects_paid": {
+    "2021": 12,
+    "2022": 19,
+    "2023": 37
+   },
+   "window": [
+    2021,
+    2023
+   ],
+   "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023)"
+  },
+  "12": {
+   "per_year": 5619495.32,
+   "paid": {
+    "2021": 1000000.0,
+    "2022": 4002342.68,
+    "2023": 11856143.28
+   },
+   "projects_paid": {
+    "2021": 1,
+    "2022": 4,
+    "2023": 10
+   },
+   "window": [
+    2021,
+    2023
+   ],
+   "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023)"
+  },
+  "13": {
+   "per_year": 4926131.6,
+   "paid": {
+    "2021": 2948686.8,
+    "2022": 4959300.0,
+    "2023": 6870408.0
+   },
+   "projects_paid": {
+    "2021": 5,
+    "2022": 7,
+    "2023": 8
+   },
+   "window": [
+    2021,
+    2023
+   ],
+   "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023)"
+  },
+  "14": {
+   "per_year": 34305863.96,
+   "paid": {
+    "2021": 8414221.0,
+    "2022": 16346698.0,
+    "2023": 78156672.88
+   },
+   "projects_paid": {
+    "2021": 10,
+    "2022": 19,
+    "2023": 47
+   },
+   "window": [
+    2021,
+    2023
+   ],
+   "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023)"
+  },
+  "15": {
+   "per_year": 49844187.73,
+   "paid": {
+    "2021": 73990389.6,
+    "2022": 13679634.0,
+    "2023": 61862539.6
+   },
+   "projects_paid": {
+    "2021": 6,
+    "2022": 9,
+    "2023": 43
+   },
+   "window": [
+    2021,
+    2023
+   ],
+   "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023)"
+  },
+  "16": {
+   "per_year": 16719974.1,
+   "paid": {
+    "2021": 8179000.0,
+    "2022": 10904313.64,
+    "2023": 31076608.67
+   },
+   "projects_paid": {
+    "2021": 9,
+    "2022": 14,
+    "2023": 39
+   },
+   "window": [
+    2021,
+    2023
+   ],
+   "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023)"
+  },
+  "17": {
+   "per_year": 30844705.63,
+   "paid": {
+    "2021": 17010303.76,
+    "2022": 36850993.3,
+    "2023": 38672819.84
+   },
+   "projects_paid": {
+    "2021": 10,
+    "2022": 20,
+    "2023": 55
+   },
+   "window": [
+    2021,
+    2023
+   ],
+   "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023)"
+  },
+  "18": {
+   "per_year": 5315108.33,
+   "paid": {
+    "2021": 4266000.0,
+    "2022": 4059400.0,
+    "2023": 7619925.0
+   },
+   "projects_paid": {
+    "2021": 4,
+    "2022": 4,
+    "2023": 7
+   },
+   "window": [
+    2021,
+    2023
+   ],
+   "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023)"
+  },
+  "19": {
+   "per_year": 10811609.17,
+   "paid": {
+    "2021": 3906954.0,
+    "2022": 8888715.19,
+    "2023": 19639158.33
+   },
+   "projects_paid": {
+    "2021": 10,
+    "2022": 19,
+    "2023": 54
+   },
+   "window": [
+    2021,
+    2023
+   ],
+   "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023)"
+  },
+  "20": {
+   "per_year": 6767645.62,
+   "paid": {
+    "2021": 0.0,
+    "2022": 5014840.09,
+    "2023": 15288096.77
+   },
+   "projects_paid": {
+    "2021": 0,
+    "2022": 8,
+    "2023": 20
+   },
+   "window": [
+    2021,
+    2023
+   ],
+   "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023)"
+  },
+  "21": {
+   "per_year": 83309533.12,
+   "paid": {
+    "2021": 122686003.24,
+    "2022": 90113260.0,
+    "2023": 37129336.12
+   },
+   "projects_paid": {
+    "2021": 13,
+    "2022": 15,
+    "2023": 34
+   },
+   "window": [
+    2021,
+    2023
+   ],
+   "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023)"
+  },
+  "22": {
+   "per_year": 38214582.27,
+   "paid": {
+    "2021": 14812148.0,
+    "2022": 22499344.06,
+    "2023": 77332254.75
+   },
+   "projects_paid": {
+    "2021": 11,
+    "2022": 12,
+    "2023": 38
+   },
+   "window": [
+    2021,
+    2023
+   ],
+   "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023)"
+  },
+  "23": {
+   "per_year": 7286845.7,
+   "paid": {
+    "2021": 91000.0,
+    "2022": 12980410.11,
+    "2023": 8789127.0
+   },
+   "projects_paid": {
+    "2021": 1,
+    "2022": 4,
+    "2023": 6
+   },
+   "window": [
+    2021,
+    2023
+   ],
+   "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023)"
+  },
+  "24": {
+   "per_year": 40404625.01,
+   "paid": {
+    "2021": 17376456.0,
+    "2022": 68203125.36,
+    "2023": 35634293.68
+   },
+   "projects_paid": {
+    "2021": 9,
+    "2022": 13,
+    "2023": 53
+   },
+   "window": [
+    2021,
+    2023
+   ],
+   "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023)"
+  },
+  "25": {
+   "per_year": 4595224.84,
+   "paid": {
+    "2021": 3235000.0,
+    "2022": 3303770.0,
+    "2023": 7246904.53
+   },
+   "projects_paid": {
+    "2021": 3,
+    "2022": 7,
+    "2023": 15
+   },
+   "window": [
+    2021,
+    2023
+   ],
+   "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023)"
+  },
+  "26": {
+   "per_year": 25399639.03,
+   "paid": {
+    "2021": 3607387.6,
+    "2022": 18659316.64,
+    "2023": 53932212.85
+   },
+   "projects_paid": {
+    "2021": 7,
+    "2022": 18,
+    "2023": 30
+   },
+   "window": [
+    2021,
+    2023
+   ],
+   "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023)"
+  },
+  "27": {
+   "per_year": 5439342.33,
+   "paid": {
+    "2021": 722000.0,
+    "2022": 3597677.0,
+    "2023": 11998350.0
+   },
+   "projects_paid": {
+    "2021": 2,
+    "2022": 4,
+    "2023": 12
+   },
+   "window": [
+    2021,
+    2023
+   ],
+   "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023)"
+  },
+  "28": {
+   "per_year": 3124314.05,
+   "paid": {
+    "2021": 3355000.0,
+    "2022": 629684.0,
+    "2023": 5388258.16
+   },
+   "projects_paid": {
+    "2021": 2,
+    "2022": 5,
+    "2023": 9
+   },
+   "window": [
+    2021,
+    2023
+   ],
+   "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023)"
+  },
+  "29": {
+   "per_year": 8145548.67,
+   "paid": {
+    "2021": 1052000.0,
+    "2022": 7373152.0,
+    "2023": 16011494.0
+   },
+   "projects_paid": {
+    "2021": 2,
+    "2022": 3,
+    "2023": 12
+   },
+   "window": [
+    2021,
+    2023
+   ],
+   "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023)"
+  },
+  "30": {
+   "per_year": 61687280.48,
+   "paid": {
+    "2021": 15326965.8,
+    "2022": 80486872.11,
+    "2023": 89248003.53
+   },
+   "projects_paid": {
+    "2021": 7,
+    "2022": 15,
+    "2023": 28
+   },
+   "window": [
+    2021,
+    2023
+   ],
+   "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023)"
+  },
+  "31": {
+   "per_year": 14369113.78,
+   "paid": {
+    "2021": 10934580.0,
+    "2022": 13800343.0,
+    "2023": 18372418.34
+   },
+   "projects_paid": {
+    "2021": 8,
+    "2022": 13,
+    "2023": 24
+   },
+   "window": [
+    2021,
+    2023
+   ],
+   "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023)"
+  },
+  "32": {
+   "per_year": 2835023.25,
+   "paid": {
+    "2021": 0.0,
+    "2022": 2700000.0,
+    "2023": 5805069.76
+   },
+   "projects_paid": {
+    "2021": 0,
+    "2022": 1,
+    "2023": 7
+   },
+   "window": [
+    2021,
+    2023
+   ],
+   "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023)"
+  }
+ }
+}

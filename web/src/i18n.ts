@@ -134,13 +134,13 @@ export const LENSES: { id: LensId; es: string; en: string }[] = [
 
 // Spanish versions of the reasons in layers.json (which the builder writes in English).
 export const LAYER_REASON_ES: Record<string, string> = {
-  innovation_chain: "La etapa de Patentes aún no tiene una fuente mexicana por lugar (IMPI), y el financiamiento de proyectos de SECIHTI (F002/F003) no está en el catálogo de datos.gob.mx.",
+  innovation_chain: "Solo por estado: las metrópolis no se pueden calcular en la etapa de Patentes (auditoría independiente 4).",
   federal_reach: "No existe un registro geocodificado de beneficiarios de programas federales de innovación.",
-  patents_ip: "El IMPI no publica solicitudes por lugar del inventor en una tabla legible por máquina.",
-  intl_patents: "Requiere los archivos REGPAT de la OCDE (el servidor responde 403 a los scripts; descarga del propietario).",
+  patents_ip: "Construida con IMPI en cifras (Inv 3); solo por estado (auditoría independiente 4).",
+  intl_patents: "Construida con OCDE REGPAT (descarga del propietario); solo por estado.",
   tech_funding: "No existe un registro geocodificado del financiamiento federal a tecnología.",
   stem_workforce: "El campo de estudio está en la muestra del Censo 2020, no en ITER; aún no se construye.",
-  research_chairs: "El padrón del SNII (SECIHTI) solo se publica en repodatos.atdt.gob.mx, que rechaza clientes automatizados; requiere descarga del propietario.",
+  research_chairs: "Construida con el padrón del SNII (descarga del propietario); solo por estado, hasta tener la lista por campus.",
   venture_capital: "No hay una serie pública de capital de riesgo por estado (AMEXCAP publica totales nacionales).",
   cluster_beacons: "No existe una lista nacional oficial de clústeres de innovación con sedes verificadas.",
   ai_compute: "No hay una lista verificada de organizaciones de cómputo e infraestructura de IA en México.",

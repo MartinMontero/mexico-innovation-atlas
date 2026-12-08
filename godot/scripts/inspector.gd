@@ -253,14 +253,16 @@ static func _yields(box: VBoxContainer, city: Dictionary, layers: Dictionary, la
 
 
 static func _chain(box: VBoxContainer, s: Variant, layers: Dictionary, lang: String) -> void:
-	if typeof(s) != TYPE_DICTIONARY:
+	# Audit 4 M3: no chain diagnosis while the chain layer is hidden; the Patents stage only with its layer.
+	if typeof(s) != TYPE_DICTIONARY or not bool(layers.get("innovation_chain", {}).get("display", false)):
 		return
 	_section(box, I18n.t("chain", lang))
 	box.add_child(_label(I18n.t("stageScores", lang), 11, MUTED))
 	var science_shown: bool = bool(layers.get("science", {}).get("display", false))
+	var patents_shown: bool = bool(layers.get("patents_ip", {}).get("display", false))
 	for st in ["science", "patents", "startups", "scaleup"]:
 		var sc: Variant = s["stages"][st].get("score")
-		var hidden: bool = st == "science" and not science_shown
+		var hidden: bool = (st == "science" and not science_shown) or (st == "patents" and not patents_shown)
 		var row := HBoxContainer.new()
 		var nm := _label(I18n.pick(I18n.STAGES, st, lang), 12, MUTED, false)
 		nm.custom_minimum_size = Vector2(120, 0)

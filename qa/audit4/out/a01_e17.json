@@ -1,0 +1,139 @@
+{
+ "metros_in_sedatu": 92,
+ "mg2024_municipalities_not_in_iter2020": [
+  "02007",
+  "04013",
+  "12082",
+  "12083",
+  "12084",
+  "12085",
+  "24059",
+  "25019",
+  "25020"
+ ],
+ "check1_lattice_points_tested": 52,
+ "check1_centres_inside_13010_13074": [],
+ "check1_area_km2": 101.43,
+ "hexes": 22697,
+ "hex_centre_in_no_raw_polygon": 2,
+ "cd_mismatch_where_raw_has_label": 0,
+ "published_successors": {
+  "02007": "02.2.03",
+  "24059": "24.1.01",
+  "25019": "25.2.01"
+ },
+ "cma_label_differences": [
+  [
+   -22,
+   103,
+   "13005",
+   null,
+   "13.3.03"
+  ]
+ ],
+ "metros_owning_a_hex_by_membership": 91,
+ "metros_owning_a_hex_published": 92,
+ "metros_without_member_hex": [
+  "13.3.03"
+ ],
+ "metros_without_any_published_hex": [],
+ "metros_whose_hex_count_changed": {
+  "13.3.03": [
+   0,
+   1
+  ]
+ },
+ "rep_point_alb_raw_polygons": [
+  290505.8,
+  893459.2
+ ],
+ "nearest_free_hexes": [
+  {
+   "q": -22,
+   "r": 103,
+   "cd": "13005",
+   "cd_raw": "13005",
+   "dist_km": 4.723
+  },
+  {
+   "q": -23,
+   "r": 103,
+   "cd": "13076",
+   "cd_raw": "13076",
+   "dist_km": 5.694
+  },
+  {
+   "q": -23,
+   "r": 104,
+   "cd": "13070",
+   "cd_raw": "13070",
+   "dist_km": 7.225
+  },
+  {
+   "q": -22,
+   "r": 104,
+   "cd": "13065",
+   "cd_raw": "13065",
+   "dist_km": 11.92
+  },
+  {
+   "q": -24,
+   "r": 104,
+   "cd": "13067",
+   "cd_raw": "13067",
+   "dist_km": 12.74
+  }
+ ],
+ "nearest_free_from_published_polygon": {
+  "q": -22,
+  "r": 103,
+  "cd": "13005",
+  "dist_km": 4.764
+ },
+ "meta_metro_nearest_hex": {
+  "13.3.03": {
+   "q": -22,
+   "r": 103,
+   "cd": "13005",
+   "dist_km": 4.76,
+   "rule": "no hex centre falls in the metro's municipalities; nearest hex outside every metro"
+  }
+ },
+ "atitalaquia_pop_iter_members": 60151,
+ "atitalaquia_pop_iter_with_13005": 79023,
+ "atitalaquia_pop_processed": 60151,
+ "atitalaquia_pop_web": 60151,
+ "atitalaquia_members_web": [
+  "13010",
+  "13074"
+ ],
+ "atitalaquia_metric_values": {
+  "population": 60151,
+  "population_mean_2021_2025": 61459.0,
+  "member_municipalities": 2,
+  "gdp_per_capita": null,
+  "household_internet_pct": 39.37,
+  "household_internet_pct_2024": null,
+  "population_2025": 61902,
+  "business_locations": 4169,
+  "business_locations_per_1k": 67.82,
+  "ki_business_locations_per_1k": 0.943,
+  "vacb_per_worker": 1373243,
+  "vacb_mmxn": 28214.7,
+  "large_employer_locations_per_10k": 3.867,
+  "science_works_per_100k": null,
+  "science_top10_share_pct": null,
+  "ai_works_share_pct": null,
+  "research_funding_per_capita": null,
+  "patents_per_100k": null,
+  "business_opening_rate": null,
+  "vc_per_capita": null,
+  "federal_reach": null,
+  "tech_funding_per_capita": null,
+  "stem_share_pct": null,
+  "pct_patents_per_100k": null,
+  "epo_patents_per_100k": null,
+  "research_chairs_per_100k": null,
+  "research_chairs": null
+ }
+}

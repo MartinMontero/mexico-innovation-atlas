@@ -99,8 +99,8 @@ Godot 4.7 "4X view" in `godot/`, exported to `web/public/godot/`.
 
 | Stage | Indicators | State of the build |
 |---|---|---|
-| Science | OpenAlex distinct works per 100k (2021–2025); top-10% cited share; SECIHTI project funding per person; SNII members per 100k | works, per-100k and share built; SNII members per 100k built by state (no municipality in the register); SECIHTI funding has no open dataset (O7) |
-| Patents & IP | IMPI invention applications per 100k | blocked: no machine-readable table by place |
+| Science | OpenAlex distinct works per 100k (2021–2025); top-10% cited share; SECIHTI project funding per person; SNII members per 100k | works, per-100k and share built; SNII members per 100k built by state (no municipality in the register); SECIHTI funding built by state from the F002/F003 open tables, pesos paid per fiscal year, annual mean 2021-2023 per person (2024 left out: its table repeats 2023; O7, data/ISSUES.md) |
+| Patents & IP | IMPI invention applications per 100k | built by state from IMPI en cifras, sheet Inv 3 (patent applications by Mexican applicants, applicant's state, annual mean 2021-2025; E3); metros N/A. PCT (REGPAT) stands in at state level only where IMPI has no value (owner ruling O17); none does today |
 | Startups | knowledge-intensive economic units per 1,000 (SCIAN 51, 54, subsector 334); EDN business births | units built; EDN not fetched |
 | Scale-up | VC per person; DENUE establishments with 101+ people per 10k, excluding SCIAN 61, 62, 93 | DENUE built; VC has no public series by place |
 | Economy / 4X | state GDP (PIBE) per person; metro census gross value added and value added per person employed | built |
@@ -119,8 +119,9 @@ Science → Patents & IP → Startups → Scale-up. Stage score = mean of its in
 a stage ≥ 20 points below an adjacent prior stage that is > 50. IP leakage warning (patents > 60, retention < 40) is
 **not assessable** (`IP_LEAKAGE_ASSESSABLE = False`): Mexico has no source of current patent ownership by inventor
 region. Outcomes as in the Canadian atlas; when a stage has no score the outcome is "not computable" with the missing
-stages named. In this build every metro and state is "not computable" (Patents is blocked), and the
-`innovation_chain` layer is hidden with that reason.
+stages named. In this build states are computable (IMPI by state, E3; owner ruling O17 allows PCT as a stand-in
+where IMPI has no value) and every metro is "not computable" (no patents by municipality). The `innovation_chain`
+layer stays hidden until independent audit 4 gives a verdict (qa/AUDIT_4_BRIEF.md).
 
 ### 5.4 Track 2 — Deep-Tech & Federal Reach
 
@@ -146,7 +147,7 @@ no value carries ≈. If a future layer imputes, it must carry `is_estimated: tr
 | # | Ruling in Mexico |
 |---|---|
 | F1, F2 | Metro and state science counts come only from `openalex/*_distinct_works_2021_2025.json` (distinct works with an author affiliated in the place). Never sum per-institution counts. |
-| N1 | Government bodies that are a jurisdiction root or are located in a metro with a state capital are reported as government totals, not credited to a place. In this build: 67 records, 57,354 own works. National institutes based in capitals are covered by this rule; the owner is asked to confirm it (MISSING_WORK O11). |
+| N1 | Government bodies that are a jurisdiction root or are located in a metro with a state capital are reported as government totals, not credited to a place. In this build (2026-12-08 OpenAlex run): 65 records, 53,580 own works at metro level and 37 records, 52,735 at state level (owner ruling O11/O18 credits register bodies to a metro or state). National institutes based in capitals are covered by this rule; the owner is asked to confirm it (MISSING_WORK O11). |
 | N3 | A metro with no located research institution shows "no research institutions located here" (N/A), never 0. |
 | N6 | 5-year flows divide by the mean 2021–2025 population: CONAPO state projections, and CONAPO municipal projections summed over members for metros (never a 2020 base). |
 | M2 | No top-10% or AI share on fewer than 500 works. |

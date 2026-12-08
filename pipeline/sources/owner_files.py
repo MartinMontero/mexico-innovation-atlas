@@ -45,6 +45,18 @@ KNOWN = [
      DATOS + "proyecciones-de-poblacion", "pobproy_quinq1"),
     (r"(metropolis.*\.(csv|zip)|^municipios_(poblacion|tipologia).*\.csv)$", "sedatu/metropolis2020",
      "SEDATU/CONAPO/INEGI, Metrópolis de México 2020", DATOS + "metropolis_mexico_2020", "MM2020"),
+    (r"^proy_inve_cien_hum.*\.csv$", "secihti/funding", "SECIHTI, proyectos de investigación científica y humanística",
+     DATOS + "proyectos_investigacion_cientifica_humanistica", "PICH"),
+    (r"^proy_lab_nac.*\.csv$", "secihti/funding", "SECIHTI, proyectos de laboratorios nacionales",
+     DATOS + "proyectos_laboratorios_nacionales", "LabNal"),
+    (r"^resultados_des_tec_vin_in.*\.csv$", "secihti/funding",
+     "SECIHTI, resultados de convocatorias de desarrollo tecnológico, vinculación e innovación",
+     DATOS + "resultados_convocatorias_desarrollo_tecnologico_vinculacion_innovacion", "DTVI"),
+    (r"reniecyt.*\.csv$", "secihti/reniecyt", "CONAHCYT, RENIECYT registros vigentes",
+     DATOS + "registro_instituciones_empresas_ciencia_tecnologia_reniecyt_vigentes", "RENIECYT"),
+    (r"^cnct.*\.csv$", "sep/cnct", "SEP, Catálogo Nacional de Centros de Trabajo", DATOS + "catalogo_centros_trabajo_sep",
+     "CNCT"),
+    (r"^impi_\d{4}\.csv$", "impi/plan", "IMPI, plan de apertura de datos", DATOS + "plan-apertura_datos_impi", "IMPI-PLAN"),
 ]
 REPO = "https://repodatos.atdt.gob.mx/"
 # Exact download addresses (from the datos.gob.mx catalog API, 2026-12-07) and the period each file covers.
@@ -61,6 +73,19 @@ FILE_URLS = {
     "metropolis_caracteristicas.csv": (REPO + "api_update/conapo/metropolis_mexico_2020/metropolis_caracteristicas.csv",
                                        "2020"),
     "metropolis_2020.zip": (REPO + "CONAPO/metropolis_mexico/metropolis_2020.zip", "2020"),
+    # Added 2026-12-08 (O7 funding, E12 placement), same catalog source.
+    "base_pp-f002-f003_2024.csv": (REPO + "api_update/secihti/programa_presupuestario_desarrollo_actividades_relacionadas_hcti_f002_f003/base_pp-f002-f003_2024.csv", "2024"),
+    "base_pp-f002-f003_2023.csv": (REPO + "api_update/secihti/programa_presupuestario_desarrollo_actividades_relacionadas_hcti_f002_f003/base_pp-f002-f003_2023.csv", "2023"),
+    "programa_presupuestario_f002_y_f003_2022_c.csv": (REPO + "api_update/conahcyt/programas_presupuestarios_conahcyt/programa_presupuestario_f002_y_f003_2022_c.csv", "2022"),
+    "programa_presupuestario_f002_y_f003_2021_c.csv": (REPO + "api_update/conahcyt/programas_presupuestarios_conahcyt/programa_presupuestario_f002_y_f003_2021_c.csv", "2021"),
+    "proy_inve_cien_hum_2025.csv": (REPO + "api_update/secretaria_ciencia_tecnologia/proyectos_investigacion_cientifica_humanistica/proy_inve_cien_hum_2025.csv", "2025"),
+    "proy_lab_nac_2025.csv": (REPO + "api_update/secretaria_ciencia_tecnologia/proyectos_laboratorios_nacionales/proy_lab_nac_2025.csv", "2025"),
+    "resultados_des_tec_vin_in_2025.csv": (REPO + "api_update/secretaria_ciencia_tecnologia/resultados_convocatorias_desarrollo_tecnologico_vinculacion_innovacion/"
+                                           "resultados_des_tec_vin_in_2025.csv", "2025"),
+    "10-reniecyt-2023.csv": (REPO + "api_update/conahcyt/registro_instituciones_empresas_ciencia_tecnologia_reniecyt_vigentes/"
+                             "10-reniecyt-2023.csv", "2023"),
+    "cnct2026.csv": (REPO + "api_update/secretaria_educacion/catalogo_centros_trabajo_sep/cnct2026.csv", "2026"),
+    "IMPI_2026.csv": (REPO + "api_update/impi/plan-apertura_datos_impi/IMPI_2026.csv", "2026"),
 }
 
 

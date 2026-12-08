@@ -1,0 +1,360 @@
+{
+ "ruling": "Owner ruling O11/O18 option C, 2026-12-08: a government body is credited to the smallest area that holds every site official sources give it. One site, or every site in one metropolis: credited to that metropolis and its state. A state government body (its jurisdiction is one state): credited to its state, not to a metropolis. Sites in more than one state, ministries, social-security and national service networks: reported as national government totals, as before. A government record not listed here keeps the national treatment.",
+ "checked": "2026-12-08",
+ "rules": {
+  "metro": "credited to the metropolis and state of its OpenAlex geocode",
+  "state": "credited to the state of its OpenAlex geocode only",
+  "national": "reported as a national government total"
+ },
+ "bodies": {
+  "I4210153971": {
+   "name": "Instituto Nacional de Cancerología",
+   "rule": "metro",
+   "sites": [
+    "Tlalpan, Ciudad de México"
+   ],
+   "evidence": "https://www.gob.mx/cms/uploads/attachment/file/840655/12_PI_INCAN_AyR22.pdf"
+  },
+  "I4210110970": {
+   "name": "Instituto Nacional de Medicina Genómica",
+   "rule": "metro",
+   "sites": [
+    "Periférico Sur 4809, Tlalpan, Ciudad de México"
+   ],
+   "evidence": "https://www.asf.gob.mx/Trans/Informes/IR2022b/Documentos/Auditorias/2022_0192_a.pdf",
+   "note": "official documents name only this building; no other site found"
+  },
+  "I4210105983": {
+   "name": "CONABIO",
+   "rule": "metro",
+   "sites": [
+    "Liga Periférico-Insurgentes Sur 4903, Tlalpan, Ciudad de México"
+   ],
+   "evidence": "https://monitoreo.conabio.gob.mx/articles.html"
+  },
+  "I4387153711": {
+   "name": "Instituto Nacional de Ecología y Cambio Climático",
+   "rule": "metro",
+   "sites": [
+    "Blvd. Adolfo Ruiz Cortines 4209, Tlalpan, Ciudad de México"
+   ],
+   "evidence": "https://www.gob.mx/cms/uploads/attachment/file/564532/INECC_LPNC_005_2020.pdf",
+   "note": "only address found in official documents"
+  },
+  "I4210128723": {
+   "name": "Instituto Nacional de Salud Pública",
+   "rule": "national",
+   "sites": [
+    "Cuernavaca, Morelos",
+    "Tlalpan, Ciudad de México",
+    "Tapachula, Chiapas"
+   ],
+   "evidence": "https://www.insp.mx/resources/images/stories/Planeacion/Docs/pi/260309_PAT_2026.pdf"
+  },
+  "I4210100172": {
+   "name": "Centro de Investigación en Alimentación y Desarrollo",
+   "rule": "national",
+   "sites": [
+    "Hermosillo, Sonora",
+    "Guaymas, Sonora",
+    "Culiacán, Sinaloa",
+    "Mazatlán, Sinaloa",
+    "Cuauhtémoc, Chihuahua",
+    "Delicias, Chihuahua",
+    "Tepic, Nayarit"
+   ],
+   "evidence": "https://www.ciad.mx/pnt/29-LGT_Art_70_Fr_XXIX/Inf_autoevaluacion_CIAD_2022.pdf"
+  },
+  "I4387153549": {
+   "name": "CIATEJ",
+   "rule": "national",
+   "sites": [
+    "Guadalajara, Jalisco",
+    "Zapopan, Jalisco",
+    "Mérida, Yucatán",
+    "Apodaca, Nuevo León"
+   ],
+   "evidence": "https://ciatej.mx/assets/pdf/quienes-somos/Dossier_Corporativo_CIATEJ.pdf"
+  },
+  "I4405258803": {
+   "name": "CentroGeo",
+   "rule": "national",
+   "sites": [
+    "Tlalpan, Ciudad de México",
+    "Aguascalientes",
+    "Querétaro",
+    "Mérida, Yucatán"
+   ],
+   "evidence": "https://www.centrogeo.org.mx/archivo/archivo-transparencia/autoevaluacion/3400-informe-autoevaluacion-2023/file"
+  },
+  "I4405254637": {
+   "name": "Laboratorio Nacional de GeoInteligencia",
+   "rule": "national",
+   "sites": [
+    "Aguascalientes",
+    "Ciudad de México"
+   ],
+   "evidence": "https://centrogeo.org.mx/archivo/archivo-transparencia/lgtaip-articulo-70/70-fraccion-28/70-28-2024-1t/3248-la-38-90a-03890a999-n-4-2024-convocatoria-vigilancia/file"
+  },
+  "I4389425301": {
+   "name": "Instituto Nacional de Pesca y Acuacultura",
+   "rule": "national",
+   "sites": [
+    "Ciudad de México",
+    "14 regional centres (CRIAP) on both coasts"
+   ],
+   "evidence": "https://www.gob.mx/cms/uploads/attachment/file/879357/K._Anexo_36._Directorio_INAPESCA.pdf"
+  },
+  "I52957644": {
+   "name": "Instituto Mexicano del Petróleo",
+   "rule": "national",
+   "sites": [
+    "Ciudad de México",
+    "Villahermosa, Tabasco",
+    "Ciudad del Carmen, Campeche",
+    "Poza Rica, Veracruz"
+   ],
+   "evidence": "https://www.gob.mx/cms/uploads/attachment/file/646078/Personas_Consejeras.pdf"
+  },
+  "I4210088691": {
+   "name": "Secretaría de Salud de Jalisco",
+   "rule": "state",
+   "sites": [
+    "state government of Jalisco"
+   ],
+   "evidence": "state government body (name)"
+  },
+  "I4405261060": {
+   "name": "ISSEMyM",
+   "rule": "state",
+   "sites": [
+    "state government of Estado de México"
+   ],
+   "evidence": "state government body (name)"
+  },
+  "I4210147945": {
+   "name": "Instituto de Salud del Estado de México",
+   "rule": "state",
+   "sites": [
+    "state government of Estado de México"
+   ],
+   "evidence": "state government body (name)"
+  },
+  "I4405256399": {
+   "name": "Secretaría de Educación Jalisco",
+   "rule": "state",
+   "sites": [
+    "state government of Jalisco"
+   ],
+   "evidence": "state government body (name)"
+  },
+  "I4389425368": {
+   "name": "Consejo Mexiquense de Ciencia y Tecnología",
+   "rule": "state",
+   "sites": [
+    "state government of Estado de México"
+   ],
+   "evidence": "state government body (name)"
+  },
+  "I4405260538": {
+   "name": "Secretaría de Medio Ambiente e Historia Natural (Chiapas)",
+   "rule": "state",
+   "sites": [
+    "state government of Chiapas"
+   ],
+   "evidence": "state government body (name)"
+  },
+  "I4405259054": {
+   "name": "Instituto de Servicios de Salud del Estado de Aguascalientes",
+   "rule": "state",
+   "sites": [
+    "state government of Aguascalientes"
+   ],
+   "evidence": "state government body (name)"
+  },
+  "I4210118364": {
+   "name": "Secretaría de Investigación, Innovación y Educación Superior (Yucatán)",
+   "rule": "state",
+   "sites": [
+    "state government of Yucatán"
+   ],
+   "evidence": "state government body (name)"
+  },
+  "I4387152521": {
+   "name": "Instituto Electoral del Estado de México",
+   "rule": "state",
+   "sites": [
+    "state government of Estado de México"
+   ],
+   "evidence": "state government body (name)"
+  },
+  "I4405286089": {
+   "name": "Congreso del Estado de México",
+   "rule": "state",
+   "sites": [
+    "state government of Estado de México"
+   ],
+   "evidence": "state government body (name)"
+  },
+  "I4405269265": {
+   "name": "Consejo de Ciencia y Tecnología del Estado de Querétaro",
+   "rule": "state",
+   "sites": [
+    "state government of Querétaro"
+   ],
+   "evidence": "state government body (name)"
+  },
+  "I4405266019": {
+   "name": "Instituto de Educación de Aguascalientes",
+   "rule": "state",
+   "sites": [
+    "state government of Aguascalientes"
+   ],
+   "evidence": "state government body (name)"
+  },
+  "I4387152889": {
+   "name": "Instituto de Acuacultura del Estado de Sonora",
+   "rule": "state",
+   "sites": [
+    "state government of Sonora"
+   ],
+   "evidence": "state government body (name)"
+  },
+  "I4210145167": {
+   "name": "Consejo de Ciencia y Tecnología del Estado de Tabasco",
+   "rule": "state",
+   "sites": [
+    "state government of Tabasco"
+   ],
+   "evidence": "state government body (name)"
+  },
+  "I4405281101": {
+   "name": "Agencia Digital Tecnológica del Estado de Chiapas",
+   "rule": "state",
+   "sites": [
+    "state government of Chiapas"
+   ],
+   "evidence": "state government body (name)"
+  },
+  "I4387152494": {
+   "name": "Instituto Electoral del Estado de Guanajuato",
+   "rule": "state",
+   "sites": [
+    "state government of Guanajuato"
+   ],
+   "evidence": "state government body (name)"
+  },
+  "I4405269711": {
+   "name": "Consejo Estatal de Ciencia y Tecnología del Estado de Coahuila",
+   "rule": "state",
+   "sites": [
+    "state government of Coahuila"
+   ],
+   "evidence": "state government body (name)"
+  },
+  "I4405270253": {
+   "name": "Consejo Estatal de Ciencia y Tecnología de Sinaloa",
+   "rule": "state",
+   "sites": [
+    "state government of Sinaloa"
+   ],
+   "evidence": "state government body (name)"
+  },
+  "I4405269618": {
+   "name": "Consejo Zacatecano de Ciencia, Tecnología e Innovación",
+   "rule": "state",
+   "sites": [
+    "state government of Zacatecas"
+   ],
+   "evidence": "state government body (name)"
+  },
+  "I4210126666": {
+   "name": "Secretaría de Innovación, Ciencia y Educación Superior (Guanajuato)",
+   "rule": "state",
+   "sites": [
+    "state government of Guanajuato"
+   ],
+   "evidence": "state government body (name)"
+  },
+  "I4405262946": {
+   "name": "Secretaría Ejecutiva del Sistema Local Anticorrupción de Nayarit",
+   "rule": "state",
+   "sites": [
+    "state government of Nayarit"
+   ],
+   "evidence": "state government body (name)"
+  },
+  "I4405271534": {
+   "name": "Consejo Tamaulipeco de Ciencia y Tecnología",
+   "rule": "state",
+   "sites": [
+    "state government of Tamaulipas"
+   ],
+   "evidence": "state government body (name)"
+  },
+  "I4210108265": {
+   "name": "Instituto de Ciencia y Tecnología del Distrito Federal",
+   "rule": "state",
+   "sites": [
+    "government of Ciudad de México"
+   ],
+   "evidence": "state government body (name)"
+  },
+  "I4405276543": {
+   "name": "Consejo de Ciencia y Tecnología del Estado de Morelos",
+   "rule": "state",
+   "sites": [
+    "state government of Morelos"
+   ],
+   "evidence": "state government body (name)"
+  },
+  "I4210120612": {
+   "name": "Consejo Estatal para la Cultura y las Artes de Hidalgo",
+   "rule": "state",
+   "sites": [
+    "state government of Hidalgo"
+   ],
+   "evidence": "state government body (name)"
+  },
+  "I4405271720": {
+   "name": "Instituto de Ecología del Estado (Guanajuato)",
+   "rule": "state",
+   "sites": [
+    "state government of Guanajuato"
+   ],
+   "evidence": "state government body (name)"
+  },
+  "I4210124831": {
+   "name": "Consejo Estatal de Ciencia, Tecnología e Innovación de Chihuahua",
+   "rule": "state",
+   "sites": [
+    "state government of Chihuahua"
+   ],
+   "evidence": "state government body (name)"
+  },
+  "I4405280359": {
+   "name": "Consejo Estatal de Ciencia y Tecnología de Jalisco",
+   "rule": "state",
+   "sites": [
+    "state government of Jalisco"
+   ],
+   "evidence": "state government body (name)"
+  },
+  "I4387153439": {
+   "name": "Centro Nacional de Metrología (CENAM)",
+   "rule": "metro",
+   "sites": [
+    "El Marqués, Querétaro (22011, metropolis 22.1.01)"
+   ],
+   "evidence": "one site; location per pipeline/reference/geo_corrections.json (OpenAlex/ROR city 'El Marqués'; INEGI MG 2024 has one El Marqués, in Querétaro). Added after audit 4 M2."
+  },
+  "I4405259205": {
+   "name": "Consejo Veracruzano de Investigación Científica y Desarrollo Tecnológico (COVEICYDET)",
+   "rule": "state",
+   "sites": [
+    "state government of Veracruz (Xalapa)"
+   ],
+   "evidence": "state government body; INEGI DENUE establishment 8450464, Avenida Rafael Murillo Vidal 1735, Xalapa (data/raw/inegi/denue/denue_30_csv.zip). Added after audit 4 M2."
+  }
+ }
+}

@@ -304,7 +304,40 @@ def science(level):
     fn, coll, key = (("metro_distinct_works_2021_2025.json", "metros", "metro_id") if level == "cma"
                      else ("state_distinct_works_2021_2025.json", "states", "state_id"))
     d = load(os.path.join(RAW, "openalex", fn))
-    return {r[key]: r for r in d[coll]}
+    rows = {r[key]: r for r in d[coll]}
+    for rid, note in openalex_stability(fn, coll, key, rows).items():
+        rows[rid]["stability_note"] = note
+    return rows
+
+
+OA_PREVIOUS = os.path.join(RAW, "openalex", "history", "2026-12-07")
+
+
+def openalex_stability(fn, coll, key, rows):
+    """Audit 4 M1: flag places whose distinct count breaks the bounds set by OpenAlex's own institution totals
+    (at least the largest queried institution, at most their sum) or moved more than 25% from the 2026-12-07 run.
+    The published count is kept; only a note is added."""
+    inst = {i["id"].rsplit("/", 1)[-1]: i for i in load(os.path.join(RAW, "openalex", "institutions_mx.json"))}
+    own = lambda iid: sum(c.get("works_count", 0) for c in (inst.get(iid) or {}).get("counts_by_year", [])
+                          if 2021 <= c.get("year", 0) <= 2025)
+    prev_path = os.path.join(OA_PREVIOUS, fn)
+    prev = {r[key]: r["distinct_works_2021_2025"] for r in load(prev_path)[coll]} if os.path.exists(prev_path) else {}
+    out = {}
+    for rid, r in rows.items():
+        w = r["distinct_works_2021_2025"]
+        owns = [own(i) for i in r.get("queried_ids", [])]
+        why = []
+        if owns and w < max(owns):
+            why.append(f"it is below the largest institution's own total ({max(owns):,})")
+        if owns and w > sum(owns):
+            why.append(f"it is above the sum of the institutions' own totals ({sum(owns):,})")
+        p = prev.get(rid)
+        if p and abs(w - p) / p > 0.25:
+            why.append(f"it moved from {p:,} on 2026-12-07")
+        if why:
+            out[rid] = ("OpenAlex's count for this place changed sharply or disagrees with its institution summary: "
+                        + "; ".join(why) + " (audit 4 M1; to re-check after OpenAlex's next snapshot)")
+    return out
 
 
 def science_metrics(row, pop_mean, mean_note=None):
@@ -319,10 +352,13 @@ def science_metrics(row, pop_mean, mean_note=None):
             f"({row['coverage_pct']}% of output)")
     if w == 0:  # audit m5: an observed zero, not a filled N/A
         note += "; an observed zero: the located institutions here have no 2021-2025 works in OpenAlex"
+    if row.get("stability_note"):
+        note += "; " + row["stability_note"]
     out = {"science_works_2021_2025": m(w, year="2021-2025", source=OA_SRC, note=note)}
     if pop_mean:
         out["science_works_per_100k"] = m(round(1e5 * w / pop_mean, 2), year="2021-2025", source=OA_SRC,
-                                          note="per 100k mean 2021-2025 population (N6)")
+                                          note="per 100k mean 2021-2025 population (N6)"
+                                               + ("; " + row["stability_note"] if row.get("stability_note") else ""))
     else:
         out["science_works_per_100k"] = blocked(mean_note or "no 2021-2025 population")
     reliable = w >= MIN_WORKS_FOR_SHARE
@@ -372,6 +408,42 @@ def regpat_metrics(level, uid, series, rp):
         else:
             out[key] = na(REGPAT_SRC, f"no {label} row or population for this state", window)
     return out
+
+
+IMPI_SRC = "IMPI, IMPI en cifras (1993 - 3T 2026), Inv 3"
+FUND_SRC = "SECIHTI, proyectos apoyados F002-F003 (datos abiertos)"
+
+
+def impi_metrics(level, uid, series, ip):
+    """Domestic patent applications per 100k (pipeline.builders.impi, MISSING_WORK E3), states only."""
+    if ip is None:
+        return {"patents_per_100k": blocked("IMPI en cifras workbook not downloaded (pipeline.sources.mx_impi)")}
+    y0, y1 = ip["window"]
+    if level == "cma":
+        return {"patents_per_100k": na(IMPI_SRC, "IMPI publishes applications by the applicant's state, not by "
+                                                 "municipality (see the state)", f"{y0}-{y1}")}
+    r = ip["er"].get(uid)
+    pm = mean_pop(series or {}, y0, y1)
+    if r is None or not pm:
+        return {"patents_per_100k": na(IMPI_SRC, "no IMPI row or population for this state", f"{y0}-{y1}")}
+    return {"patents_per_100k": m(round(1e5 * r["per_year"] / pm, 3), year=f"{y0}-{y1}", source=IMPI_SRC,
+                                  note=r["note"] + f"; per 100k mean CONAPO population {y0}-{y1}")}
+
+
+def funding_metrics(level, uid, series, fund):
+    """SECIHTI project funding per person per year (pipeline.builders.secihti_funding, ruling O7), states only."""
+    if fund is None:
+        return {"research_funding_per_capita": blocked("SECIHTI F002/F003 tables not downloaded (owner_files)")}
+    y0, y1 = fund["window"]
+    if level == "cma":
+        return {"research_funding_per_capita": na(FUND_SRC, "the F002/F003 tables give each project's state, not its "
+                                                            "municipality (see the state)", f"{y0}-{y1}")}
+    r = fund["er"].get(uid)
+    pm = mean_pop(series or {}, y0, y1)
+    if r is None or not pm:
+        return {"research_funding_per_capita": na(FUND_SRC, "no population for this state", f"{y0}-{y1}")}
+    return {"research_funding_per_capita": m(round(r["per_year"] / pm, 2), year=f"{y0}-{y1}", source=FUND_SRC,
+                                             note=r["note"] + f"; per person, mean CONAPO population {y0}-{y1}")}
 
 
 def snii_metrics(level, uid, pop26, snii):
@@ -473,7 +545,8 @@ def build_metros(ce, mun_iter, denue):
           for f in load(os.path.join(PROC, "boundaries", "metro.geojson"))["features"]}
     sci = science("cma")
     mun = load_input("conapo_municipal.json")
-    rp, snii = load_input("regpat.json"), load_input("snii.json")
+    rp, snii, ip = load_input("regpat.json"), load_input("snii.json"), load_input("patents.json")
+    fund = load_input("secihti_funding.json")
     mun_src = CONAPO_MUN_SRC + " (sum of member municipalities)"
     succ_path = os.path.join(PROC, "metro", "successors.json")
     succ_all = load(succ_path)["successors"] if os.path.exists(succ_path) else {}
@@ -530,6 +603,8 @@ def build_metros(ce, mun_iter, denue):
                                   "download); a 2020 census base would not match the window (N6)"))
         mt.update(blocked_metrics())
         mt.update(regpat_metrics("cma", mid, None, rp))
+        mt.update(impi_metrics("cma", mid, None, ip))
+        mt.update(funding_metrics("cma", mid, None, fund))
         mt.update(snii_metrics("cma", mid, None, snii))
         out.append({"id": mid, "level": "cma", "cmatype": "CA" if p["type"] == "ZC" else "B",
                     "metro_type": p["type"], "name": p["name"], "pruids": p["state_ids"],
@@ -544,7 +619,8 @@ def build_states(ce, state_iter, con, gdp, gdp_years, denue):
     feats = load(os.path.join(PROC, "boundaries", "state.geojson"))["features"]
     names = {f["properties"]["state_id"]: f["properties"]["name"] for f in feats}
     sci = science("er")
-    rp, snii = load_input("regpat.json"), load_input("snii.json")
+    rp, snii, ip = load_input("regpat.json"), load_input("snii.json"), load_input("patents.json")
+    fund = load_input("secihti_funding.json")
     revised = [h for h in gdp_years.values() if h.endswith("<R>")]
     gdp_label = revised[-1] if revised else max(h for h in gdp_years.values() if h.isdigit())
     gyear = int(gdp_label[:4])
@@ -577,6 +653,8 @@ def build_states(ce, state_iter, con, gdp, gdp_years, denue):
         mt.update(science_metrics(sci.get(sid), pmean))
         mt.update(blocked_metrics())
         mt.update(regpat_metrics("er", sid, p, rp))
+        mt.update(impi_metrics("er", sid, p, ip))
+        mt.update(funding_metrics("er", sid, p, fund))
         mt.update(snii_metrics("er", sid, p.get(2026), snii))
         er.append({"id": sid, "level": "er", "name": name, "pruids": [sid], "peer_set": True, "metrics": mt})
         mn, tv = (mining.get(fold(name)) or {}).get(gdp_label), (vab.get(fold(name)) or {}).get(gdp_label)

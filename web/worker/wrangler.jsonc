@@ -14,6 +14,10 @@
   "vectorize": [{ "binding": "VEC", "index_name": "atlas-mx-ask", "remote": true }],
   "d1_databases": [{ "binding": "DB", "database_name": "atlas-mx-ask", "database_id": "bf3df9a9-5032-4a96-b528-9caeee8b6906", "remote": true }],
   "kv_namespaces": [{ "binding": "KV", "id": "6db69b88edd3475b97bfffbc753864bd", "remote": true }],
-  "ratelimits": [{ "name": "ASK_LIMITER", "namespace_id": "4202", "simple": { "limit": 6, "period": 60 } }],
-  "vars": { "ASK_ENABLED": "false", "GEN_MODEL": "@cf/google/gemma-4-26b-a4b-it", "MIN_SCORE": "0.45" }
+  "ratelimits": [{ "name": "ASK_LIMITER", "namespace_id": "4202", "simple": { "limit": 6, "period": 60 } },
+                 { "name": "SUGGEST_LIMITER", "namespace_id": "4203", "simple": { "limit": 2, "period": 60 } }],
+  // Suggestion form (O2): off until the owner sets the secrets GITHUB_TOKEN and TURNSTILE_SECRET
+  // (npx wrangler secret put ... -c worker/wrangler.jsonc) and deploys with --var SUGGEST_ENABLED:true.
+  "vars": { "ASK_ENABLED": "false", "GEN_MODEL": "@cf/google/gemma-4-26b-a4b-it", "MIN_SCORE": "0.45",
+            "SUGGEST_ENABLED": "false", "GITHUB_REPO": "MartinMontero/mexico-innovation-atlas" }
 }

@@ -38,14 +38,18 @@ NEW_LAYER = "new in this build: checked by the pipeline tests; independent re-au
 # Independent re-audit of the rebuilt bundle, 2026-12-08 (qa/VERIFICATION_REPORT_2.md, per-layer verdicts).
 AUDIT_2 = "qa/VERIFICATION_REPORT_2.md (2026-12-08)"
 AUDIT_3 = "qa/VERIFICATION_REPORT_3.md (2026-12-08: ENDUTIH 2024, post-2020 municipalities, hex labels)"
+AUDIT_4 = ("qa/VERIFICATION_REPORT_4.md (2026-12-08: government rule O11/O18, SECIHTI funding, IMPI patents, "
+           "chain by state, E17; M1-M3 fixed after the audit)")
 AUDITED = "independently audited: re-derived from the raw files (" + AUDIT_2 + ")"
 AUDIT_VERDICTS = {
     "economy_gdp": AUDIT_2 + "; " + AUDIT_3, "business_density": AUDIT_2 + "; " + AUDIT_3,
     "digital_access": AUDIT_2 + "; " + AUDIT_3, "terrain": AUDIT_2 + "; " + AUDIT_3,
     # may display with the government-rule caveat kept visible while the owner ruling (MISSING_WORK O11) is open
-    "science": AUDIT_2 + "; " + AUDIT_3 + "; government-rule caveat required", "ai_talent": AUDIT_2 + "; government-rule caveat required",
+    "science": AUDIT_2 + "; " + AUDIT_3 + "; " + AUDIT_4 + "; funding by state only",
+    "ai_talent": AUDIT_2 + "; government-rule caveat required",
     # by state only; displays after MJ1 (3-decimal display) was fixed
     "intl_patents": AUDIT_2 + "; by state only", "research_chairs": AUDIT_2 + "; by state only",
+    "patents_ip": AUDIT_4 + "; by state only", "innovation_chain": AUDIT_4 + "; by state only",
 }
 OWNER_DOWNLOAD = ("served only from repodatos.atdt.gob.mx (datos.gob.mx), which refuses scripted clients; the "
                   "owner can download it in a browser and register it (data/ISSUES.md)")
@@ -69,27 +73,53 @@ LAYERS = {
                                      "metropolises: the sum of their member municipalities)",
                                      NEW_LAYER]},
     "science": {"display": True, "conditions": [],
-                "caveats": ["Government bodies that are a jurisdiction root or are located in a metropolis with a "
-                            "state capital are reported as government totals, not credited to a city or state; this "
-                            "includes national institutes based in capitals (for example in Cuernavaca, Hermosillo "
-                            "or Ciudad de México)",
+                "caveats": ["Government bodies (owner ruling O11/O18, 2026-12-08): a body with one site, or all its "
+                            "sites in one metropolis, is credited to that metropolis (for example the national cancer "
+                            "and genomic medicine institutes in Ciudad de México); a state government body is credited "
+                            "to its state only; ministries, national networks and institutes with sites in more than "
+                            "one state (for example INSP, CIAD, CIATEJ, CentroGeo) are reported as national "
+                            "government totals. Register with sources: pipeline/reference/government_sites.json",
                             "distinct works 2021-2025; per 100k mean 2021-2025 CONAPO population (metropolises: "
                             "municipal projections summed over members); top-10% share needs >= 500 works",
                             "multi-campus systems recorded under one head office (for example Tecnológico de "
                             "Monterrey) are credited to the head office's city",
                             "in the largest regions only the 100 most active institutions are counted",
+                            "States: SECIHTI project funding (F002/F003 open data, owner ruling O7) is current pesos, annual "
+                            "mean 2021-2023 per person: 2021-2022 the amount paid in the fiscal year, 2023 the amount "
+                            "paid for the stage carried out in 2023; 2021-2022 by the "
+                            "state where the project is carried out, 2023 by the beneficiary's state. Projects listed "
+                            "under several states, without a state or abroad are left out (about 22% of the 2021 "
+                            "and 2022 amounts, 5% of 2023). 2024 is not used: its table repeats most 2023 rows. "
+                            "Metropolises: not computable (the tables give no municipality)",
                             NEW_LAYER]},
     "innovation_chain": {"display": False, "conditions": ["IMPI", "SNII", "SECIHTI-FUNDING"],
-                         "reason": "the Patents stage has no Mexican source by place yet (IMPI), and SECIHTI project "
-                                   "funding (F002/F003) is not in the datos.gob.mx catalog",
-                         "caveats": ["startups: knowledge-intensive economic units; business births (EDN 2019-2023) are published for Mexico as a whole only",
+                         "scope": "state only",
+                         "reason": "by state only; metropolises are not computable at the Patents stage (independent "
+                                   "audit 4)",
+                         "caveats": ["Patents stage: IMPI patent applications by Mexican applicants per 100k, by "
+                                     "the applicant's state (IMPI en cifras, Inv 3, 2021-2025), as the Canadian atlas "
+                                     "uses CIPO applications. If a state had no IMPI value, OECD REGPAT PCT "
+                                     "applications would stand in (owner ruling O17, 2026-12-08); today none needs it",
+                                     "by state only: IMPI and PCT place applications by state, so every metropolis is "
+                                     "'not computable' at the Patents stage",
+                                     "startups: knowledge-intensive economic units; business births (EDN 2019-2023) are published for Mexico as a whole only",
                                      "scale-up: establishments with 101+ people excluding education, health and public "
                                      "administration (DENUE); VC by place is not published",
-                                     "the 'Patents leaking abroad' diagnosis cannot be assessed", NEW_LAYER]},
+                                     "the 'Patents leaking abroad' diagnosis cannot be assessed"]},
     "federal_reach": {"display": False, "conditions": ["FEDERAL-REGISTER"],
                       "reason": "there is no geocoded register of federal innovation programme recipients"},
-    "patents_ip": {"display": False, "conditions": ["IMPI"],
-                   "reason": "IMPI does not publish applications by inventor place as a machine-readable table"},
+    "patents_ip": {"display": False, "conditions": ["IMPI"], "scope": "state only",
+                   "reason": "built from IMPI en cifras (Inv 3); by state only (independent audit 4)",
+                   "caveats": ["IMPI en cifras (1993 - 3T 2026), sheet Inv 3: patent applications filed by Mexican "
+                               "applicants, by the applicant's state, annual mean 2021-2025 per 100k mean CONAPO "
+                               "population 2021-2025",
+                               "every year is checked: the 32 states plus Mexicans living abroad sum exactly to "
+                               "IMPI's published total; IMPI's '-' means no applications and counts as 0",
+                               "by state only: IMPI does not publish applications by municipality",
+                               "applications by Mexican applicants only; foreign applicants filing in Mexico are not "
+                               "placed by state",
+                               "eight states average fewer than 5 applications a year and four have a year with none, "
+                               "so the order among low values is noise", NEW_LAYER]},
     "intl_patents": {"display": False, "conditions": ["REGPAT"], "scope": "state only",
                      "reason": "needs the OECD REGPAT archives (the OECD server answers 403 to scripts; owner "
                                "download, pipeline.sources.oecd_files)",
@@ -134,7 +164,7 @@ LAYERS = {
 }
 for _name, _verdict in AUDIT_VERDICTS.items():  # SPEC §5.8: the independent verdict lets a layer display
     LAYERS[_name]["audit"] = _verdict
-    _reports = " and ".join(r.split(" (")[0] for r in (AUDIT_2, AUDIT_3) if r in _verdict)
+    _reports = " and ".join(r.split(" (")[0] for r in (AUDIT_2, AUDIT_3, AUDIT_4) if r in _verdict)
     LAYERS[_name]["caveats"] = ["independently audited: re-derived from the raw files (" + _reports + ")"
                                 if c == NEW_LAYER else c for c in LAYERS[_name].get("caveats", [])]
 
@@ -250,7 +280,7 @@ def science_context():
                  institutions_queried=r["institutions_queried"])
     inst = load(os.path.join(RAW, "openalex", "institutions_mx.json"))
     state_of, _ = _assign(inst, "state", "state_id")
-    for iid, v in gov.items():
+    for iid, v in st["government_excluded"].items():  # the state level excludes fewer bodies (O11/O18)
         s = state_of.get(iid)
         if s:
             e = per_er.setdefault(s, {"government_records": 0, "government_own_works": 0})
@@ -300,6 +330,8 @@ def raw_inputs():
              "data/raw/cec/nalcms2020/NALCMS_Class_Definitions_en.doc",
              "data/raw/conapo/ConDem50a19_ProyPob20a70.zip", "data/raw/inegi/censo2020/iter_00_cpv2020_csv.zip",
              "data/raw/inegi/pibe/conjunto_de_datos_pibe_csv.zip", "data/raw/inegi/endutih2024/2024_h2ed110.xlsx",
+             "data/raw/impi/impi_en_cifras_3T2026.xlsx",
+             "data/raw/secihti/pdf/Proyectos_CRIP_2022-2024.pdf", "data/raw/secihti/pdf/Proyectos_DGSNIC_2026.pdf",
              "data/raw/openalex/institutions_mx.json", "data/raw/openalex/metro_distinct_works_2021_2025.json",
              "data/raw/openalex/state_distinct_works_2021_2025.json"]
     ce = [f"data/raw/inegi/ce2024/conjunto_de_datos_ce_{a}_2024_csv.zip" for a in CE_ABBR]
@@ -307,6 +339,9 @@ def raw_inputs():
     # Owner downloads (optional): used only when registered.
     owner = ["data/raw/secihti/snii/s191_snii_01s_2026.csv", "data/raw/secihti/snii/base_snii-s191_2025.csv",
              "data/raw/conapo/municipal/pobproy_quinq1.csv"] + [
+        f"data/raw/secihti/funding/{f}" for f in ("base_pp-f002-f003_2024.csv", "base_pp-f002-f003_2023.csv",
+                                                  "programa_presupuestario_f002_y_f003_2022_c.csv",
+                                                  "programa_presupuestario_f002_y_f003_2021_c.csv")] + [
         f"data/raw/oecd/OECD_REGPAT_202608/{f}" for f in ("202608_PCT_Inv_reg.7z", "202608_PCT_IPC.7z",
                                                          "202608_EPO_Inv_reg.7z", "202608_EPO_IPC.7z",
                                                          "REGPAT_REGIONS.txt")]

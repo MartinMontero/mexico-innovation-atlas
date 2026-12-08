@@ -14,6 +14,11 @@ Method (the Canadian audit's rulings F1/F2, N1, M3 carried over unchanged):
   * Government bodies: a government-typed institution is jurisdiction-wide (not attributed to any metro
     or state) when it is a jurisdiction root ("Gobierno de ...", "Secretaría de ...", "Government of
     Mexico") or is geocoded inside a metropolis that contains a state capital or Ciudad de México.
+    Owner ruling O11/O18 (option C, 2026-12-08): pipeline/reference/government_sites.json lists, with an
+    official source for each, the bodies credited after all: one site (or every site in one metropolis)
+    -> that metropolis and its state; a state government body -> its state only. Bodies with sites in
+    more than one state, ministries and national networks stay national. In each output file
+    "government_excluded" lists what that level leaves out and "government_credited" what it credits.
   * Umbrella networks (UNAM, IPN, TecNM and the like): a non-government record's own works are excluded
     when less than half of its children's output is in its own metro AND it is non-academic or its
     children out-publish it.
@@ -182,6 +187,56 @@ def government_excluded(by_id, metro, capital_metros):
     return out
 
 
+GOV_SITES = os.path.join(ROOT, "pipeline", "reference", "government_sites.json")
+GEO_FIX = os.path.join(ROOT, "pipeline", "reference", "geo_corrections.json")
+
+
+def apply_geo_corrections(metro, state):
+    """Audit 4 M2: place listed institutions by their documented municipality, not their coordinates."""
+    with open(GEO_FIX, encoding="utf-8") as fh:
+        fixes = json.load(fh)["bodies"]
+    cw = json.load(open(os.path.join(ROOT, "data", "processed", "metro", "crosswalk.json"), encoding="utf-8"))
+    metro_of = {mun: x["metro_id"] for x in cw["metros"] for mun in x["members"]}
+    applied = {}
+    for iid, f in fixes.items():
+        if iid in metro:
+            applied[iid] = {"name": f["name"], "from": {"metro": metro[iid], "state": state[iid]},
+                            "to": {"metro": metro_of.get(f["municipality"]), "state": f["municipality"][:2]}}
+            metro[iid], state[iid] = metro_of.get(f["municipality"]), f["municipality"][:2]
+    return applied
+
+
+def geocode_disagreements(by_id, state, state_props):
+    """Institutions whose geo.region text names a different state than their coordinates (for review)."""
+    from pipeline.builders.metrics import fold
+
+    names = {fold(p["name"]): sid for sid, p in state_props.items()}
+    names.update({fold(a): sid for a, sid in (("Veracruz", "30"), ("Coahuila", "05"), ("Michoacán", "16"),
+                                             ("Estado de México", "15"), ("Mexico City", "09"), ("CDMX", "09"))})
+    muns = json.load(open(os.path.join(ROOT, "data", "processed", "boundaries", "mun.geojson"), encoding="utf-8"))
+    by_name = {}
+    for f in muns["features"]:
+        by_name.setdefault(fold(f["properties"]["name"]), set()).add(f["properties"]["state_id"])
+    out = {}
+    for iid, i in by_id.items():
+        g = i.get("geo") or {}
+        sid = names.get(fold(g.get("region") or ""))
+        city_states = by_name.get(fold(g.get("city") or ""), set())
+        if len(city_states) == 1 and next(iter(city_states)) != state.get(iid):
+            sid = next(iter(city_states))  # the city names one municipality, in another state
+        if sid and state.get(iid) and sid != state[iid] and works_2021_2025(i) > 0:
+            out[iid] = {"display_name": i["display_name"], "geo_region": i["geo"]["region"],
+                        "geo_city": i["geo"].get("city"), "coordinates_state": state[iid],
+                        "own_works_2021_2025": works_2021_2025(i)}
+    return out
+
+
+def government_rules():
+    """{openalex id: "metro" | "state" | "national"} from the owner-ruled register (O11/O18)."""
+    with open(GOV_SITES, encoding="utf-8") as fh:
+        return {k: v["rule"] for k, v in json.load(fh)["bodies"].items()}
+
+
 def umbrellas(by_id, metro):
     found = {}
     for iid, i in by_id.items():
@@ -206,13 +261,21 @@ def fetch_works():
     by_id = {short(i): i for i in inst}
     metro, metro_props = _assign(inst, "metro", "metro_id")
     state, state_props = _assign(inst, "state", "state_id")
+    disagree = geocode_disagreements(by_id, state, state_props)
+    geo_fixed = apply_geo_corrections(metro, state)
     capital_metros = {m for m, p in metro_props.items() if p.get("has_capital")}
     umb = umbrellas(by_id, metro)
-    gov = government_excluded(by_id, metro, capital_metros)
+    gov_all = government_excluded(by_id, metro, capital_metros)
+    rules = government_rules()
+    credit = {"metro": {"metro"}, "state": {"metro", "state"}}  # level -> rules credited at that level
+    gov_out = {lvl: {k: v for k, v in gov_all.items() if rules.get(k, "national") not in ok}
+               for lvl, ok in credit.items()}
+    gov_in = {lvl: {k: dict(v, rule=rules[k]) for k, v in gov_all.items() if rules.get(k, "national") in ok}
+              for lvl, ok in credit.items()}
     unloc = unlocated(by_id)
-    excluded = set(umb) | set(gov) | set(unloc)
+    base_excluded = set(umb) | set(unloc)
 
-    def run(assign, props, keyname):
+    def run(assign, props, keyname, excluded):
         members = {}
         for iid, c in assign.items():
             if c and iid not in excluded and works_2021_2025(by_id[iid]) > 0:
@@ -234,23 +297,30 @@ def fetch_works():
             print(f"  {keyname} {c} {props[c]['name'][:34]:34s} works={works:7d} top10={top:6d}")
         return rows
 
-    common = {"method": __doc__.split("Usage:")[0].strip(), "generated_at": now_iso(),
-              "umbrellas_excluded": umb, "government_excluded": gov,
-              "government_excluded_total_works_2021_2025": sum(v["own_works_2021_2025"] for v in gov.values()),
-              "unlocated_excluded": unloc}
+    def common(lvl):
+        g = gov_out[lvl]
+        return {"method": __doc__.split("Usage:")[0].strip(), "generated_at": now_iso(),
+                "umbrellas_excluded": umb, "government_excluded": g,
+                "government_excluded_total_works_2021_2025": sum(v["own_works_2021_2025"] for v in g.values()),
+                "government_credited": gov_in[lvl], "government_rule_register": "pipeline/reference/government_sites.json",
+                "geo_corrections": geo_fixed, "geo_correction_register": "pipeline/reference/geo_corrections.json",
+                "geocode_disagreements_for_review": disagree,
+                "unlocated_excluded": unloc}
     url = f"{OA}/works?filter=authorships.institutions.id:...,{YEARS}"
-    m_rows = run(metro, metro_props, "metro_id")
-    outside = [k for k, c in metro.items() if not c and k not in excluded and works_2021_2025(by_id[k]) > 0]
+    m_excl = base_excluded | set(gov_out["metro"])
+    m_rows = run(metro, metro_props, "metro_id", m_excl)
+    outside = [k for k, c in metro.items() if not c and k not in m_excl and works_2021_2025(by_id[k]) > 0]
     save_json("openalex/metro_distinct_works_2021_2025.json",
-              dict(common, metros=m_rows, institutions_outside_metro={
+              dict(common("metro"), metros=m_rows, institutions_outside_metro={
                   "count": len(outside), "own_works_2021_2025": sum(works_2021_2025(by_id[k]) for k in outside)}),
               source="OpenAlex", url=url, data_year="2021-2025",
               notes=f"distinct works for {len(m_rows)} metropolises")
-    s_rows = run(state, state_props, "state_id")
-    save_json("openalex/state_distinct_works_2021_2025.json", dict(common, states=s_rows), source="OpenAlex",
+    s_rows = run(state, state_props, "state_id", base_excluded | set(gov_out["state"]))
+    save_json("openalex/state_distinct_works_2021_2025.json", dict(common("state"), states=s_rows), source="OpenAlex",
               url=url, data_year="2021-2025", notes=f"distinct works for {len(s_rows)} states")
     print(f"distinct works: {len(m_rows)} metros, {len(s_rows)} states; excluded {len(umb)} umbrella, "
-          f"{len(gov)} government, {len(unloc)} unlocated records")
+          f"{len(gov_out['state'])} government national, {len(gov_in['metro'])} credited to a metro, "
+          f"{len(gov_in['state']) - len(gov_in['metro'])} to a state only, {len(unloc)} unlocated records")
     return 0
 
 

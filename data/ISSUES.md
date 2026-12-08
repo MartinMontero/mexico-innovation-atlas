@@ -103,3 +103,40 @@ Nothing is ever substituted. Workers append entries automatically through `pipel
 - The Nogales (26.2.04) annex table was first read as an image; the audit found its text layer is extractable (it
   prints the Nogales row twice). Its single member is read from its section's map page. The research pack's "seven interstate metropolises" is wrong: the publication says eight, and the
   crosswalk finds eight.
+
+- **2026-12-08T19:08:04+00:00 · G · SECIHTI, proyectos apoyados sin mediar convocatoria (PDF)**: download failed after retries (HTTP 404 Not Found)  
+  URL: `https://secihti.mx/wp-content/uploads/convocatorias/proyectos_sin_mediar_convocatoria/2025/Proyectos_DGSNIC_2025.pdf`
+
+- **2026-12-08 · O7 · SECIHTI F002/F003 tables downloaded**: the owner's Chrome (Claude in Chrome, at the owner's
+  request) downloaded the 2021-2024 project tables and three 2025 result tables from repodatos.atdt.gob.mx;
+  registered with `owner_files --agent`. Findings, none substituted:
+  * **2024 repeats 2023.** In `base_pp-f002-f003_2024.csv`, 942 projects (82.3% of the 2024 amount paid) repeat
+    their 2023 row exactly: same project, same stage, same amount (for example project C-274/2023, BUAP,
+    16,478,582.34 both years). Earlier years overlap by 0%. The atlas uses 2021-2023 and leaves 2024 out until
+    SECIHTI confirms what the 2024 column holds.
+  * **State meaning changes.** 2021-2022 give the state where the project is carried out; 2023-2024 the
+    beneficiary's state.
+  * **Rows with several states** (about 22% of the 2021 and 2022 amounts) and "Sin Datos", blank, "No aplica" or
+    abroad rows (about 5% in 2023) are left out, not split.
+  * **PDF lists vs tables.** Of the 9 projects in SECIHTI's PDF *Proyectos_CRIP_2022-2024*, only C-10/2022 and
+    C-274/2023 appear in the tables; 322504, 322506, 322507, 322508, 322510, 322517 and FOP18-2024-1 do not.
+  * **F003 is now F027** (PDF *Proyectos_DGSNIC_2026*); no 2025 or 2026 table of amounts by project is published.
+  URL: `https://www.datos.gob.mx/dataset/programas_presupuestarios_conahcyt`
+
+- **2026-12-08 · G · SECIHTI PDF 2025**: `Proyectos_DGSNIC_2025.pdf` answers 404 (it was reachable before).
+  URL: `https://secihti.mx/wp-content/uploads/convocatorias/proyectos_sin_mediar_convocatoria/2025/Proyectos_DGSNIC_2025.pdf`
+
+- **2026-12-08 · E12 · RENIECYT 2023 and SEP CNCT 2026**: `10-reniecyt-2023.csv` lists only the 743 registrations
+  made in 2023 (state, no municipality; it includes private persons' names) and cannot place researchers by
+  metropolis. `IMPI_2026.csv` is IMPI's open-data publishing plan, not data. The SEP work-centre catalogue
+  `cnct2026.csv` (198 MB) is registered for the campus register.
+
+- **2026-12-08 · D · OpenAlex drift**: the refreshed works counts differ from the 2026-12-07 run for some
+  institutions (for example Universidad de León: 227 distinct works 2021-2025 through the works filter, against
+  2,734 in OpenAlex's institution summary). The atlas keeps the works-filter counts, which are its method;
+  OpenAlex's institution summaries count differently and are not used.
+
+## 2026-12-08 — OpenAlex geocodes and run-to-run instability (audit 4 M1, M2)
+
+- **Wrong state in OpenAlex/ROR geocodes.** CENAM (`I4387153439`, ROR 05v1qt749): city "El Marqués", coordinates 16.79, -99.82 (Guerrero). COVEICYDET (`I4405259205`, ROR 01x80kz37): coordinates in Cuauhtémoc, Chihuahua. Corrected in `pipeline/reference/geo_corrections.json` (El Marqués 22011, Querétaro; Xalapa 30087 per INEGI DENUE 8450464) and added to the government register. Official sites checked: https://www.gob.mx/cenam has no address; https://www.cenam.mx/ refused the connection; https://www.coveicydet.gob.mx/ answered HTTP 500. The build now lists every institution whose `geo.region` or city names another state than its coordinates (`geocode_disagreements_for_review`, 34 records) for review.
+- **Counts that break OpenAlex's own bounds or moved >25% in a day** (León 3,992 → 2,315; Los Mochis 1,050 → 601; Reynosa 249 → 103 and others) carry a value note. Both earlier runs are kept in `data/raw/openalex/history/` with manifest entries. Re-fetch after OpenAlex's next snapshot; report the León case to OpenAlex (not done: needs the owner's account).

@@ -77,13 +77,18 @@ function Practical({ ground, ask, lang }: { ground: string; ask: string; lang: L
 
 function ChainTab({ bundle, lang, focus }: { bundle: Bundle; lang: Lang; focus?: string | null }) {
   const regions = bundle.scores.cma.regions;
-  const scored = useMemo(() => Object.fromEntries(STAGES4.map((s) => [
-    s.id, regions.filter((r) => r.stages[s.id].score !== null && (s.id !== "science" || bundle.layers.science?.display)).length,
-  ])), [bundle, regions]);
+  const chainShown = !!bundle.layers.innovation_chain?.display;
+  // Audit 4 M3: a stage counts as scored only with its layer shown; states and metros are counted apart.
+  const shown = (id: string) => (id !== "science" || !!bundle.layers.science?.display) && (id !== "patents" || !!bundle.layers.patents_ip?.display);
+  const count = (rs: typeof regions) => Object.fromEntries(STAGES4.map((s) => [
+    s.id, chainShown && shown(s.id) ? rs.filter((r) => r.stages[s.id].score !== null).length : 0]));
+  const scored = useMemo(() => count(regions), [bundle, regions]);
+  const scoredEr = useMemo(() => count(bundle.scores.er.regions), [bundle]);
+  const statesOnly = STAGES4.every((s) => (scoredEr[s.id] ?? 0) > 0) && STAGES4.some((s) => (scored[s.id] ?? 0) === 0);
   const status = Object.fromEntries(STAGES4.map((s) => [s.id, (scored[s.id] ?? 0) > 0 ? "live" : "pending"])) as Record<string, "live" | "pending">;
   const outcomes = useMemo(() => {
     const m = new Map<string, number>();
-    for (const r of [...bundle.scores.cma.regions, ...bundle.scores.er.regions]) m.set(r.track1.outcome.label, (m.get(r.track1.outcome.label) ?? 0) + 1);
+    if (chainShown) for (const r of [...bundle.scores.cma.regions, ...bundle.scores.er.regions]) m.set(r.track1.outcome.label, (m.get(r.track1.outcome.label) ?? 0) + 1);
     return m;
   }, [bundle]);
   const [stage, setStage] = useState<string>("science");
@@ -111,8 +116,8 @@ function ChainTab({ bundle, lang, focus }: { bundle: Bundle; lang: Lang; focus?:
         <div className="rule-chip"><PercentileMeter /><span>{CHAIN.how[lang]}</span></div>
         <div className="rule-chip"><span className="chip strong">{CHAIN.strong[lang]}</span><span className="chip break">{CHAIN.break[lang]}</span></div>
       </div>
-      <Status live={pending.length === 0} lang={lang}>
-        {pending.length ? fill(CHAIN.status[lang], { live: live.join(", "), pending: pending.join(", ") }) : CHAIN.statusLive[lang]}
+      <Status live={pending.length === 0 || statesOnly} lang={lang}>
+        {statesOnly ? CHAIN.statusStates[lang] : pending.length ? fill(CHAIN.status[lang], { live: live.join(", "), pending: pending.join(", ") }) : CHAIN.statusLive[lang]}
       </Status>
       <h3 className="section-label">{lang === "en" ? "Six diagnoses" : "Seis diagnósticos"}</h3>
       <div className="dx-grid">

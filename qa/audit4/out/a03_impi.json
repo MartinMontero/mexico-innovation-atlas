@@ -1,0 +1,301 @@
+{
+ "year_header_cells": [
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024",
+  "2025",
+  "2T 2026P",
+  "3T 2026P"
+ ],
+ "patent_columns": {
+  "2019": 132,
+  "2020": 137,
+  "2021": 142,
+  "2022": 147,
+  "2023": 152,
+  "2024": 157,
+  "2025": 162,
+  "2T 2026P": 172,
+  "3T 2026P": 177
+ },
+ "row_labels": [
+  "Aguascalientes",
+  "Baja California",
+  "Baja California Sur",
+  "Campeche",
+  "Chiapas",
+  "Chihuahua",
+  "Ciudad de México",
+  "Coahuila",
+  "Colima",
+  "Durango",
+  "Estado de México",
+  "Guanajuato",
+  "Guerrero",
+  "Hidalgo",
+  "Jalisco",
+  "Michoacán",
+  "Morelos",
+  "Nayarit",
+  "Nuevo León",
+  "Oaxaca",
+  "Puebla",
+  "Querétaro",
+  "Quintana Roo",
+  "San Luis Potosí",
+  "Sinaloa",
+  "Sonora",
+  "Tabasco",
+  "Tamaulipas",
+  "Tlaxcala",
+  "Veracruz",
+  "Yucatán",
+  "Zacatecas",
+  "Mexicanos que radican en el extranjero / Mexicans living abroad",
+  "Total / Total",
+  "Fuente: Dirección Divisional de Patentes",
+  "P Cifras preliminares"
+ ],
+ "state_rows": 32,
+ "aliases_needed": {
+  "Coahuila": "Coahuila de Zaragoza",
+  "Estado de México": "México",
+  "Michoacán": "Michoacán de Ocampo",
+  "Veracruz": "Veracruz de Ignacio de la Llave"
+ },
+ "year_checks": {
+  "2021": {
+   "states": 1112,
+   "abroad": 5,
+   "sum": 1117,
+   "total_row": 1117,
+   "equal": true,
+   "rows_where_parts_ne_total": []
+  },
+  "2022": {
+   "states": 981,
+   "abroad": 2,
+   "sum": 983,
+   "total_row": 983,
+   "equal": true,
+   "rows_where_parts_ne_total": []
+  },
+  "2023": {
+   "states": 975,
+   "abroad": 3,
+   "sum": 978,
+   "total_row": 978,
+   "equal": true,
+   "rows_where_parts_ne_total": []
+  },
+  "2024": {
+   "states": 1168,
+   "abroad": 4,
+   "sum": 1172,
+   "total_row": 1172,
+   "equal": true,
+   "rows_where_parts_ne_total": []
+  },
+  "2025": {
+   "states": 1147,
+   "abroad": 3,
+   "sum": 1150,
+   "total_row": 1150,
+   "equal": true,
+   "rows_where_parts_ne_total": []
+  }
+ },
+ "non_integer_year_headers": [
+  "1T 2026P",
+  "2T 2026P",
+  "3T 2026P"
+ ],
+ "raw_vs_processed_count_mismatches": [],
+ "per100k_mismatches": [],
+ "per100k_sample": [
+  {
+   "state": "01",
+   "name": "Aguascalientes",
+   "mean_apps": 12.0,
+   "pop_mean_2021_2025": 1510782.6,
+   "per100k": 0.794,
+   "published": 0.794,
+   "web": 0.794,
+   "pop_published": 1510782.6,
+   "status": "ok",
+   "is_estimated": false
+  },
+  {
+   "state": "07",
+   "name": "Chiapas",
+   "mean_apps": 5.4,
+   "pop_mean_2021_2025": 5946168.8,
+   "per100k": 0.091,
+   "published": 0.091,
+   "web": 0.091,
+   "pop_published": 5946168.8,
+   "status": "ok",
+   "is_estimated": false
+  },
+  {
+   "state": "09",
+   "name": "Ciudad de México",
+   "mean_apps": 219.2,
+   "pop_mean_2021_2025": 9223921.2,
+   "per100k": 2.376,
+   "published": 2.376,
+   "web": 2.376,
+   "pop_published": 9223921.2,
+   "status": "ok",
+   "is_estimated": false
+  },
+  {
+   "state": "11",
+   "name": "Guanajuato",
+   "mean_apps": 87.2,
+   "pop_mean_2021_2025": 6422293.6,
+   "per100k": 1.358,
+   "published": 1.358,
+   "web": 1.358,
+   "pop_published": 6422293.6,
+   "status": "ok",
+   "is_estimated": false
+  },
+  {
+   "state": "14",
+   "name": "Jalisco",
+   "mean_apps": 209.8,
+   "pop_mean_2021_2025": 8736237.0,
+   "per100k": 2.401,
+   "published": 2.401,
+   "web": 2.401,
+   "pop_published": 8736237.0,
+   "status": "ok",
+   "is_estimated": false
+  },
+  {
+   "state": "19",
+   "name": "Nuevo León",
+   "mean_apps": 96.4,
+   "pop_mean_2021_2025": 6203175.8,
+   "per100k": 1.554,
+   "published": 1.554,
+   "web": 1.554,
+   "pop_published": 6203175.8,
+   "status": "ok",
+   "is_estimated": false
+  },
+  {
+   "state": "22",
+   "name": "Querétaro",
+   "mean_apps": 26.4,
+   "pop_mean_2021_2025": 2557986.4,
+   "per100k": 1.032,
+   "published": 1.032,
+   "web": 1.032,
+   "pop_published": 2557986.4,
+   "status": "ok",
+   "is_estimated": false
+  }
+ ],
+ "states_with_zero_in_some_year": {
+  "04": {
+   "2021": 3,
+   "2022": 0,
+   "2023": 3,
+   "2024": 5,
+   "2025": 1
+  },
+  "18": {
+   "2021": 6,
+   "2022": 3,
+   "2023": 0,
+   "2024": 0,
+   "2025": 2
+  },
+  "29": {
+   "2021": 5,
+   "2022": 0,
+   "2023": 2,
+   "2024": 1,
+   "2025": 4
+  },
+  "32": {
+   "2021": 1,
+   "2022": 0,
+   "2023": 4,
+   "2024": 3,
+   "2025": 6
+  }
+ },
+ "states_with_mean_below_5": [
+  [
+   "Baja California Sur",
+   4.8
+  ],
+  [
+   "Campeche",
+   2.4
+  ],
+  [
+   "Colima",
+   3.4
+  ],
+  [
+   "Durango",
+   3.4
+  ],
+  [
+   "Guerrero",
+   3.6
+  ],
+  [
+   "Nayarit",
+   2.2
+  ],
+  [
+   "Tlaxcala",
+   2.4
+  ],
+  [
+   "Zacatecas",
+   2.8
+  ]
+ ],
+ "metro_patents_values": [
+  "{\"status\": \"na\", \"value\": null}"
+ ],
+ "audit_file": {
+  "sheet": "Inv 3",
+  "years": {
+   "2021": {
+    "states_plus_abroad": 1117,
+    "published_total": 1117,
+    "abroad": 5
+   },
+   "2022": {
+    "states_plus_abroad": 983,
+    "published_total": 983,
+    "abroad": 2
+   },
+   "2023": {
+    "states_plus_abroad": 978,
+    "published_total": 978,
+    "abroad": 3
+   },
+   "2024": {
+    "states_plus_abroad": 1172,
+    "published_total": 1172,
+    "abroad": 4
+   },
+   "2025": {
+    "states_plus_abroad": 1150,
+    "published_total": 1150,
+    "abroad": 3
+   }
+  },
+  "abroad_share_pct": 0.31
+ }
+}

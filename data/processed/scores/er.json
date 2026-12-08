@@ -17,9 +17,10 @@
   "ip_retention_pct": 0,
   "ki_business_locations_per_1k": 32,
   "large_employer_locations_per_10k": 32,
-  "patents_per_100k": 0,
+  "patents_per_100k": 32,
+  "pct_patents_per_100k": 32,
   "research_chairs_per_100k": 32,
-  "research_funding_per_capita": 0,
+  "research_funding_per_capita": 32,
   "science_top10_share_pct": 32,
   "science_works_per_100k": 32,
   "vc_per_capita": 0
@@ -31,24 +32,23 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 53.65,
+     "score": 64.84,
      "indicators": {
-      "science_works_per_100k": 48.44,
+      "science_works_per_100k": 51.56,
       "science_top10_share_pct": 57.81,
+      "research_funding_per_capita": 95.31,
       "research_chairs_per_100k": 54.69
      },
-     "missing": {
-      "research_funding_per_capita": "blocked"
-     },
-     "strong": false
+     "missing": {},
+     "strong": true
     },
     "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
+     "score": 70.31,
+     "indicators": {
+      "patents_per_100k": 70.31
      },
-     "strong": false
+     "missing": {},
+     "strong": true
     },
     "startups": {
      "score": 92.19,
@@ -81,15 +81,12 @@
     ],
     "ip_leakage_warning": false,
     "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "patents"
-     ]
+     "label": "Startups ahead of scaleups"
     }
    },
    "track2": {
-    "base": 72.92,
-    "base_partial": true,
+    "base": 75.78,
+    "base_partial": false,
     "reach": null,
     "category": {
      "label": "not computable",
@@ -105,23 +102,22 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 77.61,
+     "score": 74.22,
      "indicators": {
       "science_works_per_100k": 73.44,
       "science_top10_share_pct": 85.94,
+      "research_funding_per_capita": 64.06,
       "research_chairs_per_100k": 73.44
      },
-     "missing": {
-      "research_funding_per_capita": "blocked"
-     },
+     "missing": {},
      "strong": true
     },
     "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
+     "score": 39.06,
+     "indicators": {
+      "patents_per_100k": 39.06
      },
+     "missing": {},
      "strong": false
     },
     "startups": {
@@ -146,18 +142,21 @@
     }
    },
    "track1": {
-    "breaks": [],
+    "breaks": [
+     {
+      "from": "science",
+      "to": "patents",
+      "drop": 35.16
+     }
+    ],
     "ip_leakage_warning": false,
     "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "patents"
-     ]
+     "label": "Science ahead of startups"
     }
    },
    "track2": {
-    "base": 81.78,
-    "base_partial": true,
+    "base": 66.41,
+    "base_partial": false,
     "reach": null,
     "category": {
      "label": "not computable",
@@ -173,23 +172,22 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 75.52,
+     "score": 70.31,
      "indicators": {
       "science_works_per_100k": 79.69,
       "science_top10_share_pct": 70.31,
+      "research_funding_per_capita": 54.69,
       "research_chairs_per_100k": 76.56
      },
-     "missing": {
-      "research_funding_per_capita": "blocked"
-     },
+     "missing": {},
      "strong": true
     },
     "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
+     "score": 54.69,
+     "indicators": {
+      "patents_per_100k": 54.69
      },
+     "missing": {},
      "strong": false
     },
     "startups": {
@@ -217,15 +215,12 @@
     "breaks": [],
     "ip_leakage_warning": false,
     "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "patents"
-     ]
+     "label": "Low across stages / No clear break"
     }
    },
    "track2": {
-    "base": 86.98,
-    "base_partial": true,
+    "base": 74.48,
+    "base_partial": false,
     "reach": null,
     "category": {
      "label": "not computable",
@@ -241,23 +236,22 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 85.94,
+     "score": 83.59,
      "indicators": {
       "science_works_per_100k": 95.31,
       "science_top10_share_pct": 92.19,
+      "research_funding_per_capita": 76.56,
       "research_chairs_per_100k": 70.31
      },
-     "missing": {
-      "research_funding_per_capita": "blocked"
-     },
+     "missing": {},
      "strong": true
     },
     "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
+     "score": 26.56,
+     "indicators": {
+      "patents_per_100k": 26.56
      },
+     "missing": {},
      "strong": false
     },
     "startups": {
@@ -282,18 +276,21 @@
     }
    },
    "track1": {
-    "breaks": [],
+    "breaks": [
+     {
+      "from": "science",
+      "to": "patents",
+      "drop": 57.03
+     }
+    ],
     "ip_leakage_warning": false,
     "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "patents"
-     ]
+     "label": "Science ahead of startups"
     }
    },
    "track2": {
-    "base": 68.75,
-    "base_partial": true,
+    "base": 53.9,
+    "base_partial": false,
     "reach": null,
     "category": {
      "label": "not computable",
@@ -309,24 +306,23 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 33.85,
+     "score": 48.44,
      "indicators": {
-      "science_works_per_100k": 32.81,
+      "science_works_per_100k": 39.06,
       "science_top10_share_pct": 26.56,
+      "research_funding_per_capita": 85.94,
       "research_chairs_per_100k": 42.19
      },
-     "missing": {
-      "research_funding_per_capita": "blocked"
-     },
+     "missing": {},
      "strong": false
     },
     "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
+     "score": 76.56,
+     "indicators": {
+      "patents_per_100k": 76.56
      },
-     "strong": false
+     "missing": {},
+     "strong": true
     },
     "startups": {
      "score": 60.94,
@@ -353,15 +349,12 @@
     "breaks": [],
     "ip_leakage_warning": false,
     "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "patents"
-     ]
+     "label": "Growth ahead of research"
     }
    },
    "track2": {
-    "base": 47.39,
-    "base_partial": true,
+    "base": 61.98,
+    "base_partial": false,
     "reach": null,
     "category": {
      "label": "not computable",
@@ -377,23 +370,22 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 90.1,
+     "score": 85.94,
      "indicators": {
       "science_works_per_100k": 89.06,
       "science_top10_share_pct": 89.06,
+      "research_funding_per_capita": 73.44,
       "research_chairs_per_100k": 92.19
      },
-     "missing": {
-      "research_funding_per_capita": "blocked"
-     },
+     "missing": {},
      "strong": true
     },
     "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
+     "score": 48.44,
+     "indicators": {
+      "patents_per_100k": 48.44
      },
+     "missing": {},
      "strong": false
     },
     "startups": {
@@ -420,6 +412,11 @@
    "track1": {
     "breaks": [
      {
+      "from": "science",
+      "to": "patents",
+      "drop": 37.5
+     },
+     {
       "from": "startups",
       "to": "scaleup",
       "drop": 37.5
@@ -427,15 +424,12 @@
     ],
     "ip_leakage_warning": false,
     "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "patents"
-     ]
+     "label": "Science ahead of startups"
     }
    },
    "track2": {
-    "base": 89.58,
-    "base_partial": true,
+    "base": 74.48,
+    "base_partial": false,
     "reach": null,
     "category": {
      "label": "not computable",
@@ -451,23 +445,22 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 23.44,
+     "score": 24.22,
      "indicators": {
       "science_works_per_100k": 1.56,
-      "science_top10_share_pct": 67.19,
+      "science_top10_share_pct": 64.06,
+      "research_funding_per_capita": 29.69,
       "research_chairs_per_100k": 1.56
      },
-     "missing": {
-      "research_funding_per_capita": "blocked"
-     },
+     "missing": {},
      "strong": false
     },
     "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
+     "score": 1.56,
+     "indicators": {
+      "patents_per_100k": 1.56
      },
+     "missing": {},
      "strong": false
     },
     "startups": {
@@ -495,15 +488,12 @@
     "breaks": [],
     "ip_leakage_warning": false,
     "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "patents"
-     ]
+     "label": "Low across stages / No clear break"
     }
    },
    "track2": {
-    "base": 14.07,
-    "base_partial": true,
+    "base": 10.16,
+    "base_partial": false,
     "reach": null,
     "category": {
      "label": "not computable",
@@ -519,24 +509,23 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 44.27,
+     "score": 40.63,
      "indicators": {
-      "science_works_per_100k": 42.19,
+      "science_works_per_100k": 48.44,
       "science_top10_share_pct": 42.19,
+      "research_funding_per_capita": 23.44,
       "research_chairs_per_100k": 48.44
      },
-     "missing": {
-      "research_funding_per_capita": "blocked"
-     },
+     "missing": {},
      "strong": false
     },
     "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
+     "score": 79.69,
+     "indicators": {
+      "patents_per_100k": 79.69
      },
-     "strong": false
+     "missing": {},
+     "strong": true
     },
     "startups": {
      "score": 26.56,
@@ -560,18 +549,21 @@
     }
    },
    "track1": {
-    "breaks": [],
+    "breaks": [
+     {
+      "from": "patents",
+      "to": "startups",
+      "drop": 53.13
+     }
+    ],
     "ip_leakage_warning": false,
     "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "patents"
-     ]
+     "label": "Science ahead of startups"
     }
    },
    "track2": {
-    "base": 35.41,
-    "base_partial": true,
+    "base": 48.96,
+    "base_partial": false,
     "reach": null,
     "category": {
      "label": "not computable",
@@ -587,24 +579,23 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 93.23,
+     "score": 93.75,
      "indicators": {
       "science_works_per_100k": 98.44,
-      "science_top10_share_pct": 82.81,
+      "science_top10_share_pct": 79.69,
+      "research_funding_per_capita": 98.44,
       "research_chairs_per_100k": 98.44
      },
-     "missing": {
-      "research_funding_per_capita": "blocked"
-     },
+     "missing": {},
      "strong": true
     },
     "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
+     "score": 95.31,
+     "indicators": {
+      "patents_per_100k": 95.31
      },
-     "strong": false
+     "missing": {},
+     "strong": true
     },
     "startups": {
      "score": 95.31,
@@ -631,15 +622,12 @@
     "breaks": [],
     "ip_leakage_warning": false,
     "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "patents"
-     ]
+     "label": "Chain works"
     }
    },
    "track2": {
-    "base": 94.27,
-    "base_partial": true,
+    "base": 94.79,
+    "base_partial": false,
     "reach": null,
     "category": {
      "label": "not computable",
@@ -655,23 +643,22 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 25.52,
+     "score": 28.52,
      "indicators": {
       "science_works_per_100k": 17.19,
-      "science_top10_share_pct": 35.94,
+      "science_top10_share_pct": 34.38,
+      "research_funding_per_capita": 39.06,
       "research_chairs_per_100k": 23.44
      },
-     "missing": {
-      "research_funding_per_capita": "blocked"
-     },
+     "missing": {},
      "strong": false
     },
     "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
+     "score": 17.19,
+     "indicators": {
+      "patents_per_100k": 17.19
      },
+     "missing": {},
      "strong": false
     },
     "startups": {
@@ -699,15 +686,12 @@
     "breaks": [],
     "ip_leakage_warning": false,
     "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "patents"
-     ]
+     "label": "Low across stages / No clear break"
     }
    },
    "track2": {
-    "base": 22.91,
-    "base_partial": true,
+    "base": 22.01,
+    "base_partial": false,
     "reach": null,
     "category": {
      "label": "not computable",
@@ -723,24 +707,23 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 42.19,
+     "score": 34.77,
      "indicators": {
-      "science_works_per_100k": 54.69,
-      "science_top10_share_pct": 45.31,
+      "science_works_per_100k": 45.31,
+      "science_top10_share_pct": 34.38,
+      "research_funding_per_capita": 32.81,
       "research_chairs_per_100k": 26.56
      },
-     "missing": {
-      "research_funding_per_capita": "blocked"
-     },
+     "missing": {},
      "strong": false
     },
     "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
+     "score": 89.06,
+     "indicators": {
+      "patents_per_100k": 89.06
      },
-     "strong": false
+     "missing": {},
+     "strong": true
     },
     "startups": {
      "score": 42.19,
@@ -764,18 +747,21 @@
     }
    },
    "track1": {
-    "breaks": [],
+    "breaks": [
+     {
+      "from": "patents",
+      "to": "startups",
+      "drop": 46.87
+     }
+    ],
     "ip_leakage_warning": false,
     "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "patents"
-     ]
+     "label": "Science ahead of startups"
     }
    },
    "track2": {
-    "base": 42.19,
-    "base_partial": true,
+    "base": 55.34,
+    "base_partial": false,
     "reach": null,
     "category": {
      "label": "not computable",
@@ -791,23 +777,22 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 22.4,
+     "score": 20.31,
      "indicators": {
       "science_works_per_100k": 10.94,
-      "science_top10_share_pct": 51.56,
+      "science_top10_share_pct": 54.69,
+      "research_funding_per_capita": 10.94,
       "research_chairs_per_100k": 4.69
      },
-     "missing": {
-      "research_funding_per_capita": "blocked"
-     },
+     "missing": {},
      "strong": false
     },
     "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
+     "score": 4.69,
+     "indicators": {
+      "patents_per_100k": 4.69
      },
+     "missing": {},
      "strong": false
     },
     "startups": {
@@ -835,15 +820,12 @@
     "breaks": [],
     "ip_leakage_warning": false,
     "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "patents"
-     ]
+     "label": "Low across stages / No clear break"
     }
    },
    "track2": {
-    "base": 11.98,
-    "base_partial": true,
+    "base": 8.85,
+    "base_partial": false,
     "reach": null,
     "category": {
      "label": "not computable",
@@ -859,24 +841,23 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 48.44,
+     "score": 38.28,
      "indicators": {
       "science_works_per_100k": 82.81,
       "science_top10_share_pct": 10.94,
+      "research_funding_per_capita": 7.81,
       "research_chairs_per_100k": 51.56
      },
-     "missing": {
-      "research_funding_per_capita": "blocked"
-     },
+     "missing": {},
      "strong": false
     },
     "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
+     "score": 67.19,
+     "indicators": {
+      "patents_per_100k": 67.19
      },
-     "strong": false
+     "missing": {},
+     "strong": true
     },
     "startups": {
      "score": 57.81,
@@ -909,15 +890,12 @@
     ],
     "ip_leakage_warning": false,
     "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "patents"
-     ]
+     "label": "Startups ahead of scaleups"
     }
    },
    "track2": {
-    "base": 53.12,
-    "base_partial": true,
+    "base": 54.43,
+    "base_partial": false,
     "reach": null,
     "category": {
      "label": "not computable",
@@ -933,24 +911,23 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 53.65,
+     "score": 53.91,
      "indicators": {
       "science_works_per_100k": 60.94,
-      "science_top10_share_pct": 39.06,
+      "science_top10_share_pct": 45.31,
+      "research_funding_per_capita": 48.44,
       "research_chairs_per_100k": 60.94
      },
-     "missing": {
-      "research_funding_per_capita": "blocked"
-     },
+     "missing": {},
      "strong": false
     },
     "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
+     "score": 98.44,
+     "indicators": {
+      "patents_per_100k": 98.44
      },
-     "strong": false
+     "missing": {},
+     "strong": true
     },
     "startups": {
      "score": 54.69,
@@ -974,18 +951,21 @@
     }
    },
    "track1": {
-    "breaks": [],
+    "breaks": [
+     {
+      "from": "patents",
+      "to": "startups",
+      "drop": 43.75
+     }
+    ],
     "ip_leakage_warning": false,
     "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "patents"
-     ]
+     "label": "Science ahead of startups"
     }
    },
    "track2": {
-    "base": 54.17,
-    "base_partial": true,
+    "base": 69.01,
+    "base_partial": false,
     "reach": null,
     "category": {
      "label": "not computable",
@@ -1001,23 +981,22 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 32.81,
+     "score": 39.06,
      "indicators": {
       "science_works_per_100k": 23.44,
-      "science_top10_share_pct": 60.94,
+      "science_top10_share_pct": 82.81,
+      "research_funding_per_capita": 35.94,
       "research_chairs_per_100k": 14.06
      },
-     "missing": {
-      "research_funding_per_capita": "blocked"
-     },
+     "missing": {},
      "strong": false
     },
     "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
+     "score": 35.94,
+     "indicators": {
+      "patents_per_100k": 35.94
      },
+     "missing": {},
      "strong": false
     },
     "startups": {
@@ -1045,15 +1024,12 @@
     "breaks": [],
     "ip_leakage_warning": false,
     "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "patents"
-     ]
+     "label": "Low across stages / No clear break"
     }
    },
    "track2": {
-    "base": 21.88,
-    "base_partial": true,
+    "base": 28.65,
+    "base_partial": false,
     "reach": null,
     "category": {
      "label": "not computable",
@@ -1069,23 +1045,22 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 28.65,
+     "score": 32.81,
      "indicators": {
-      "science_works_per_100k": 29.69,
+      "science_works_per_100k": 32.81,
       "science_top10_share_pct": 17.19,
+      "research_funding_per_capita": 42.19,
       "research_chairs_per_100k": 39.06
      },
-     "missing": {
-      "research_funding_per_capita": "blocked"
-     },
+     "missing": {},
      "strong": false
     },
     "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
+     "score": 43.75,
+     "indicators": {
+      "patents_per_100k": 43.75
      },
+     "missing": {},
      "strong": false
     },
     "startups": {
@@ -1119,15 +1094,12 @@
     ],
     "ip_leakage_warning": false,
     "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "patents"
-     ]
+     "label": "Startups ahead of scaleups"
     }
    },
    "track2": {
-    "base": 51.05,
-    "base_partial": true,
+    "base": 50.0,
+    "base_partial": false,
     "reach": null,
     "category": {
      "label": "not computable",
@@ -1143,24 +1115,23 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 71.35,
+     "score": 75.78,
      "indicators": {
       "science_works_per_100k": 85.94,
-      "science_top10_share_pct": 32.81,
+      "science_top10_share_pct": 29.69,
+      "research_funding_per_capita": 92.19,
       "research_chairs_per_100k": 95.31
      },
-     "missing": {
-      "research_funding_per_capita": "blocked"
-     },
+     "missing": {},
      "strong": true
     },
     "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
+     "score": 64.06,
+     "indicators": {
+      "patents_per_100k": 64.06
      },
-     "strong": false
+     "missing": {},
+     "strong": true
     },
     "startups": {
      "score": 67.19,
@@ -1193,15 +1164,12 @@
     ],
     "ip_leakage_warning": false,
     "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "patents"
-     ]
+     "label": "Startups ahead of scaleups"
     }
    },
    "track2": {
-    "base": 69.27,
-    "base_partial": true,
+    "base": 69.01,
+    "base_partial": false,
     "reach": null,
     "category": {
      "label": "not computable",
@@ -1217,23 +1185,22 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 22.39,
+     "score": 30.47,
      "indicators": {
-      "science_works_per_100k": 39.06,
-      "science_top10_share_pct": 7.81,
+      "science_works_per_100k": 35.94,
+      "science_top10_share_pct": 14.06,
+      "research_funding_per_capita": 51.56,
       "research_chairs_per_100k": 20.31
      },
-     "missing": {
-      "research_funding_per_capita": "blocked"
-     },
+     "missing": {},
      "strong": false
     },
     "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
+     "score": 12.5,
+     "indicators": {
+      "patents_per_100k": 12.5
      },
+     "missing": {},
      "strong": false
     },
     "startups": {
@@ -1267,15 +1234,12 @@
     ],
     "ip_leakage_warning": false,
     "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "patents"
-     ]
+     "label": "Startups ahead of scaleups"
     }
    },
    "track2": {
-    "base": 46.35,
-    "base_partial": true,
+    "base": 37.76,
+    "base_partial": false,
     "reach": null,
     "category": {
      "label": "not computable",
@@ -1291,24 +1255,23 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 82.81,
+     "score": 67.19,
      "indicators": {
       "science_works_per_100k": 92.19,
       "science_top10_share_pct": 98.44,
+      "research_funding_per_capita": 20.31,
       "research_chairs_per_100k": 57.81
      },
-     "missing": {
-      "research_funding_per_capita": "blocked"
-     },
+     "missing": {},
      "strong": true
     },
     "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
+     "score": 92.19,
+     "indicators": {
+      "patents_per_100k": 92.19
      },
-     "strong": false
+     "missing": {},
+     "strong": true
     },
     "startups": {
      "score": 48.44,
@@ -1332,18 +1295,21 @@
     }
    },
    "track1": {
-    "breaks": [],
+    "breaks": [
+     {
+      "from": "patents",
+      "to": "startups",
+      "drop": 43.75
+     }
+    ],
     "ip_leakage_warning": false,
     "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "patents"
-     ]
+     "label": "Science ahead of startups"
     }
    },
    "track2": {
-    "base": 65.62,
-    "base_partial": true,
+    "base": 69.27,
+    "base_partial": false,
     "reach": null,
     "category": {
      "label": "not computable",
@@ -1359,23 +1325,22 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 13.02,
+     "score": 13.28,
      "indicators": {
       "science_works_per_100k": 7.81,
       "science_top10_share_pct": 20.31,
+      "research_funding_per_capita": 14.06,
       "research_chairs_per_100k": 10.94
      },
-     "missing": {
-      "research_funding_per_capita": "blocked"
-     },
+     "missing": {},
      "strong": false
     },
     "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
+     "score": 23.44,
+     "indicators": {
+      "patents_per_100k": 23.44
      },
+     "missing": {},
      "strong": false
     },
     "startups": {
@@ -1403,15 +1368,12 @@
     "breaks": [],
     "ip_leakage_warning": false,
     "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "patents"
-     ]
+     "label": "Low across stages / No clear break"
     }
    },
    "track2": {
-    "base": 21.36,
-    "base_partial": true,
+    "base": 22.14,
+    "base_partial": false,
     "reach": null,
     "category": {
      "label": "not computable",
@@ -1427,24 +1389,23 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 63.02,
+     "score": 65.62,
      "indicators": {
       "science_works_per_100k": 64.06,
-      "science_top10_share_pct": 79.69,
+      "science_top10_share_pct": 73.44,
+      "research_funding_per_capita": 79.69,
       "research_chairs_per_100k": 45.31
      },
-     "missing": {
-      "research_funding_per_capita": "blocked"
-     },
+     "missing": {},
      "strong": true
     },
     "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
+     "score": 73.44,
+     "indicators": {
+      "patents_per_100k": 73.44
      },
-     "strong": false
+     "missing": {},
+     "strong": true
     },
     "startups": {
      "score": 45.31,
@@ -1468,18 +1429,21 @@
     }
    },
    "track1": {
-    "breaks": [],
+    "breaks": [
+     {
+      "from": "patents",
+      "to": "startups",
+      "drop": 28.13
+     }
+    ],
     "ip_leakage_warning": false,
     "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "patents"
-     ]
+     "label": "Science ahead of startups"
     }
    },
    "track2": {
-    "base": 54.17,
-    "base_partial": true,
+    "base": 61.46,
+    "base_partial": false,
     "reach": null,
     "category": {
      "label": "not computable",
@@ -1495,24 +1459,23 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 79.69,
+     "score": 80.47,
      "indicators": {
       "science_works_per_100k": 76.56,
-      "science_top10_share_pct": 73.44,
+      "science_top10_share_pct": 67.19,
+      "research_funding_per_capita": 89.06,
       "research_chairs_per_100k": 89.06
      },
-     "missing": {
-      "research_funding_per_capita": "blocked"
-     },
+     "missing": {},
      "strong": true
     },
     "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
+     "score": 85.94,
+     "indicators": {
+      "patents_per_100k": 85.94
      },
-     "strong": false
+     "missing": {},
+     "strong": true
     },
     "startups": {
      "score": 82.81,
@@ -1539,15 +1502,12 @@
     "breaks": [],
     "ip_leakage_warning": false,
     "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "patents"
-     ]
+     "label": "Chain works"
     }
    },
    "track2": {
-    "base": 81.25,
-    "base_partial": true,
+    "base": 83.07,
+    "base_partial": false,
     "reach": null,
     "category": {
      "label": "not computable",
@@ -1563,23 +1523,22 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 20.31,
+     "score": 26.56,
      "indicators": {
       "science_works_per_100k": 4.69,
       "science_top10_share_pct": 48.44,
+      "research_funding_per_capita": 45.31,
       "research_chairs_per_100k": 7.81
      },
-     "missing": {
-      "research_funding_per_capita": "blocked"
-     },
+     "missing": {},
      "strong": false
     },
     "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
+     "score": 32.81,
+     "indicators": {
+      "patents_per_100k": 32.81
      },
+     "missing": {},
      "strong": false
     },
     "startups": {
@@ -1607,15 +1566,12 @@
     "breaks": [],
     "ip_leakage_warning": false,
     "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "patents"
-     ]
+     "label": "Growth ahead of research"
     }
    },
    "track2": {
-    "base": 14.06,
-    "base_partial": true,
+    "base": 22.39,
+    "base_partial": false,
     "reach": null,
     "category": {
      "label": "not computable",
@@ -1631,23 +1587,22 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 53.65,
+     "score": 60.94,
      "indicators": {
       "science_works_per_100k": 70.31,
       "science_top10_share_pct": 23.44,
+      "research_funding_per_capita": 82.81,
       "research_chairs_per_100k": 67.19
      },
-     "missing": {
-      "research_funding_per_capita": "blocked"
-     },
-     "strong": false
+     "missing": {},
+     "strong": true
     },
     "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
+     "score": 57.81,
+     "indicators": {
+      "patents_per_100k": 57.81
      },
+     "missing": {},
      "strong": false
     },
     "startups": {
@@ -1675,15 +1630,12 @@
     "breaks": [],
     "ip_leakage_warning": false,
     "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "patents"
-     ]
+     "label": "Low across stages / No clear break"
     }
    },
    "track2": {
-    "base": 46.36,
-    "base_partial": true,
+    "base": 52.6,
+    "base_partial": false,
     "reach": null,
     "category": {
      "label": "not computable",
@@ -1699,24 +1651,23 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 61.98,
+     "score": 46.88,
      "indicators": {
-      "science_works_per_100k": 45.31,
+      "science_works_per_100k": 42.19,
       "science_top10_share_pct": 76.56,
+      "research_funding_per_capita": 4.69,
       "research_chairs_per_100k": 64.06
      },
-     "missing": {
-      "research_funding_per_capita": "blocked"
-     },
-     "strong": true
+     "missing": {},
+     "strong": false
     },
     "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
+     "score": 82.81,
+     "indicators": {
+      "patents_per_100k": 82.81
      },
-     "strong": false
+     "missing": {},
+     "strong": true
     },
     "startups": {
      "score": 64.06,
@@ -1743,15 +1694,12 @@
     "breaks": [],
     "ip_leakage_warning": false,
     "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "patents"
-     ]
+     "label": "Low across stages / No clear break"
     }
    },
    "track2": {
-    "base": 63.02,
-    "base_partial": true,
+    "base": 64.58,
+    "base_partial": false,
     "reach": null,
     "category": {
      "label": "not computable",
@@ -1767,23 +1715,22 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 77.6,
+     "score": 75.78,
      "indicators": {
       "science_works_per_100k": 57.81,
       "science_top10_share_pct": 95.31,
+      "research_funding_per_capita": 70.31,
       "research_chairs_per_100k": 79.69
      },
-     "missing": {
-      "research_funding_per_capita": "blocked"
-     },
+     "missing": {},
      "strong": true
     },
     "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
+     "score": 43.75,
+     "indicators": {
+      "patents_per_100k": 43.75
      },
+     "missing": {},
      "strong": false
     },
     "startups": {
@@ -1808,18 +1755,21 @@
     }
    },
    "track1": {
-    "breaks": [],
+    "breaks": [
+     {
+      "from": "science",
+      "to": "patents",
+      "drop": 32.03
+     }
+    ],
     "ip_leakage_warning": false,
     "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "patents"
-     ]
+     "label": "Science ahead of startups"
     }
    },
    "track2": {
-    "base": 78.64,
-    "base_partial": true,
+    "base": 66.41,
+    "base_partial": false,
     "reach": null,
     "category": {
      "label": "not computable",
@@ -1835,23 +1785,22 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 21.35,
+     "score": 22.65,
      "indicators": {
       "science_works_per_100k": 26.56,
       "science_top10_share_pct": 1.56,
+      "research_funding_per_capita": 26.56,
       "research_chairs_per_100k": 35.94
      },
-     "missing": {
-      "research_funding_per_capita": "blocked"
-     },
+     "missing": {},
      "strong": false
     },
     "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
+     "score": 51.56,
+     "indicators": {
+      "patents_per_100k": 51.56
      },
+     "missing": {},
      "strong": false
     },
     "startups": {
@@ -1876,18 +1825,21 @@
     }
    },
    "track1": {
-    "breaks": [],
+    "breaks": [
+     {
+      "from": "patents",
+      "to": "startups",
+      "drop": 34.37
+     }
+    ],
     "ip_leakage_warning": false,
     "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "patents"
-     ]
+     "label": "Science ahead of startups"
     }
    },
    "track2": {
-    "base": 19.27,
-    "base_partial": true,
+    "base": 30.47,
+    "base_partial": false,
     "reach": null,
     "category": {
      "label": "not computable",
@@ -1903,23 +1855,22 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 22.4,
+     "score": 19.53,
      "indicators": {
       "science_works_per_100k": 20.31,
-      "science_top10_share_pct": 29.69,
+      "science_top10_share_pct": 39.06,
+      "research_funding_per_capita": 1.56,
       "research_chairs_per_100k": 17.19
      },
-     "missing": {
-      "research_funding_per_capita": "blocked"
-     },
+     "missing": {},
      "strong": false
     },
     "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
+     "score": 29.69,
+     "indicators": {
+      "patents_per_100k": 29.69
      },
+     "missing": {},
      "strong": false
     },
     "startups": {
@@ -1947,15 +1898,12 @@
     "breaks": [],
     "ip_leakage_warning": false,
     "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "patents"
-     ]
+     "label": "Growth ahead of research"
     }
    },
    "track2": {
-    "base": 22.92,
-    "base_partial": true,
+    "base": 24.22,
+    "base_partial": false,
     "reach": null,
     "category": {
      "label": "not computable",
@@ -1971,23 +1919,22 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 20.31,
+     "score": 28.12,
      "indicators": {
       "science_works_per_100k": 14.06,
-      "science_top10_share_pct": 14.06,
+      "science_top10_share_pct": 7.81,
+      "research_funding_per_capita": 57.81,
       "research_chairs_per_100k": 32.81
      },
-     "missing": {
-      "research_funding_per_capita": "blocked"
-     },
+     "missing": {},
      "strong": false
     },
     "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
+     "score": 12.5,
+     "indicators": {
+      "patents_per_100k": 12.5
      },
+     "missing": {},
      "strong": false
     },
     "startups": {
@@ -2015,15 +1962,12 @@
     "breaks": [],
     "ip_leakage_warning": false,
     "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "patents"
-     ]
+     "label": "Low across stages / No clear break"
     }
    },
    "track2": {
-    "base": 26.56,
-    "base_partial": true,
+    "base": 24.48,
+    "base_partial": false,
     "reach": null,
     "category": {
      "label": "not computable",
@@ -2039,23 +1983,22 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 40.11,
+     "score": 44.53,
      "indicators": {
-      "science_works_per_100k": 35.94,
-      "science_top10_share_pct": 54.69,
+      "science_works_per_100k": 29.69,
+      "science_top10_share_pct": 51.56,
+      "research_funding_per_capita": 67.19,
       "research_chairs_per_100k": 29.69
      },
-     "missing": {
-      "research_funding_per_capita": "blocked"
-     },
+     "missing": {},
      "strong": false
     },
     "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
+     "score": 20.31,
+     "indicators": {
+      "patents_per_100k": 20.31
      },
+     "missing": {},
      "strong": false
     },
     "startups": {
@@ -2083,15 +2026,12 @@
     "breaks": [],
     "ip_leakage_warning": false,
     "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "patents"
-     ]
+     "label": "Low across stages / No clear break"
     }
    },
    "track2": {
-    "base": 27.09,
-    "base_partial": true,
+    "base": 26.3,
+    "base_partial": false,
     "reach": null,
     "category": {
      "label": "not computable",
@@ -2107,24 +2047,23 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 72.4,
+     "score": 68.75,
      "indicators": {
       "science_works_per_100k": 67.19,
-      "science_top10_share_pct": 64.06,
+      "science_top10_share_pct": 60.94,
+      "research_funding_per_capita": 60.94,
       "research_chairs_per_100k": 85.94
      },
-     "missing": {
-      "research_funding_per_capita": "blocked"
-     },
+     "missing": {},
      "strong": true
     },
     "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
+     "score": 60.94,
+     "indicators": {
+      "patents_per_100k": 60.94
      },
-     "strong": false
+     "missing": {},
+     "strong": true
     },
     "startups": {
      "score": 76.56,
@@ -2157,15 +2096,12 @@
     ],
     "ip_leakage_warning": false,
     "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "patents"
-     ]
+     "label": "Startups ahead of scaleups"
     }
    },
    "track2": {
-    "base": 74.48,
-    "base_partial": true,
+    "base": 68.75,
+    "base_partial": false,
     "reach": null,
     "category": {
      "label": "not computable",
@@ -2181,23 +2117,22 @@
    "level": "er",
    "stages": {
     "science": {
-     "score": 46.35,
+     "score": 39.84,
      "indicators": {
-      "science_works_per_100k": 51.56,
+      "science_works_per_100k": 54.69,
       "science_top10_share_pct": 4.69,
+      "research_funding_per_capita": 17.19,
       "research_chairs_per_100k": 82.81
      },
-     "missing": {
-      "research_funding_per_capita": "blocked"
-     },
+     "missing": {},
      "strong": false
     },
     "patents": {
-     "score": null,
-     "indicators": {},
-     "missing": {
-      "patents_per_100k": "blocked"
+     "score": 7.81,
+     "indicators": {
+      "patents_per_100k": 7.81
      },
+     "missing": {},
      "strong": false
     },
     "startups": {
@@ -2225,15 +2160,12 @@
     "breaks": [],
     "ip_leakage_warning": false,
     "outcome": {
-     "label": "not computable",
-     "missing_stages": [
-      "patents"
-     ]
+     "label": "Low across stages / No clear break"
     }
    },
    "track2": {
-    "base": 41.14,
-    "base_partial": true,
+    "base": 27.86,
+    "base_partial": false,
     "reach": null,
     "category": {
      "label": "not computable",

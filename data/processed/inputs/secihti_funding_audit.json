@@ -1,0 +1,172 @@
+{
+ "window": [
+  2021,
+  2023
+ ],
+ "excluded_years": {
+  "2024": "the 2024 table repeats 2023 rows (same project, stage and amount) for most of its amount"
+ },
+ "repeats_previous_year": {
+  "2022": {
+   "projects_repeating_previous_year": 0,
+   "share_of_amount_pct": 0.0
+  },
+  "2023": {
+   "projects_repeating_previous_year": 0,
+   "share_of_amount_pct": 0.0
+  },
+  "2024": {
+   "projects_repeating_previous_year": 942,
+   "share_of_amount_pct": 82.3
+  }
+ },
+ "tables": {
+  "2024": {
+   "file": "base_pp-f002-f003_2024.csv",
+   "rows": 3272,
+   "state_column": "ent_fed_benef",
+   "state_meaning": "beneficiary's state",
+   "paid_total": 1266719551.11,
+   "paid_left_out": {
+    "Sin Datos / blank": 54613962.57,
+    "abroad": 5428676.6
+   },
+   "left_out_share_pct": 4.7
+  },
+  "2023": {
+   "file": "base_pp-f002-f003_2023.csv",
+   "rows": 4052,
+   "state_column": "ent_fed_benef",
+   "state_meaning": "beneficiary's state",
+   "paid_total": 1389760197.85,
+   "paid_left_out": {
+    "Sin Datos / blank": 57602655.18,
+    "abroad": 5428676.6
+   },
+   "left_out_share_pct": 4.5
+  },
+  "2022": {
+   "file": "programa_presupuestario_f002_y_f003_2022_c.csv",
+   "rows": 4932,
+   "state_column": "entidad_federativa_de_desarrollo",
+   "state_meaning": "state where the project is carried out",
+   "paid_total": 1135593909.02,
+   "paid_left_out": {
+    "several states": 224914128.39,
+    "Sin Datos / blank": 26242800.0,
+    "abroad": 509073.8
+   },
+   "left_out_share_pct": 22.2
+  },
+  "2021": {
+   "file": "programa_presupuestario_f002_y_f003_2021_c.csv",
+   "rows": 1476,
+   "state_column": "entidad_federativa_de_desarrollo",
+   "state_meaning": "state where the project is carried out",
+   "paid_total": 841002821.18,
+   "paid_left_out": {
+    "several states": 179591375.27
+   },
+   "left_out_share_pct": 21.4
+  }
+ },
+ "pdf_lists": [
+  {
+   "file": "Proyectos_CRIP_2022-2024.pdf",
+   "projects": [
+    {
+     "year": 2022,
+     "project": "C-10/2022",
+     "text": "Desarrollo de una plataforma tecnológica de gestión de capacidades científicas, tecnológicas, académicas y sociales nacionales, referenciada desde una capa humanista, aplicable a cualquier instancia de la Administración Pública Federal (FASE 1). Corporación Mexicana de Investigación en Materiales, S.A. de C.V. (COMIMSA)",
+     "in_tables": [
+      2022
+     ],
+     "paid_in_tables": {
+      "2022": 89998000.0
+     }
+    },
+    {
+     "year": 2022,
+     "project": "322510",
+     "text": "Ampliación de la infraestructura de Cómputo de Alto Rendimiento y Alta Disponibilidad de la BUAP. Benemérita Universidad Autónoma de Puebla (BUAP).",
+     "in_tables": [],
+     "paid_in_tables": {}
+    },
+    {
+     "year": 2022,
+     "project": "322517",
+     "text": "Fortalecimiento de Infraestructura Física, Electromecánica y Tecnológica para la Mejora de Servicios de TIC en la Administración Pública, la Educación y la Investigación 2022. Instituto Potosino de Investigación Científica y Tecnológica (IPICYT)",
+     "in_tables": [],
+     "paid_in_tables": {}
+    },
+    {
+     "year": 2022,
+     "project": "322508",
+     "text": "Democratización de Métodos y Prácticas para la Ingeniería de Software. Corporación Mexicana de Investigación en Materiales, S.A. de C.V. (COMIMSA)",
+     "in_tables": [],
+     "paid_in_tables": {}
+    },
+    {
+     "year": 2022,
+     "project": "322507",
+     "text": "RECCA y Co-Meta para favorecer la divulgación de los datos de investigación y la producción de HCTI. Centro de Investigación Científica y de Educación Superior de Ensenada, Baja California (CICESE)",
+     "in_tables": [],
+     "paid_in_tables": {}
+    },
+    {
+     "year": 2022,
+     "project": "322504",
+     "text": "Proyecto de investigación Gema. Gestor de mapas para la investigación en materia de humanidades, ciencias y tecnologías con el uso de componentes abiertos y reutilizables para promover la soberanía tecnológica. Centro de Investigación en Ciencias de Información Geoespacial, A.C.",
+     "in_tables": [],
+     "paid_in_tables": {}
+    },
+    {
+     "year": 2022,
+     "project": "322506",
+     "text": "Fortalecimiento tecnológico del Centro de Investigación e Innovación en Tecnologías de la Información (INFOTEC) con infraestructura de nube y framework para el desarrollo colaborativo de software. Estrategia de habilitación hacia la soberanía e independencia tecnológica. Centro de Investigación e Innovación en Tecnologías de la Información (INFOTEC)",
+     "in_tables": [],
+     "paid_in_tables": {}
+    },
+    {
+     "year": 2023,
+     "project": "C-274/2023",
+     "text": "Mejora de la plataforma de Cómputo de Alto Rendimiento, Alta Disponibilidad y Servicios de Virtualización del Laboratorio Nacional de Supercómputo del Suroeste de México LNS (Laboratorio Nacional de Supercómputo). Benemérita Universidad Autónoma de Puebla (BUAP).",
+     "in_tables": [
+      2023,
+      2024
+     ],
+     "paid_in_tables": {
+      "2023": 16478582.34,
+      "2024": 16478582.34
+     }
+    },
+    {
+     "year": 2024,
+     "project": "FOP18-2024-1",
+     "text": "Infraestructura para la soberanía de datos y acceso a la información. Universidad de Sonora.",
+     "in_tables": [],
+     "paid_in_tables": {}
+    }
+   ]
+  },
+  {
+   "file": "Proyectos_DGSNIC_2026.pdf",
+   "projects": [
+    {
+     "year": 2026,
+     "project": "FOP18-2026-1",
+     "text": "“Fortalecimiento de Infraestructura de Centro de Datos y Ciberseguridad para el Sistema Nacional de Información Científica” Centro de Investigación Científica y de Educación Superior de Ensenada, Baja California (CICESE).",
+     "in_tables": [],
+     "paid_in_tables": {}
+    },
+    {
+     "year": 2026,
+     "project": "FOP18-2026-3",
+     "text": "“Infraestructura de Datos Científicos Espaciales (IDCE)” Centro de Investigación en Ciencias de Información Geoespacial, A.C. (Centro Geo).",
+     "in_tables": [],
+     "paid_in_tables": {}
+    }
+   ]
+  }
+ ]
+}

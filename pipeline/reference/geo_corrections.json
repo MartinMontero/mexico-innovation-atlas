@@ -1,0 +1,22 @@
+{
+ "about": "Institutions whose OpenAlex coordinates place them in the wrong state (independent audit 4, finding M2). Each entry gives the municipality (INEGI MG 2024 key) where the body is, and the evidence. pipeline.sources.mx_openalex places the institution in that municipality's state and metropolis instead of using the coordinates. Every entry needs an official or registry source; none is a guess.",
+ "bodies": {
+  "I4387153439": {
+   "name": "Centro Nacional de Metrología (CENAM)",
+   "municipality": "22011",
+   "evidence": [
+    "OpenAlex and ROR (https://ror.org/05v1qt749) give its city as 'El Marqués'; their coordinates (16.79, -99.82) come from a GeoNames match in Guerrero.",
+    "INEGI Marco Geoestadístico 2024 has one municipality named El Marqués: 22011, Querétaro (data/processed/boundaries/mun.geojson).",
+    "The official sites were checked on 2026-12-08: https://www.gob.mx/cenam gives no address, and https://www.cenam.mx/ refused the connection. CENAM's own address should be added here when it can be read."
+   ]
+  },
+  "I4405259205": {
+   "name": "Consejo Veracruzano de Investigación Científica y Desarrollo Tecnológico (COVEICYDET)",
+   "municipality": "30087",
+   "evidence": [
+    "INEGI DENUE (data/raw/inegi/denue/denue_30_csv.zip), establishment 8450464 'COVEICYDET', Avenida Rafael Murillo Vidal 1735, Xalapa, Veracruz de Ignacio de la Llave (CVEGEO 30087...).",
+    "OpenAlex and ROR (https://ror.org/01x80kz37) place it in Cuauhtémoc, Chihuahua, a GeoNames mismatch."
+   ]
+  }
+ }
+}

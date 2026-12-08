@@ -87,6 +87,11 @@ export const CHAIN = {
     es: "Un diagnóstico necesita las cuatro etapas. {live} tienen puntaje hoy; {pending} esperan datos bloqueados, así que ninguna región tiene diagnóstico todavía.",
     en: "A diagnosis needs all four stages. {live} are scored now; {pending} wait on blocked data, so no region has a diagnosis yet.",
   } as T,
+  // Audit 4 M3: every stage is scored for states, but metros have no Patents value.
+  statusStates: {
+    es: "Las cuatro etapas tienen puntaje para los estados, así que cada estado tiene un diagnóstico. Las metrópolis no tienen valor de Patentes (el IMPI publica por estado, no por municipio), así que su diagnóstico no se puede calcular.",
+    en: "All four stages are scored for states, so each state has a diagnosis. Metropolises have no Patents value (IMPI publishes by state, not by municipality), so their diagnosis is not computable.",
+  } as T,
   // Shown instead of `status` once every stage is scored (audit M8).
   statusLive: {
     es: "Las cuatro etapas tienen puntaje, así que cada metrópoli tiene un diagnóstico.",

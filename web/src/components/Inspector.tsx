@@ -91,8 +91,10 @@ function Pending({ layer, bundle, lang }: { layer: string; bundle: Bundle; lang:
 }
 
 function Chain({ s, bundle, lang }: { s: ScoredRegion | undefined; bundle: Bundle; lang: Lang }) {
-  if (!s) return null;
+  // Audit 4 M3: no chain diagnosis while the chain layer is hidden; the Patents stage only with its layer.
+  if (!s || !bundle.layers.innovation_chain?.display) return null;
   const scienceShown = bundle.layers.science?.display;
+  const patentsShown = bundle.layers.patents_ip?.display;
   const order = ["science", "patents", "startups", "scaleup"] as const;
   const outcome = s.track1.outcome;
   return (
@@ -101,7 +103,7 @@ function Chain({ s, bundle, lang }: { s: ScoredRegion | undefined; bundle: Bundl
       <div className="stages" role="list">
         {order.map((st) => {
           const sc = s.stages[st].score;
-          const hidden = st === "science" && !scienceShown;
+          const hidden = (st === "science" && !scienceShown) || (st === "patents" && !patentsShown);
           const val = hidden || sc === null ? null : sc;
           return (
             <div key={st} className="stage" role="listitem">

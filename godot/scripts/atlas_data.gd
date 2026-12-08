@@ -20,6 +20,8 @@ var data_dir: String = ""
 var last_error: String = ""
 var _inset_cache: Dictionary = {}
 
+const LOAD_TIMEOUT_S := 120.0
+
 
 func _init() -> void:
 	if OS.has_feature("web"):
@@ -82,14 +84,56 @@ func _parse(name: String, text: String) -> Variant:
 	return j.data
 
 
-## Loads all seven files; returns {} and sets last_error on any failure.
+## Starts one request; the caller awaits its request_completed signal.
+func _start(name: String) -> HTTPRequest:
+	var http := HTTPRequest.new()
+	http.accept_gzip = false  # see fetch_json
+	add_child(http)
+	if http.request(base_url + name) != OK:
+		http.queue_free()
+		return null
+	return http
+
+
+## Loads all eight files; returns {} and sets last_error on any failure. On the web every request starts at
+## once, so the downloads overlap each other and the parsing (they were sequential: about 2 s on a cold load).
 func load_bundle() -> Dictionary:
 	var out := {}
-	for k in FILES:
-		var v: Variant = await fetch_json(FILES[k])
-		if v == null:
-			return {}
-		out[k] = v
+	if OS.has_feature("web"):
+		# Each result is stored the moment it arrives; the loader checks once a frame until all are in
+		# (a custom "arrived" signal stalled on the web export when several requests finished together).
+		var results := {}
+		for k in FILES:
+			var http := _start(FILES[k])
+			if http == null:
+				last_error = "%s: request error" % FILES[k]
+				return {}
+			http.request_completed.connect(func(r: int, code: int, _h: PackedStringArray, body: PackedByteArray) -> void:
+				results[k] = [r, code, _h, body]
+				http.queue_free())
+		var waited := 0.0
+		while results.size() < FILES.size():
+			await get_tree().process_frame
+			waited += get_process_delta_time()
+			if waited > LOAD_TIMEOUT_S:
+				last_error = "timed out after %d s waiting for %s" % [int(LOAD_TIMEOUT_S),
+					", ".join(FILES.keys().filter(func(x: String) -> bool: return not results.has(x)))]
+				return {}
+		for k in FILES:
+			var res: Array = results[k]
+			if int(res[0]) != HTTPRequest.RESULT_SUCCESS or int(res[1]) != 200:
+				last_error = "%s: HTTP %d (result %d)" % [FILES[k], int(res[1]), int(res[0])]
+				return {}
+			var v: Variant = _parse(FILES[k], (res[3] as PackedByteArray).get_string_from_utf8())
+			if v == null:
+				return {}
+			out[k] = v
+	else:
+		for k in FILES:
+			var v: Variant = await fetch_json(FILES[k])
+			if v == null:
+				return {}
+			out[k] = v
 	out["grid"] = HexGrid.from_json(out["grid"])
 	return out
 

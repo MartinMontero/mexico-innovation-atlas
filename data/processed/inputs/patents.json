@@ -1,0 +1,489 @@
+{
+ "source": "IMPI, IMPI en cifras (1993 - 3T 2026), Inv 3",
+ "window": [
+  2021,
+  2025
+ ],
+ "er": {
+  "01": {
+   "per_year": 12.0,
+   "counts": {
+    "2021": 10,
+    "2022": 6,
+    "2023": 7,
+    "2024": 26,
+    "2025": 11
+   },
+   "window": [
+    2021,
+    2025
+   ],
+   "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025"
+  },
+  "02": {
+   "per_year": 17.0,
+   "counts": {
+    "2021": 13,
+    "2022": 25,
+    "2023": 9,
+    "2024": 23,
+    "2025": 15
+   },
+   "window": [
+    2021,
+    2025
+   ],
+   "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025"
+  },
+  "03": {
+   "per_year": 4.8,
+   "counts": {
+    "2021": 5,
+    "2022": 7,
+    "2023": 5,
+    "2024": 3,
+    "2025": 4
+   },
+   "window": [
+    2021,
+    2025
+   ],
+   "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025"
+  },
+  "04": {
+   "per_year": 2.4,
+   "counts": {
+    "2021": 3,
+    "2022": 0,
+    "2023": 3,
+    "2024": 5,
+    "2025": 1
+   },
+   "window": [
+    2021,
+    2025
+   ],
+   "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025"
+  },
+  "05": {
+   "per_year": 29.0,
+   "counts": {
+    "2021": 29,
+    "2022": 35,
+    "2023": 25,
+    "2024": 19,
+    "2025": 37
+   },
+   "window": [
+    2021,
+    2025
+   ],
+   "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025"
+  },
+  "06": {
+   "per_year": 3.4,
+   "counts": {
+    "2021": 1,
+    "2022": 2,
+    "2023": 1,
+    "2024": 8,
+    "2025": 5
+   },
+   "window": [
+    2021,
+    2025
+   ],
+   "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025"
+  },
+  "07": {
+   "per_year": 5.4,
+   "counts": {
+    "2021": 2,
+    "2022": 3,
+    "2023": 11,
+    "2024": 7,
+    "2025": 4
+   },
+   "window": [
+    2021,
+    2025
+   ],
+   "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025"
+  },
+  "08": {
+   "per_year": 35.8,
+   "counts": {
+    "2021": 33,
+    "2022": 28,
+    "2023": 27,
+    "2024": 34,
+    "2025": 57
+   },
+   "window": [
+    2021,
+    2025
+   ],
+   "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025"
+  },
+  "09": {
+   "per_year": 219.2,
+   "counts": {
+    "2021": 196,
+    "2022": 218,
+    "2023": 202,
+    "2024": 240,
+    "2025": 240
+   },
+   "window": [
+    2021,
+    2025
+   ],
+   "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025"
+  },
+  "10": {
+   "per_year": 3.4,
+   "counts": {
+    "2021": 5,
+    "2022": 3,
+    "2023": 1,
+    "2024": 2,
+    "2025": 6
+   },
+   "window": [
+    2021,
+    2025
+   ],
+   "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025"
+  },
+  "11": {
+   "per_year": 87.2,
+   "counts": {
+    "2021": 94,
+    "2022": 33,
+    "2023": 134,
+    "2024": 127,
+    "2025": 48
+   },
+   "window": [
+    2021,
+    2025
+   ],
+   "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025"
+  },
+  "12": {
+   "per_year": 3.6,
+   "counts": {
+    "2021": 2,
+    "2022": 2,
+    "2023": 3,
+    "2024": 2,
+    "2025": 9
+   },
+   "window": [
+    2021,
+    2025
+   ],
+   "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025"
+  },
+  "13": {
+   "per_year": 24.8,
+   "counts": {
+    "2021": 36,
+    "2022": 33,
+    "2023": 17,
+    "2024": 21,
+    "2025": 17
+   },
+   "window": [
+    2021,
+    2025
+   ],
+   "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025"
+  },
+  "14": {
+   "per_year": 209.8,
+   "counts": {
+    "2021": 227,
+    "2022": 183,
+    "2023": 167,
+    "2024": 242,
+    "2025": 230
+   },
+   "window": [
+    2021,
+    2025
+   ],
+   "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025"
+  },
+  "15": {
+   "per_year": 63.8,
+   "counts": {
+    "2021": 61,
+    "2022": 53,
+    "2023": 57,
+    "2024": 65,
+    "2025": 83
+   },
+   "window": [
+    2021,
+    2025
+   ],
+   "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025"
+  },
+  "16": {
+   "per_year": 22.2,
+   "counts": {
+    "2021": 11,
+    "2022": 20,
+    "2023": 23,
+    "2024": 26,
+    "2025": 31
+   },
+   "window": [
+    2021,
+    2025
+   ],
+   "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025"
+  },
+  "17": {
+   "per_year": 15.2,
+   "counts": {
+    "2021": 12,
+    "2022": 18,
+    "2023": 19,
+    "2024": 14,
+    "2025": 13
+   },
+   "window": [
+    2021,
+    2025
+   ],
+   "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025"
+  },
+  "18": {
+   "per_year": 2.2,
+   "counts": {
+    "2021": 6,
+    "2022": 3,
+    "2023": 0,
+    "2024": 0,
+    "2025": 2
+   },
+   "window": [
+    2021,
+    2025
+   ],
+   "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025"
+  },
+  "19": {
+   "per_year": 96.4,
+   "counts": {
+    "2021": 100,
+    "2022": 130,
+    "2023": 89,
+    "2024": 93,
+    "2025": 70
+   },
+   "window": [
+    2021,
+    2025
+   ],
+   "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025"
+  },
+  "20": {
+   "per_year": 9.0,
+   "counts": {
+    "2021": 9,
+    "2022": 3,
+    "2023": 5,
+    "2024": 7,
+    "2025": 21
+   },
+   "window": [
+    2021,
+    2025
+   ],
+   "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025"
+  },
+  "21": {
+   "per_year": 60.2,
+   "counts": {
+    "2021": 58,
+    "2022": 61,
+    "2023": 49,
+    "2024": 63,
+    "2025": 70
+   },
+   "window": [
+    2021,
+    2025
+   ],
+   "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025"
+  },
+  "22": {
+   "per_year": 26.4,
+   "counts": {
+    "2021": 35,
+    "2022": 25,
+    "2023": 21,
+    "2024": 24,
+    "2025": 27
+   },
+   "window": [
+    2021,
+    2025
+   ],
+   "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025"
+  },
+  "23": {
+   "per_year": 6.8,
+   "counts": {
+    "2021": 8,
+    "2022": 7,
+    "2023": 4,
+    "2024": 4,
+    "2025": 11
+   },
+   "window": [
+    2021,
+    2025
+   ],
+   "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025"
+  },
+  "24": {
+   "per_year": 16.4,
+   "counts": {
+    "2021": 20,
+    "2022": 15,
+    "2023": 15,
+    "2024": 14,
+    "2025": 18
+   },
+   "window": [
+    2021,
+    2025
+   ],
+   "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025"
+  },
+  "25": {
+   "per_year": 29.6,
+   "counts": {
+    "2021": 41,
+    "2022": 15,
+    "2023": 26,
+    "2024": 30,
+    "2025": 36
+   },
+   "window": [
+    2021,
+    2025
+   ],
+   "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025"
+  },
+  "26": {
+   "per_year": 13.8,
+   "counts": {
+    "2021": 14,
+    "2022": 11,
+    "2023": 9,
+    "2024": 19,
+    "2025": 16
+   },
+   "window": [
+    2021,
+    2025
+   ],
+   "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025"
+  },
+  "27": {
+   "per_year": 11.4,
+   "counts": {
+    "2021": 24,
+    "2022": 11,
+    "2023": 7,
+    "2024": 8,
+    "2025": 7
+   },
+   "window": [
+    2021,
+    2025
+   ],
+   "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025"
+  },
+  "28": {
+   "per_year": 10.6,
+   "counts": {
+    "2021": 19,
+    "2022": 4,
+    "2023": 7,
+    "2024": 11,
+    "2025": 12
+   },
+   "window": [
+    2021,
+    2025
+   ],
+   "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025"
+  },
+  "29": {
+   "per_year": 2.4,
+   "counts": {
+    "2021": 5,
+    "2022": 0,
+    "2023": 2,
+    "2024": 1,
+    "2025": 4
+   },
+   "window": [
+    2021,
+    2025
+   ],
+   "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025"
+  },
+  "30": {
+   "per_year": 15.4,
+   "counts": {
+    "2021": 16,
+    "2022": 10,
+    "2023": 13,
+    "2024": 19,
+    "2025": 19
+   },
+   "window": [
+    2021,
+    2025
+   ],
+   "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025"
+  },
+  "31": {
+   "per_year": 14.2,
+   "counts": {
+    "2021": 16,
+    "2022": 17,
+    "2023": 13,
+    "2024": 8,
+    "2025": 17
+   },
+   "window": [
+    2021,
+    2025
+   ],
+   "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025"
+  },
+  "32": {
+   "per_year": 2.8,
+   "counts": {
+    "2021": 1,
+    "2022": 0,
+    "2023": 4,
+    "2024": 3,
+    "2025": 6
+   },
+   "window": [
+    2021,
+    2025
+   ],
+   "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025"
+  }
+ }
+}

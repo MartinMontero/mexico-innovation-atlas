@@ -14,7 +14,7 @@ const TIME = W("most recent|latest available|last updated|first\\s+\\p{L}+\\s+mo
   "últim[oa]\\s+disponible|última actualización|primeros\\s+\\p{L}+\\s+meses");
 export const stripTime = (s: string) => s.replace(new RegExp(TIME.source, "giu"), (m) => " ".repeat(m.length));
 
-const UNAVAILABLE = /no data|not available|n\/a|n\/d|sin datos|no hay datos|no disponible|no se dispone|unavailable/i;
+const UNAVAILABLE = /no data|not available|n\/a|n\/d|sin datos|no hay datos|no disponible|no est[áa] disponible|no se dispone|unavailable/i;
 export const statesUnavailable = (s: string) => UNAVAILABLE.test(s);
 
 const NUMWORDS: Record<Lang, string> = {

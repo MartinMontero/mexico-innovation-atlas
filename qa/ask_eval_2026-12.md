@@ -95,3 +95,33 @@ Live site, index at 4,771 vectors with 65 new entries pending:
 - "How many economic units per 1,000 people does the San Luis Potosí metropolis have?" → 42.8 (2023 (CE 2024) /
   pop 2023): correct (includes Villa de Pozos, E16).
 
+
+## E13: full 48-question run on the complete data set, 2026-12-08
+
+Run after audit 4's fixes, deploy `1a198ec9` and re-indexing (corpus 5,291 entries, 1,564 re-embedded). Model
+`@cf/google/gemma-4-26b-a4b-it`, local Worker with `EVAL=true`, `MIN_SCORE=0`. Raw rows:
+`qa/ask_eval_gemma-4-26b-a4b-it.json`. Review sheet for the human reviewer: `qa/ask_review_gemma-4-26b-a4b-it.csv`
+(instructions in Spanish: `docs/GUIA_REVISION_ASK.md`).
+
+The run was interrupted twice and resumed from the saved rows (`RESUME=1`): the QA hook's `npm run build`
+rewrote `web/dist` with the unpacked 37.7 MiB wasm and the local Worker stopped. Fixed: `npm run build` now packs
+the wasm too. No question was asked twice in the final file.
+
+**Result: 38 of 48 matched the expected outcome** (32 answers, 9 no-match, 7 "unchecked", which show sources only).
+
+- **All 8 new questions answered correctly** against `data/processed/metrics/er.json`: IMPI patents Jalisco 2.4 and
+  Nuevo León 1.6 per 100k (2021-2025); SECIHTI funding Morelos 15 pesos per person (2021-2023); SNII Yucatán 43.7
+  per 100k (2026); ENDUTIH Sonora 84.4% (2024); PCT Querétaro 0.312 (2019-2023); Monterrey metro patents N/D,
+  correct, since IMPI gives no metro value.
+- **No wrong figure was shown.** Every failure is either the checker blocking a draft (sources shown instead) or
+  a retrieval miss:
+  - 6 blocked by the checker: conurbations (en: a ranking claim; es: "25" not in the cited cards); Aguascalientes
+    chain, SNII "why not shown", "this place" research score and SECIHTI Querétaro (es), each flagged for an N/A
+    stated as zero or none. The SECIHTI Querétaro draft was correct (15 pesos per person, 2021-2023, matching
+    `er.json` 15.23; metro "no está disponible"), so the checker's rule 4 misread "not available" as "zero or
+    none": a false positive to fix in the checker (MISSING_WORK E13).
+  - 2 no-match in Spanish: "¿Por qué el PIB solo se muestra por estado?" and "¿Qué cuenta como gran empleador?"
+    (the English versions answer).
+  - 2 expected "sources", got an answer: "Which city has the highest GDP per person?" answered that the cards
+    hold states only, with no ranking; "¿Qué ciudad tiene más investigación?" listed cited values for several
+    places without naming a winner. No invented ranking, but these should have been sources-only.

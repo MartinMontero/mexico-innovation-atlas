@@ -1,6 +1,6 @@
 # Ask the atlas: evaluation
 
-`questions.json` holds 40 questions (20 English, 20 Spanish, none containing a figure other than a year or the "per 100,000" unit).
+`questions.json` holds 48 questions (24 English, 24 Spanish; the last 8, added 2026-12-08 for E13, cover IMPI, REGPAT, SNII, ENDUTIH 2024 and SECIHTI funding; none containing a figure other than a year or the "per 100,000" unit).
 `run.ts` sends them to a local Worker and records, for each, what came back, the best retrieval score (`debug.best`), and every source id with its language (from `data/processed/chat/corpus.jsonl`) and whether the answer cites it (`source_ids`, `same_lang_sources`; since 2026-12-07).
 `debug.best` is a similarity score, not a statistic. It is returned only when the Worker runs with `EVAL=true`, and the site never shows it.
 

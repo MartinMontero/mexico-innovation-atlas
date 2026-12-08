@@ -18,9 +18,10 @@
   "ki_business_locations_per_1k": 70,
   "large_employer_locations_per_10k": 70,
   "patents_per_100k": 0,
+  "pct_patents_per_100k": 0,
   "research_chairs_per_100k": 0,
   "research_funding_per_capita": 0,
-  "science_top10_share_pct": 41,
+  "science_top10_share_pct": 42,
   "science_works_per_100k": 64,
   "vc_per_capita": 0
  },
@@ -31,13 +32,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 57.7,
+     "score": 58.13,
      "indicators": {
       "science_works_per_100k": 50.78,
-      "science_top10_share_pct": 64.63
+      "science_top10_share_pct": 65.48
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -46,7 +47,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -82,7 +83,7 @@
     }
    },
    "track2": {
-    "base": 73.5,
+    "base": 73.71,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -99,13 +100,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 63.75,
+     "score": 62.63,
      "indicators": {
       "science_works_per_100k": 33.59,
-      "science_top10_share_pct": 93.9
+      "science_top10_share_pct": 91.67
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": true
@@ -114,7 +115,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -150,7 +151,7 @@
     }
    },
    "track2": {
-    "base": 58.66,
+    "base": 58.1,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -167,22 +168,22 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 60.97,
+     "score": 58.28,
      "indicators": {
-      "science_works_per_100k": 80.47,
-      "science_top10_share_pct": 41.46
+      "science_works_per_100k": 82.03,
+      "science_top10_share_pct": 34.52
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
-     "strong": true
+     "strong": false
     },
     "patents": {
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -224,7 +225,7 @@
     }
    },
    "track2": {
-    "base": 73.34,
+    "base": 72.0,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -241,13 +242,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 84.31,
+     "score": 83.69,
      "indicators": {
-      "science_works_per_100k": 82.03,
-      "science_top10_share_pct": 86.59
+      "science_works_per_100k": 80.47,
+      "science_top10_share_pct": 86.9
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": true
@@ -256,7 +257,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -292,7 +293,7 @@
     }
    },
    "track2": {
-    "base": 68.22,
+    "base": 67.91,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -309,13 +310,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 80.12,
+     "score": 80.45,
      "indicators": {
       "science_works_per_100k": 88.28,
-      "science_top10_share_pct": 71.95
+      "science_top10_share_pct": 72.62
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": true
@@ -324,7 +325,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -366,7 +367,7 @@
     }
    },
    "track2": {
-    "base": 88.99,
+    "base": 89.16,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -388,7 +389,7 @@
      "missing": {
       "science_works_per_100k": "na",
       "science_top10_share_pct": "na",
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -397,7 +398,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -451,13 +452,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 94.56,
+     "score": 95.85,
      "indicators": {
       "science_works_per_100k": 97.66,
-      "science_top10_share_pct": 91.46
+      "science_top10_share_pct": 94.05
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": true
@@ -466,7 +467,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -508,7 +509,7 @@
     }
    },
    "track2": {
-    "base": 86.21,
+    "base": 86.85,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -531,7 +532,7 @@
      },
      "missing": {
       "science_top10_share_pct": "na",
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -540,7 +541,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -599,7 +600,7 @@
      },
      "missing": {
       "science_top10_share_pct": "na",
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -608,7 +609,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -667,7 +668,7 @@
      },
      "missing": {
       "science_top10_share_pct": "na",
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -676,7 +677,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -729,13 +730,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 48.35,
+     "score": 50.43,
      "indicators": {
       "science_works_per_100k": 71.09,
-      "science_top10_share_pct": 25.61
+      "science_top10_share_pct": 29.76
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -744,7 +745,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -780,7 +781,7 @@
     }
    },
    "track2": {
-    "base": 33.82,
+    "base": 34.86,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -797,13 +798,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 84.66,
+     "score": 84.84,
      "indicators": {
       "science_works_per_100k": 85.16,
-      "science_top10_share_pct": 84.15
+      "science_top10_share_pct": 84.52
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": true
@@ -812,7 +813,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -854,7 +855,7 @@
     }
    },
    "track2": {
-    "base": 90.55,
+    "base": 90.64,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -871,13 +872,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 11.72,
+     "score": 10.16,
      "indicators": {
-      "science_works_per_100k": 11.72
+      "science_works_per_100k": 10.16
      },
      "missing": {
       "science_top10_share_pct": "na",
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -886,7 +887,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -922,7 +923,7 @@
     }
    },
    "track2": {
-    "base": 19.79,
+    "base": 19.01,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -939,13 +940,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 63.27,
+     "score": 62.45,
      "indicators": {
       "science_works_per_100k": 57.03,
-      "science_top10_share_pct": 69.51
+      "science_top10_share_pct": 67.86
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": true
@@ -954,7 +955,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -996,7 +997,7 @@
     }
    },
    "track2": {
-    "base": 65.56,
+    "base": 65.16,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -1013,13 +1014,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 60.03,
+     "score": 60.4,
      "indicators": {
-      "science_works_per_100k": 66.41,
-      "science_top10_share_pct": 53.66
+      "science_works_per_100k": 64.84,
+      "science_top10_share_pct": 55.95
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": true
@@ -1028,7 +1029,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -1064,7 +1065,7 @@
     }
    },
    "track2": {
-    "base": 59.66,
+    "base": 59.84,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -1081,13 +1082,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 10.16,
+     "score": 11.72,
      "indicators": {
-      "science_works_per_100k": 10.16
+      "science_works_per_100k": 11.72
      },
      "missing": {
       "science_top10_share_pct": "na",
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -1096,7 +1097,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -1132,7 +1133,7 @@
     }
    },
    "track2": {
-    "base": 21.15,
+    "base": 21.93,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -1149,13 +1150,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 36.73,
+     "score": 39.9,
      "indicators": {
-      "science_works_per_100k": 42.97,
-      "science_top10_share_pct": 30.49
+      "science_works_per_100k": 47.66,
+      "science_top10_share_pct": 32.14
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -1164,7 +1165,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -1200,7 +1201,7 @@
     }
    },
    "track2": {
-    "base": 20.15,
+    "base": 21.73,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -1217,13 +1218,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 81.43,
+     "score": 81.68,
      "indicators": {
       "science_works_per_100k": 83.59,
-      "science_top10_share_pct": 79.27
+      "science_top10_share_pct": 79.76
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": true
@@ -1232,7 +1233,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -1268,7 +1269,7 @@
     }
    },
    "track2": {
-    "base": 55.36,
+    "base": 55.48,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -1285,13 +1286,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 42.64,
+     "score": 45.81,
      "indicators": {
       "science_works_per_100k": 52.34,
-      "science_top10_share_pct": 32.93
+      "science_top10_share_pct": 39.29
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -1300,7 +1301,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -1342,7 +1343,7 @@
     }
    },
    "track2": {
-    "base": 56.67,
+    "base": 58.26,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -1359,13 +1360,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 34.73,
+     "score": 35.17,
      "indicators": {
-      "science_works_per_100k": 41.41,
-      "science_top10_share_pct": 28.05
+      "science_works_per_100k": 42.97,
+      "science_top10_share_pct": 27.38
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -1374,7 +1375,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -1410,7 +1411,7 @@
     }
    },
    "track2": {
-    "base": 23.43,
+    "base": 23.66,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -1427,13 +1428,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 50.92,
+     "score": 31.23,
      "indicators": {
-      "science_works_per_100k": 44.53,
-      "science_top10_share_pct": 57.32
+      "science_works_per_100k": 39.84,
+      "science_top10_share_pct": 22.62
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -1442,7 +1443,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -1478,7 +1479,7 @@
     }
    },
    "track2": {
-    "base": 45.81,
+    "base": 35.97,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -1495,13 +1496,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 72.78,
+     "score": 74.61,
      "indicators": {
       "science_works_per_100k": 99.22,
-      "science_top10_share_pct": 46.34
+      "science_top10_share_pct": 50.0
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": true
@@ -1510,7 +1511,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -1546,7 +1547,7 @@
     }
    },
    "track2": {
-    "base": 59.61,
+    "base": 60.52,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -1569,7 +1570,7 @@
      },
      "missing": {
       "science_top10_share_pct": "na",
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -1578,7 +1579,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -1631,13 +1632,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 76.81,
+     "score": 76.06,
      "indicators": {
       "science_works_per_100k": 91.41,
-      "science_top10_share_pct": 62.2
+      "science_top10_share_pct": 60.71
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": true
@@ -1646,7 +1647,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -1682,7 +1683,7 @@
     }
    },
    "track2": {
-    "base": 45.19,
+    "base": 44.81,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -1705,7 +1706,7 @@
      },
      "missing": {
       "science_top10_share_pct": "na",
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -1714,7 +1715,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -1767,13 +1768,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 53.37,
+     "score": 53.81,
      "indicators": {
       "science_works_per_100k": 94.53,
-      "science_top10_share_pct": 12.2
+      "science_top10_share_pct": 13.1
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -1782,7 +1783,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -1824,7 +1825,7 @@
     }
    },
    "track2": {
-    "base": 72.75,
+    "base": 72.97,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -1841,13 +1842,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 36.72,
+     "score": 35.16,
      "indicators": {
-      "science_works_per_100k": 36.72
+      "science_works_per_100k": 35.16
      },
      "missing": {
       "science_top10_share_pct": "na",
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -1856,7 +1857,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -1898,7 +1899,7 @@
     }
    },
    "track2": {
-    "base": 65.86,
+    "base": 65.08,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -1915,13 +1916,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 47.69,
+     "score": 49.76,
      "indicators": {
-      "science_works_per_100k": 53.91,
-      "science_top10_share_pct": 41.46
+      "science_works_per_100k": 55.47,
+      "science_top10_share_pct": 44.05
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -1930,7 +1931,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -1966,7 +1967,7 @@
     }
    },
    "track2": {
-    "base": 36.7,
+    "base": 37.73,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -1989,7 +1990,7 @@
      },
      "missing": {
       "science_top10_share_pct": "na",
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -1998,7 +1999,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -2051,13 +2052,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 33.84,
+     "score": 32.31,
      "indicators": {
-      "science_works_per_100k": 55.47,
-      "science_top10_share_pct": 12.2
+      "science_works_per_100k": 53.91,
+      "science_top10_share_pct": 10.71
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -2066,7 +2067,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -2102,7 +2103,7 @@
     }
    },
    "track2": {
-    "base": 24.42,
+    "base": 23.66,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -2124,7 +2125,7 @@
      "missing": {
       "science_works_per_100k": "na",
       "science_top10_share_pct": "na",
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -2133,7 +2134,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -2193,13 +2194,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 53.12,
+     "score": 53.48,
      "indicators": {
       "science_works_per_100k": 86.72,
-      "science_top10_share_pct": 19.51
+      "science_top10_share_pct": 20.24
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -2208,7 +2209,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -2250,7 +2251,7 @@
     }
    },
    "track2": {
-    "base": 66.91,
+    "base": 67.09,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -2267,13 +2268,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 39.84,
+     "score": 44.53,
      "indicators": {
-      "science_works_per_100k": 39.84
+      "science_works_per_100k": 44.53
      },
      "missing": {
       "science_top10_share_pct": "na",
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -2282,7 +2283,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -2324,7 +2325,7 @@
     }
    },
    "track2": {
-    "base": 52.42,
+    "base": 54.77,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -2347,7 +2348,7 @@
      },
      "missing": {
       "science_top10_share_pct": "na",
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -2356,7 +2357,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -2415,13 +2416,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 5.47,
+     "score": 7.03,
      "indicators": {
-      "science_works_per_100k": 5.47
+      "science_works_per_100k": 7.03
      },
      "missing": {
       "science_top10_share_pct": "na",
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -2430,7 +2431,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -2466,7 +2467,7 @@
     }
    },
    "track2": {
-    "base": 21.66,
+    "base": 22.45,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -2483,13 +2484,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 55.58,
+     "score": 57.12,
      "indicators": {
-      "science_works_per_100k": 75.78,
-      "science_top10_share_pct": 35.37
+      "science_works_per_100k": 77.34,
+      "science_top10_share_pct": 36.9
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -2498,7 +2499,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -2540,7 +2541,7 @@
     }
    },
    "track2": {
-    "base": 56.0,
+    "base": 56.77,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -2557,13 +2558,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 38.25,
+     "score": 41.73,
      "indicators": {
       "science_works_per_100k": 67.97,
-      "science_top10_share_pct": 8.54
+      "science_top10_share_pct": 15.48
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -2572,7 +2573,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -2614,7 +2615,7 @@
     }
    },
    "track2": {
-    "base": 65.91,
+    "base": 67.65,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -2631,13 +2632,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 88.06,
+     "score": 86.52,
      "indicators": {
-      "science_works_per_100k": 77.34,
-      "science_top10_share_pct": 98.78
+      "science_works_per_100k": 74.22,
+      "science_top10_share_pct": 98.81
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": true
@@ -2646,7 +2647,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -2682,7 +2683,7 @@
     }
    },
    "track2": {
-    "base": 59.39,
+    "base": 58.61,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -2699,13 +2700,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 41.95,
+     "score": 52.21,
      "indicators": {
       "science_works_per_100k": 46.09,
-      "science_top10_share_pct": 37.8
+      "science_top10_share_pct": 58.33
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -2714,7 +2715,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -2756,7 +2757,7 @@
     }
    },
    "track2": {
-    "base": 70.62,
+    "base": 75.75,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -2773,13 +2774,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 74.75,
+     "score": 76.58,
      "indicators": {
-      "science_works_per_100k": 72.66,
-      "science_top10_share_pct": 76.83
+      "science_works_per_100k": 75.78,
+      "science_top10_share_pct": 77.38
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": true
@@ -2788,7 +2789,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -2830,7 +2831,7 @@
     }
    },
    "track2": {
-    "base": 70.59,
+    "base": 71.5,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -2853,7 +2854,7 @@
      },
      "missing": {
       "science_top10_share_pct": "na",
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -2862,7 +2863,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -2921,7 +2922,7 @@
      },
      "missing": {
       "science_top10_share_pct": "na",
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -2930,7 +2931,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -2989,13 +2990,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 66.49,
+     "score": 67.58,
      "indicators": {
-      "science_works_per_100k": 58.59,
-      "science_top10_share_pct": 74.39
+      "science_works_per_100k": 60.16,
+      "science_top10_share_pct": 75.0
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": true
@@ -3004,7 +3005,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -3040,7 +3041,7 @@
     }
    },
    "track2": {
-    "base": 72.89,
+    "base": 73.44,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -3057,13 +3058,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 38.67,
+     "score": 40.23,
      "indicators": {
-      "science_works_per_100k": 27.34,
+      "science_works_per_100k": 30.47,
       "science_top10_share_pct": 50.0
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -3072,7 +3073,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -3108,7 +3109,7 @@
     }
    },
    "track2": {
-    "base": 22.55,
+    "base": 23.33,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -3125,13 +3126,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 57.69,
+     "score": 54.04,
      "indicators": {
-      "science_works_per_100k": 61.72,
-      "science_top10_share_pct": 53.66
+      "science_works_per_100k": 66.41,
+      "science_top10_share_pct": 41.67
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -3140,7 +3141,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -3176,7 +3177,7 @@
     }
    },
    "track2": {
-    "base": 37.06,
+    "base": 35.23,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -3198,7 +3199,7 @@
      "missing": {
       "science_works_per_100k": "na",
       "science_top10_share_pct": "na",
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -3207,7 +3208,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -3261,13 +3262,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 51.04,
+     "score": 51.95,
      "indicators": {
       "science_works_per_100k": 78.91,
-      "science_top10_share_pct": 23.17
+      "science_top10_share_pct": 25.0
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -3276,7 +3277,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -3312,7 +3313,7 @@
     }
    },
    "track2": {
-    "base": 63.02,
+    "base": 63.48,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -3329,13 +3330,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 75.62,
+     "score": 75.84,
      "indicators": {
       "science_works_per_100k": 69.53,
-      "science_top10_share_pct": 81.71
+      "science_top10_share_pct": 82.14
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": true
@@ -3344,7 +3345,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -3380,7 +3381,7 @@
     }
    },
    "track2": {
-    "base": 68.17,
+    "base": 68.28,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -3397,13 +3398,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 33.59,
+     "score": 47.49,
      "indicators": {
-      "science_works_per_100k": 47.66,
-      "science_top10_share_pct": 19.51
+      "science_works_per_100k": 41.41,
+      "science_top10_share_pct": 53.57
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -3412,7 +3413,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -3448,7 +3449,7 @@
     }
    },
    "track2": {
-    "base": 47.87,
+    "base": 54.81,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -3465,13 +3466,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 32.03,
+     "score": 27.34,
      "indicators": {
-      "science_works_per_100k": 32.03
+      "science_works_per_100k": 27.34
      },
      "missing": {
       "science_top10_share_pct": "na",
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -3480,7 +3481,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -3516,7 +3517,7 @@
     }
    },
    "track2": {
-    "base": 61.37,
+    "base": 59.02,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -3538,7 +3539,7 @@
      "missing": {
       "science_works_per_100k": "na",
       "science_top10_share_pct": "na",
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -3547,7 +3548,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -3601,13 +3602,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 74.59,
+     "score": 73.94,
      "indicators": {
-      "science_works_per_100k": 60.16,
-      "science_top10_share_pct": 89.02
+      "science_works_per_100k": 58.59,
+      "science_top10_share_pct": 89.29
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": true
@@ -3616,7 +3617,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -3658,7 +3659,7 @@
     }
    },
    "track2": {
-    "base": 75.51,
+    "base": 75.19,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -3675,13 +3676,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 85.28,
+     "score": 84.55,
      "indicators": {
-      "science_works_per_100k": 74.22,
-      "science_top10_share_pct": 96.34
+      "science_works_per_100k": 72.66,
+      "science_top10_share_pct": 96.43
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": true
@@ -3690,7 +3691,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -3726,7 +3727,7 @@
     }
    },
    "track2": {
-    "base": 86.57,
+    "base": 86.2,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -3743,13 +3744,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 13.28,
+     "score": 14.84,
      "indicators": {
-      "science_works_per_100k": 13.28
+      "science_works_per_100k": 14.84
      },
      "missing": {
       "science_top10_share_pct": "na",
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -3758,7 +3759,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -3794,7 +3795,7 @@
     }
    },
    "track2": {
-    "base": 28.43,
+    "base": 29.2,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -3811,13 +3812,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 34.25,
+     "score": 34.62,
      "indicators": {
-      "science_works_per_100k": 64.84,
-      "science_top10_share_pct": 3.66
+      "science_works_per_100k": 63.28,
+      "science_top10_share_pct": 5.95
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -3826,7 +3827,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -3862,7 +3863,7 @@
     }
    },
    "track2": {
-    "base": 39.62,
+    "base": 39.81,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -3879,13 +3880,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 19.53,
+     "score": 13.28,
      "indicators": {
-      "science_works_per_100k": 19.53
+      "science_works_per_100k": 13.28
      },
      "missing": {
       "science_top10_share_pct": "na",
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -3894,7 +3895,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -3930,7 +3931,7 @@
     }
    },
    "track2": {
-    "base": 12.27,
+    "base": 9.14,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -3947,13 +3948,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 18.29,
+     "score": 24.95,
      "indicators": {
-      "science_works_per_100k": 30.47,
-      "science_top10_share_pct": 6.1
+      "science_works_per_100k": 32.03,
+      "science_top10_share_pct": 17.86
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -3962,7 +3963,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -3998,7 +3999,7 @@
     }
    },
    "track2": {
-    "base": 14.5,
+    "base": 17.83,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -4015,13 +4016,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 69.66,
+     "score": 78.03,
      "indicators": {
       "science_works_per_100k": 92.97,
-      "science_top10_share_pct": 46.34
+      "science_top10_share_pct": 63.1
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": true
@@ -4030,7 +4031,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -4072,7 +4073,7 @@
     }
    },
    "track2": {
-    "base": 60.19,
+    "base": 64.37,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -4089,13 +4090,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 16.41,
+     "score": 19.53,
      "indicators": {
-      "science_works_per_100k": 16.41
+      "science_works_per_100k": 19.53
      },
      "missing": {
       "science_top10_share_pct": "na",
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -4104,7 +4105,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -4140,7 +4141,7 @@
     }
    },
    "track2": {
-    "base": 18.56,
+    "base": 20.12,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -4157,13 +4158,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 7.03,
+     "score": 5.47,
      "indicators": {
-      "science_works_per_100k": 7.03
+      "science_works_per_100k": 5.47
      },
      "missing": {
       "science_top10_share_pct": "na",
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -4172,7 +4173,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -4208,7 +4209,7 @@
     }
    },
    "track2": {
-    "base": 8.16,
+    "base": 7.38,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -4225,13 +4226,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 32.53,
+     "score": 28.77,
      "indicators": {
       "science_works_per_100k": 49.22,
-      "science_top10_share_pct": 15.85
+      "science_top10_share_pct": 8.33
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -4240,7 +4241,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -4282,7 +4283,7 @@
     }
    },
    "track2": {
-    "base": 45.2,
+    "base": 43.31,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -4299,13 +4300,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 14.84,
+     "score": 16.41,
      "indicators": {
-      "science_works_per_100k": 14.84
+      "science_works_per_100k": 16.41
      },
      "missing": {
       "science_top10_share_pct": "na",
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -4314,7 +4315,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -4350,7 +4351,7 @@
     }
    },
    "track2": {
-    "base": 27.06,
+    "base": 27.85,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -4373,7 +4374,7 @@
      },
      "missing": {
       "science_top10_share_pct": "na",
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -4382,7 +4383,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -4446,7 +4447,7 @@
      "missing": {
       "science_works_per_100k": "na",
       "science_top10_share_pct": "na",
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -4455,7 +4456,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -4509,13 +4510,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 35.16,
+     "score": 18.95,
      "indicators": {
-      "science_works_per_100k": 35.16
+      "science_works_per_100k": 36.72,
+      "science_top10_share_pct": 1.19
      },
      "missing": {
-      "science_top10_share_pct": "na",
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -4524,7 +4525,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -4560,7 +4561,7 @@
     }
    },
    "track2": {
-    "base": 29.36,
+    "base": 21.26,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -4582,7 +4583,7 @@
      "missing": {
       "science_works_per_100k": "na",
       "science_top10_share_pct": "na",
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -4591,7 +4592,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -4651,7 +4652,7 @@
      },
      "missing": {
       "science_top10_share_pct": "na",
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -4660,7 +4661,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -4713,13 +4714,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 77.92,
+     "score": 71.26,
      "indicators": {
       "science_works_per_100k": 96.09,
-      "science_top10_share_pct": 59.76
+      "science_top10_share_pct": 46.43
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": true
@@ -4728,7 +4729,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -4770,7 +4771,7 @@
     }
    },
    "track2": {
-    "base": 70.75,
+    "base": 67.42,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -4787,13 +4788,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 65.17,
+     "score": 65.98,
      "indicators": {
-      "science_works_per_100k": 63.28,
-      "science_top10_share_pct": 67.07
+      "science_works_per_100k": 61.72,
+      "science_top10_share_pct": 70.24
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": true
@@ -4802,7 +4803,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -4844,7 +4845,7 @@
     }
    },
    "track2": {
-    "base": 75.44,
+    "base": 75.84,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -4861,13 +4862,13 @@
    "level": "cma",
    "stages": {
     "science": {
-     "score": 45.53,
+     "score": 46.7,
      "indicators": {
       "science_works_per_100k": 89.84,
-      "science_top10_share_pct": 1.22
+      "science_top10_share_pct": 3.57
      },
      "missing": {
-      "research_funding_per_capita": "blocked",
+      "research_funding_per_capita": "na",
       "research_chairs_per_100k": "na"
      },
      "strong": false
@@ -4876,7 +4877,7 @@
      "score": null,
      "indicators": {},
      "missing": {
-      "patents_per_100k": "blocked"
+      "patents_per_100k": "na"
      },
      "strong": false
     },
@@ -4918,7 +4919,7 @@
     }
    },
    "track2": {
-    "base": 50.27,
+    "base": 50.85,
     "base_partial": true,
     "reach": null,
     "category": {

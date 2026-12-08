@@ -1,0 +1,1263 @@
+{
+ "register_bodies": 39,
+ "register_by_rule": {
+  "metro": 4,
+  "state": 28,
+  "national": 7
+ },
+ "register_rows": [
+  {
+   "id": "I4210153971",
+   "name": "Instituto Nacional de Cancerología",
+   "rule": "metro",
+   "evidence": "https://www.gob.mx/cms/uploads/attachment/file/840655/12_PI_INCAN_AyR22.pdf",
+   "openalex_type": "government",
+   "geo_city": "Tlalpan",
+   "geo_mun": "09012",
+   "geo_state": "09",
+   "geo_metro": "09.1.01",
+   "own_2021_2025": 2423,
+   "in_metro_queried": [
+    "09.1.01"
+   ],
+   "in_state_queried": [
+    "09"
+   ],
+   "metro_file": "credited",
+   "state_file": "credited",
+   "treatment_matches_rule": true
+  },
+  {
+   "id": "I4210110970",
+   "name": "Instituto Nacional de Medicina Genómica",
+   "rule": "metro",
+   "evidence": "https://www.asf.gob.mx/Trans/Informes/IR2022b/Documentos/Auditorias/2022_0192_a.pdf",
+   "openalex_type": "government",
+   "geo_city": "Mexico City",
+   "geo_mun": "09015",
+   "geo_state": "09",
+   "geo_metro": "09.1.01",
+   "own_2021_2025": 1202,
+   "in_metro_queried": [
+    "09.1.01"
+   ],
+   "in_state_queried": [
+    "09"
+   ],
+   "metro_file": "credited",
+   "state_file": "credited",
+   "treatment_matches_rule": true
+  },
+  {
+   "id": "I4210105983",
+   "name": "CONABIO",
+   "rule": "metro",
+   "evidence": "https://monitoreo.conabio.gob.mx/articles.html",
+   "openalex_type": "government",
+   "geo_city": "Tlalpan",
+   "geo_mun": "09012",
+   "geo_state": "09",
+   "geo_metro": "09.1.01",
+   "own_2021_2025": 252,
+   "in_metro_queried": [
+    "09.1.01"
+   ],
+   "in_state_queried": [
+    "09"
+   ],
+   "metro_file": "credited",
+   "state_file": "credited",
+   "treatment_matches_rule": true
+  },
+  {
+   "id": "I4387153711",
+   "name": "Instituto Nacional de Ecología y Cambio Climático",
+   "rule": "metro",
+   "evidence": "https://www.gob.mx/cms/uploads/attachment/file/564532/INECC_LPNC_005_2020.pdf",
+   "openalex_type": "government",
+   "geo_city": "Mexico City",
+   "geo_mun": "09015",
+   "geo_state": "09",
+   "geo_metro": "09.1.01",
+   "own_2021_2025": 36,
+   "in_metro_queried": [],
+   "in_state_queried": [],
+   "metro_file": "credited",
+   "state_file": "credited",
+   "treatment_matches_rule": false
+  },
+  {
+   "id": "I4210128723",
+   "name": "Instituto Nacional de Salud Pública",
+   "rule": "national",
+   "evidence": "https://www.insp.mx/resources/images/stories/Planeacion/Docs/pi/260309_PAT_2026.pdf",
+   "openalex_type": "government",
+   "geo_city": "Cuernavaca",
+   "geo_mun": "17007",
+   "geo_state": "17",
+   "geo_metro": "17.1.02",
+   "own_2021_2025": 2993,
+   "in_metro_queried": [],
+   "in_state_queried": [],
+   "metro_file": "excluded",
+   "state_file": "excluded",
+   "treatment_matches_rule": true
+  },
+  {
+   "id": "I4210100172",
+   "name": "Centro de Investigación en Alimentación y Desarrollo",
+   "rule": "national",
+   "evidence": "https://www.ciad.mx/pnt/29-LGT_Art_70_Fr_XXIX/Inf_autoevaluacion_CIAD_2022.pdf",
+   "openalex_type": "government",
+   "geo_city": "Hermosillo",
+   "geo_mun": "26030",
+   "geo_state": "26",
+   "geo_metro": "26.2.03",
+   "own_2021_2025": 2209,
+   "in_metro_queried": [],
+   "in_state_queried": [],
+   "metro_file": "excluded",
+   "state_file": "excluded",
+   "treatment_matches_rule": true
+  },
+  {
+   "id": "I4387153549",
+   "name": "CIATEJ",
+   "rule": "national",
+   "evidence": "https://ciatej.mx/assets/pdf/quienes-somos/Dossier_Corporativo_CIATEJ.pdf",
+   "openalex_type": "government",
+   "geo_city": "Guadalajara",
+   "geo_mun": "14039",
+   "geo_state": "14",
+   "geo_metro": "14.1.01",
+   "own_2021_2025": 1261,
+   "in_metro_queried": [],
+   "in_state_queried": [],
+   "metro_file": "excluded",
+   "state_file": "excluded",
+   "treatment_matches_rule": true
+  },
+  {
+   "id": "I4405258803",
+   "name": "CentroGeo",
+   "rule": "national",
+   "evidence": "https://www.centrogeo.org.mx/archivo/archivo-transparencia/autoevaluacion/3400-informe-aut",
+   "openalex_type": "government",
+   "geo_city": "Mexico City",
+   "geo_mun": "09015",
+   "geo_state": "09",
+   "geo_metro": "09.1.01",
+   "own_2021_2025": 382,
+   "in_metro_queried": [],
+   "in_state_queried": [],
+   "metro_file": "excluded",
+   "state_file": "excluded",
+   "treatment_matches_rule": true
+  },
+  {
+   "id": "I4405254637",
+   "name": "Laboratorio Nacional de GeoInteligencia",
+   "rule": "national",
+   "evidence": "https://centrogeo.org.mx/archivo/archivo-transparencia/lgtaip-articulo-70/70-fraccion-28/7",
+   "openalex_type": "government",
+   "geo_city": "Aguascalientes",
+   "geo_mun": "01001",
+   "geo_state": "01",
+   "geo_metro": "01.1.01",
+   "own_2021_2025": 14,
+   "in_metro_queried": [],
+   "in_state_queried": [],
+   "metro_file": "excluded",
+   "state_file": "excluded",
+   "treatment_matches_rule": true
+  },
+  {
+   "id": "I4389425301",
+   "name": "Instituto Nacional de Pesca y Acuacultura",
+   "rule": "national",
+   "evidence": "https://www.gob.mx/cms/uploads/attachment/file/879357/K._Anexo_36._Directorio_INAPESCA.pdf",
+   "openalex_type": "government",
+   "geo_city": "Mexico City",
+   "geo_mun": "09015",
+   "geo_state": "09",
+   "geo_metro": "09.1.01",
+   "own_2021_2025": 170,
+   "in_metro_queried": [],
+   "in_state_queried": [],
+   "metro_file": "excluded",
+   "state_file": "excluded",
+   "treatment_matches_rule": true
+  },
+  {
+   "id": "I52957644",
+   "name": "Instituto Mexicano del Petróleo",
+   "rule": "national",
+   "evidence": "https://www.gob.mx/cms/uploads/attachment/file/646078/Personas_Consejeras.pdf",
+   "openalex_type": "government",
+   "geo_city": "Mexico City",
+   "geo_mun": "09015",
+   "geo_state": "09",
+   "geo_metro": "09.1.01",
+   "own_2021_2025": 659,
+   "in_metro_queried": [],
+   "in_state_queried": [],
+   "metro_file": "excluded",
+   "state_file": "excluded",
+   "treatment_matches_rule": true
+  },
+  {
+   "id": "I4210088691",
+   "name": "Secretaría de Salud de Jalisco",
+   "rule": "state",
+   "evidence": "state government body (name)",
+   "openalex_type": "government",
+   "geo_city": "Guadalajara",
+   "geo_mun": "14120",
+   "geo_state": "14",
+   "geo_metro": "14.1.01",
+   "own_2021_2025": 205,
+   "in_metro_queried": [],
+   "in_state_queried": [
+    "14"
+   ],
+   "metro_file": "excluded",
+   "state_file": "credited",
+   "treatment_matches_rule": true
+  },
+  {
+   "id": "I4405261060",
+   "name": "ISSEMyM",
+   "rule": "state",
+   "evidence": "state government body (name)",
+   "openalex_type": "government",
+   "geo_city": "Toluca",
+   "geo_mun": "15106",
+   "geo_state": "15",
+   "geo_metro": "15.1.01",
+   "own_2021_2025": 193,
+   "in_metro_queried": [],
+   "in_state_queried": [
+    "15"
+   ],
+   "metro_file": "excluded",
+   "state_file": "credited",
+   "treatment_matches_rule": true
+  },
+  {
+   "id": "I4210147945",
+   "name": "Instituto de Salud del Estado de México",
+   "rule": "state",
+   "evidence": "state government body (name)",
+   "openalex_type": "government",
+   "geo_city": "Toluca",
+   "geo_mun": "15054",
+   "geo_state": "15",
+   "geo_metro": "15.1.01",
+   "own_2021_2025": 149,
+   "in_metro_queried": [],
+   "in_state_queried": [
+    "15"
+   ],
+   "metro_file": "excluded",
+   "state_file": "credited",
+   "treatment_matches_rule": true
+  },
+  {
+   "id": "I4405256399",
+   "name": "Secretaría de Educación Jalisco",
+   "rule": "state",
+   "evidence": "state government body (name)",
+   "openalex_type": "government",
+   "geo_city": "Guadalajara",
+   "geo_mun": "14039",
+   "geo_state": "14",
+   "geo_metro": "14.1.01",
+   "own_2021_2025": 59,
+   "in_metro_queried": [],
+   "in_state_queried": [
+    "14"
+   ],
+   "metro_file": "excluded",
+   "state_file": "credited",
+   "treatment_matches_rule": true
+  },
+  {
+   "id": "I4389425368",
+   "name": "Consejo Mexiquense de Ciencia y Tecnología",
+   "rule": "state",
+   "evidence": "state government body (name)",
+   "openalex_type": "government",
+   "geo_city": "Toluca",
+   "geo_mun": "15106",
+   "geo_state": "15",
+   "geo_metro": "15.1.01",
+   "own_2021_2025": 59,
+   "in_metro_queried": [],
+   "in_state_queried": [
+    "15"
+   ],
+   "metro_file": "excluded",
+   "state_file": "credited",
+   "treatment_matches_rule": true
+  },
+  {
+   "id": "I4405260538",
+   "name": "Secretaría de Medio Ambiente e Historia Natural (Chiapas)",
+   "rule": "state",
+   "evidence": "state government body (name)",
+   "openalex_type": "government",
+   "geo_city": "Tuxtla Gutiérrez",
+   "geo_mun": "07101",
+   "geo_state": "07",
+   "geo_metro": "07.1.02",
+   "own_2021_2025": 41,
+   "in_metro_queried": [],
+   "in_state_queried": [
+    "07"
+   ],
+   "metro_file": "excluded",
+   "state_file": "credited",
+   "treatment_matches_rule": true
+  },
+  {
+   "id": "I4405259054",
+   "name": "Instituto de Servicios de Salud del Estado de Aguascalientes",
+   "rule": "state",
+   "evidence": "state government body (name)",
+   "openalex_type": "government",
+   "geo_city": "Aguascalientes",
+   "geo_mun": "01001",
+   "geo_state": "01",
+   "geo_metro": "01.1.01",
+   "own_2021_2025": 35,
+   "in_metro_queried": [],
+   "in_state_queried": [
+    "01"
+   ],
+   "metro_file": "excluded",
+   "state_file": "credited",
+   "treatment_matches_rule": true
+  },
+  {
+   "id": "I4210118364",
+   "name": "Secretaría de Investigación, Innovación y Educación Superior (Yucatán)",
+   "rule": "state",
+   "evidence": "state government body (name)",
+   "openalex_type": "government",
+   "geo_city": "Mérida",
+   "geo_mun": "31050",
+   "geo_state": "31",
+   "geo_metro": "31.1.01",
+   "own_2021_2025": 25,
+   "in_metro_queried": [],
+   "in_state_queried": [
+    "31"
+   ],
+   "metro_file": "excluded",
+   "state_file": "credited",
+   "treatment_matches_rule": true
+  },
+  {
+   "id": "I4387152521",
+   "name": "Instituto Electoral del Estado de México",
+   "rule": "state",
+   "evidence": "state government body (name)",
+   "openalex_type": "government",
+   "geo_city": "Toluca",
+   "geo_mun": "15106",
+   "geo_state": "15",
+   "geo_metro": "15.1.01",
+   "own_2021_2025": 20,
+   "in_metro_queried": [],
+   "in_state_queried": [
+    "15"
+   ],
+   "metro_file": "excluded",
+   "state_file": "credited",
+   "treatment_matches_rule": true
+  },
+  {
+   "id": "I4405286089",
+   "name": "Congreso del Estado de México",
+   "rule": "state",
+   "evidence": "state government body (name)",
+   "openalex_type": "government",
+   "geo_city": "Toluca",
+   "geo_mun": "15106",
+   "geo_state": "15",
+   "geo_metro": "15.1.01",
+   "own_2021_2025": 11,
+   "in_metro_queried": [],
+   "in_state_queried": [
+    "15"
+   ],
+   "metro_file": "excluded",
+   "state_file": "credited",
+   "treatment_matches_rule": true
+  },
+  {
+   "id": "I4405269265",
+   "name": "Consejo de Ciencia y Tecnología del Estado de Querétaro",
+   "rule": "state",
+   "evidence": "state government body (name)",
+   "openalex_type": "government",
+   "geo_city": "Querétaro City",
+   "geo_mun": "22014",
+   "geo_state": "22",
+   "geo_metro": "22.1.01",
+   "own_2021_2025": 10,
+   "in_metro_queried": [],
+   "in_state_queried": [
+    "22"
+   ],
+   "metro_file": "excluded",
+   "state_file": "credited",
+   "treatment_matches_rule": true
+  },
+  {
+   "id": "I4405266019",
+   "name": "Instituto de Educación de Aguascalientes",
+   "rule": "state",
+   "evidence": "state government body (name)",
+   "openalex_type": "government",
+   "geo_city": "Aguascalientes",
+   "geo_mun": "01001",
+   "geo_state": "01",
+   "geo_metro": "01.1.01",
+   "own_2021_2025": 9,
+   "in_metro_queried": [],
+   "in_state_queried": [
+    "01"
+   ],
+   "metro_file": "excluded",
+   "state_file": "credited",
+   "treatment_matches_rule": true
+  },
+  {
+   "id": "I4387152889",
+   "name": "Instituto de Acuacultura del Estado de Sonora",
+   "rule": "state",
+   "evidence": "state government body (name)",
+   "openalex_type": "government",
+   "geo_city": "Hermosillo",
+   "geo_mun": "26030",
+   "geo_state": "26",
+   "geo_metro": "26.2.03",
+   "own_2021_2025": 7,
+   "in_metro_queried": [],
+   "in_state_queried": [
+    "26"
+   ],
+   "metro_file": "excluded",
+   "state_file": "credited",
+   "treatment_matches_rule": true
+  },
+  {
+   "id": "I4210145167",
+   "name": "Consejo de Ciencia y Tecnología del Estado de Tabasco",
+   "rule": "state",
+   "evidence": "state government body (name)",
+   "openalex_type": "government",
+   "geo_city": "Villahermosa",
+   "geo_mun": "27004",
+   "geo_state": "27",
+   "geo_metro": "27.1.01",
+   "own_2021_2025": 5,
+   "in_metro_queried": [],
+   "in_state_queried": [
+    "27"
+   ],
+   "metro_file": "excluded",
+   "state_file": "credited",
+   "treatment_matches_rule": true
+  },
+  {
+   "id": "I4405281101",
+   "name": "Agencia Digital Tecnológica del Estado de Chiapas",
+   "rule": "state",
+   "evidence": "state government body (name)",
+   "openalex_type": "government",
+   "geo_city": "Tuxtla Gutiérrez",
+   "geo_mun": "07101",
+   "geo_state": "07",
+   "geo_metro": "07.1.02",
+   "own_2021_2025": 5,
+   "in_metro_queried": [],
+   "in_state_queried": [
+    "07"
+   ],
+   "metro_file": "excluded",
+   "state_file": "credited",
+   "treatment_matches_rule": true
+  },
+  {
+   "id": "I4387152494",
+   "name": "Instituto Electoral del Estado de Guanajuato",
+   "rule": "state",
+   "evidence": "state government body (name)",
+   "openalex_type": "government",
+   "geo_city": "Guanajuato City",
+   "geo_mun": "11015",
+   "geo_state": "11",
+   "geo_metro": "11.2.03",
+   "own_2021_2025": 3,
+   "in_metro_queried": [],
+   "in_state_queried": [
+    "11"
+   ],
+   "metro_file": "excluded",
+   "state_file": "credited",
+   "treatment_matches_rule": true
+  },
+  {
+   "id": "I4405269711",
+   "name": "Consejo Estatal de Ciencia y Tecnología del Estado de Coahuila",
+   "rule": "state",
+   "evidence": "state government body (name)",
+   "openalex_type": "government",
+   "geo_city": "Saltillo",
+   "geo_mun": "05030",
+   "geo_state": "05",
+   "geo_metro": "05.1.04",
+   "own_2021_2025": 2,
+   "in_metro_queried": [],
+   "in_state_queried": [
+    "05"
+   ],
+   "metro_file": "excluded",
+   "state_file": "credited",
+   "treatment_matches_rule": true
+  },
+  {
+   "id": "I4405270253",
+   "name": "Consejo Estatal de Ciencia y Tecnología de Sinaloa",
+   "rule": "state",
+   "evidence": "state government body (name)",
+   "openalex_type": "government",
+   "geo_city": "Culiacán",
+   "geo_mun": "25006",
+   "geo_state": "25",
+   "geo_metro": "25.2.01",
+   "own_2021_2025": 2,
+   "in_metro_queried": [],
+   "in_state_queried": [
+    "25"
+   ],
+   "metro_file": "excluded",
+   "state_file": "credited",
+   "treatment_matches_rule": true
+  },
+  {
+   "id": "I4405269618",
+   "name": "Consejo Zacatecano de Ciencia, Tecnología e Innovación",
+   "rule": "state",
+   "evidence": "state government body (name)",
+   "openalex_type": "government",
+   "geo_city": "Zacatecas City",
+   "geo_mun": "32056",
+   "geo_state": "32",
+   "geo_metro": "32.1.01",
+   "own_2021_2025": 2,
+   "in_metro_queried": [],
+   "in_state_queried": [
+    "32"
+   ],
+   "metro_file": "excluded",
+   "state_file": "credited",
+   "treatment_matches_rule": true
+  },
+  {
+   "id": "I4210126666",
+   "name": "Secretaría de Innovación, Ciencia y Educación Superior (Guanajuato)",
+   "rule": "state",
+   "evidence": "state government body (name)",
+   "openalex_type": "government",
+   "geo_city": "Guanajuato City",
+   "geo_mun": "11027",
+   "geo_state": "11",
+   "geo_metro": null,
+   "own_2021_2025": 1,
+   "in_metro_queried": [],
+   "in_state_queried": [
+    "11"
+   ],
+   "metro_file": "excluded",
+   "state_file": "credited",
+   "treatment_matches_rule": true
+  },
+  {
+   "id": "I4405262946",
+   "name": "Secretaría Ejecutiva del Sistema Local Anticorrupción de Nayarit",
+   "rule": "state",
+   "evidence": "state government body (name)",
+   "openalex_type": "government",
+   "geo_city": "Tepic",
+   "geo_mun": "18017",
+   "geo_state": "18",
+   "geo_metro": "18.1.01",
+   "own_2021_2025": 1,
+   "in_metro_queried": [],
+   "in_state_queried": [
+    "18"
+   ],
+   "metro_file": "excluded",
+   "state_file": "credited",
+   "treatment_matches_rule": true
+  },
+  {
+   "id": "I4405271534",
+   "name": "Consejo Tamaulipeco de Ciencia y Tecnología",
+   "rule": "state",
+   "evidence": "state government body (name)",
+   "openalex_type": "government",
+   "geo_city": "Ciudad Victoria",
+   "geo_mun": "28041",
+   "geo_state": "28",
+   "geo_metro": "28.2.03",
+   "own_2021_2025": 1,
+   "in_metro_queried": [],
+   "in_state_queried": [
+    "28"
+   ],
+   "metro_file": "excluded",
+   "state_file": "credited",
+   "treatment_matches_rule": true
+  },
+  {
+   "id": "I4210108265",
+   "name": "Instituto de Ciencia y Tecnología del Distrito Federal",
+   "rule": "state",
+   "evidence": "state government body (name)",
+   "openalex_type": "government",
+   "geo_city": "Mexico City",
+   "geo_mun": "09010",
+   "geo_state": "09",
+   "geo_metro": "09.1.01",
+   "own_2021_2025": 0,
+   "in_metro_queried": [],
+   "in_state_queried": [],
+   "metro_file": "excluded",
+   "state_file": "credited",
+   "treatment_matches_rule": true
+  },
+  {
+   "id": "I4405276543",
+   "name": "Consejo de Ciencia y Tecnología del Estado de Morelos",
+   "rule": "state",
+   "evidence": "state government body (name)",
+   "openalex_type": "government",
+   "geo_city": "Cuernavaca",
+   "geo_mun": "17007",
+   "geo_state": "17",
+   "geo_metro": "17.1.02",
+   "own_2021_2025": 0,
+   "in_metro_queried": [],
+   "in_state_queried": [],
+   "metro_file": "excluded",
+   "state_file": "credited",
+   "treatment_matches_rule": true
+  },
+  {
+   "id": "I4210120612",
+   "name": "Consejo Estatal para la Cultura y las Artes de Hidalgo",
+   "rule": "state",
+   "evidence": "state government body (name)",
+   "openalex_type": "government",
+   "geo_city": "Pachuca",
+   "geo_mun": "13048",
+   "geo_state": "13",
+   "geo_metro": "13.1.01",
+   "own_2021_2025": 0,
+   "in_metro_queried": [],
+   "in_state_queried": [],
+   "metro_file": "excluded",
+   "state_file": "credited",
+   "treatment_matches_rule": true
+  },
+  {
+   "id": "I4405271720",
+   "name": "Instituto de Ecología del Estado (Guanajuato)",
+   "rule": "state",
+   "evidence": "state government body (name)",
+   "openalex_type": "government",
+   "geo_city": "Guanajuato City",
+   "geo_mun": "11015",
+   "geo_state": "11",
+   "geo_metro": "11.2.03",
+   "own_2021_2025": 0,
+   "in_metro_queried": [],
+   "in_state_queried": [],
+   "metro_file": "excluded",
+   "state_file": "credited",
+   "treatment_matches_rule": true
+  },
+  {
+   "id": "I4210124831",
+   "name": "Consejo Estatal de Ciencia, Tecnología e Innovación de Chihuahua",
+   "rule": "state",
+   "evidence": "state government body (name)",
+   "openalex_type": "government",
+   "geo_city": "Chihuahua City",
+   "geo_mun": "08019",
+   "geo_state": "08",
+   "geo_metro": "08.1.01",
+   "own_2021_2025": 0,
+   "in_metro_queried": [],
+   "in_state_queried": [],
+   "metro_file": "excluded",
+   "state_file": "credited",
+   "treatment_matches_rule": true
+  },
+  {
+   "id": "I4405280359",
+   "name": "Consejo Estatal de Ciencia y Tecnología de Jalisco",
+   "rule": "state",
+   "evidence": "state government body (name)",
+   "openalex_type": "government",
+   "geo_city": "Guadalajara",
+   "geo_mun": "14039",
+   "geo_state": "14",
+   "geo_metro": "14.1.01",
+   "own_2021_2025": 0,
+   "in_metro_queried": [],
+   "in_state_queried": [],
+   "metro_file": "excluded",
+   "state_file": "credited",
+   "treatment_matches_rule": true
+  }
+ ],
+ "register_treatment_problems": [
+  {
+   "id": "I4387153711",
+   "name": "Instituto Nacional de Ecología y Cambio Climático",
+   "rule": "metro",
+   "evidence": "https://www.gob.mx/cms/uploads/attachment/file/564532/INECC_LPNC_005_2020.pdf",
+   "openalex_type": "government",
+   "geo_city": "Mexico City",
+   "geo_mun": "09015",
+   "geo_state": "09",
+   "geo_metro": "09.1.01",
+   "own_2021_2025": 36,
+   "in_metro_queried": [],
+   "in_state_queried": [],
+   "metro_file": "credited",
+   "state_file": "credited",
+   "treatment_matches_rule": false
+  }
+ ],
+ "state_rule_evidence_is_name_only": 28,
+ "government_records": 73,
+ "government_not_in_register_but_counted": [
+  {
+   "id": "I4387153439",
+   "name": "National Metrology Center",
+   "own": 111,
+   "metro": [
+    "12.2.02"
+   ],
+   "state": [
+    "12"
+   ],
+   "geo_metro": "12.2.02"
+  },
+  {
+   "id": "I4405254913",
+   "name": "Instituto Mexicano del Transporte",
+   "own": 81,
+   "metro": [],
+   "state": [
+    "22"
+   ],
+   "geo_metro": null
+  },
+  {
+   "id": "I4405262481",
+   "name": "Centro Nacional de Referencia de Control Biológico",
+   "own": 75,
+   "metro": [
+    "06.3.02"
+   ],
+   "state": [
+    "06"
+   ],
+   "geo_metro": "06.3.02"
+  },
+  {
+   "id": "I4405287539",
+   "name": "Comisión de Salud Fronteriza México-Estados Unidos",
+   "own": 68,
+   "metro": [
+    "02.1.01"
+   ],
+   "state": [
+    "02"
+   ],
+   "geo_metro": "02.1.01"
+  },
+  {
+   "id": "I4405259205",
+   "name": "Consejo Veracruzano de Investigación Científica y Desarrollo Tecnológico",
+   "own": 28,
+   "metro": [],
+   "state": [
+    "08"
+   ],
+   "geo_metro": null
+  },
+  {
+   "id": "I4210104059",
+   "name": "Cultura",
+   "own": 11,
+   "metro": [
+    "25.2.03"
+   ],
+   "state": [
+    "25"
+   ],
+   "geo_metro": "25.2.03"
+  }
+ ],
+ "metro_excluded_n": 63,
+ "metro_excluded_total_published": 53441,
+ "metro_excluded_total_recomputed_own": 53441,
+ "metro_excluded_own_field_sum": 53441,
+ "metro_excluded_but_queried": [],
+ "metro_credited_n": 4,
+ "metro_credited_not_queried": [
+  "I4387153711"
+ ],
+ "state_excluded_n": 35,
+ "state_excluded_total_published": 52596,
+ "state_excluded_total_recomputed_own": 52596,
+ "state_excluded_own_field_sum": 52596,
+ "state_excluded_but_queried": [],
+ "state_credited_n": 32,
+ "state_credited_not_queried": [
+  "I4387153711"
+ ],
+ "register_national_in_both_excluded_lists": true,
+ "metro_queried_not_in_own_metro": [],
+ "state_queried_not_in_own_state": [],
+ "distinct_outside_bounds": [
+  {
+   "level": "metro",
+   "id": "02.1.01",
+   "name": "Tijuana",
+   "distinct": 1941,
+   "max_own": 922,
+   "sum_own": 1933,
+   "max_own_inst": "El Colegio de la Frontera Norte"
+  },
+  {
+   "level": "metro",
+   "id": "02.2.02",
+   "name": "Ensenada",
+   "distinct": 2790,
+   "max_own": 2817,
+   "sum_own": 3004,
+   "max_own_inst": "Centro de Investigación Científica y de Educación Superior de Ensenada"
+  },
+  {
+   "level": "metro",
+   "id": "05.1.03",
+   "name": "Piedras Negras",
+   "distinct": 12,
+   "max_own": 6,
+   "sum_own": 6,
+   "max_own_inst": "Universidad Autónoma de Piedras Negras"
+  },
+  {
+   "level": "metro",
+   "id": "05.3.05",
+   "name": "Sabinas",
+   "distinct": 8,
+   "max_own": 2,
+   "sum_own": 2,
+   "max_own_inst": "Universidad Tecnológica de la Región Carbonífera"
+  },
+  {
+   "level": "metro",
+   "id": "06.1.01",
+   "name": "Colima-Villa de Álvarez",
+   "distinct": 2462,
+   "max_own": 2514,
+   "sum_own": 2582,
+   "max_own_inst": "Universidad de Colima"
+  },
+  {
+   "level": "metro",
+   "id": "07.1.01",
+   "name": "Tapachula",
+   "distinct": 47,
+   "max_own": 53,
+   "sum_own": 57,
+   "max_own_inst": "TecMilenio University"
+  },
+  {
+   "level": "metro",
+   "id": "08.1.02",
+   "name": "Delicias",
+   "distinct": 25,
+   "max_own": 20,
+   "sum_own": 20,
+   "max_own_inst": "Instituto Tecnologico de Delicias"
+  },
+  {
+   "level": "metro",
+   "id": "08.2.03",
+   "name": "Juárez",
+   "distinct": 3236,
+   "max_own": 3280,
+   "sum_own": 3504,
+   "max_own_inst": "Universidad Autónoma de Ciudad Juárez"
+  },
+  {
+   "level": "metro",
+   "id": "11.1.02",
+   "name": "León",
+   "distinct": 2315,
+   "max_own": 2734,
+   "sum_own": 4907,
+   "max_own_inst": "Universidad de León"
+  },
+  {
+   "level": "metro",
+   "id": "12.1.01",
+   "name": "Chilpancingo",
+   "distinct": 2726,
+   "max_own": 2956,
+   "sum_own": 2956,
+   "max_own_inst": "Universidad Autónoma de Guerrero"
+  },
+  {
+   "level": "metro",
+   "id": "13.1.02",
+   "name": "Tulancingo",
+   "distinct": 280,
+   "max_own": 312,
+   "sum_own": 312,
+   "max_own_inst": "Universidad Politécnica de Tulancingo"
+  },
+  {
+   "level": "metro",
+   "id": "14.3.03",
+   "name": "Ocotlán",
+   "distinct": 6,
+   "max_own": 2,
+   "sum_own": 2,
+   "max_own_inst": "Centro de Estudios Universitarios Adolfo López Mateos"
+  },
+  {
+   "level": "metro",
+   "id": "15.3.02",
+   "name": "Ozumba",
+   "distinct": 9,
+   "max_own": 10,
+   "sum_own": 10,
+   "max_own_inst": "Universidad Politécnica de Atlautla"
+  },
+  {
+   "level": "metro",
+   "id": "15.3.03",
+   "name": "Tianguistenco",
+   "distinct": 96,
+   "max_own": 88,
+   "sum_own": 92,
+   "max_own_inst": "Tecnológico de Estudios Superiores de Tianguistenco"
+  },
+  {
+   "level": "metro",
+   "id": "16.1.03",
+   "name": "Zamora",
+   "distinct": 441,
+   "max_own": 448,
+   "sum_own": 461,
+   "max_own_inst": "El Colegio de Michoacán"
+  },
+  {
+   "level": "metro",
+   "id": "16.3.05",
+   "name": "Lázaro Cárdenas",
+   "distinct": 44,
+   "max_own": 46,
+   "sum_own": 46,
+   "max_own_inst": "Instituto Tecnológico de Lázaro Cárdenas"
+  },
+  {
+   "level": "metro",
+   "id": "20.3.04",
+   "name": "Tehuantepec",
+   "distinct": 343,
+   "max_own": 350,
+   "sum_own": 350,
+   "max_own_inst": "Universidad del Istmo"
+  },
+  {
+   "level": "metro",
+   "id": "21.3.04",
+   "name": "Huauchinango",
+   "distinct": 66,
+   "max_own": 101,
+   "sum_own": 101,
+   "max_own_inst": "Instituto Tecnológico Superior de Huauchinango"
+  },
+  {
+   "level": "metro",
+   "id": "21.3.05",
+   "name": "Teziutlán",
+   "distinct": 98,
+   "max_own": 149,
+   "sum_own": 149,
+   "max_own_inst": "Instituto Tecnológico Superior de Teziutlán"
+  },
+  {
+   "level": "metro",
+   "id": "23.2.02",
+   "name": "Chetumal",
+   "distinct": 1089,
+   "max_own": 768,
+   "sum_own": 1043,
+   "max_own_inst": "University of Quintana Roo"
+  },
+  {
+   "level": "metro",
+   "id": "24.3.02",
+   "name": "Matehuala",
+   "distinct": 7,
+   "max_own": 3,
+   "sum_own": 3,
+   "max_own_inst": "Universidad de Matehuala"
+  },
+  {
+   "level": "metro",
+   "id": "25.2.02",
+   "name": "Los Mochis",
+   "distinct": 601,
+   "max_own": 1135,
+   "sum_own": 1136,
+   "max_own_inst": "Universidad Autónoma de Occidente"
+  },
+  {
+   "level": "metro",
+   "id": "28.1.01",
+   "name": "Reynosa",
+   "distinct": 103,
+   "max_own": 196,
+   "sum_own": 282,
+   "max_own_inst": "Universidad del Atlántico"
+  },
+  {
+   "level": "metro",
+   "id": "28.2.04",
+   "name": "Matamoros",
+   "distinct": 157,
+   "max_own": 100,
+   "sum_own": 106,
+   "max_own_inst": "Instituto Tecnológico de Matamoros"
+  },
+  {
+   "level": "metro",
+   "id": "29.3.02",
+   "name": "Huamantla",
+   "distinct": 47,
+   "max_own": 46,
+   "sum_own": 46,
+   "max_own_inst": "Universidad Tecnologica de Tlaxcala"
+  },
+  {
+   "level": "metro",
+   "id": "30.1.02",
+   "name": "Córdoba",
+   "distinct": 366,
+   "max_own": 381,
+   "sum_own": 392,
+   "max_own_inst": "Colegio de Postgraduados Campus Córdoba"
+  },
+  {
+   "level": "metro",
+   "id": "30.1.04",
+   "name": "Orizaba",
+   "distinct": 504,
+   "max_own": 442,
+   "sum_own": 494,
+   "max_own_inst": "Instituto Tecnologico de Orizaba"
+  },
+  {
+   "level": "metro",
+   "id": "31.3.02",
+   "name": "Valladolid",
+   "distinct": 29,
+   "max_own": 31,
+   "sum_own": 31,
+   "max_own_inst": "Tecnológico Nacional de México Campus Valladolid"
+  },
+  {
+   "level": "metro",
+   "id": "32.1.01",
+   "name": "Zacatecas-Guadalupe",
+   "distinct": 3318,
+   "max_own": 3808,
+   "sum_own": 3909,
+   "max_own_inst": "Universidad Autónoma de Zacatecas \"Francisco García Salinas\""
+  },
+  {
+   "level": "state",
+   "id": "32",
+   "name": "Zacatecas",
+   "distinct": 3455,
+   "max_own": 3808,
+   "sum_own": 4090,
+   "max_own_inst": "Universidad Autónoma de Zacatecas \"Francisco García Salinas\""
+  }
+ ],
+ "raw_vs_processed_mismatch": [],
+ "changed_since_head": 100,
+ "unchanged_since_head": 10,
+ "largest_relative_changes": [
+  {
+   "level": "metro",
+   "id": "05.3.05",
+   "raw": 8,
+   "processed": 8,
+   "web": 8,
+   "head_processed": 2
+  },
+  {
+   "level": "metro",
+   "id": "24.3.02",
+   "raw": 7,
+   "processed": 7,
+   "web": 7,
+   "head_processed": 3
+  },
+  {
+   "level": "metro",
+   "id": "05.1.03",
+   "raw": 12,
+   "processed": 12,
+   "web": 12,
+   "head_processed": 6
+  },
+  {
+   "level": "metro",
+   "id": "28.1.01",
+   "raw": 103,
+   "processed": 103,
+   "web": 103,
+   "head_processed": 249
+  },
+  {
+   "level": "metro",
+   "id": "28.2.04",
+   "raw": 157,
+   "processed": 157,
+   "web": 157,
+   "head_processed": 104
+  },
+  {
+   "level": "metro",
+   "id": "25.2.02",
+   "raw": 601,
+   "processed": 601,
+   "web": 601,
+   "head_processed": 1050
+  },
+  {
+   "level": "metro",
+   "id": "11.1.02",
+   "raw": 2315,
+   "processed": 2315,
+   "web": 2315,
+   "head_processed": 3992
+  },
+  {
+   "level": "metro",
+   "id": "21.3.04",
+   "raw": 66,
+   "processed": 66,
+   "web": 66,
+   "head_processed": 98
+  },
+  {
+   "level": "metro",
+   "id": "21.3.05",
+   "raw": 98,
+   "processed": 98,
+   "web": 98,
+   "head_processed": 132
+  },
+  {
+   "level": "metro",
+   "id": "08.1.02",
+   "raw": 25,
+   "processed": 25,
+   "web": 25,
+   "head_processed": 20
+  },
+  {
+   "level": "metro",
+   "id": "21.1.03",
+   "raw": 158,
+   "processed": 158,
+   "web": 158,
+   "head_processed": 201
+  },
+  {
+   "level": "metro",
+   "id": "07.1.01",
+   "raw": 47,
+   "processed": 47,
+   "web": 47,
+   "head_processed": 39
+  }
+ ],
+ "totals": {
+  "metro_sum_raw": 364006,
+  "metro_sum_head": 362169,
+  "state_sum_raw": 376231,
+  "state_sum_head": 373989
+ },
+ "per100k_checks": [
+  {
+   "level": "metro",
+   "id": "09.1.01",
+   "name": "Ciudad de México",
+   "distinct": 143912,
+   "pop_mean": 21834587.4,
+   "per100k_recomputed": 659.1,
+   "per100k_published": 659.1
+  },
+  {
+   "level": "metro",
+   "id": "14.1.01",
+   "name": "Guadalajara",
+   "distinct": 19298,
+   "pop_mean": 5369630.4,
+   "per100k_recomputed": 359.39,
+   "per100k_published": 359.39
+  },
+  {
+   "level": "state",
+   "id": "09",
+   "name": "Ciudad de México",
+   "distinct": 134369,
+   "pop_mean": 9223921.2,
+   "per100k_recomputed": 1456.74,
+   "per100k_published": 1456.74
+  },
+  {
+   "level": "state",
+   "id": "19",
+   "name": "Nuevo León",
+   "distinct": 30052,
+   "pop_mean": 6203175.8,
+   "per100k_recomputed": 484.46,
+   "per100k_published": 484.46
+  }
+ ],
+ "method_text_has_works_filter": true,
+ "generated_at": {
+  "metro": "2026-12-08T18:21:34+00:00",
+  "state": "2026-12-08T18:21:46+00:00"
+ }
+}

@@ -357,6 +357,7 @@ describe("Spanish answers (es-MX)", () => {
   it("passes % del PIB", () => ok("El gasto de Testville fue de 1.3 % del PIB en 2023 [gerdf].", "es"));
   it("reads por ciento as percent", () => ok("La parte de Testville fue de 18.2 por ciento [x].", "es"));
   it("accepts no hay datos", () => ok("No hay datos disponibles para Testville [c].", "es"));
+  it("accepts el valor no está disponible (the wording the Spanish prompt asks for)", () => ok("Para Testville el valor no está disponible [c].", "es"));
   it("fails the rounded 33", () => bad("Testville tiene 33 establecimientos por 1,000 habitantes [r].", 2, "es"));
   it("fails 'ninguna'", () => bad("Testville no tiene ninguna patente [c].", 4, "es"));
   it("fails 'no tiene' on N/A", () => bad("Testville no tiene capital de riesgo [v].", 4, "es"));

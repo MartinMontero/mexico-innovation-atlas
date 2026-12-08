@@ -4,6 +4,7 @@ import { layerReason, LENSES, num, t } from "../i18n";
 import { computeStats, type Stats } from "../stats";
 import type { Bundle, Lang } from "../types";
 import { PRESERVATION_TITLE, PreservationRecord } from "./Preservation";
+import SuggestForm from "./SuggestForm";
 
 
 // Prose templates: every count comes from computeStats(bundle). The 5 km inset spacing and the
@@ -86,6 +87,7 @@ export function Reference({ bundle, lang }: { bundle: Bundle; lang: Lang }) {
   const lensName = (id: string) => LENSES.find((l) => l.id === id)?.[lang] ?? id.replace(/_/g, " ");
   const inputs = bundle.provenance.inputs.filter((i) => i.table_id || i.source);
   const [preservationOpen, setPreservationOpen] = useState(false);
+  const [feedbackOpen, setFeedbackOpen] = useState(false);
 
   return (
     <>
@@ -153,11 +155,11 @@ export function Reference({ bundle, lang }: { bundle: Bundle; lang: Lang }) {
         <p>{TEXT.about[lang]}</p>
         <p className="disclaimer">{t("disclaimer", lang)}</p>
       </details>
-      <details>
+      <details onToggle={(e) => setFeedbackOpen(e.currentTarget.open)}>
         <summary>{TEXT.feedbackTitle[lang]}</summary>
         {FEEDBACK_URL
           ? <p><a href={`${FEEDBACK_URL}?lang=${lang}`} target="_blank" rel="noreferrer">{TEXT.feedbackLink[lang]}</a></p>
-          : <p>{TEXT.feedbackNone[lang]}</p>}
+          : <SuggestForm lang={lang} active={feedbackOpen} />}
       </details>
     </>
   );

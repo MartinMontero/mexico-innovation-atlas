@@ -8,9 +8,9 @@ const qs = read("../eval/questions.json") as Q[];
 const regions = read("../../public/data/regions.json") as { cma: { id: string; name: string }[] };
 
 describe("eval questions", () => {
-  it("has 20 English and 20 Spanish questions", () => {
-    expect(qs.filter((x) => x.lang === "en")).toHaveLength(20);
-    expect(qs.filter((x) => x.lang === "es")).toHaveLength(20);
+  it("has 24 English and 24 Spanish questions", () => {
+    expect(qs.filter((x) => x.lang === "en")).toHaveLength(24);
+    expect(qs.filter((x) => x.lang === "es")).toHaveLength(24);
   });
   it("sends a body the Worker validator accepts, exactly as run.ts builds it", () => {
     for (const x of qs) {

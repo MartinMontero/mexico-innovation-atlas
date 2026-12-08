@@ -105,15 +105,15 @@
     "note": "390 establishments with 101+ people, excluding education, health and public administration (SCIAN 61, 62, 93); a size measure"
    },
    "science_works_2021_2025": {
-    "value": 2996,
+    "value": 3050,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
     "is_estimated": false,
-    "note": "distinct works; top 14 of 14 institutions (100.0% of output)"
+    "note": "distinct works; top 16 of 16 institutions (100.0% of output)"
    },
    "science_works_per_100k": {
-    "value": 198.31,
+    "value": 201.88,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -121,7 +121,7 @@
     "note": "per 100k mean 2021-2025 population (N6)"
    },
    "science_top10_share_pct": {
-    "value": 7.34,
+    "value": 7.28,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -129,7 +129,7 @@
     "note": "share of distinct works in the global top 10% cited"
    },
    "ai_works_2021_2025": {
-    "value": 37,
+    "value": 36,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -137,7 +137,7 @@
     "note": "distinct works whose primary topic is in OpenAlex subfield 1702 (Artificial Intelligence)"
    },
    "ai_works_share_pct": {
-    "value": 1.23,
+    "value": 1.18,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -145,20 +145,20 @@
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
    "research_funding_per_capita": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 19.97,
+    "status": "ok",
+    "year": "2021-2023",
+    "source": "SECIHTI, proyectos apoyados F002-F003 (datos abiertos)",
     "is_estimated": false,
-    "note": "SECIHTI project funding (F002/F003) is served only from repodatos.atdt.gob.mx; owner download"
+    "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023); per person, mean CONAPO population 2021-2023"
    },
    "patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 0.794,
+    "status": "ok",
+    "year": "2021-2025",
+    "source": "IMPI, IMPI en cifras (1993 - 3T 2026), Inv 3",
     "is_estimated": false,
-    "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
+    "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025; per 100k mean CONAPO population 2021-2025"
    },
    "business_opening_rate": {
     "value": null,
@@ -348,7 +348,7 @@
     "note": "1392 establishments with 101+ people, excluding education, health and public administration (SCIAN 61, 62, 93); a size measure"
    },
    "science_works_2021_2025": {
-    "value": 10365,
+    "value": 10610,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -356,7 +356,7 @@
     "note": "distinct works; top 26 of 26 institutions (100.0% of output)"
    },
    "science_works_per_100k": {
-    "value": 258.45,
+    "value": 264.56,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -364,7 +364,7 @@
     "note": "per 100k mean 2021-2025 population (N6)"
    },
    "science_top10_share_pct": {
-    "value": 8.81,
+    "value": 8.71,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -372,7 +372,7 @@
     "note": "share of distinct works in the global top 10% cited"
    },
    "ai_works_2021_2025": {
-    "value": 319,
+    "value": 401,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -380,7 +380,7 @@
     "note": "distinct works whose primary topic is in OpenAlex subfield 1702 (Artificial Intelligence)"
    },
    "ai_works_share_pct": {
-    "value": 3.08,
+    "value": 3.78,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -388,20 +388,20 @@
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
    "research_funding_per_capita": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 6.71,
+    "status": "ok",
+    "year": "2021-2023",
+    "source": "SECIHTI, proyectos apoyados F002-F003 (datos abiertos)",
     "is_estimated": false,
-    "note": "SECIHTI project funding (F002/F003) is served only from repodatos.atdt.gob.mx; owner download"
+    "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023); per person, mean CONAPO population 2021-2023"
    },
    "patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 0.424,
+    "status": "ok",
+    "year": "2021-2025",
+    "source": "IMPI, IMPI en cifras (1993 - 3T 2026), Inv 3",
     "is_estimated": false,
-    "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
+    "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025; per 100k mean CONAPO population 2021-2025"
    },
    "business_opening_rate": {
     "value": null,
@@ -591,7 +591,7 @@
     "note": "259 establishments with 101+ people, excluding education, health and public administration (SCIAN 61, 62, 93); a size measure"
    },
    "science_works_2021_2025": {
-    "value": 2357,
+    "value": 2389,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -599,7 +599,7 @@
     "note": "distinct works; top 8 of 8 institutions (100.0% of output)"
    },
    "science_works_per_100k": {
-    "value": 271.61,
+    "value": 275.3,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -607,7 +607,7 @@
     "note": "per 100k mean 2021-2025 population (N6)"
    },
    "science_top10_share_pct": {
-    "value": 7.72,
+    "value": 7.91,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -615,7 +615,7 @@
     "note": "share of distinct works in the global top 10% cited"
    },
    "ai_works_2021_2025": {
-    "value": 6,
+    "value": 5,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -623,7 +623,7 @@
     "note": "distinct works whose primary topic is in OpenAlex subfield 1702 (Artificial Intelligence)"
    },
    "ai_works_share_pct": {
-    "value": 0.25,
+    "value": 0.21,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -631,20 +631,20 @@
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
    "research_funding_per_capita": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 4.68,
+    "status": "ok",
+    "year": "2021-2023",
+    "source": "SECIHTI, proyectos apoyados F002-F003 (datos abiertos)",
     "is_estimated": false,
-    "note": "SECIHTI project funding (F002/F003) is served only from repodatos.atdt.gob.mx; owner download"
+    "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023); per person, mean CONAPO population 2021-2023"
    },
    "patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 0.553,
+    "status": "ok",
+    "year": "2021-2025",
+    "source": "IMPI, IMPI en cifras (1993 - 3T 2026), Inv 3",
     "is_estimated": false,
-    "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
+    "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025; per 100k mean CONAPO population 2021-2025"
    },
    "business_opening_rate": {
     "value": null,
@@ -834,7 +834,7 @@
     "note": "122 establishments with 101+ people, excluding education, health and public administration (SCIAN 61, 62, 93); a size measure"
    },
    "science_works_2021_2025": {
-    "value": 5596,
+    "value": 5623,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -842,7 +842,7 @@
     "note": "distinct works; top 13 of 13 institutions (100.0% of output)"
    },
    "science_works_per_100k": {
-    "value": 588.97,
+    "value": 591.81,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -850,7 +850,7 @@
     "note": "per 100k mean 2021-2025 population (N6)"
    },
    "science_top10_share_pct": {
-    "value": 9.63,
+    "value": 9.67,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -858,7 +858,7 @@
     "note": "share of distinct works in the global top 10% cited"
    },
    "ai_works_2021_2025": {
-    "value": 44,
+    "value": 45,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -866,7 +866,7 @@
     "note": "distinct works whose primary topic is in OpenAlex subfield 1702 (Artificial Intelligence)"
    },
    "ai_works_share_pct": {
-    "value": 0.79,
+    "value": 0.8,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -874,20 +874,20 @@
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
    "research_funding_per_capita": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 9.28,
+    "status": "ok",
+    "year": "2021-2023",
+    "source": "SECIHTI, proyectos apoyados F002-F003 (datos abiertos)",
     "is_estimated": false,
-    "note": "SECIHTI project funding (F002/F003) is served only from repodatos.atdt.gob.mx; owner download"
+    "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023); per person, mean CONAPO population 2021-2023"
    },
    "patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 0.253,
+    "status": "ok",
+    "year": "2021-2025",
+    "source": "IMPI, IMPI en cifras (1993 - 3T 2026), Inv 3",
     "is_estimated": false,
-    "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
+    "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025; per 100k mean CONAPO population 2021-2025"
    },
    "business_opening_rate": {
     "value": null,
@@ -1077,15 +1077,15 @@
     "note": "1087 establishments with 101+ people, excluding education, health and public administration (SCIAN 61, 62, 93); a size measure"
    },
    "science_works_2021_2025": {
-    "value": 5730,
+    "value": 5848,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
     "is_estimated": false,
-    "note": "distinct works; top 20 of 20 institutions (100.0% of output)"
+    "note": "distinct works; top 21 of 21 institutions (100.0% of output)"
    },
    "science_works_per_100k": {
-    "value": 172.77,
+    "value": 176.33,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -1093,7 +1093,7 @@
     "note": "per 100k mean 2021-2025 population (N6)"
    },
    "science_top10_share_pct": {
-    "value": 6.44,
+    "value": 6.38,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -1109,7 +1109,7 @@
     "note": "distinct works whose primary topic is in OpenAlex subfield 1702 (Artificial Intelligence)"
    },
    "ai_works_share_pct": {
-    "value": 0.82,
+    "value": 0.8,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -1117,20 +1117,20 @@
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
    "research_funding_per_capita": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 14.75,
+    "status": "ok",
+    "year": "2021-2023",
+    "source": "SECIHTI, proyectos apoyados F002-F003 (datos abiertos)",
     "is_estimated": false,
-    "note": "SECIHTI project funding (F002/F003) is served only from repodatos.atdt.gob.mx; owner download"
+    "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023); per person, mean CONAPO population 2021-2023"
    },
    "patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 0.874,
+    "status": "ok",
+    "year": "2021-2025",
+    "source": "IMPI, IMPI en cifras (1993 - 3T 2026), Inv 3",
     "is_estimated": false,
-    "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
+    "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025; per 100k mean CONAPO population 2021-2025"
    },
    "business_opening_rate": {
     "value": null,
@@ -1336,7 +1336,7 @@
     "note": "per 100k mean 2021-2025 population (N6)"
    },
    "science_top10_share_pct": {
-    "value": 8.87,
+    "value": 8.91,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -1360,20 +1360,20 @@
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
    "research_funding_per_capita": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 8.78,
+    "status": "ok",
+    "year": "2021-2023",
+    "source": "SECIHTI, proyectos apoyados F002-F003 (datos abiertos)",
     "is_estimated": false,
-    "note": "SECIHTI project funding (F002/F003) is served only from repodatos.atdt.gob.mx; owner download"
+    "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023); per person, mean CONAPO population 2021-2023"
    },
    "patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 0.449,
+    "status": "ok",
+    "year": "2021-2025",
+    "source": "IMPI, IMPI en cifras (1993 - 3T 2026), Inv 3",
     "is_estimated": false,
-    "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
+    "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025; per 100k mean CONAPO population 2021-2025"
    },
    "business_opening_rate": {
     "value": null,
@@ -1563,15 +1563,15 @@
     "note": "277 establishments with 101+ people, excluding education, health and public administration (SCIAN 61, 62, 93); a size measure"
    },
    "science_works_2021_2025": {
-    "value": 3584,
+    "value": 3657,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
     "is_estimated": false,
-    "note": "distinct works; top 20 of 20 institutions (100.0% of output)"
+    "note": "distinct works; top 22 of 22 institutions (100.0% of output)"
    },
    "science_works_per_100k": {
-    "value": 60.27,
+    "value": 61.5,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -1579,7 +1579,7 @@
     "note": "per 100k mean 2021-2025 population (N6)"
    },
    "science_top10_share_pct": {
-    "value": 7.7,
+    "value": 7.6,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -1603,20 +1603,20 @@
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
    "research_funding_per_capita": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 2.29,
+    "status": "ok",
+    "year": "2021-2023",
+    "source": "SECIHTI, proyectos apoyados F002-F003 (datos abiertos)",
     "is_estimated": false,
-    "note": "SECIHTI project funding (F002/F003) is served only from repodatos.atdt.gob.mx; owner download"
+    "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023); per person, mean CONAPO population 2021-2023"
    },
    "patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 0.091,
+    "status": "ok",
+    "year": "2021-2025",
+    "source": "IMPI, IMPI en cifras (1993 - 3T 2026), Inv 3",
     "is_estimated": false,
-    "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
+    "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025; per 100k mean CONAPO population 2021-2025"
    },
    "business_opening_rate": {
     "value": null,
@@ -1806,15 +1806,15 @@
     "note": "1180 establishments with 101+ people, excluding education, health and public administration (SCIAN 61, 62, 93); a size measure"
    },
    "science_works_2021_2025": {
-    "value": 7604,
+    "value": 7704,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
     "is_estimated": false,
-    "note": "distinct works; top 17 of 17 institutions (100.0% of output)"
+    "note": "distinct works; top 16 of 16 institutions (100.0% of output)"
    },
    "science_works_per_100k": {
-    "value": 192.63,
+    "value": 195.16,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -1822,7 +1822,7 @@
     "note": "per 100k mean 2021-2025 population (N6)"
    },
    "science_top10_share_pct": {
-    "value": 6.97,
+    "value": 6.93,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -1830,7 +1830,7 @@
     "note": "share of distinct works in the global top 10% cited"
    },
    "ai_works_2021_2025": {
-    "value": 70,
+    "value": 69,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -1838,7 +1838,7 @@
     "note": "distinct works whose primary topic is in OpenAlex subfield 1702 (Artificial Intelligence)"
    },
    "ai_works_share_pct": {
-    "value": 0.92,
+    "value": 0.9,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -1846,20 +1846,20 @@
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
    "research_funding_per_capita": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 2.18,
+    "status": "ok",
+    "year": "2021-2023",
+    "source": "SECIHTI, proyectos apoyados F002-F003 (datos abiertos)",
     "is_estimated": false,
-    "note": "SECIHTI project funding (F002/F003) is served only from repodatos.atdt.gob.mx; owner download"
+    "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023); per person, mean CONAPO population 2021-2023"
    },
    "patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 0.907,
+    "status": "ok",
+    "year": "2021-2025",
+    "source": "IMPI, IMPI en cifras (1993 - 3T 2026), Inv 3",
     "is_estimated": false,
-    "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
+    "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025; per 100k mean CONAPO population 2021-2025"
    },
    "business_opening_rate": {
     "value": null,
@@ -2049,15 +2049,15 @@
     "note": "3770 establishments with 101+ people, excluding education, health and public administration (SCIAN 61, 62, 93); a size measure"
    },
    "science_works_2021_2025": {
-    "value": 132858,
+    "value": 134369,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
     "is_estimated": false,
-    "note": "distinct works; top 100 of 178 institutions (99.56% of output)"
+    "note": "distinct works; top 100 of 182 institutions (99.48% of output)"
    },
    "science_works_per_100k": {
-    "value": 1440.36,
+    "value": 1456.74,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -2065,7 +2065,7 @@
     "note": "per 100k mean 2021-2025 population (N6)"
    },
    "science_top10_share_pct": {
-    "value": 8.15,
+    "value": 8.18,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -2073,7 +2073,7 @@
     "note": "share of distinct works in the global top 10% cited"
    },
    "ai_works_2021_2025": {
-    "value": 1379,
+    "value": 1377,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -2081,7 +2081,7 @@
     "note": "distinct works whose primary topic is in OpenAlex subfield 1702 (Artificial Intelligence)"
    },
    "ai_works_share_pct": {
-    "value": 1.04,
+    "value": 1.02,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -2089,20 +2089,20 @@
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
    "research_funding_per_capita": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 35.85,
+    "status": "ok",
+    "year": "2021-2023",
+    "source": "SECIHTI, proyectos apoyados F002-F003 (datos abiertos)",
     "is_estimated": false,
-    "note": "SECIHTI project funding (F002/F003) is served only from repodatos.atdt.gob.mx; owner download"
+    "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023); per person, mean CONAPO population 2021-2023"
    },
    "patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 2.376,
+    "status": "ok",
+    "year": "2021-2025",
+    "source": "IMPI, IMPI en cifras (1993 - 3T 2026), Inv 3",
     "is_estimated": false,
-    "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
+    "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025; per 100k mean CONAPO population 2021-2025"
    },
    "business_opening_rate": {
     "value": null,
@@ -2292,7 +2292,7 @@
     "note": "347 establishments with 101+ people, excluding education, health and public administration (SCIAN 61, 62, 93); a size measure"
    },
    "science_works_2021_2025": {
-    "value": 2245,
+    "value": 2267,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -2300,7 +2300,7 @@
     "note": "distinct works; top 15 of 15 institutions (100.0% of output)"
    },
    "science_works_per_100k": {
-    "value": 118.22,
+    "value": 119.38,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -2308,7 +2308,7 @@
     "note": "per 100k mean 2021-2025 population (N6)"
    },
    "science_top10_share_pct": {
-    "value": 6.73,
+    "value": 6.84,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -2324,7 +2324,7 @@
     "note": "distinct works whose primary topic is in OpenAlex subfield 1702 (Artificial Intelligence)"
    },
    "ai_works_share_pct": {
-    "value": 0.36,
+    "value": 0.35,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -2332,20 +2332,20 @@
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
    "research_funding_per_capita": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 2.91,
+    "status": "ok",
+    "year": "2021-2023",
+    "source": "SECIHTI, proyectos apoyados F002-F003 (datos abiertos)",
     "is_estimated": false,
-    "note": "SECIHTI project funding (F002/F003) is served only from repodatos.atdt.gob.mx; owner download"
+    "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023); per person, mean CONAPO population 2021-2023"
    },
    "patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 0.179,
+    "status": "ok",
+    "year": "2021-2025",
+    "source": "IMPI, IMPI en cifras (1993 - 3T 2026), Inv 3",
     "is_estimated": false,
-    "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
+    "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025; per 100k mean CONAPO population 2021-2025"
    },
    "business_opening_rate": {
     "value": null,
@@ -2535,15 +2535,15 @@
     "note": "1471 establishments with 101+ people, excluding education, health and public administration (SCIAN 61, 62, 93); a size measure"
    },
    "science_works_2021_2025": {
-    "value": 13517,
+    "value": 11726,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
     "is_estimated": false,
-    "note": "distinct works; top 28 of 28 institutions (100.0% of output)"
+    "note": "distinct works; top 30 of 30 institutions (100.0% of output)"
    },
    "science_works_per_100k": {
-    "value": 210.47,
+    "value": 182.58,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -2551,7 +2551,7 @@
     "note": "per 100k mean 2021-2025 population (N6)"
    },
    "science_top10_share_pct": {
-    "value": 7.09,
+    "value": 6.84,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -2559,7 +2559,7 @@
     "note": "share of distinct works in the global top 10% cited"
    },
    "ai_works_2021_2025": {
-    "value": 261,
+    "value": 252,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -2567,7 +2567,7 @@
     "note": "distinct works whose primary topic is in OpenAlex subfield 1702 (Artificial Intelligence)"
    },
    "ai_works_share_pct": {
-    "value": 1.93,
+    "value": 2.15,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -2575,20 +2575,20 @@
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
    "research_funding_per_capita": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 2.3,
+    "status": "ok",
+    "year": "2021-2023",
+    "source": "SECIHTI, proyectos apoyados F002-F003 (datos abiertos)",
     "is_estimated": false,
-    "note": "SECIHTI project funding (F002/F003) is served only from repodatos.atdt.gob.mx; owner download"
+    "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023); per person, mean CONAPO population 2021-2023"
    },
    "patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 1.358,
+    "status": "ok",
+    "year": "2021-2025",
+    "source": "IMPI, IMPI en cifras (1993 - 3T 2026), Inv 3",
     "is_estimated": false,
-    "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
+    "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025; per 100k mean CONAPO population 2021-2025"
    },
    "business_opening_rate": {
     "value": null,
@@ -2778,15 +2778,15 @@
     "note": "184 establishments with 101+ people, excluding education, health and public administration (SCIAN 61, 62, 93); a size measure"
    },
    "science_works_2021_2025": {
-    "value": 3215,
+    "value": 3113,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
     "is_estimated": false,
-    "note": "distinct works; top 11 of 11 institutions (100.0% of output)"
+    "note": "distinct works; top 10 of 10 institutions (100.0% of output)"
    },
    "science_works_per_100k": {
-    "value": 89.22,
+    "value": 86.39,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -2794,7 +2794,7 @@
     "note": "per 100k mean 2021-2025 population (N6)"
    },
    "science_top10_share_pct": {
-    "value": 7.19,
+    "value": 7.23,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -2802,7 +2802,7 @@
     "note": "share of distinct works in the global top 10% cited"
    },
    "ai_works_2021_2025": {
-    "value": 18,
+    "value": 19,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -2810,7 +2810,7 @@
     "note": "distinct works whose primary topic is in OpenAlex subfield 1702 (Artificial Intelligence)"
    },
    "ai_works_share_pct": {
-    "value": 0.56,
+    "value": 0.61,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -2818,20 +2818,20 @@
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
    "research_funding_per_capita": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 1.56,
+    "status": "ok",
+    "year": "2021-2023",
+    "source": "SECIHTI, proyectos apoyados F002-F003 (datos abiertos)",
     "is_estimated": false,
-    "note": "SECIHTI project funding (F002/F003) is served only from repodatos.atdt.gob.mx; owner download"
+    "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023); per person, mean CONAPO population 2021-2023"
    },
    "patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 0.1,
+    "status": "ok",
+    "year": "2021-2025",
+    "source": "IMPI, IMPI en cifras (1993 - 3T 2026), Inv 3",
     "is_estimated": false,
-    "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
+    "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025; per 100k mean CONAPO population 2021-2025"
    },
    "business_opening_rate": {
     "value": null,
@@ -3021,7 +3021,7 @@
     "note": "372 establishments with 101+ people, excluding education, health and public administration (SCIAN 61, 62, 93); a size measure"
    },
    "science_works_2021_2025": {
-    "value": 9151,
+    "value": 9253,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -3029,7 +3029,7 @@
     "note": "distinct works; top 23 of 23 institutions (100.0% of output)"
    },
    "science_works_per_100k": {
-    "value": 283.48,
+    "value": 286.64,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -3037,7 +3037,7 @@
     "note": "per 100k mean 2021-2025 population (N6)"
    },
    "science_top10_share_pct": {
-    "value": 5.47,
+    "value": 5.51,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -3045,7 +3045,7 @@
     "note": "share of distinct works in the global top 10% cited"
    },
    "ai_works_2021_2025": {
-    "value": 83,
+    "value": 86,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -3053,7 +3053,7 @@
     "note": "distinct works whose primary topic is in OpenAlex subfield 1702 (Artificial Intelligence)"
    },
    "ai_works_share_pct": {
-    "value": 0.91,
+    "value": 0.93,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -3061,20 +3061,20 @@
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
    "research_funding_per_capita": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 1.54,
+    "status": "ok",
+    "year": "2021-2023",
+    "source": "SECIHTI, proyectos apoyados F002-F003 (datos abiertos)",
     "is_estimated": false,
-    "note": "SECIHTI project funding (F002/F003) is served only from repodatos.atdt.gob.mx; owner download"
+    "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023); per person, mean CONAPO population 2021-2023"
    },
    "patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 0.768,
+    "status": "ok",
+    "year": "2021-2025",
+    "source": "IMPI, IMPI en cifras (1993 - 3T 2026), Inv 3",
     "is_estimated": false,
-    "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
+    "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025; per 100k mean CONAPO population 2021-2025"
    },
    "business_opening_rate": {
     "value": null,
@@ -3264,15 +3264,15 @@
     "note": "2007 establishments with 101+ people, excluding education, health and public administration (SCIAN 61, 62, 93); a size measure"
    },
    "science_works_2021_2025": {
-    "value": 19523,
+    "value": 19610,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
     "is_estimated": false,
-    "note": "distinct works; top 33 of 33 institutions (100.0% of output)"
+    "note": "distinct works; top 35 of 35 institutions (100.0% of output)"
    },
    "science_works_per_100k": {
-    "value": 223.47,
+    "value": 224.47,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -3280,7 +3280,7 @@
     "note": "per 100k mean 2021-2025 population (N6)"
    },
    "science_top10_share_pct": {
-    "value": 6.9,
+    "value": 6.99,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -3288,7 +3288,7 @@
     "note": "share of distinct works in the global top 10% cited"
    },
    "ai_works_2021_2025": {
-    "value": 391,
+    "value": 387,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -3296,7 +3296,7 @@
     "note": "distinct works whose primary topic is in OpenAlex subfield 1702 (Artificial Intelligence)"
    },
    "ai_works_share_pct": {
-    "value": 2.0,
+    "value": 1.97,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -3304,20 +3304,20 @@
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
    "research_funding_per_capita": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 3.96,
+    "status": "ok",
+    "year": "2021-2023",
+    "source": "SECIHTI, proyectos apoyados F002-F003 (datos abiertos)",
     "is_estimated": false,
-    "note": "SECIHTI project funding (F002/F003) is served only from repodatos.atdt.gob.mx; owner download"
+    "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023); per person, mean CONAPO population 2021-2023"
    },
    "patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 2.401,
+    "status": "ok",
+    "year": "2021-2025",
+    "source": "IMPI, IMPI en cifras (1993 - 3T 2026), Inv 3",
     "is_estimated": false,
-    "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
+    "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025; per 100k mean CONAPO population 2021-2025"
    },
    "business_opening_rate": {
     "value": null,
@@ -3507,15 +3507,15 @@
     "note": "2718 establishments with 101+ people, excluding education, health and public administration (SCIAN 61, 62, 93); a size measure"
    },
    "science_works_2021_2025": {
-    "value": 24433,
+    "value": 25813,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
     "is_estimated": false,
-    "note": "distinct works; top 70 of 70 institutions (100.0% of output)"
+    "note": "distinct works; top 75 of 75 institutions (100.0% of output)"
    },
    "science_works_per_100k": {
-    "value": 139.6,
+    "value": 147.48,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -3523,7 +3523,7 @@
     "note": "per 100k mean 2021-2025 population (N6)"
    },
    "science_top10_share_pct": {
-    "value": 7.53,
+    "value": 8.33,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -3531,7 +3531,7 @@
     "note": "share of distinct works in the global top 10% cited"
    },
    "ai_works_2021_2025": {
-    "value": 177,
+    "value": 179,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -3539,7 +3539,7 @@
     "note": "distinct works whose primary topic is in OpenAlex subfield 1702 (Artificial Intelligence)"
    },
    "ai_works_share_pct": {
-    "value": 0.72,
+    "value": 0.69,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -3547,20 +3547,20 @@
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
    "research_funding_per_capita": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 2.87,
+    "status": "ok",
+    "year": "2021-2023",
+    "source": "SECIHTI, proyectos apoyados F002-F003 (datos abiertos)",
     "is_estimated": false,
-    "note": "SECIHTI project funding (F002/F003) is served only from repodatos.atdt.gob.mx; owner download"
+    "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023); per person, mean CONAPO population 2021-2023"
    },
    "patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 0.365,
+    "status": "ok",
+    "year": "2021-2025",
+    "source": "IMPI, IMPI en cifras (1993 - 3T 2026), Inv 3",
     "is_estimated": false,
-    "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
+    "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025; per 100k mean CONAPO population 2021-2025"
    },
    "business_opening_rate": {
     "value": null,
@@ -3750,7 +3750,7 @@
     "note": "501 establishments with 101+ people, excluding education, health and public administration (SCIAN 61, 62, 93); a size measure"
    },
    "science_works_2021_2025": {
-    "value": 8471,
+    "value": 8512,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -3758,7 +3758,7 @@
     "note": "distinct works; top 24 of 24 institutions (100.0% of output)"
    },
    "science_works_per_100k": {
-    "value": 171.07,
+    "value": 171.9,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -3766,7 +3766,7 @@
     "note": "per 100k mean 2021-2025 population (N6)"
    },
    "science_top10_share_pct": {
-    "value": 5.9,
+    "value": 5.89,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -3774,7 +3774,7 @@
     "note": "share of distinct works in the global top 10% cited"
    },
    "ai_works_2021_2025": {
-    "value": 64,
+    "value": 62,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -3782,7 +3782,7 @@
     "note": "distinct works whose primary topic is in OpenAlex subfield 1702 (Artificial Intelligence)"
    },
    "ai_works_share_pct": {
-    "value": 0.76,
+    "value": 0.73,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -3790,20 +3790,20 @@
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
    "research_funding_per_capita": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 3.41,
+    "status": "ok",
+    "year": "2021-2023",
+    "source": "SECIHTI, proyectos apoyados F002-F003 (datos abiertos)",
     "is_estimated": false,
-    "note": "SECIHTI project funding (F002/F003) is served only from repodatos.atdt.gob.mx; owner download"
+    "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023); per person, mean CONAPO population 2021-2023"
    },
    "patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 0.448,
+    "status": "ok",
+    "year": "2021-2025",
+    "source": "IMPI, IMPI en cifras (1993 - 3T 2026), Inv 3",
     "is_estimated": false,
-    "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
+    "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025; per 100k mean CONAPO population 2021-2025"
    },
    "business_opening_rate": {
     "value": null,
@@ -3993,7 +3993,7 @@
     "note": "271 establishments with 101+ people, excluding education, health and public administration (SCIAN 61, 62, 93); a size measure"
    },
    "science_works_2021_2025": {
-    "value": 6124,
+    "value": 6189,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -4001,7 +4001,7 @@
     "note": "distinct works; top 22 of 22 institutions (100.0% of output)"
    },
    "science_works_per_100k": {
-    "value": 301.49,
+    "value": 304.69,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -4017,7 +4017,7 @@
     "note": "share of distinct works in the global top 10% cited"
    },
    "ai_works_2021_2025": {
-    "value": 73,
+    "value": 75,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -4025,7 +4025,7 @@
     "note": "distinct works whose primary topic is in OpenAlex subfield 1702 (Artificial Intelligence)"
    },
    "ai_works_share_pct": {
-    "value": 1.19,
+    "value": 1.21,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -4033,20 +4033,20 @@
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
    "research_funding_per_capita": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 15.28,
+    "status": "ok",
+    "year": "2021-2023",
+    "source": "SECIHTI, proyectos apoyados F002-F003 (datos abiertos)",
     "is_estimated": false,
-    "note": "SECIHTI project funding (F002/F003) is served only from repodatos.atdt.gob.mx; owner download"
+    "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023); per person, mean CONAPO population 2021-2023"
    },
    "patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 0.748,
+    "status": "ok",
+    "year": "2021-2025",
+    "source": "IMPI, IMPI en cifras (1993 - 3T 2026), Inv 3",
     "is_estimated": false,
-    "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
+    "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025; per 100k mean CONAPO population 2021-2025"
    },
    "business_opening_rate": {
     "value": null,
@@ -4236,15 +4236,15 @@
     "note": "165 establishments with 101+ people, excluding education, health and public administration (SCIAN 61, 62, 93); a size measure"
    },
    "science_works_2021_2025": {
-    "value": 2241,
+    "value": 2264,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
     "is_estimated": false,
-    "note": "distinct works; top 6 of 6 institutions (100.0% of output)"
+    "note": "distinct works; top 7 of 7 institutions (100.0% of output)"
    },
    "science_works_per_100k": {
-    "value": 173.15,
+    "value": 174.92,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -4252,7 +4252,7 @@
     "note": "per 100k mean 2021-2025 population (N6)"
    },
    "science_top10_share_pct": {
-    "value": 5.44,
+    "value": 5.79,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -4260,7 +4260,7 @@
     "note": "share of distinct works in the global top 10% cited"
    },
    "ai_works_2021_2025": {
-    "value": 7,
+    "value": 9,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -4268,7 +4268,7 @@
     "note": "distinct works whose primary topic is in OpenAlex subfield 1702 (Artificial Intelligence)"
    },
    "ai_works_share_pct": {
-    "value": 0.31,
+    "value": 0.4,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -4276,20 +4276,20 @@
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
    "research_funding_per_capita": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 4.15,
+    "status": "ok",
+    "year": "2021-2023",
+    "source": "SECIHTI, proyectos apoyados F002-F003 (datos abiertos)",
     "is_estimated": false,
-    "note": "SECIHTI project funding (F002/F003) is served only from repodatos.atdt.gob.mx; owner download"
+    "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023); per person, mean CONAPO population 2021-2023"
    },
    "patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 0.17,
+    "status": "ok",
+    "year": "2021-2025",
+    "source": "IMPI, IMPI en cifras (1993 - 3T 2026), Inv 3",
     "is_estimated": false,
-    "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
+    "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025; per 100k mean CONAPO population 2021-2025"
    },
    "business_opening_rate": {
     "value": null,
@@ -4479,7 +4479,7 @@
     "note": "2712 establishments with 101+ people, excluding education, health and public administration (SCIAN 61, 62, 93); a size measure"
    },
    "science_works_2021_2025": {
-    "value": 30140,
+    "value": 30052,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -4487,7 +4487,7 @@
     "note": "distinct works; top 26 of 26 institutions (100.0% of output)"
    },
    "science_works_per_100k": {
-    "value": 485.88,
+    "value": 484.46,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -4495,7 +4495,7 @@
     "note": "per 100k mean 2021-2025 population (N6)"
    },
    "science_top10_share_pct": {
-    "value": 11.37,
+    "value": 11.45,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -4503,7 +4503,7 @@
     "note": "share of distinct works in the global top 10% cited"
    },
    "ai_works_2021_2025": {
-    "value": 429,
+    "value": 428,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -4519,20 +4519,20 @@
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
    "research_funding_per_capita": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 1.77,
+    "status": "ok",
+    "year": "2021-2023",
+    "source": "SECIHTI, proyectos apoyados F002-F003 (datos abiertos)",
     "is_estimated": false,
-    "note": "SECIHTI project funding (F002/F003) is served only from repodatos.atdt.gob.mx; owner download"
+    "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023); per person, mean CONAPO population 2021-2023"
    },
    "patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 1.554,
+    "status": "ok",
+    "year": "2021-2025",
+    "source": "IMPI, IMPI en cifras (1993 - 3T 2026), Inv 3",
     "is_estimated": false,
-    "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
+    "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025; per 100k mean CONAPO population 2021-2025"
    },
    "business_opening_rate": {
     "value": null,
@@ -4722,7 +4722,7 @@
     "note": "201 establishments with 101+ people, excluding education, health and public administration (SCIAN 61, 62, 93); a size measure"
    },
    "science_works_2021_2025": {
-    "value": 3714,
+    "value": 3659,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -4730,7 +4730,7 @@
     "note": "distinct works; top 21 of 21 institutions (100.0% of output)"
    },
    "science_works_per_100k": {
-    "value": 86.81,
+    "value": 85.53,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -4738,7 +4738,7 @@
     "note": "per 100k mean 2021-2025 population (N6)"
    },
    "science_top10_share_pct": {
-    "value": 6.19,
+    "value": 6.23,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -4754,7 +4754,7 @@
     "note": "distinct works whose primary topic is in OpenAlex subfield 1702 (Artificial Intelligence)"
    },
    "ai_works_share_pct": {
-    "value": 0.97,
+    "value": 0.98,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -4762,20 +4762,20 @@
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
    "research_funding_per_capita": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 1.59,
+    "status": "ok",
+    "year": "2021-2023",
+    "source": "SECIHTI, proyectos apoyados F002-F003 (datos abiertos)",
     "is_estimated": false,
-    "note": "SECIHTI project funding (F002/F003) is served only from repodatos.atdt.gob.mx; owner download"
+    "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023); per person, mean CONAPO population 2021-2023"
    },
    "patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 0.21,
+    "status": "ok",
+    "year": "2021-2025",
+    "source": "IMPI, IMPI en cifras (1993 - 3T 2026), Inv 3",
     "is_estimated": false,
-    "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
+    "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025; per 100k mean CONAPO population 2021-2025"
    },
    "business_opening_rate": {
     "value": null,
@@ -4965,7 +4965,7 @@
     "note": "857 establishments with 101+ people, excluding education, health and public administration (SCIAN 61, 62, 93); a size measure"
    },
    "science_works_2021_2025": {
-    "value": 15512,
+    "value": 16189,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -4973,7 +4973,7 @@
     "note": "distinct works; top 53 of 53 institutions (100.0% of output)"
    },
    "science_works_per_100k": {
-    "value": 224.48,
+    "value": 234.28,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -4981,7 +4981,7 @@
     "note": "per 100k mean 2021-2025 population (N6)"
    },
    "science_top10_share_pct": {
-    "value": 8.05,
+    "value": 7.94,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -4989,7 +4989,7 @@
     "note": "share of distinct works in the global top 10% cited"
    },
    "ai_works_2021_2025": {
-    "value": 332,
+    "value": 333,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -4997,7 +4997,7 @@
     "note": "distinct works whose primary topic is in OpenAlex subfield 1702 (Artificial Intelligence)"
    },
    "ai_works_share_pct": {
-    "value": 2.14,
+    "value": 2.06,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -5005,20 +5005,20 @@
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
    "research_funding_per_capita": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 12.2,
+    "status": "ok",
+    "year": "2021-2023",
+    "source": "SECIHTI, proyectos apoyados F002-F003 (datos abiertos)",
     "is_estimated": false,
-    "note": "SECIHTI project funding (F002/F003) is served only from repodatos.atdt.gob.mx; owner download"
+    "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023); per person, mean CONAPO population 2021-2023"
    },
    "patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 0.871,
+    "status": "ok",
+    "year": "2021-2025",
+    "source": "IMPI, IMPI en cifras (1993 - 3T 2026), Inv 3",
     "is_estimated": false,
-    "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
+    "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025; per 100k mean CONAPO population 2021-2025"
    },
    "business_opening_rate": {
     "value": null,
@@ -5208,15 +5208,15 @@
     "note": "984 establishments with 101+ people, excluding education, health and public administration (SCIAN 61, 62, 93); a size measure"
    },
    "science_works_2021_2025": {
-    "value": 6781,
+    "value": 6964,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
     "is_estimated": false,
-    "note": "distinct works; top 18 of 18 institutions (100.0% of output)"
+    "note": "distinct works; top 20 of 20 institutions (100.0% of output)"
    },
    "science_works_per_100k": {
-    "value": 265.09,
+    "value": 272.25,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -5224,7 +5224,7 @@
     "note": "per 100k mean 2021-2025 population (N6)"
    },
    "science_top10_share_pct": {
-    "value": 7.9,
+    "value": 7.8,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -5232,7 +5232,7 @@
     "note": "share of distinct works in the global top 10% cited"
    },
    "ai_works_2021_2025": {
-    "value": 69,
+    "value": 70,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -5240,7 +5240,7 @@
     "note": "distinct works whose primary topic is in OpenAlex subfield 1702 (Artificial Intelligence)"
    },
    "ai_works_share_pct": {
-    "value": 1.02,
+    "value": 1.01,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -5248,20 +5248,20 @@
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
    "research_funding_per_capita": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 15.23,
+    "status": "ok",
+    "year": "2021-2023",
+    "source": "SECIHTI, proyectos apoyados F002-F003 (datos abiertos)",
     "is_estimated": false,
-    "note": "SECIHTI project funding (F002/F003) is served only from repodatos.atdt.gob.mx; owner download"
+    "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023); per person, mean CONAPO population 2021-2023"
    },
    "patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 1.032,
+    "status": "ok",
+    "year": "2021-2025",
+    "source": "IMPI, IMPI en cifras (1993 - 3T 2026), Inv 3",
     "is_estimated": false,
-    "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
+    "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025; per 100k mean CONAPO population 2021-2025"
    },
    "business_opening_rate": {
     "value": null,
@@ -5451,7 +5451,7 @@
     "note": "545 establishments with 101+ people, excluding education, health and public administration (SCIAN 61, 62, 93); a size measure"
    },
    "science_works_2021_2025": {
-    "value": 1523,
+    "value": 1672,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -5459,7 +5459,7 @@
     "note": "distinct works; top 11 of 11 institutions (100.0% of output)"
    },
    "science_works_per_100k": {
-    "value": 75.42,
+    "value": 82.8,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -5467,7 +5467,7 @@
     "note": "per 100k mean 2021-2025 population (N6)"
    },
    "science_top10_share_pct": {
-    "value": 7.16,
+    "value": 7.0,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -5475,7 +5475,7 @@
     "note": "share of distinct works in the global top 10% cited"
    },
    "ai_works_2021_2025": {
-    "value": 22,
+    "value": 25,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -5483,7 +5483,7 @@
     "note": "distinct works whose primary topic is in OpenAlex subfield 1702 (Artificial Intelligence)"
    },
    "ai_works_share_pct": {
-    "value": 1.44,
+    "value": 1.5,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -5491,20 +5491,20 @@
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
    "research_funding_per_capita": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 3.68,
+    "status": "ok",
+    "year": "2021-2023",
+    "source": "SECIHTI, proyectos apoyados F002-F003 (datos abiertos)",
     "is_estimated": false,
-    "note": "SECIHTI project funding (F002/F003) is served only from repodatos.atdt.gob.mx; owner download"
+    "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023); per person, mean CONAPO population 2021-2023"
    },
    "patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 0.337,
+    "status": "ok",
+    "year": "2021-2025",
+    "source": "IMPI, IMPI en cifras (1993 - 3T 2026), Inv 3",
     "is_estimated": false,
-    "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
+    "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025; per 100k mean CONAPO population 2021-2025"
    },
    "business_opening_rate": {
     "value": null,
@@ -5694,7 +5694,7 @@
     "note": "636 establishments with 101+ people, excluding education, health and public administration (SCIAN 61, 62, 93); a size measure"
    },
    "science_works_2021_2025": {
-    "value": 7545,
+    "value": 7565,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -5702,7 +5702,7 @@
     "note": "distinct works; top 21 of 21 institutions (100.0% of output)"
    },
    "science_works_per_100k": {
-    "value": 257.36,
+    "value": 258.05,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -5710,7 +5710,7 @@
     "note": "per 100k mean 2021-2025 population (N6)"
    },
    "science_top10_share_pct": {
-    "value": 6.24,
+    "value": 6.28,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -5718,7 +5718,7 @@
     "note": "share of distinct works in the global top 10% cited"
    },
    "ai_works_2021_2025": {
-    "value": 27,
+    "value": 26,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -5726,7 +5726,7 @@
     "note": "distinct works whose primary topic is in OpenAlex subfield 1702 (Artificial Intelligence)"
    },
    "ai_works_share_pct": {
-    "value": 0.36,
+    "value": 0.34,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -5734,20 +5734,20 @@
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
    "research_funding_per_capita": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 13.9,
+    "status": "ok",
+    "year": "2021-2023",
+    "source": "SECIHTI, proyectos apoyados F002-F003 (datos abiertos)",
     "is_estimated": false,
-    "note": "SECIHTI project funding (F002/F003) is served only from repodatos.atdt.gob.mx; owner download"
+    "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023); per person, mean CONAPO population 2021-2023"
    },
    "patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 0.559,
+    "status": "ok",
+    "year": "2021-2025",
+    "source": "IMPI, IMPI en cifras (1993 - 3T 2026), Inv 3",
     "is_estimated": false,
-    "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
+    "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025; per 100k mean CONAPO population 2021-2025"
    },
    "business_opening_rate": {
     "value": null,
@@ -5937,15 +5937,15 @@
     "note": "640 establishments with 101+ people, excluding education, health and public administration (SCIAN 61, 62, 93); a size measure"
    },
    "science_works_2021_2025": {
-    "value": 6064,
+    "value": 5615,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
     "is_estimated": false,
-    "note": "distinct works; top 19 of 19 institutions (100.0% of output)"
+    "note": "distinct works; top 20 of 20 institutions (100.0% of output)"
    },
    "science_works_per_100k": {
-    "value": 192.98,
+    "value": 178.69,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -5953,7 +5953,7 @@
     "note": "per 100k mean 2021-2025 population (N6)"
    },
    "science_top10_share_pct": {
-    "value": 7.92,
+    "value": 8.1,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -5961,7 +5961,7 @@
     "note": "share of distinct works in the global top 10% cited"
    },
    "ai_works_2021_2025": {
-    "value": 57,
+    "value": 54,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -5969,7 +5969,7 @@
     "note": "distinct works whose primary topic is in OpenAlex subfield 1702 (Artificial Intelligence)"
    },
    "ai_works_share_pct": {
-    "value": 0.94,
+    "value": 0.96,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -5977,20 +5977,20 @@
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
    "research_funding_per_capita": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 1.47,
+    "status": "ok",
+    "year": "2021-2023",
+    "source": "SECIHTI, proyectos apoyados F002-F003 (datos abiertos)",
     "is_estimated": false,
-    "note": "SECIHTI project funding (F002/F003) is served only from repodatos.atdt.gob.mx; owner download"
+    "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023); per person, mean CONAPO population 2021-2023"
    },
    "patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 0.942,
+    "status": "ok",
+    "year": "2021-2025",
+    "source": "IMPI, IMPI en cifras (1993 - 3T 2026), Inv 3",
     "is_estimated": false,
-    "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
+    "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025; per 100k mean CONAPO population 2021-2025"
    },
    "business_opening_rate": {
     "value": null,
@@ -6180,15 +6180,15 @@
     "note": "842 establishments with 101+ people, excluding education, health and public administration (SCIAN 61, 62, 93); a size measure"
    },
    "science_works_2021_2025": {
-    "value": 6618,
+    "value": 6624,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
     "is_estimated": false,
-    "note": "distinct works; top 21 of 21 institutions (100.0% of output)"
+    "note": "distinct works; top 22 of 22 institutions (100.0% of output)"
    },
    "science_works_per_100k": {
-    "value": 214.74,
+    "value": 214.93,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -6196,7 +6196,7 @@
     "note": "per 100k mean 2021-2025 population (N6)"
    },
    "science_top10_share_pct": {
-    "value": 10.67,
+    "value": 10.63,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -6204,7 +6204,7 @@
     "note": "share of distinct works in the global top 10% cited"
    },
    "ai_works_2021_2025": {
-    "value": 33,
+    "value": 34,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -6212,7 +6212,7 @@
     "note": "distinct works whose primary topic is in OpenAlex subfield 1702 (Artificial Intelligence)"
    },
    "ai_works_share_pct": {
-    "value": 0.5,
+    "value": 0.51,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -6220,20 +6220,20 @@
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
    "research_funding_per_capita": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 8.32,
+    "status": "ok",
+    "year": "2021-2023",
+    "source": "SECIHTI, proyectos apoyados F002-F003 (datos abiertos)",
     "is_estimated": false,
-    "note": "SECIHTI project funding (F002/F003) is served only from repodatos.atdt.gob.mx; owner download"
+    "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023); per person, mean CONAPO population 2021-2023"
    },
    "patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 0.448,
+    "status": "ok",
+    "year": "2021-2025",
+    "source": "IMPI, IMPI en cifras (1993 - 3T 2026), Inv 3",
     "is_estimated": false,
-    "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
+    "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025; per 100k mean CONAPO population 2021-2025"
    },
    "business_opening_rate": {
     "value": null,
@@ -6423,15 +6423,15 @@
     "note": "291 establishments with 101+ people, excluding education, health and public administration (SCIAN 61, 62, 93); a size measure"
    },
    "science_works_2021_2025": {
-    "value": 3952,
+    "value": 3953,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
     "is_estimated": false,
-    "note": "distinct works; top 12 of 12 institutions (100.0% of output)"
+    "note": "distinct works; top 13 of 13 institutions (100.0% of output)"
    },
    "science_works_per_100k": {
-    "value": 161.01,
+    "value": 161.05,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -6439,7 +6439,7 @@
     "note": "per 100k mean 2021-2025 population (N6)"
    },
    "science_top10_share_pct": {
-    "value": 5.01,
+    "value": 5.21,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -6447,7 +6447,7 @@
     "note": "share of distinct works in the global top 10% cited"
    },
    "ai_works_2021_2025": {
-    "value": 27,
+    "value": 28,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -6455,7 +6455,7 @@
     "note": "distinct works whose primary topic is in OpenAlex subfield 1702 (Artificial Intelligence)"
    },
    "ai_works_share_pct": {
-    "value": 0.68,
+    "value": 0.71,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -6463,20 +6463,20 @@
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
    "research_funding_per_capita": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 2.22,
+    "status": "ok",
+    "year": "2021-2023",
+    "source": "SECIHTI, proyectos apoyados F002-F003 (datos abiertos)",
     "is_estimated": false,
-    "note": "SECIHTI project funding (F002/F003) is served only from repodatos.atdt.gob.mx; owner download"
+    "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023); per person, mean CONAPO population 2021-2023"
    },
    "patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 0.464,
+    "status": "ok",
+    "year": "2021-2025",
+    "source": "IMPI, IMPI en cifras (1993 - 3T 2026), Inv 3",
     "is_estimated": false,
-    "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
+    "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025; per 100k mean CONAPO population 2021-2025"
    },
    "business_opening_rate": {
     "value": null,
@@ -6666,15 +6666,15 @@
     "note": "922 establishments with 101+ people, excluding education, health and public administration (SCIAN 61, 62, 93); a size measure"
    },
    "science_works_2021_2025": {
-    "value": 4609,
+    "value": 4414,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
     "is_estimated": false,
-    "note": "distinct works; top 25 of 25 institutions (100.0% of output)"
+    "note": "distinct works; top 26 of 26 institutions (100.0% of output)"
    },
    "science_works_per_100k": {
-    "value": 125.07,
+    "value": 119.77,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -6682,7 +6682,7 @@
     "note": "per 100k mean 2021-2025 population (N6)"
    },
    "science_top10_share_pct": {
-    "value": 6.7,
+    "value": 6.86,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -6690,7 +6690,7 @@
     "note": "share of distinct works in the global top 10% cited"
    },
    "ai_works_2021_2025": {
-    "value": 106,
+    "value": 111,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -6698,7 +6698,7 @@
     "note": "distinct works whose primary topic is in OpenAlex subfield 1702 (Artificial Intelligence)"
    },
    "ai_works_share_pct": {
-    "value": 2.3,
+    "value": 2.51,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -6706,20 +6706,20 @@
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
    "research_funding_per_capita": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 0.86,
+    "status": "ok",
+    "year": "2021-2023",
+    "source": "SECIHTI, proyectos apoyados F002-F003 (datos abiertos)",
     "is_estimated": false,
-    "note": "SECIHTI project funding (F002/F003) is served only from repodatos.atdt.gob.mx; owner download"
+    "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023); per person, mean CONAPO population 2021-2023"
    },
    "patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 0.288,
+    "status": "ok",
+    "year": "2021-2025",
+    "source": "IMPI, IMPI en cifras (1993 - 3T 2026), Inv 3",
     "is_estimated": false,
-    "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
+    "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025; per 100k mean CONAPO population 2021-2025"
    },
    "business_opening_rate": {
     "value": null,
@@ -6909,7 +6909,7 @@
     "note": "160 establishments with 101+ people, excluding education, health and public administration (SCIAN 61, 62, 93); a size measure"
    },
    "science_works_2021_2025": {
-    "value": 1647,
+    "value": 1648,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -6917,7 +6917,7 @@
     "note": "distinct works; top 8 of 8 institutions (100.0% of output)"
    },
    "science_works_per_100k": {
-    "value": 116.53,
+    "value": 116.6,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -6925,7 +6925,7 @@
     "note": "per 100k mean 2021-2025 population (N6)"
    },
    "science_top10_share_pct": {
-    "value": 5.53,
+    "value": 5.4,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -6933,7 +6933,7 @@
     "note": "share of distinct works in the global top 10% cited"
    },
    "ai_works_2021_2025": {
-    "value": 17,
+    "value": 18,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -6941,7 +6941,7 @@
     "note": "distinct works whose primary topic is in OpenAlex subfield 1702 (Artificial Intelligence)"
    },
    "ai_works_share_pct": {
-    "value": 1.03,
+    "value": 1.09,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -6949,20 +6949,20 @@
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
    "research_funding_per_capita": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 5.83,
+    "status": "ok",
+    "year": "2021-2023",
+    "source": "SECIHTI, proyectos apoyados F002-F003 (datos abiertos)",
     "is_estimated": false,
-    "note": "SECIHTI project funding (F002/F003) is served only from repodatos.atdt.gob.mx; owner download"
+    "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023); per person, mean CONAPO population 2021-2023"
    },
    "patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 0.17,
+    "status": "ok",
+    "year": "2021-2025",
+    "source": "IMPI, IMPI en cifras (1993 - 3T 2026), Inv 3",
     "is_estimated": false,
-    "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
+    "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025; per 100k mean CONAPO population 2021-2025"
    },
    "business_opening_rate": {
     "value": null,
@@ -7152,15 +7152,15 @@
     "note": "821 establishments with 101+ people, excluding education, health and public administration (SCIAN 61, 62, 93); a size measure"
    },
    "science_works_2021_2025": {
-    "value": 14064,
+    "value": 13887,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
     "is_estimated": false,
-    "note": "distinct works; top 33 of 33 institutions (100.0% of output)"
+    "note": "distinct works; top 34 of 34 institutions (100.0% of output)"
    },
    "science_works_per_100k": {
-    "value": 172.95,
+    "value": 170.77,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -7168,7 +7168,7 @@
     "note": "per 100k mean 2021-2025 population (N6)"
    },
    "science_top10_share_pct": {
-    "value": 7.2,
+    "value": 7.03,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -7184,7 +7184,7 @@
     "note": "distinct works whose primary topic is in OpenAlex subfield 1702 (Artificial Intelligence)"
    },
    "ai_works_share_pct": {
-    "value": 1.14,
+    "value": 1.15,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -7192,20 +7192,20 @@
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
    "research_funding_per_capita": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 7.58,
+    "status": "ok",
+    "year": "2021-2023",
+    "source": "SECIHTI, proyectos apoyados F002-F003 (datos abiertos)",
     "is_estimated": false,
-    "note": "SECIHTI project funding (F002/F003) is served only from repodatos.atdt.gob.mx; owner download"
+    "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023); per person, mean CONAPO population 2021-2023"
    },
    "patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 0.189,
+    "status": "ok",
+    "year": "2021-2025",
+    "source": "IMPI, IMPI en cifras (1993 - 3T 2026), Inv 3",
     "is_estimated": false,
-    "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
+    "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025; per 100k mean CONAPO population 2021-2025"
    },
    "business_opening_rate": {
     "value": null,
@@ -7395,15 +7395,15 @@
     "note": "477 establishments with 101+ people, excluding education, health and public administration (SCIAN 61, 62, 93); a size measure"
    },
    "science_works_2021_2025": {
-    "value": 5800,
+    "value": 5912,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
     "is_estimated": false,
-    "note": "distinct works; top 20 of 20 institutions (100.0% of output)"
+    "note": "distinct works; top 21 of 21 institutions (100.0% of output)"
    },
    "science_works_per_100k": {
-    "value": 236.53,
+    "value": 241.1,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -7411,7 +7411,7 @@
     "note": "per 100k mean 2021-2025 population (N6)"
    },
    "science_top10_share_pct": {
-    "value": 7.6,
+    "value": 7.54,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -7419,7 +7419,7 @@
     "note": "share of distinct works in the global top 10% cited"
    },
    "ai_works_2021_2025": {
-    "value": 38,
+    "value": 40,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -7427,7 +7427,7 @@
     "note": "distinct works whose primary topic is in OpenAlex subfield 1702 (Artificial Intelligence)"
    },
    "ai_works_share_pct": {
-    "value": 0.66,
+    "value": 0.68,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -7435,20 +7435,20 @@
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
    "research_funding_per_capita": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 5.93,
+    "status": "ok",
+    "year": "2021-2023",
+    "source": "SECIHTI, proyectos apoyados F002-F003 (datos abiertos)",
     "is_estimated": false,
-    "note": "SECIHTI project funding (F002/F003) is served only from repodatos.atdt.gob.mx; owner download"
+    "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023); per person, mean CONAPO population 2021-2023"
    },
    "patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 0.579,
+    "status": "ok",
+    "year": "2021-2025",
+    "source": "IMPI, IMPI en cifras (1993 - 3T 2026), Inv 3",
     "is_estimated": false,
-    "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
+    "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025; per 100k mean CONAPO population 2021-2025"
    },
    "business_opening_rate": {
     "value": null,
@@ -7638,23 +7638,23 @@
     "note": "143 establishments with 101+ people, excluding education, health and public administration (SCIAN 61, 62, 93); a size measure"
    },
    "science_works_2021_2025": {
-    "value": 3428,
+    "value": 3455,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
     "is_estimated": false,
-    "note": "distinct works; top 9 of 9 institutions (100.0% of output)"
+    "note": "distinct works; top 10 of 10 institutions (100.0% of output); OpenAlex's count for this place changed sharply or disagrees with its institution summary: it is below the largest institution's own total (3,808) (audit 4 M1; to re-check after OpenAlex's next snapshot)"
    },
    "science_works_per_100k": {
-    "value": 203.63,
+    "value": 205.24,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
     "is_estimated": false,
-    "note": "per 100k mean 2021-2025 population (N6)"
+    "note": "per 100k mean 2021-2025 population (N6); OpenAlex's count for this place changed sharply or disagrees with its institution summary: it is below the largest institution's own total (3,808) (audit 4 M1; to re-check after OpenAlex's next snapshot)"
    },
    "science_top10_share_pct": {
-    "value": 5.25,
+    "value": 5.35,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -7662,7 +7662,7 @@
     "note": "share of distinct works in the global top 10% cited"
    },
    "ai_works_2021_2025": {
-    "value": 40,
+    "value": 41,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -7670,7 +7670,7 @@
     "note": "distinct works whose primary topic is in OpenAlex subfield 1702 (Artificial Intelligence)"
    },
    "ai_works_share_pct": {
-    "value": 1.17,
+    "value": 1.19,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -7678,20 +7678,20 @@
     "note": "AI share of distinct works (OpenAlex topic classifier)"
    },
    "research_funding_per_capita": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 1.7,
+    "status": "ok",
+    "year": "2021-2023",
+    "source": "SECIHTI, proyectos apoyados F002-F003 (datos abiertos)",
     "is_estimated": false,
-    "note": "SECIHTI project funding (F002/F003) is served only from repodatos.atdt.gob.mx; owner download"
+    "note": "SECIHTI F002/F003 amounts paid (2021-2022: in the fiscal year; 2023: for the stage carried out in 2023), current pesos, annual mean 2021-2023; 2021-2022 by the state where the project is carried out, 2023 by the beneficiary's state; projects listed under several states, without a state or abroad are left out; 2024 not used (its table repeats 2023); per person, mean CONAPO population 2021-2023"
    },
    "patents_per_100k": {
-    "value": null,
-    "status": "blocked",
-    "year": null,
-    "source": null,
+    "value": 0.166,
+    "status": "ok",
+    "year": "2021-2025",
+    "source": "IMPI, IMPI en cifras (1993 - 3T 2026), Inv 3",
     "is_estimated": false,
-    "note": "IMPI applications by state of the inventor are not published as a machine-readable table; metropolitan placement needs inventor addresses"
+    "note": "patent applications by Mexican applicants (IMPI, Inv 3, Patentes column), by the applicant's state; annual mean 2021-2025; per 100k mean CONAPO population 2021-2025"
    },
    "business_opening_rate": {
     "value": null,
