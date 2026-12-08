@@ -137,12 +137,14 @@ def load_input(name):
     return load(path) if os.path.exists(path) else None
 
 
-def conapo_metro_series(mun, members):
-    """{year: population} summed over member municipalities, or None if any member is missing."""
+def conapo_metro_series(mun, members, successors=()):
+    """{year: population} summed over member municipalities, or None if any member is missing. Successor
+    municipalities (created after 2020) are added when CONAPO lists them; when it does not, CONAPO still counts
+    their people in the parent municipality, which is a member."""
     if mun is None or any(c not in mun["mun"] for c in members):
         return None
     out = defaultdict(float)
-    for c in members:
+    for c in list(members) + [c for c in successors if c in mun["mun"]]:
         for y, v in mun["mun"][c].items():
             out[int(y)] += v
     return dict(out)
@@ -386,7 +388,7 @@ def snii_metrics(level, uid, pop26, snii):
     if r is None or not pop26:
         n = na(SNII_SRC, "no SNII member with an institution in this state, or no population", "2026")
         return {"research_chairs_per_100k": n, "research_chairs": n}
-    return {"research_chairs_per_100k": m(round(1e5 * r["num"] / pop26, 2), year=r["year"], source=SNII_SRC,
+    return {"research_chairs_per_100k": m(round(1e5 * r["num"] / pop26, 2), year=f"{r['year']} / pop 2026", source=SNII_SRC,
                                           note=r["note"] + "; per 100k, CONAPO population 2026"),
             "research_chairs": m(r["num"], year=r["year"], source=SNII_SRC, note=r["note"])}
 
@@ -416,6 +418,44 @@ def internet(rec):
     return na(ITER_SRC, "dwelling counts withheld", "2020")
 
 
+ENDUTIH_SRC = "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)"
+ENDUTIH = os.path.join(RAW, "inegi", "endutih2024", "2024_h2ed110.xlsx")
+
+
+def endutih_states(names):
+    """{state id: {pct, se, cv, lo, hi}}: households with internet, ENDUTIH 2024, from the precision sheet
+    ("Indicadores", percentage block: Internet = estimate, standard error, CV %, 90% interval). None if absent."""
+    if not os.path.exists(ENDUTIH):
+        return None
+    import openpyxl
+
+    ws = openpyxl.load_workbook(ENDUTIH, read_only=True, data_only=True)["Indicadores"]
+    rows = [r for r in ws.iter_rows(values_only=True)]
+    header = next(r for r in rows if r and r[0] == "Entidad Federativa")
+    col = header.index("Internet")
+    nat = [i for i, r in enumerate(rows) if r and r[0] == "Estados Unidos Mexicanos"]
+    if len(nat) != 2:
+        raise RuntimeError("ENDUTIH h2ed110: expected an absolute and a percentage block")
+    by_name = {fold(r[0]): r for r in rows[nat[1] + 1:nat[1] + 33] if r and r[0]}
+    out = {}
+    for sid, name in names.items():
+        r = by_name.get(fold(name))
+        if r is None:
+            raise RuntimeError(f"ENDUTIH h2ed110 has no row for {name!r}")
+        out[sid] = dict(zip(("pct", "se", "cv", "lo", "hi"), (float(v) for v in r[col:col + 5])))
+    if not 0 < out["09"]["pct"] <= 100:
+        raise RuntimeError("ENDUTIH h2ed110: percentage block not found")
+    return out
+
+
+def internet_2024(rec):
+    if rec is None:
+        return blocked("ENDUTIH 2024 state table not downloaded (pipeline.sources.mx_endutih)")
+    return m(round(rec["pct"], 1), year="2024", source=ENDUTIH_SRC,
+             note=(f"survey estimate of households with internet; CV {rec['cv']:.1f}%, 90% interval "
+                   f"{rec['lo']:.1f}-{rec['hi']:.1f}%; a different instrument from the 2020 census share"))
+
+
 def sum_iter(recs):
     if any(r is None for r in recs):
         return None
@@ -435,28 +475,52 @@ def build_metros(ce, mun_iter, denue):
     mun = load_input("conapo_municipal.json")
     rp, snii = load_input("regpat.json"), load_input("snii.json")
     mun_src = CONAPO_MUN_SRC + " (sum of member municipalities)"
+    succ_path = os.path.join(PROC, "metro", "successors.json")
+    succ_all = load(succ_path)["successors"] if os.path.exists(succ_path) else {}
+    succ_names = {k: v["name"] for k, v in succ_all.items()}
+    mun_names = {f["properties"]["mun_id"]: f["properties"]["name"]
+                 for f in load(os.path.join(PROC, "boundaries", "mun.geojson"))["features"]}
+    # Audit 3 m1: a member that lost territory after 2020 to a municipality outside this metro.
+    lost = defaultdict(list)
+    for k, v in sorted(succ_all.items()):
+        for c, t in sorted(v["by_2020_municipality"].items()):
+            for mid0, p0 in xw.items():
+                if c in p0["members"] and v.get("metro_id") != mid0:
+                    lost[mid0].append(f"{mun_names.get(c, c)} ({c}), {t['pop_2020']:,} people in 2020, became part of "
+                                      f"{v['name']} ({k})")
     out = []
     for mid, p in sorted(xw.items()):
         members = p["members"]
+        succ = p.get("successors", [])
+        now = members + succ  # 2024 municipal keys covering the 2020 delineation (E16)
         it = sum_iter([mun_iter.get(c) for c in members])
         pop20 = it and it["pop"]
-        series = conapo_metro_series(mun, members)
+        series = conapo_metro_series(mun, members, succ)
+        src_here = mun_src.replace("member municipalities)", "member municipalities and post-2020 successors)") \
+            if succ else mun_src
         pmean = mean_pop(series) if series else None
         pop_note = "2020 Census, sum of member municipalities" + (
             "; rates divide by CONAPO projections of the numerator's year, not by this count" if series else "")
         mt = {"population": m(pop20, year="2020", source=ITER_SRC, note=pop_note)
               if pop20 else na(ITER_SRC, "missing municipal totals", "2020"),
-              "population_mean_2021_2025": (m(round(pmean, 1), year="2021-2025", source=mun_src) if pmean else
+              "population_mean_2021_2025": (m(round(pmean, 1), year="2021-2025", source=src_here) if pmean else
                                             blocked("CONAPO municipal projections are served only from "
                                                     "repodatos.atdt.gob.mx; owner download")),
-              "member_municipalities": m(len(members), year="2020", source="SEDATU/CONAPO/INEGI, Metrópolis de México 2020"),
+              "member_municipalities": m(len(members), year="2020", source="SEDATU/CONAPO/INEGI, Metrópolis de México 2020",
+                                         note=(f"plus {', '.join(f'{succ_names.get(c, c)} ({c})' for c in succ)}, "
+                                               "created after 2020 from a member; counted in every figure after 2020")
+                                         if succ else
+                                         (f"part of {'; '.join(lost[mid])} after 2020; outside this metro's figures "
+                                          "after 2020") if lost.get(mid) else None),
               "gdp_per_capita": na(PIBE_SRC, "PIBE is published by state only; see census value added per worker",
                                    "2024"),
-              "household_internet_pct": internet(it)}
+              "household_internet_pct": internet(it),
+              "household_internet_pct_2024": na(ENDUTIH_SRC, "ENDUTIH is representative by state, not by metropolis",
+                                                "2024")}
         if series:
-            mt["population_2025"] = m(round(series[2025]), year="2025", source=mun_src, note="mid-year projection")
-            mt.update(business_metrics(ce_sum(ce, members), series.get(2023), "2023", CONAPO_MUN_SRC))
-            mt["large_employer_locations_per_10k"] = large_metric(denue, members, series.get(2026), "2026",
+            mt["population_2025"] = m(round(series[2025]), year="2025", source=src_here, note="mid-year projection")
+            mt.update(business_metrics(ce_sum(ce, now), series.get(2023), "2023", CONAPO_MUN_SRC))
+            mt["large_employer_locations_per_10k"] = large_metric(denue, now, series.get(2026), "2026",
                                                                   CONAPO_MUN_SRC)
         else:
             mt.update(business_metrics(ce_sum(ce, members), pop20, "2020", ITER_SRC))
@@ -469,7 +533,7 @@ def build_metros(ce, mun_iter, denue):
         mt.update(snii_metrics("cma", mid, None, snii))
         out.append({"id": mid, "level": "cma", "cmatype": "CA" if p["type"] == "ZC" else "B",
                     "metro_type": p["type"], "name": p["name"], "pruids": p["state_ids"],
-                    "members": members, "has_capital": p["has_capital"], "peer_set": p["type"] != "ZC",
+                    "members": members, "successors": succ, "has_capital": p["has_capital"], "peer_set": p["type"] != "ZC",
                     "metrics": mt})
     return out
 
@@ -484,6 +548,7 @@ def build_states(ce, state_iter, con, gdp, gdp_years, denue):
     revised = [h for h in gdp_years.values() if h.endswith("<R>")]
     gdp_label = revised[-1] if revised else max(h for h in gdp_years.values() if h.isdigit())
     gyear = int(gdp_label[:4])
+    endutih = endutih_states(names)
     er, pr = [], []
     for sid, name in sorted(names.items()):
         p = con.get(sid, {})
@@ -498,10 +563,11 @@ def build_states(ce, state_iter, con, gdp, gdp_years, denue):
                 "gdp_mmxn": m(round(gv, 1), year=f"{gyear} (revised)", source=PIBE_SRC,
                               note="GDP at market prices, millions of constant 2018 pesos")
                 if gv else na(PIBE_SRC, "not published", str(gyear)),
-                "gdp_per_capita": m(round(1e6 * gv / gp), year=str(gyear), source=f"{PIBE_SRC} / {CONAPO_SRC}",
+                "gdp_per_capita": m(round(1e6 * gv / gp), year=f"{gyear} / pop {gyear}", source=f"{PIBE_SRC} / {CONAPO_SRC}",
                                     note="constant 2018 pesos per person, same-year population (F12)")
                 if gv and gp else na(PIBE_SRC, "missing GDP or population", str(gyear)),
-                "household_internet_pct": internet(state_iter.get(sid))}
+                "household_internet_pct": internet(state_iter.get(sid)),
+                "household_internet_pct_2024": internet_2024(endutih and endutih[sid])}
         mt = dict(base)
         # F12 (audit m1): census units of reference year 2023 per 2023 population.
         mt.update(business_metrics(ce_sum(ce, [sid]), p.get(2023), "2023", CONAPO_SRC))

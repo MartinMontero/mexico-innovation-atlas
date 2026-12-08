@@ -1,0 +1,15 @@
+MG 2024 municipalities: 2478  ITER 2020 municipal totals: 2469
+successors (in MG 2024, no ITER total): ['02007', '04013', '12082', '12083', '12084', '12085', '24059', '25019', '25020']
+ITER 2020 municipalities absent from MG 2024: []
+locality rows: 189432  missing/unparsed coordinate fields: 0
+localities inside successors with non-numeric POBTOT: 0
+02007 San Felipe parent 02002 Mexicali share 0.9714 inside 20323 parent metro 02.2.03 joined 02.2.03 other metros ['02.2.02']
+04013 Dzitbalché parent 04001 Calkiní share 1.0 inside 16573 parent metro None joined None other metros []
+12082 Las Vigas parent 12053 San Marcos share 1.0 inside 9942 parent metro None joined None other metros []
+12083 Ñuu Savi parent 12012 Ayutla de los Libres share 1.0 inside 11143 parent metro None joined None other metros []
+12084 Santa Cruz del Rincón parent 12041 Malinaltepec share 1.0 inside 7124 parent metro None joined None other metros []
+12085 San Nicolás parent 12023 Cuajinicuilapa share 1.0 inside 7011 parent metro None joined None other metros []
+24059 Villa de Pozos parent 24028 San Luis Potosí share 1.0 inside 19318 parent metro 24.1.01 joined 24.1.01 other metros []
+25019 Eldorado parent 25006 Culiacán share 1.0 inside 36332 parent metro 25.2.01 joined 25.2.01 other metros []
+25020 Juan José Ríos parent 25011 Guasave share 0.7741 inside 38528 parent metro None joined None other metros ['25.2.02']
+differences vs published: none

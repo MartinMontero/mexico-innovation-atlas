@@ -68,7 +68,7 @@ docs/               spec, system design, stages, chat, preservation, this hand-o
   `check.ts`/`claims.ts`, which verify every number, place, measure and vintage against the retrieved cards in Spanish
   and English. Any failure shows **sources only**. Resources are named `atlas-mx-ask` (created 2026-12-07; ids in
   `web/worker/wrangler*.jsonc`); they are not shared with the Canadian atlas. Nothing logs questions or answers.
-- Phase: `docs/PHASE.txt` = 4. The Phase 2 independent audit ran twice on 2026-12-08 (`qa/VERIFICATION_REPORT*.md`, 0 critical); Phase 5 (browser audit) is open; see SPEC §8.
+- Phase: The Phase 2 independent audit ran twice on 2026-12-08 (`qa/VERIFICATION_REPORT*.md`, 0 critical); a third audit (`qa/VERIFICATION_REPORT_3.md`) covered ENDUTIH 2024, post-2020 municipalities and hex labels. `docs/PHASE.txt` = 5 since the Phase 5 browser audit passed on 2026-12-08 (MISSING_WORK E8); see SPEC §8.
 
 ## 4. Commands (Windows PowerShell; POSIX works with `/` paths and `.venv/bin/python`)
 

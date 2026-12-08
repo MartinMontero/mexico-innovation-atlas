@@ -13,6 +13,7 @@
    "01005",
    "01011"
   ],
+  "successors": [],
   "has_capital": true,
   "peer_set": true,
   "metrics": {
@@ -55,6 +56,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 1246713,
@@ -255,6 +264,7 @@
    "02004",
    "02005"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": true,
   "metrics": {
@@ -297,6 +307,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 2302715,
@@ -496,6 +514,7 @@
   "members": [
    "02001"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": true,
   "metrics": {
@@ -521,7 +540,7 @@
     "year": "2020",
     "source": "SEDATU/CONAPO/INEGI, Metrópolis de México 2020",
     "is_estimated": false,
-    "note": null
+    "note": "part of Ensenada (02001), 582 people in 2020, became part of San Felipe (02007) after 2020; outside this metro's figures after 2020"
    },
    "gdp_per_capita": {
     "value": null,
@@ -538,6 +557,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 468460,
@@ -737,6 +764,9 @@
   "members": [
    "02002"
   ],
+  "successors": [
+   "02007"
+  ],
   "has_capital": true,
   "peer_set": true,
   "metrics": {
@@ -749,10 +779,10 @@
     "note": "2020 Census, sum of member municipalities; rates divide by CONAPO projections of the numerator's year, not by this count"
    },
    "population_mean_2021_2025": {
-    "value": 1073666.8,
+    "value": 1094229.2,
     "status": "ok",
     "year": "2021-2025",
-    "source": "CONAPO, municipal population projections (pobproy_quinq1.csv, datos.gob.mx) (sum of member municipalities)",
+    "source": "CONAPO, municipal population projections (pobproy_quinq1.csv, datos.gob.mx) (sum of member municipalities and post-2020 successors)",
     "is_estimated": false,
     "note": null
    },
@@ -762,7 +792,7 @@
     "year": "2020",
     "source": "SEDATU/CONAPO/INEGI, Metrópolis de México 2020",
     "is_estimated": false,
-    "note": null
+    "note": "plus San Felipe (02007), created after 2020 from a member; counted in every figure after 2020"
    },
    "gdp_per_capita": {
     "value": null,
@@ -780,16 +810,24 @@
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
    },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
+   },
    "population_2025": {
-    "value": 1092460,
+    "value": 1113149,
     "status": "ok",
     "year": "2025",
-    "source": "CONAPO, municipal population projections (pobproy_quinq1.csv, datos.gob.mx) (sum of member municipalities)",
+    "source": "CONAPO, municipal population projections (pobproy_quinq1.csv, datos.gob.mx) (sum of member municipalities and post-2020 successors)",
     "is_estimated": false,
     "note": "mid-year projection"
    },
    "business_locations": {
-    "value": 33449,
+    "value": 34505,
     "status": "ok",
     "year": "2023 (CE 2024)",
     "source": "INEGI, Censos Económicos 2024",
@@ -797,7 +835,7 @@
     "note": "economic units (establishments), not firms"
    },
    "business_locations_per_1k": {
-    "value": 31.15,
+    "value": 31.53,
     "status": "ok",
     "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024 / CONAPO, municipal population projections (pobproy_quinq1.csv, datos.gob.mx)",
@@ -805,7 +843,7 @@
     "note": "economic units (establishments, not firms) per 1,000 residents"
    },
    "ki_business_locations_per_1k": {
-    "value": 1.094,
+    "value": 1.09,
     "status": "ok",
     "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024, SCIAN 51 + 54 + 334",
@@ -813,7 +851,7 @@
     "note": "information, professional/scientific/technical services and computer and electronic manufacturing units per 1,000 residents"
    },
    "vacb_per_worker": {
-    "value": 556217,
+    "value": 551527,
     "status": "ok",
     "year": "2023 (CE 2024)",
     "source": "INEGI, Censos Económicos 2024 (A131A / H001A)",
@@ -821,7 +859,7 @@
     "note": "census gross value added per person employed, pesos of 2023; covers the sectors the census covers"
    },
    "vacb_mmxn": {
-    "value": 160256.2,
+    "value": 162012.6,
     "status": "ok",
     "year": "2023 (CE 2024)",
     "source": "INEGI, Censos Económicos 2024 (A131A)",
@@ -829,12 +867,12 @@
     "note": "census gross value added, millions of pesos of 2023"
    },
    "large_employer_locations_per_10k": {
-    "value": 3.089,
+    "value": 3.068,
     "status": "ok",
     "year": "2026-11 / pop 2026",
     "source": "INEGI, DENUE 11/2026 / CONAPO, municipal population projections (pobproy_quinq1.csv, datos.gob.mx)",
     "is_estimated": false,
-    "note": "340 establishments with 101+ people, excluding education, health and public administration (SCIAN 61, 62, 93); a size measure"
+    "note": "344 establishments with 101+ people, excluding education, health and public administration (SCIAN 61, 62, 93); a size measure"
    },
    "science_works_2021_2025": {
     "value": 6521,
@@ -845,7 +883,7 @@
     "note": "distinct works; top 8 of 8 institutions (100.0% of output)"
    },
    "science_works_per_100k": {
-    "value": 607.36,
+    "value": 595.94,
     "status": "ok",
     "year": "2021-2025",
     "source": "OpenAlex distinct works (pipeline.sources.mx_openalex)",
@@ -978,6 +1016,7 @@
   "members": [
    "03003"
   ],
+  "successors": [],
   "has_capital": true,
   "peer_set": true,
   "metrics": {
@@ -1020,6 +1059,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 321359,
@@ -1219,6 +1266,7 @@
   "members": [
    "03008"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": true,
   "metrics": {
@@ -1261,6 +1309,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 422164,
@@ -1444,6 +1500,7 @@
   "members": [
    "04002"
   ],
+  "successors": [],
   "has_capital": true,
   "peer_set": true,
   "metrics": {
@@ -1486,6 +1543,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 303331,
@@ -1689,6 +1754,7 @@
    "10007",
    "10012"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": true,
   "metrics": {
@@ -1731,6 +1797,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 1478771,
@@ -1933,6 +2007,7 @@
    "05018",
    "05031"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": true,
   "metrics": {
@@ -1975,6 +2050,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 389731,
@@ -2175,6 +2258,7 @@
    "05022",
    "05025"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": true,
   "metrics": {
@@ -2217,6 +2301,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 228629,
@@ -2418,6 +2510,7 @@
    "05027",
    "05030"
   ],
+  "successors": [],
   "has_capital": true,
   "peer_set": true,
   "metrics": {
@@ -2460,6 +2553,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 1157322,
@@ -2660,6 +2761,7 @@
    "05028",
    "05032"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": false,
   "metrics": {
@@ -2702,6 +2804,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 110287,
@@ -2903,6 +3013,7 @@
    "06003",
    "06010"
   ],
+  "successors": [],
   "has_capital": true,
   "peer_set": true,
   "metrics": {
@@ -2945,6 +3056,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 347772,
@@ -3145,6 +3264,7 @@
    "06001",
    "06009"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": false,
   "metrics": {
@@ -3187,6 +3307,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 145497,
@@ -3388,6 +3516,7 @@
    "07089",
    "07102"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": true,
   "metrics": {
@@ -3430,6 +3559,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 423894,
@@ -3633,6 +3770,7 @@
    "07086",
    "07101"
   ],
+  "successors": [],
   "has_capital": true,
   "peer_set": true,
   "metrics": {
@@ -3675,6 +3813,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 922374,
@@ -3876,6 +4022,7 @@
    "08004",
    "08019"
   ],
+  "successors": [],
   "has_capital": true,
   "peer_set": true,
   "metrics": {
@@ -3918,6 +4065,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 1089084,
@@ -4119,6 +4274,7 @@
    "08045",
    "08055"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": true,
   "metrics": {
@@ -4161,6 +4317,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 220320,
@@ -4360,6 +4524,7 @@
   "members": [
    "08037"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": true,
   "metrics": {
@@ -4402,6 +4567,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 1661295,
@@ -4602,6 +4775,7 @@
    "08032",
    "08059"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": false,
   "metrics": {
@@ -4644,6 +4818,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 132663,
@@ -4891,6 +5073,7 @@
    "15122",
    "15125"
   ],
+  "successors": [],
   "has_capital": true,
   "peer_set": true,
   "metrics": {
@@ -4933,6 +5116,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 21964600,
@@ -5132,6 +5323,7 @@
   "members": [
    "10005"
   ],
+  "successors": [],
   "has_capital": true,
   "peer_set": true,
   "metrics": {
@@ -5174,6 +5366,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 733138,
@@ -5375,6 +5575,7 @@
    "11011",
    "11044"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": true,
   "metrics": {
@@ -5417,6 +5618,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 729620,
@@ -5618,6 +5827,7 @@
    "11025",
    "11031"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": true,
   "metrics": {
@@ -5660,6 +5870,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 2107525,
@@ -5859,6 +6077,7 @@
   "members": [
    "11015"
   ],
+  "successors": [],
   "has_capital": true,
   "peer_set": true,
   "metrics": {
@@ -5901,6 +6120,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 207532,
@@ -6100,6 +6327,7 @@
   "members": [
    "11017"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": true,
   "metrics": {
@@ -6142,6 +6370,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 617848,
@@ -6344,6 +6580,7 @@
    "11041",
    "16020"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": false,
   "metrics": {
@@ -6386,6 +6623,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 138796,
@@ -6570,6 +6815,7 @@
    "11026",
    "11037"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": false,
   "metrics": {
@@ -6612,6 +6858,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 291568,
@@ -6812,6 +7066,7 @@
    "12029",
    "12075"
   ],
+  "successors": [],
   "has_capital": true,
   "peer_set": true,
   "metrics": {
@@ -6854,6 +7109,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 352250,
@@ -7053,6 +7316,7 @@
   "members": [
    "12001"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": true,
   "metrics": {
@@ -7095,6 +7359,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 787976,
@@ -7298,6 +7570,7 @@
    "13082",
    "13083"
   ],
+  "successors": [],
   "has_capital": true,
   "peer_set": true,
   "metrics": {
@@ -7340,6 +7613,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 696231,
@@ -7541,6 +7822,7 @@
    "13056",
    "13077"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": true,
   "metrics": {
@@ -7583,6 +7865,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 282459,
@@ -7783,6 +8073,7 @@
    "13010",
    "13074"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": false,
   "metrics": {
@@ -7825,6 +8116,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 61902,
@@ -8014,6 +8313,7 @@
    "14101",
    "14120"
   ],
+  "successors": [],
   "has_capital": true,
   "peer_set": true,
   "metrics": {
@@ -8056,6 +8356,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 5485842,
@@ -8257,6 +8565,7 @@
    "14067",
    "18020"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": true,
   "metrics": {
@@ -8299,6 +8608,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 532468,
@@ -8500,6 +8817,7 @@
    "14063",
    "14066"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": false,
   "metrics": {
@@ -8542,6 +8860,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 193152,
@@ -8756,6 +9082,7 @@
    "15115",
    "15118"
   ],
+  "successors": [],
   "has_capital": true,
   "peer_set": true,
   "metrics": {
@@ -8798,6 +9125,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 2471962,
@@ -8999,6 +9334,7 @@
    "15068",
    "15094"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": false,
   "metrics": {
@@ -9041,6 +9377,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 86768,
@@ -9245,6 +9589,7 @@
    "15098",
    "15101"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": false,
   "metrics": {
@@ -9287,6 +9632,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 192024,
@@ -9488,6 +9841,7 @@
    "11023",
    "16069"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": true,
   "metrics": {
@@ -9530,6 +9884,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 273752,
@@ -9715,6 +10077,7 @@
    "16053",
    "16088"
   ],
+  "successors": [],
   "has_capital": true,
   "peer_set": true,
   "metrics": {
@@ -9757,6 +10120,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 1075348,
@@ -9957,6 +10328,7 @@
    "16043",
    "16108"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": true,
   "metrics": {
@@ -9999,6 +10371,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 290763,
@@ -10198,6 +10578,7 @@
   "members": [
    "16102"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": true,
   "metrics": {
@@ -10240,6 +10621,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 389723,
@@ -10441,6 +10830,7 @@
    "12068",
    "16052"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": false,
   "metrics": {
@@ -10483,6 +10873,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 243762,
@@ -10683,6 +11081,7 @@
    "16045",
    "16076"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": false,
   "metrics": {
@@ -10725,6 +11124,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 124262,
@@ -10927,6 +11334,7 @@
    "17006",
    "17030"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": true,
   "metrics": {
@@ -10969,6 +11377,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 376374,
@@ -11177,6 +11593,7 @@
    "17034",
    "17035"
   ],
+  "successors": [],
   "has_capital": true,
   "peer_set": true,
   "metrics": {
@@ -11219,6 +11636,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 1172941,
@@ -11419,6 +11844,7 @@
    "18008",
    "18017"
   ],
+  "successors": [],
   "has_capital": true,
   "peer_set": true,
   "metrics": {
@@ -11461,6 +11887,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 527235,
@@ -11675,6 +12109,7 @@
    "19048",
    "19049"
   ],
+  "successors": [],
   "has_capital": true,
   "peer_set": true,
   "metrics": {
@@ -11717,6 +12152,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 5954913,
@@ -11941,6 +12384,7 @@
    "20553",
    "20565"
   ],
+  "successors": [],
   "has_capital": true,
   "peer_set": true,
   "metrics": {
@@ -11983,6 +12427,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 802224,
@@ -12184,6 +12636,7 @@
    "20043",
    "20441"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": false,
   "metrics": {
@@ -12226,6 +12679,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 141625,
@@ -12410,6 +12871,7 @@
    "20079",
    "20308"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": false,
   "metrics": {
@@ -12452,6 +12914,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 83762,
@@ -12636,6 +13106,7 @@
    "20124",
    "20515"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": false,
   "metrics": {
@@ -12678,6 +13149,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 93043,
@@ -12905,6 +13384,7 @@
    "29058",
    "29059"
   ],
+  "successors": [],
   "has_capital": true,
   "peer_set": true,
   "metrics": {
@@ -12947,6 +13427,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 3051294,
@@ -13150,6 +13638,7 @@
    "21132",
    "21143"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": true,
   "metrics": {
@@ -13192,6 +13681,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 335361,
@@ -13392,6 +13889,7 @@
    "21149",
    "21156"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": true,
   "metrics": {
@@ -13434,6 +13932,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 374291,
@@ -13634,6 +14140,7 @@
    "21071",
    "21091"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": false,
   "metrics": {
@@ -13676,6 +14183,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 114760,
@@ -13876,6 +14391,7 @@
    "21054",
    "21174"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": false,
   "metrics": {
@@ -13918,6 +14434,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 146081,
@@ -14120,6 +14644,7 @@
    "22011",
    "22014"
   ],
+  "successors": [],
   "has_capital": true,
   "peer_set": true,
   "metrics": {
@@ -14162,6 +14687,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 1772893,
@@ -14362,6 +14895,7 @@
    "23003",
    "23005"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": true,
   "metrics": {
@@ -14404,6 +14938,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 1050222,
@@ -14603,6 +15145,7 @@
   "members": [
    "23004"
   ],
+  "successors": [],
   "has_capital": true,
   "peer_set": true,
   "metrics": {
@@ -14645,6 +15188,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 257686,
@@ -14844,6 +15395,7 @@
   "members": [
    "23008"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": true,
   "metrics": {
@@ -14886,6 +15438,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 409849,
@@ -15070,6 +15630,9 @@
    "24028",
    "24035"
   ],
+  "successors": [
+   "24059"
+  ],
   "has_capital": true,
   "peer_set": true,
   "metrics": {
@@ -15085,7 +15648,7 @@
     "value": 1315756.4,
     "status": "ok",
     "year": "2021-2025",
-    "source": "CONAPO, municipal population projections (pobproy_quinq1.csv, datos.gob.mx) (sum of member municipalities)",
+    "source": "CONAPO, municipal population projections (pobproy_quinq1.csv, datos.gob.mx) (sum of member municipalities and post-2020 successors)",
     "is_estimated": false,
     "note": null
    },
@@ -15095,7 +15658,7 @@
     "year": "2020",
     "source": "SEDATU/CONAPO/INEGI, Metrópolis de México 2020",
     "is_estimated": false,
-    "note": null
+    "note": "plus Villa de Pozos (24059), created after 2020 from a member; counted in every figure after 2020"
    },
    "gdp_per_capita": {
     "value": null,
@@ -15113,16 +15676,24 @@
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
    },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
+   },
    "population_2025": {
     "value": 1350380,
     "status": "ok",
     "year": "2025",
-    "source": "CONAPO, municipal population projections (pobproy_quinq1.csv, datos.gob.mx) (sum of member municipalities)",
+    "source": "CONAPO, municipal population projections (pobproy_quinq1.csv, datos.gob.mx) (sum of member municipalities and post-2020 successors)",
     "is_estimated": false,
     "note": "mid-year projection"
    },
    "business_locations": {
-    "value": 51884,
+    "value": 56297,
     "status": "ok",
     "year": "2023 (CE 2024)",
     "source": "INEGI, Censos Económicos 2024",
@@ -15130,7 +15701,7 @@
     "note": "economic units (establishments), not firms"
    },
    "business_locations_per_1k": {
-    "value": 39.44,
+    "value": 42.8,
     "status": "ok",
     "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024 / CONAPO, municipal population projections (pobproy_quinq1.csv, datos.gob.mx)",
@@ -15138,7 +15709,7 @@
     "note": "economic units (establishments, not firms) per 1,000 residents"
    },
    "ki_business_locations_per_1k": {
-    "value": 1.186,
+    "value": 1.219,
     "status": "ok",
     "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024, SCIAN 51 + 54 + 334",
@@ -15146,7 +15717,7 @@
     "note": "information, professional/scientific/technical services and computer and electronic manufacturing units per 1,000 residents"
    },
    "vacb_per_worker": {
-    "value": 578401,
+    "value": 570892,
     "status": "ok",
     "year": "2023 (CE 2024)",
     "source": "INEGI, Censos Económicos 2024 (A131A / H001A)",
@@ -15154,7 +15725,7 @@
     "note": "census gross value added per person employed, pesos of 2023; covers the sectors the census covers"
    },
    "vacb_mmxn": {
-    "value": 207824.1,
+    "value": 223364.2,
     "status": "ok",
     "year": "2023 (CE 2024)",
     "source": "INEGI, Censos Económicos 2024 (A131A)",
@@ -15162,12 +15733,12 @@
     "note": "census gross value added, millions of pesos of 2023"
    },
    "large_employer_locations_per_10k": {
-    "value": 3.32,
+    "value": 3.62,
     "status": "ok",
     "year": "2026-11 / pop 2026",
     "source": "INEGI, DENUE 11/2026 / CONAPO, municipal population projections (pobproy_quinq1.csv, datos.gob.mx)",
     "is_estimated": false,
-    "note": "454 establishments with 101+ people, excluding education, health and public administration (SCIAN 61, 62, 93); a size measure"
+    "note": "495 establishments with 101+ people, excluding education, health and public administration (SCIAN 61, 62, 93); a size measure"
    },
    "science_works_2021_2025": {
     "value": 7418,
@@ -15312,6 +15883,7 @@
    "24020",
    "24048"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": false,
   "metrics": {
@@ -15354,6 +15926,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 113803,
@@ -15554,6 +16134,7 @@
    "24011",
    "24024"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": false,
   "metrics": {
@@ -15596,6 +16177,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 153122,
@@ -15779,6 +16368,9 @@
   "members": [
    "25006"
   ],
+  "successors": [
+   "25019"
+  ],
   "has_capital": true,
   "peer_set": true,
   "metrics": {
@@ -15794,7 +16386,7 @@
     "value": 1063159.2,
     "status": "ok",
     "year": "2021-2025",
-    "source": "CONAPO, municipal population projections (pobproy_quinq1.csv, datos.gob.mx) (sum of member municipalities)",
+    "source": "CONAPO, municipal population projections (pobproy_quinq1.csv, datos.gob.mx) (sum of member municipalities and post-2020 successors)",
     "is_estimated": false,
     "note": null
    },
@@ -15804,7 +16396,7 @@
     "year": "2020",
     "source": "SEDATU/CONAPO/INEGI, Metrópolis de México 2020",
     "is_estimated": false,
-    "note": null
+    "note": "plus Eldorado (25019), created after 2020 from a member; counted in every figure after 2020"
    },
    "gdp_per_capita": {
     "value": null,
@@ -15822,16 +16414,24 @@
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
    },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
+   },
    "population_2025": {
     "value": 1089600,
     "status": "ok",
     "year": "2025",
-    "source": "CONAPO, municipal population projections (pobproy_quinq1.csv, datos.gob.mx) (sum of member municipalities)",
+    "source": "CONAPO, municipal population projections (pobproy_quinq1.csv, datos.gob.mx) (sum of member municipalities and post-2020 successors)",
     "is_estimated": false,
     "note": "mid-year projection"
    },
    "business_locations": {
-    "value": 41132,
+    "value": 42918,
     "status": "ok",
     "year": "2023 (CE 2024)",
     "source": "INEGI, Censos Económicos 2024",
@@ -15839,7 +16439,7 @@
     "note": "economic units (establishments), not firms"
    },
    "business_locations_per_1k": {
-    "value": 38.69,
+    "value": 40.37,
     "status": "ok",
     "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024 / CONAPO, municipal population projections (pobproy_quinq1.csv, datos.gob.mx)",
@@ -15847,7 +16447,7 @@
     "note": "economic units (establishments, not firms) per 1,000 residents"
    },
    "ki_business_locations_per_1k": {
-    "value": 1.127,
+    "value": 1.146,
     "status": "ok",
     "year": "2023 (CE 2024) / pop 2023",
     "source": "INEGI, Censos Económicos 2024, SCIAN 51 + 54 + 334",
@@ -15855,7 +16455,7 @@
     "note": "information, professional/scientific/technical services and computer and electronic manufacturing units per 1,000 residents"
    },
    "vacb_per_worker": {
-    "value": 394383,
+    "value": 390181,
     "status": "ok",
     "year": "2023 (CE 2024)",
     "source": "INEGI, Censos Económicos 2024 (A131A / H001A)",
@@ -15863,7 +16463,7 @@
     "note": "census gross value added per person employed, pesos of 2023; covers the sectors the census covers"
    },
    "vacb_mmxn": {
-    "value": 91265.8,
+    "value": 92457.7,
     "status": "ok",
     "year": "2023 (CE 2024)",
     "source": "INEGI, Censos Económicos 2024 (A131A)",
@@ -15871,12 +16471,12 @@
     "note": "census gross value added, millions of pesos of 2023"
    },
    "large_employer_locations_per_10k": {
-    "value": 2.186,
+    "value": 2.204,
     "status": "ok",
     "year": "2026-11 / pop 2026",
     "source": "INEGI, DENUE 11/2026 / CONAPO, municipal population projections (pobproy_quinq1.csv, datos.gob.mx)",
     "is_estimated": false,
-    "note": "241 establishments with 101+ people, excluding education, health and public administration (SCIAN 61, 62, 93); a size measure"
+    "note": "243 establishments with 101+ people, excluding education, health and public administration (SCIAN 61, 62, 93); a size measure"
    },
    "science_works_2021_2025": {
     "value": 4673,
@@ -16020,6 +16620,7 @@
   "members": [
    "25001"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": true,
   "metrics": {
@@ -16045,7 +16646,7 @@
     "year": "2020",
     "source": "SEDATU/CONAPO/INEGI, Metrópolis de México 2020",
     "is_estimated": false,
-    "note": null
+    "note": "part of Ahome (25001), 6,332 people in 2020, became part of Juan José Ríos (25020) after 2020; outside this metro's figures after 2020"
    },
    "gdp_per_capita": {
     "value": null,
@@ -16062,6 +16663,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 491376,
@@ -16261,6 +16870,7 @@
   "members": [
    "25012"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": true,
   "metrics": {
@@ -16303,6 +16913,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 522565,
@@ -16503,6 +17121,7 @@
    "26025",
    "26029"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": true,
   "metrics": {
@@ -16545,6 +17164,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 213135,
@@ -16728,6 +17355,7 @@
   "members": [
    "26018"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": true,
   "metrics": {
@@ -16770,6 +17398,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 453062,
@@ -16969,6 +17605,7 @@
   "members": [
    "26030"
   ],
+  "successors": [],
   "has_capital": true,
   "peer_set": true,
   "metrics": {
@@ -17011,6 +17648,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 1028894,
@@ -17210,6 +17855,7 @@
   "members": [
    "26043"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": true,
   "metrics": {
@@ -17252,6 +17898,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 291698,
@@ -17452,6 +18106,7 @@
    "26017",
    "26047"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": false,
   "metrics": {
@@ -17494,6 +18149,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 105404,
@@ -17678,6 +18341,7 @@
    "27004",
    "27013"
   ],
+  "successors": [],
   "has_capital": true,
   "peer_set": true,
   "metrics": {
@@ -17720,6 +18384,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 861073,
@@ -17920,6 +18592,7 @@
    "28032",
    "28033"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": true,
   "metrics": {
@@ -17962,6 +18635,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 922758,
@@ -18166,6 +18847,7 @@
    "30123",
    "30133"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": true,
   "metrics": {
@@ -18208,6 +18890,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 959873,
@@ -18407,6 +19097,7 @@
   "members": [
    "28041"
   ],
+  "successors": [],
   "has_capital": true,
   "peer_set": true,
   "metrics": {
@@ -18449,6 +19140,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 366665,
@@ -18648,6 +19347,7 @@
   "members": [
    "28022"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": true,
   "metrics": {
@@ -18690,6 +19390,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 582214,
@@ -18889,6 +19597,7 @@
   "members": [
    "28027"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": true,
   "metrics": {
@@ -18931,6 +19640,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 459021,
@@ -19153,6 +19870,7 @@
    "29056",
    "29060"
   ],
+  "successors": [],
   "has_capital": true,
   "peer_set": true,
   "metrics": {
@@ -19195,6 +19913,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 724989,
@@ -19395,6 +20121,7 @@
    "29013",
    "29016"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": false,
   "metrics": {
@@ -19437,6 +20164,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 116137,
@@ -19638,6 +20373,7 @@
    "30082",
    "30206"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": true,
   "metrics": {
@@ -19680,6 +20416,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 355718,
@@ -19883,6 +20627,7 @@
    "30113",
    "30196"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": true,
   "metrics": {
@@ -19925,6 +20670,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 345541,
@@ -20128,6 +20881,7 @@
    "30120",
    "30199"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": true,
   "metrics": {
@@ -20170,6 +20924,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 315676,
@@ -20366,6 +21128,7 @@
    "30140",
    "30185"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": true,
   "metrics": {
@@ -20408,6 +21171,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 475925,
@@ -20609,6 +21380,7 @@
    "30131",
    "30175"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": true,
   "metrics": {
@@ -20651,6 +21423,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 334451,
@@ -20838,6 +21618,7 @@
    "30105",
    "30193"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": true,
   "metrics": {
@@ -20880,6 +21661,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 913813,
@@ -21088,6 +21877,7 @@
    "30136",
    "30182"
   ],
+  "successors": [],
   "has_capital": true,
   "peer_set": true,
   "metrics": {
@@ -21130,6 +21920,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 826857,
@@ -21331,6 +22129,7 @@
    "30116",
    "30145"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": false,
   "metrics": {
@@ -21373,6 +22172,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 113496,
@@ -21568,6 +22375,7 @@
    "31100",
    "31101"
   ],
+  "successors": [],
   "has_capital": true,
   "peer_set": true,
   "metrics": {
@@ -21610,6 +22418,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 1471596,
@@ -21811,6 +22627,7 @@
    "31099",
    "31102"
   ],
+  "successors": [],
   "has_capital": false,
   "peer_set": false,
   "metrics": {
@@ -21853,6 +22670,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 103648,
@@ -22056,6 +22881,7 @@
    "32056",
    "32057"
   ],
+  "successors": [],
   "has_capital": true,
   "peer_set": true,
   "metrics": {
@@ -22098,6 +22924,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": null,
+    "status": "na",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "ENDUTIH is representative by state, not by metropolis"
    },
    "population_2025": {
     "value": 443396,

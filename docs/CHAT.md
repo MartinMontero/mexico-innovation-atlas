@@ -179,7 +179,7 @@ The panel stays off any public site until every check below passes and the owner
 | Independent audit recorded in `qa/VERIFICATION_REPORT.md` | Done 2026-12-08: two audits of the data bundle (`qa/VERIFICATION_REPORT.md`, `qa/VERIFICATION_REPORT_2.md`), 0 critical findings. They did not audit the Ask Worker itself (report 2, §8); the checker is covered by `check.test.ts` (598 tests) and the live evaluation |
 | Account plan confirmed (Workers Free or Paid) | Not done |
 | Budget counter limits accepted, or counter moved to D1 (see [Limits of the budget counter](#limits-of-the-budget-counter)) | Not done |
-| Corpus rebuilt against the bundle being deployed and `npm run chat:index` run (index matches that corpus) | Done 2026-12-07 (second run: 0 changed) |
+| Corpus rebuilt against the bundle being deployed and `npm run chat:index` run (index matches that corpus) | Done 2026-12-08 (4,837 entries; Vectorize applies the last changes asynchronously, MISSING_WORK E7) |
 | Panel–Worker contract test passes (`web/src/ask.test.ts`) | Passes |
 | `pytest pipeline/verify -q` and `cd web; npm run build` pass | See the latest gate run in `docs/HANDOFF.md` |
 

@@ -156,6 +156,14 @@ func _display_rules() -> void:
 		_check("estimated -> ≈ prefix (%s)" % lang, I18n.format_metric("vacb_mmxn", {"status": "estimated", "value": 1234.0}, lang).begins_with("≈ "))
 	_check("en grouping", I18n.num(1234567.0, "en") == "1,234,567")
 	_check("es-MX grouping and decimal point", I18n.num(1234.5, "es", 1) == "1,234.5")
+	_check("3-decimal REGPAT rates (audit 2 MJ1)", I18n.num(0.025, "en", 3) == "0.025")
+	var cvn := "survey estimate of households with internet; CV 2.0%, 90% interval 72.5-77.3%; a different instrument"
+	_check("ENDUTIH precision note (E5)", I18n.value_note(cvn, "en") == "survey: CV 2.0%, 90% interval 72.5–77.3%", I18n.value_note(cvn, "en"))
+	var sn := "plus Villa de Pozos (24059), created after 2020 from a member; counted in every figure after 2020"
+	_check("successor note (E16)", I18n.value_note(sn, "en") == sn and I18n.value_note(sn, "es").begins_with("más Villa de Pozos"))
+	var ln := "part of Ahome (25001), 6,332 people in 2020, became part of Juan José Ríos (25020) after 2020; outside this metro's figures after 2020"
+	_check("lost-territory note (audit 3 m1)", I18n.value_note(ln, "es").contains("6,332 habitantes en 2020, pasó a Juan José Ríos"), I18n.value_note(ln, "es"))
+	_check("no note for other text", I18n.value_note("no precision here", "en") == "")
 	var layers := {"economy_gdp": {"display": true}, "science": {"display": false, "reason": "r"}, "business_density": {"display": true}, "venture_capital": {"display": true}}
 	var y := I18n.yield_view("science", {"status": "ok", "value": 10.0, "metric": "science_works_2021_2025"}, layers, "en")
 	_check("hidden layer -> yield pending, no number", y["state"] == "pending" and not y["short"].is_valid_float())

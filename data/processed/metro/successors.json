@@ -1,0 +1,155 @@
+{
+ "method": "ITER 2020 localities (coordinates, POBTOT) placed in MG 2024 municipal polygons; parent = 2020 municipality with most of the 2020 population inside; joins the parent's metro when the parent's share is >= 0.5",
+ "sources": [
+  "INEGI, Censo de Población y Vivienda 2020, ITER",
+  "INEGI, Marco Geoestadístico 2024"
+ ],
+ "successors": {
+  "02007": {
+   "parent": "02002",
+   "parent_share_pop_2020": 0.9714,
+   "pop_2020_inside": 20323,
+   "by_2020_municipality": {
+    "02001": {
+     "localities": 83,
+     "pop_2020": 582
+    },
+    "02002": {
+     "localities": 99,
+     "pop_2020": 19741
+    }
+   },
+   "metro_id": "02.2.03",
+   "name": "San Felipe",
+   "other_metros_losing_territory": [
+    "02.2.02"
+   ]
+  },
+  "04013": {
+   "parent": "04001",
+   "parent_share_pop_2020": 1.0,
+   "pop_2020_inside": 16573,
+   "by_2020_municipality": {
+    "04001": {
+     "localities": 28,
+     "pop_2020": 16573
+    }
+   },
+   "metro_id": null,
+   "name": "Dzitbalché",
+   "other_metros_losing_territory": []
+  },
+  "12082": {
+   "parent": "12053",
+   "parent_share_pop_2020": 1.0,
+   "pop_2020_inside": 9942,
+   "by_2020_municipality": {
+    "12053": {
+     "localities": 32,
+     "pop_2020": 9942
+    }
+   },
+   "metro_id": null,
+   "name": "Las Vigas",
+   "other_metros_losing_territory": []
+  },
+  "12083": {
+   "parent": "12012",
+   "parent_share_pop_2020": 1.0,
+   "pop_2020_inside": 11143,
+   "by_2020_municipality": {
+    "12012": {
+     "localities": 41,
+     "pop_2020": 11143
+    }
+   },
+   "metro_id": null,
+   "name": "Ñuu Savi",
+   "other_metros_losing_territory": []
+  },
+  "12084": {
+   "parent": "12041",
+   "parent_share_pop_2020": 1.0,
+   "pop_2020_inside": 7124,
+   "by_2020_municipality": {
+    "12041": {
+     "localities": 16,
+     "pop_2020": 7124
+    }
+   },
+   "metro_id": null,
+   "name": "Santa Cruz del Rincón",
+   "other_metros_losing_territory": []
+  },
+  "12085": {
+   "parent": "12023",
+   "parent_share_pop_2020": 1.0,
+   "pop_2020_inside": 7011,
+   "by_2020_municipality": {
+    "12023": {
+     "localities": 18,
+     "pop_2020": 7011
+    }
+   },
+   "metro_id": null,
+   "name": "San Nicolás",
+   "other_metros_losing_territory": []
+  },
+  "24059": {
+   "parent": "24028",
+   "parent_share_pop_2020": 1.0,
+   "pop_2020_inside": 19318,
+   "by_2020_municipality": {
+    "24028": {
+     "localities": 22,
+     "pop_2020": 19318
+    }
+   },
+   "metro_id": "24.1.01",
+   "name": "Villa de Pozos",
+   "other_metros_losing_territory": []
+  },
+  "25019": {
+   "parent": "25006",
+   "parent_share_pop_2020": 1.0,
+   "pop_2020_inside": 36332,
+   "by_2020_municipality": {
+    "25006": {
+     "localities": 69,
+     "pop_2020": 36332
+    }
+   },
+   "metro_id": "25.2.01",
+   "name": "Eldorado",
+   "other_metros_losing_territory": []
+  },
+  "25020": {
+   "parent": "25011",
+   "parent_share_pop_2020": 0.7741,
+   "pop_2020_inside": 38528,
+   "by_2020_municipality": {
+    "25001": {
+     "localities": 25,
+     "pop_2020": 6332
+    },
+    "25010": {
+     "localities": 5,
+     "pop_2020": 2135
+    },
+    "25011": {
+     "localities": 35,
+     "pop_2020": 29826
+    },
+    "25017": {
+     "localities": 2,
+     "pop_2020": 235
+    }
+   },
+   "metro_id": null,
+   "name": "Juan José Ríos",
+   "other_metros_losing_territory": [
+    "25.2.02"
+   ]
+  }
+ }
+}

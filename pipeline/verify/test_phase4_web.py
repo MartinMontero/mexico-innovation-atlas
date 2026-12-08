@@ -49,7 +49,7 @@ def test_gdp_finding_matches_metrics(findings):
         assert f"{lo['metrics']['gdp_per_capita']['value']:,.0f}" in text
     ratio = hi["metrics"]["gdp_per_capita"]["value"] / lo["metrics"]["gdp_per_capita"]["value"]
     assert f"{ratio:,.1f}" in f["text"]["en"]
-    assert f["year"] == hi["metrics"]["gdp_per_capita"]["year"]
+    assert f["year"] == hi["metrics"]["gdp_per_capita"]["year"].split(" / pop ")[0]
 
 
 def test_gdp_finding_discloses_mining_where_it_dominates(findings):

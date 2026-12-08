@@ -35,7 +35,7 @@
    "gdp_per_capita": {
     "value": 215390,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -47,6 +47,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": 82.4,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 1.5%, 90% interval 80.3-84.4%; a different instrument from the 2020 census share"
    },
    "business_locations": {
     "value": 64549,
@@ -211,7 +219,7 @@
    "research_chairs_per_100k": {
     "value": 28.32,
     "status": "ok",
-    "year": "2026",
+    "year": "2026 / pop 2026",
     "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
     "is_estimated": false,
     "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
@@ -270,7 +278,7 @@
    "gdp_per_capita": {
     "value": 233937,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -282,6 +290,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": 81.6,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 1.3%, 90% interval 79.8-83.3%; a different instrument from the 2020 census share"
    },
    "business_locations": {
     "value": 120980,
@@ -446,7 +462,7 @@
    "research_chairs_per_100k": {
     "value": 40.15,
     "status": "ok",
-    "year": "2026",
+    "year": "2026 / pop 2026",
     "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
     "is_estimated": false,
     "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
@@ -505,7 +521,7 @@
    "gdp_per_capita": {
     "value": 211178,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -517,6 +533,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": 80.4,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 1.6%, 90% interval 78.3-82.5%; a different instrument from the 2020 census share"
    },
    "business_locations": {
     "value": 36145,
@@ -681,7 +705,7 @@
    "research_chairs_per_100k": {
     "value": 40.58,
     "status": "ok",
-    "year": "2026",
+    "year": "2026 / pop 2026",
     "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
     "is_estimated": false,
     "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
@@ -740,7 +764,7 @@
    "gdp_per_capita": {
     "value": 497197,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -752,6 +776,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": 71.5,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 1.9%, 90% interval 69.2-73.8%; a different instrument from the 2020 census share"
    },
    "business_locations": {
     "value": 41385,
@@ -916,7 +948,7 @@
    "research_chairs_per_100k": {
     "value": 37.73,
     "status": "ok",
-    "year": "2026",
+    "year": "2026 / pop 2026",
     "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
     "is_estimated": false,
     "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
@@ -975,7 +1007,7 @@
    "gdp_per_capita": {
     "value": 275600,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -987,6 +1019,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": 83.1,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 1.2%, 90% interval 81.5-84.7%; a different instrument from the 2020 census share"
    },
    "business_locations": {
     "value": 109235,
@@ -1151,7 +1191,7 @@
    "research_chairs_per_100k": {
     "value": 26.48,
     "status": "ok",
-    "year": "2026",
+    "year": "2026 / pop 2026",
     "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
     "is_estimated": false,
     "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
@@ -1210,7 +1250,7 @@
    "gdp_per_capita": {
     "value": 207048,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -1222,6 +1262,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": 77.1,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 2.5%, 90% interval 73.9-80.3%; a different instrument from the 2020 census share"
    },
    "business_locations": {
     "value": 36776,
@@ -1386,7 +1434,7 @@
    "research_chairs_per_100k": {
     "value": 51.97,
     "status": "ok",
-    "year": "2026",
+    "year": "2026 / pop 2026",
     "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
     "is_estimated": false,
     "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
@@ -1445,7 +1493,7 @@
    "gdp_per_capita": {
     "value": 64278,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -1457,6 +1505,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": 50.7,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 4.2%, 90% interval 47.2-54.2%; a different instrument from the 2020 census share"
    },
    "business_locations": {
     "value": 208717,
@@ -1621,7 +1677,7 @@
    "research_chairs_per_100k": {
     "value": 12.55,
     "status": "ok",
-    "year": "2026",
+    "year": "2026 / pop 2026",
     "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
     "is_estimated": false,
     "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
@@ -1680,7 +1736,7 @@
    "gdp_per_capita": {
     "value": 234278,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -1692,6 +1748,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": 77.6,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 1.5%, 90% interval 75.7-79.5%; a different instrument from the 2020 census share"
    },
    "business_locations": {
     "value": 122407,
@@ -1856,7 +1920,7 @@
    "research_chairs_per_100k": {
     "value": 27.55,
     "status": "ok",
-    "year": "2026",
+    "year": "2026 / pop 2026",
     "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
     "is_estimated": false,
     "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
@@ -1915,7 +1979,7 @@
    "gdp_per_capita": {
     "value": 423655,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -1927,6 +1991,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": 84.4,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 1.1%, 90% interval 82.9-85.9%; a different instrument from the 2020 census share"
    },
    "business_locations": {
     "value": 425005,
@@ -2091,7 +2163,7 @@
    "research_chairs_per_100k": {
     "value": 125.44,
     "status": "ok",
-    "year": "2026",
+    "year": "2026 / pop 2026",
     "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
     "is_estimated": false,
     "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
@@ -2150,7 +2222,7 @@
    "gdp_per_capita": {
     "value": 170890,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -2162,6 +2234,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": 63.9,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 2.4%, 90% interval 61.4-66.3%; a different instrument from the 2020 census share"
    },
    "business_locations": {
     "value": 64760,
@@ -2326,7 +2406,7 @@
    "research_chairs_per_100k": {
     "value": 22.63,
     "status": "ok",
-    "year": "2026",
+    "year": "2026 / pop 2026",
     "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
     "is_estimated": false,
     "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
@@ -2385,7 +2465,7 @@
    "gdp_per_capita": {
     "value": 181520,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -2397,6 +2477,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": 75.3,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 1.7%, 90% interval 73.2-77.4%; a different instrument from the 2020 census share"
    },
    "business_locations": {
     "value": 270040,
@@ -2561,7 +2649,7 @@
    "research_chairs_per_100k": {
     "value": 22.85,
     "status": "ok",
-    "year": "2026",
+    "year": "2026 / pop 2026",
     "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
     "is_estimated": false,
     "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
@@ -2620,7 +2708,7 @@
    "gdp_per_capita": {
     "value": 87659,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -2632,6 +2720,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": 58.9,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 3.5%, 90% interval 55.5-62.3%; a different instrument from the 2020 census share"
    },
    "business_locations": {
     "value": 167069,
@@ -2796,7 +2892,7 @@
    "research_chairs_per_100k": {
     "value": 12.76,
     "status": "ok",
-    "year": "2026",
+    "year": "2026 / pop 2026",
     "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
     "is_estimated": false,
     "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
@@ -2855,7 +2951,7 @@
    "gdp_per_capita": {
     "value": 139917,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -2867,6 +2963,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": 70.2,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 2.4%, 90% interval 67.5-72.9%; a different instrument from the 2020 census share"
    },
    "business_locations": {
     "value": 142566,
@@ -3031,7 +3135,7 @@
    "research_chairs_per_100k": {
     "value": 27.95,
     "status": "ok",
-    "year": "2026",
+    "year": "2026 / pop 2026",
     "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
     "is_estimated": false,
     "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
@@ -3090,7 +3194,7 @@
    "gdp_per_capita": {
     "value": 212318,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -3102,6 +3206,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": 80.9,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 1.5%, 90% interval 79.0-82.8%; a different instrument from the 2020 census share"
    },
    "business_locations": {
     "value": 365421,
@@ -3266,7 +3378,7 @@
    "research_chairs_per_100k": {
     "value": 34.56,
     "status": "ok",
-    "year": "2026",
+    "year": "2026 / pop 2026",
     "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
     "is_estimated": false,
     "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
@@ -3325,7 +3437,7 @@
    "gdp_per_capita": {
     "value": 132388,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -3337,6 +3449,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": 76.7,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 1.9%, 90% interval 74.3-79.1%; a different instrument from the 2020 census share"
    },
    "business_locations": {
     "value": 749365,
@@ -3501,7 +3621,7 @@
    "research_chairs_per_100k": {
     "value": 16.59,
     "status": "ok",
-    "year": "2026",
+    "year": "2026 / pop 2026",
     "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
     "is_estimated": false,
     "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
@@ -3560,7 +3680,7 @@
    "gdp_per_capita": {
     "value": 137146,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -3572,6 +3692,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": 67.7,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 2.3%, 90% interval 65.1-70.3%; a different instrument from the 2020 census share"
    },
    "business_locations": {
     "value": 260631,
@@ -3736,7 +3864,7 @@
    "research_chairs_per_100k": {
     "value": 25.88,
     "status": "ok",
-    "year": "2026",
+    "year": "2026 / pop 2026",
     "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
     "is_estimated": false,
     "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
@@ -3795,7 +3923,7 @@
    "gdp_per_capita": {
     "value": 132373,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -3807,6 +3935,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": 74.4,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 1.7%, 90% interval 72.3-76.5%; a different instrument from the 2020 census share"
    },
    "business_locations": {
     "value": 101601,
@@ -3971,7 +4107,7 @@
    "research_chairs_per_100k": {
     "value": 70.42,
     "status": "ok",
-    "year": "2026",
+    "year": "2026 / pop 2026",
     "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
     "is_estimated": false,
     "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
@@ -4030,7 +4166,7 @@
    "gdp_per_capita": {
     "value": 120906,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -4042,6 +4178,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": 66.9,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 2.7%, 90% interval 63.9-69.9%; a different instrument from the 2020 census share"
    },
    "business_locations": {
     "value": 64937,
@@ -4206,7 +4350,7 @@
    "research_chairs_per_100k": {
     "value": 22.19,
     "status": "ok",
-    "year": "2026",
+    "year": "2026 / pop 2026",
     "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
     "is_estimated": false,
     "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
@@ -4265,7 +4409,7 @@
    "gdp_per_capita": {
     "value": 327797,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -4277,6 +4421,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": 83.7,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 1.3%, 90% interval 81.8-85.5%; a different instrument from the 2020 census share"
    },
    "business_locations": {
     "value": 181791,
@@ -4441,7 +4593,7 @@
    "research_chairs_per_100k": {
     "value": 32.35,
     "status": "ok",
-    "year": "2026",
+    "year": "2026 / pop 2026",
     "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
     "is_estimated": false,
     "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
@@ -4500,7 +4652,7 @@
    "gdp_per_capita": {
     "value": 108989,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -4512,6 +4664,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": 55.5,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 3.0%, 90% interval 52.8-58.3%; a different instrument from the 2020 census share"
    },
    "business_locations": {
     "value": 252176,
@@ -4676,7 +4836,7 @@
    "research_chairs_per_100k": {
     "value": 15.95,
     "status": "ok",
-    "year": "2026",
+    "year": "2026 / pop 2026",
     "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
     "is_estimated": false,
     "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
@@ -4735,7 +4895,7 @@
    "gdp_per_capita": {
     "value": 127246,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -4747,6 +4907,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": 61.8,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 2.9%, 90% interval 58.9-64.7%; a different instrument from the 2020 census share"
    },
    "business_locations": {
     "value": 368108,
@@ -4911,7 +5079,7 @@
    "research_chairs_per_100k": {
     "value": 27.28,
     "status": "ok",
-    "year": "2026",
+    "year": "2026 / pop 2026",
     "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
     "is_estimated": false,
     "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
@@ -4970,7 +5138,7 @@
    "gdp_per_capita": {
     "value": 239565,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -4982,6 +5150,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": 79.5,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 2.0%, 90% interval 77.0-82.1%; a different instrument from the 2020 census share"
    },
    "business_locations": {
     "value": 97696,
@@ -5146,7 +5322,7 @@
    "research_chairs_per_100k": {
     "value": 47.91,
     "status": "ok",
-    "year": "2026",
+    "year": "2026 / pop 2026",
     "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
     "is_estimated": false,
     "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
@@ -5205,7 +5381,7 @@
    "gdp_per_capita": {
     "value": 187194,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -5217,6 +5393,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": 82.3,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 1.4%, 90% interval 80.4-84.2%; a different instrument from the 2020 census share"
    },
    "business_locations": {
     "value": 58722,
@@ -5381,7 +5565,7 @@
    "research_chairs_per_100k": {
     "value": 13.64,
     "status": "ok",
-    "year": "2026",
+    "year": "2026 / pop 2026",
     "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
     "is_estimated": false,
     "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
@@ -5440,7 +5624,7 @@
    "gdp_per_capita": {
     "value": 195921,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -5452,6 +5636,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": 65.5,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 2.7%, 90% interval 62.6-68.4%; a different instrument from the 2020 census share"
    },
    "business_locations": {
     "value": 113597,
@@ -5616,7 +5808,7 @@
    "research_chairs_per_100k": {
     "value": 36.3,
     "status": "ok",
-    "year": "2026",
+    "year": "2026 / pop 2026",
     "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
     "is_estimated": false,
     "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
@@ -5675,7 +5867,7 @@
    "gdp_per_capita": {
     "value": 163292,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -5687,6 +5879,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": 78.9,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 1.7%, 90% interval 76.7-81.1%; a different instrument from the 2020 census share"
    },
    "business_locations": {
     "value": 122935,
@@ -5851,7 +6051,7 @@
    "research_chairs_per_100k": {
     "value": 35.44,
     "status": "ok",
-    "year": "2026",
+    "year": "2026 / pop 2026",
     "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
     "is_estimated": false,
     "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
@@ -5910,7 +6110,7 @@
    "gdp_per_capita": {
     "value": 265976,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -5922,6 +6122,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": 84.4,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 1.1%, 90% interval 82.8-85.9%; a different instrument from the 2020 census share"
    },
    "business_locations": {
     "value": 110691,
@@ -6086,7 +6294,7 @@
    "research_chairs_per_100k": {
     "value": 41.85,
     "status": "ok",
-    "year": "2026",
+    "year": "2026 / pop 2026",
     "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
     "is_estimated": false,
     "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
@@ -6145,7 +6353,7 @@
    "gdp_per_capita": {
     "value": 245874,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -6157,6 +6365,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": 71.7,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 2.2%, 90% interval 69.2-74.3%; a different instrument from the 2020 census share"
    },
    "business_locations": {
     "value": 83884,
@@ -6321,7 +6537,7 @@
    "research_chairs_per_100k": {
     "value": 24.35,
     "status": "ok",
-    "year": "2026",
+    "year": "2026 / pop 2026",
     "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
     "is_estimated": false,
     "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
@@ -6380,7 +6596,7 @@
    "gdp_per_capita": {
     "value": 207126,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -6392,6 +6608,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": 74.9,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 2.0%, 90% interval 72.5-77.3%; a different instrument from the 2020 census share"
    },
    "business_locations": {
     "value": 129404,
@@ -6556,7 +6780,7 @@
    "research_chairs_per_100k": {
     "value": 18.88,
     "status": "ok",
-    "year": "2026",
+    "year": "2026 / pop 2026",
     "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
     "is_estimated": false,
     "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
@@ -6615,7 +6839,7 @@
    "gdp_per_capita": {
     "value": 105873,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -6627,6 +6851,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": 61.5,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 2.4%, 90% interval 59.0-63.9%; a different instrument from the 2020 census share"
    },
    "business_locations": {
     "value": 87264,
@@ -6791,7 +7023,7 @@
    "research_chairs_per_100k": {
     "value": 23.83,
     "status": "ok",
-    "year": "2026",
+    "year": "2026 / pop 2026",
     "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
     "is_estimated": false,
     "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
@@ -6850,7 +7082,7 @@
    "gdp_per_capita": {
     "value": 135742,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -6862,6 +7094,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": 64.0,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 2.9%, 90% interval 60.9-67.1%; a different instrument from the 2020 census share"
    },
    "business_locations": {
     "value": 314344,
@@ -7026,7 +7266,7 @@
    "research_chairs_per_100k": {
     "value": 23.29,
     "status": "ok",
-    "year": "2026",
+    "year": "2026 / pop 2026",
     "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
     "is_estimated": false,
     "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
@@ -7085,7 +7325,7 @@
    "gdp_per_capita": {
     "value": 163063,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -7097,6 +7337,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": 73.9,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 2.3%, 90% interval 71.0-76.7%; a different instrument from the 2020 census share"
    },
    "business_locations": {
     "value": 130438,
@@ -7261,7 +7509,7 @@
    "research_chairs_per_100k": {
     "value": 43.74,
     "status": "ok",
-    "year": "2026",
+    "year": "2026 / pop 2026",
     "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
     "is_estimated": false,
     "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"
@@ -7320,7 +7568,7 @@
    "gdp_per_capita": {
     "value": 141597,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -7332,6 +7580,14 @@
     "source": "INEGI, Censo de Población y Vivienda 2020 (ITER) (VPH_INTER / TVIVPARHAB)",
     "is_estimated": false,
     "note": "share of inhabited private dwellings with internet access; digital access, not AI"
+   },
+   "household_internet_pct_2024": {
+    "value": 78.2,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 1.6%, 90% interval 76.1-80.3%; a different instrument from the 2020 census share"
    },
    "business_locations": {
     "value": 65541,
@@ -7496,7 +7752,7 @@
    "research_chairs_per_100k": {
     "value": 42.27,
     "status": "ok",
-    "year": "2026",
+    "year": "2026 / pop 2026",
     "source": "SECIHTI, Sistema Nacional de Investigadoras e Investigadores (SNII), padrón 2026 (first semester)",
     "is_estimated": false,
     "note": "SNII members (all levels: candidates, levels I-III and emeritus) by the state of their accrediting institution, register of the first semester of 2026; members with no institution are not placed; per 100k, CONAPO population 2026"

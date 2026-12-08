@@ -81,14 +81,16 @@ Nothing is ever substituted. Workers append entries automatically through `pipel
   carry a stray "26043 Nogales" row. `pipeline.builders.metro_crosswalk` handles both (the independent audit matched
   all 92 memberships, and the publication's own CSVs are now registered for checks).
 
-- **2026-12-08 · Municipalities created after 2020 (audit 2, m4)**: MG 2024 has nine municipalities that the 2020
-  census (ITER) and *Metrópolis de México 2020* do not: 02007 San Felipe, 04013 Dzitbalché, 12082 Las Vigas,
-  12083 Ñuu Savi, 12084 Santa Cruz del Rincón, 12085 San Nicolás, 24059 Villa de Pozos, 25019 Eldorado and
-  25020 Juan José Ríos. Metro sums use the 2020 member lists, so a metro whose 2020 member later lost territory to
-  one of these misses that part. CONAPO's municipal file lists the first six separately (San Felipe: 20,689 people
-  in 2025, outside the Mexicali sum) and does not list the last three (still counted in their parents). The parent
-  of each new municipality is not yet taken from an official change register in the pipeline, so nothing is
-  reassigned; San Felipe is 1.9% of Mexicali's (02.2.03) 2025 sum (1,092,460). Open as MISSING_WORK E16.
+- **2026-12-08 · Municipalities created after 2020 (audit 2, m4), resolved**: MG 2024 has nine municipalities that the 2020
+  census and *Metrópolis de México 2020* do not. `pipeline.builders.mx_boundaries` takes each one's parent from the
+  ITER 2020 localities inside its 2024 polygon (`data/processed/metro/successors.json`). 02007 San Felipe (97% from
+  Mexicali), 24059 Villa de Pozos and 25019 Eldorado join their parent's metro for every figure after 2020; 25020
+  Juan José Ríos (77% Guasave) and five others stay outside any metro. Ensenada (582 people in 2020) and Los Mochis
+  (6,332) lost territory to a successor outside them; their records say so. CONAPO lists 02007 and the four Guerrero
+  and Campeche successors separately; it still counts 24059, 25019 and 25020 in their parents. Audit 3 re-derived it.
+
+- **2026-12-08 · Atitalaquia (13.3.03) has no national hex** (audit 3 m4): no 10 km hex centre falls in its two
+  municipalities; it shows in the Centre 5 km inset. Open as MISSING_WORK E17.
 
 ## Notes on sources that work
 

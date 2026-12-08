@@ -23,7 +23,7 @@
    "gdp_per_capita": {
     "value": 215390,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -78,7 +78,7 @@
    "gdp_per_capita": {
     "value": 233937,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -133,7 +133,7 @@
    "gdp_per_capita": {
     "value": 211178,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -188,7 +188,7 @@
    "gdp_per_capita": {
     "value": 497197,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -243,7 +243,7 @@
    "gdp_per_capita": {
     "value": 275600,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -298,7 +298,7 @@
    "gdp_per_capita": {
     "value": 207048,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -353,7 +353,7 @@
    "gdp_per_capita": {
     "value": 64278,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -408,7 +408,7 @@
    "gdp_per_capita": {
     "value": 234278,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -463,7 +463,7 @@
    "gdp_per_capita": {
     "value": 423655,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -518,7 +518,7 @@
    "gdp_per_capita": {
     "value": 170890,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -573,7 +573,7 @@
    "gdp_per_capita": {
     "value": 181520,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -628,7 +628,7 @@
    "gdp_per_capita": {
     "value": 87659,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -683,7 +683,7 @@
    "gdp_per_capita": {
     "value": 139917,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -738,7 +738,7 @@
    "gdp_per_capita": {
     "value": 212318,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -793,7 +793,7 @@
    "gdp_per_capita": {
     "value": 132388,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -848,7 +848,7 @@
    "gdp_per_capita": {
     "value": 137146,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -903,7 +903,7 @@
    "gdp_per_capita": {
     "value": 132373,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -958,7 +958,7 @@
    "gdp_per_capita": {
     "value": 120906,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -1013,7 +1013,7 @@
    "gdp_per_capita": {
     "value": 327797,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -1068,7 +1068,7 @@
    "gdp_per_capita": {
     "value": 108989,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -1123,7 +1123,7 @@
    "gdp_per_capita": {
     "value": 127246,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -1178,7 +1178,7 @@
    "gdp_per_capita": {
     "value": 239565,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -1233,7 +1233,7 @@
    "gdp_per_capita": {
     "value": 187194,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -1288,7 +1288,7 @@
    "gdp_per_capita": {
     "value": 195921,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -1343,7 +1343,7 @@
    "gdp_per_capita": {
     "value": 163292,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -1398,7 +1398,7 @@
    "gdp_per_capita": {
     "value": 265976,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -1453,7 +1453,7 @@
    "gdp_per_capita": {
     "value": 245874,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -1508,7 +1508,7 @@
    "gdp_per_capita": {
     "value": 207126,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -1563,7 +1563,7 @@
    "gdp_per_capita": {
     "value": 105873,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -1618,7 +1618,7 @@
    "gdp_per_capita": {
     "value": 135742,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -1673,7 +1673,7 @@
    "gdp_per_capita": {
     "value": 163063,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"
@@ -1728,7 +1728,7 @@
    "gdp_per_capita": {
     "value": 141597,
     "status": "ok",
-    "year": "2024",
+    "year": "2024 / pop 2024",
     "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
     "is_estimated": false,
     "note": "constant 2018 pesos per person, same-year population (F12)"

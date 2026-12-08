@@ -17,7 +17,8 @@ const METRIC_LAYER := {
 	"patents_per_100k": "patents_ip", "pct_patents_per_100k": "intl_patents", "epo_patents_per_100k": "intl_patents",
 	"federal_reach": "federal_reach", "tech_funding_per_capita": "tech_funding",
 	"stem_share_pct": "stem_workforce", "gdp_per_capita": "economy_gdp", "business_locations_per_1k": "business_density",
-	"household_internet_pct": "digital_access", "vc_per_capita": "venture_capital",
+	"household_internet_pct": "digital_access", "household_internet_pct_2024": "digital_access",
+	"vc_per_capita": "venture_capital",
 }
 
 
@@ -92,6 +93,10 @@ static func _metric_row(box: VBoxContainer, k: String, m: Variant, lang: String)
 			box.add_child(foot)
 		if status in ["blocked", "na"] and m.get("note") != null:
 			box.add_child(_label(str(m["note"]), 11, MUTED))
+		elif m.get("note") != null:
+			var vn := I18n.value_note(str(m["note"]), lang)
+			if vn != "":
+				box.add_child(_label(vn, 11, MUTED))
 
 
 ## Disclosures from the science re-audits (Inspector.tsx ScienceNotes): government research
@@ -376,7 +381,7 @@ static func build(box: VBoxContainer, main: Node, sel: Dictionary) -> void:
 		var pr0: String = e.get("pruids", [""])[0]
 		box.add_child(_label(I18n.t("er", lang) + " · " + I18n.province_name(main.pr_by_id.get(pr0), lang), 12, MUTED))
 		_section(box, I18n.t("economy", lang))
-		for k in ["population", "gdp_per_capita", "vacb_per_worker", "household_internet_pct"]:
+		for k in ["population", "gdp_per_capita", "vacb_per_worker", "household_internet_pct", "household_internet_pct_2024"]:
 			_metric_row(box, k, e["metrics"].get(k), lang)
 		_section(box, I18n.t("business", lang))
 		for k in ["business_locations_per_1k", "ki_business_locations_per_1k", "large_employer_locations_per_10k"]:

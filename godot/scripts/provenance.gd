@@ -16,6 +16,7 @@ const KEYWORDS := {
 	"DENUE": "DENUE",
 	"SNII": "SNII",
 	"IMPI": "IMPI",
+	"ENDUTIH": "ENDUTIH",
 	"REGPAT": "OECD STI Micro-data Lab",  # oecd_files records the publisher; the metric source names the database
 }
 

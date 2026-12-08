@@ -87,6 +87,41 @@ def load_layer(name, key):
     return [f["properties"][key] for f in feats], geoms, feats
 
 
+_FULL_MUN = None
+
+
+def full_municipalities():
+    """Unsimplified MG 2024 municipal polygons (MG projection) and a Mexico Albers -> MG transformer.
+
+    Municipality labels come from these, not from the 100 m simplified layer: the first audit (m11) found 29
+    hexes labelled with a neighbouring municipality from the simplified polygons."""
+    global _FULL_MUN
+    if _FULL_MUN is None:
+        import zipfile
+
+        from pyproj import CRS as ProjCRS
+
+        from pipeline.builders import mx_boundaries as mb
+
+        muns, prj = mb.read_layer(zipfile.ZipFile(mb.MG), "00mun")
+        ids, geoms = [], []
+        for props, g in muns:
+            ids.append(props["CVEGEO"])
+            geoms.append(mb.clean(shape(g))[0])
+        _FULL_MUN = (ids, geoms, Transformer.from_crs(MEXICO_ALBERS, ProjCRS.from_wkt(prj), always_xy=True))
+    return _FULL_MUN
+
+
+def metro_of_municipality():
+    """{municipality key: metro_id} over published members and successors (metro.geojson)."""
+    out = {}
+    for f in json.load(open(os.path.join(PROC, "boundaries", "metro.geojson"), encoding="utf-8"))["features"]:
+        p = f["properties"]
+        for c in p["members"] + p.get("successors", []):
+            out[c] = p["metro_id"]
+    return out
+
+
 def lattice(bounds, d):
     s = d / math.sqrt(3)
     minx, miny, maxx, maxy = bounds
@@ -247,18 +282,28 @@ def build_grid(d, clip=None, label="national"):
         shapely.prepare(clip)
         keep &= shapely.contains_xy(clip, x, y)
     q, r, x, y, pr = q[keep], r[keep], x[keep], y[keep], pr[keep]
-    cd_ids, cd_geoms, _ = load_layer("mun", "mun_id")
-    cma_ids, cma_geoms, _ = load_layer("metro", "metro_id")
+    cd_ids, cd_geoms, to_mg = full_municipalities()
+    mx, my = (np.asarray(v) for v in to_mg.transform(x, y))
+    cd = label_points(mx, my, cd_ids, cd_geoms)
+    # A centre inside an unsimplified municipality takes that municipality's state; the simplified state
+    # layer only decides which hexes are land and labels centres that fall in no municipality.
+    moved = 0
+    for i in np.nonzero(cd != None)[0]:  # noqa: E711
+        if pr[i] != cd[i][:2]:
+            pr[i] = cd[i][:2]
+            moved += 1
+    if moved:
+        print(f"  {label}: took the state of the unsimplified municipality for {moved} border hexes")
     er = pr.copy()  # the scored peer set is the state itself
-    cd = label_points(x, y, cd_ids, cd_geoms)
-    cma = label_points(x, y, cma_ids, cma_geoms)  # None is valid: outside every metropolis
-    n_cd = fill_nearest(x, y, cd, cd_ids, cd_geoms)
+    n_cd = fill_nearest(mx, my, cd, cd_ids, cd_geoms)
     if n_cd:
         print(f"  {label}: filled {n_cd} municipality labels from the nearest polygon (<= 10 km)")
-    # State and municipal layers were simplified independently: a municipality must nest in the hex's state.
-    f_cd = fix_province(x, y, pr, cd, cd_ids, cd_geoms)
+    # The state layer is simplified: a municipality must nest in the hex's state.
+    f_cd = fix_province(mx, my, pr, cd, cd_ids, cd_geoms)
     if f_cd:
         print(f"  {label}: re-assigned {f_cd} municipality labels to their own state")
+    m_of = metro_of_municipality()
+    cma = [m_of.get(c) for c in cd]  # None is valid: outside every metropolis
     lc, biome = terrain(x, y, d)
     hexes = [{"q": int(q[i]), "r": int(r[i]), "x": round(float(x[i]), 1), "y": round(float(y[i]), 1),
               "pr": pr[i], "er": er[i], "cd": cd[i], "cma": cma[i], "lc": lc[i], "biome": biome[i]}

@@ -41,7 +41,7 @@ def build():
     # 1. GDP per person by state (constant 2018 pesos, same-year population).
     st = sorted([r for r in er if ok(r, "gdp_per_capita")], key=lambda r: -val(r, "gdp_per_capita"))
     hi, lo = st[0], st[-1]
-    year = hi["metrics"]["gdp_per_capita"]["year"]
+    year = hi["metrics"]["gdp_per_capita"]["year"].split(" / pop ")[0]  # GDP year; the population is the same year
     # Audit m2: PIBE's latest year is preliminary and ranks differently; say the year used is the revised one.
     year_es = year_en = year
     if "revised" in (hi["metrics"]["gdp_mmxn"].get("year") or ""):

@@ -1,0 +1,18 @@
+percentage block rows: 33  national: [73.605, 0.335, 0.454, 73.055, 74.156]
+MG 2024 vs ENDUTIH names that differ textually: none
+ENDUTIH names missing from block: none
+states checked: 32  mismatches: none
+estimates within 0.002 of a rounding half: none
+interval = est +/- 1.645 SE for all: True
+pr.json carries the metric: 0 of 32
+CV range 1.06-4.19; value range 50.7-84.4
+   05 Coahuila de Zaragoza 83.1 survey estimate of households with internet; CV 1.2%, 90% interval 81.5-84.7%; a different instrument from the 2020 census share
+   15 México 76.7 survey estimate of households with internet; CV 1.9%, 90% interval 74.3-79.1%; a different instrument from the 2020 census share
+   16 Michoacán de Ocampo 67.7 survey estimate of households with internet; CV 2.3%, 90% interval 65.1-70.3%; a different instrument from the 2020 census share
+   30 Veracruz de Ignacio de la Llave 64.0 survey estimate of households with internet; CV 2.9%, 90% interval 60.9-67.1%; a different instrument from the 2020 census share
+   09 Ciudad de México 84.4 survey estimate of households with internet; CV 1.1%, 90% interval 82.9-85.9%; a different instrument from the 2020 census share
+   24 San Luis Potosí 65.5 survey estimate of households with internet; CV 2.7%, 90% interval 62.6-68.4%; a different instrument from the 2020 census share
+metros: 92  distinct (status, value, note): {('na', None, 'ENDUTIH is representative by state, not by metropolis')}
+2024_h2ed110.xlsx {"sha256_file": "5c68752bcb5e5584596d0ecd42d368e55a0ec2be0b41c7660d3154ac704a7122", "bytes": 120548, "entries": [{"source_url": "https://www.inegi.org.mx/contenidos/programas/endutih/2024/tabulados/2024_h2ed110.xlsx", "sha256": "5c68752bcb5e5584596d0ecd42d368e55a0ec2be0b41c7660d3154ac704a7122", "bytes": 120548, "data_year": "2024", "fetched_at": "2026-12-08T08:11:38+00:00", "is_estimated": false, "table_id": "ENDUTIH 2024, hogares con TIC por entidad federativa (tabulado h2ed110)", "http_status": 200}], "sha_match": true, "bytes_match": true}
+2024_h2ed220.xlsx {"sha256_file": "e9489b9b934cc7c96825c20cbdfe16515a126c2a0f08e9dd723a1a79e83bac4d", "bytes": 109147, "entries": [{"source_url": "https://www.inegi.org.mx/contenidos/programas/endutih/2024/tabulados/2024_h2ed220.xlsx", "sha256": "e9489b9b934cc7c96825c20cbdfe16515a126c2a0f08e9dd723a1a79e83bac4d", "bytes": 109147, "data_year": "2024", "fetched_at": "2026-12-08T08:11:39+00:00", "is_estimated": false, "table_id": "ENDUTIH 2024, hogares con internet por tipo de conexión y entidad federativa (tabulado h2ed220)", "http_status": 200}], "sha_match": true, "bytes_match": true}
+digital_access layer: {"display": true, "conditions": [], "caveats": ["share of inhabited private dwellings with internet, 2020 Census (ITER)", "states also show ENDUTIH 2024, a survey estimate with its precision (CV and 90% interval in each value); a different instrument, so the change from 2020 is not a measured trend; metros have no 2024 value (the survey is representative by state)", "digital access, not AI", "independently audited: re-derived from the raw files (qa/VERIFICATION_REPORT_2.md (2026-12-08))"], "audit": "qa/VERIFICATION_REPORT_2.md (2026-12-08)"}

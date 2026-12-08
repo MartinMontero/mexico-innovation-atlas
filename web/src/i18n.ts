@@ -158,6 +158,21 @@ export function layerReason(id: string, reason: string | undefined, lang: Lang):
 export function valueNote(note: string | null | undefined, lang: Lang): string | null {
   const one = /^one agreement is (\d+)% of this total/.exec(note ?? "");
   if (one) return lang === "es" ? `un solo convenio representa ${one[1]} % de este total` : `one agreement is ${one[1]}% of this total`;
+  // A municipality created after 2020 from a member (MISSING_WORK E16).
+  const succ = /^plus (.+), created after 2020 from a member; counted in every figure after 2020$/.exec(note ?? "");
+  if (succ) return lang === "es"
+    ? `más ${succ[1]}, creado después de 2020 a partir de un municipio miembro; se cuenta en toda cifra posterior a 2020`
+    : `plus ${succ[1]}, created after 2020 from a member; counted in every figure after 2020`;
+  const lost = /^part of (.+) after 2020; outside this metro's figures after 2020$/.exec(note ?? "");
+  if (lost) return lang === "es"
+    ? `parte de ${(lost[1] ?? "").replace(/ people in 2020, became part of /g, " habitantes en 2020, pasó a ")} después de 2020; fuera de las cifras posteriores a 2020 de esta metrópoli`
+    : `part of ${lost[1]} after 2020; outside this metro's figures after 2020`;
+  // Survey precision (ENDUTIH): coefficient of variation and 90% confidence interval as published by INEGI.
+  const cv = /CV ([\d.]+)%, 90% interval ([\d.]+)-([\d.]+)%/.exec(note ?? "");
+  if (cv) {
+    const [a, b, c] = [1, 2, 3].map((i) => num(Number(cv[i]), lang, 1));
+    return lang === "es" ? `encuesta: CV ${a} %, intervalo al 90 %: ${b}–${c} %` : `survey: CV ${a}%, 90% interval ${b}–${c}%`;
+  }
   return null;
 }
 
@@ -184,6 +199,7 @@ export const METRIC_LABELS: Dict = {
   ai_works_2021_2025: { es: "Trabajos de investigación en IA (2021–25)", en: "AI research works (2021–25)" },
   ai_works_share_pct: { es: "Investigación en IA (% de los trabajos)", en: "AI research (% of works)" },
   household_internet_pct: { es: "Viviendas con internet (%)", en: "Homes with internet (%)" },
+  household_internet_pct_2024: { es: "Hogares con internet, encuesta 2024 (%)", en: "Households with internet, 2024 survey (%)" },
   // Audit M4: an annual mean of applications; the period is shown with each value, so the label carries no years.
   patents_per_100k: { es: "Solicitudes de patente por 100 mil hab. al año (media anual)", en: "Patent applications per 100k per year (annual mean)" },
   pct_patents_per_100k: { es: "Solicitudes PCT por 100 mil hab. al año (media anual)", en: "PCT applications per 100k per year (annual mean)" },
@@ -246,7 +262,7 @@ export function decimalsFor(metric: string): number {
   if (metric === "business_locations_per_1k" || metric === "gerd_pct_gdp" || metric === "science_top10_share_pct") return 1;
   if (metric === "vc_per_capita" || metric === "ai_works_share_pct") return 2;
   if (["stem_share_pct", "business_opening_rate", "large_employer_locations_per_10k", "research_chairs_per_100k",
-       "patents_per_100k", "household_internet_pct",
+       "patents_per_100k", "household_internet_pct", "household_internet_pct_2024",
        "mining_share_vab_pct"].includes(metric)) return 1;
   return 0;
 }

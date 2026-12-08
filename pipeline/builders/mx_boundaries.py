@@ -10,6 +10,12 @@ layers 00ent and 00mun, INEGI Lambert conformal conic) and the metro crosswalk
 * A metropolis is the union of its member municipalities (by CVEGEO). Every member key must exist in
   the MG 2024 municipal layer (2020 keys are a subset of 2024 keys unless a municipality was split;
   any miss stops the build).
+* Municipalities created after 2020 (MG 2024 keys with no 2020 census total) are "successors". Each one's
+  parent is the 2020 municipality whose census localities (ITER 2020 coordinates) hold most of the 2020
+  population inside its 2024 polygon. A successor whose parent is a metro member, with a parent share of at
+  least SUCCESSOR_MIN_SHARE, joins that metro's geometry and its 2024+ sums (CE 2024, DENUE, CONAPO): the
+  metropolis was delineated on the whole 2020 municipality. Written to data/processed/metro/successors.json
+  (MISSING_WORK E16). The published 2020 member list is kept unchanged in ``members``.
 * ``has_capital`` marks the metropolis that contains a state capital or Ciudad de México. The capital
   municipalities are named below and checked against the MG names, so a wrong key fails loudly.
 
@@ -18,12 +24,16 @@ Usage:  .venv\\Scripts\\python -m pipeline.builders.mx_boundaries
 import io
 import json
 import os
+import re
 import unicodedata
 import zipfile
 
 from pipeline.sources.fetch import RAW, ROOT
 
 MG = os.path.join(RAW, "inegi", "mg2024", "mg_2024_integrado.zip")
+ITER = os.path.join(RAW, "inegi", "censo2020", "iter_00_cpv2020_csv.zip")
+SUCCESSORS = os.path.join(ROOT, "data", "processed", "metro", "successors.json")
+SUCCESSOR_MIN_SHARE = 0.5
 XWALK = os.path.join(ROOT, "data", "processed", "metro", "crosswalk.json")
 OUT = os.path.join(ROOT, "data", "processed", "boundaries")
 TOLERANCE_M = 100.0
@@ -96,6 +106,52 @@ def write(name, feats):
         json.dump({"type": "FeatureCollection", "features": feats}, fh, ensure_ascii=False, separators=(",", ":"))
 
 
+def dms(text):
+    """ITER 2020 coordinate such as 102°17'45.768" W -> signed decimal degrees."""
+    m = re.match(r"(\d+)°(\d+)'([\d.]+)\" ([NSEW])", text.strip())
+    v = int(m[1]) + int(m[2]) / 60 + float(m[3]) / 3600
+    return -v if m[4] in "SW" else v
+
+
+def successors(mun_proj, src):
+    """{new key: parent record} for MG 2024 municipalities that have no ITER 2020 municipal total."""
+    import csv
+
+    from pyproj import Transformer
+    from shapely import prepared
+    from shapely.geometry import Point
+
+    z = zipfile.ZipFile(ITER)
+    name = next(n for n in z.namelist() if n.endswith("conjunto_de_datos_iter_00CSV20.csv"))
+    rows = list(csv.DictReader(io.TextIOWrapper(z.open(name), encoding="utf-8-sig")))
+    mun20 = {r["ENTIDAD"] + r["MUN"] for r in rows if r["LOC"] == "0000" and r["MUN"] != "000"}
+    new = sorted(k for k in mun_proj if k not in mun20)
+    tr = Transformer.from_crs("EPSG:4326", src, always_xy=True)
+    polys = {k: prepared.prep(mun_proj[k]) for k in new}
+    tally = {k: {} for k in new}
+    for r in rows:
+        if r["LOC"] in ("0000", "9998", "9999") or r["MUN"] == "000" or not r["LONGITUD"]:
+            continue
+        cands = [k for k in new if k[:2] == r["ENTIDAD"]]
+        if not cands:
+            continue
+        pt = Point(*tr.transform(dms(r["LONGITUD"]), dms(r["LATITUD"])))
+        for k in cands:
+            if polys[k].contains(pt):
+                t = tally[k].setdefault(r["ENTIDAD"] + r["MUN"], {"localities": 0, "pop_2020": 0})
+                t["localities"] += 1
+                t["pop_2020"] += int(r["POBTOT"]) if r["POBTOT"].isdigit() else 0
+    out = {}
+    for k in new:
+        if not tally[k]:
+            raise RuntimeError(f"no 2020 census locality inside new municipality {k}")
+        total = sum(t["pop_2020"] for t in tally[k].values())
+        parent = max(tally[k], key=lambda c: tally[k][c]["pop_2020"])
+        out[k] = {"parent": parent, "parent_share_pop_2020": round(tally[k][parent]["pop_2020"] / total, 4),
+                  "pop_2020_inside": total, "by_2020_municipality": tally[k]}
+    return out
+
+
 def main() -> int:
     from pyproj import CRS, Transformer
     from shapely.geometry import shape
@@ -132,17 +188,32 @@ def main() -> int:
                                     "area_km2": round(geom.area / 1e6, 3)},
                                    to_wgs84(geom.simplify(TOLERANCE_M, preserve_topology=True), tr)))
 
+    succ = successors(mun_proj, src)
     xw = json.load(open(XWALK, encoding="utf-8"))
+    parent_metro = {c: m["metro_id"] for m in xw["metros"] for c in m["members"]}
+    for k, v in succ.items():
+        v["metro_id"] = (parent_metro.get(v["parent"]) if v["parent_share_pop_2020"] >= SUCCESSOR_MIN_SHARE
+                         else None)
+        v["name"] = names.get(k)
+        v["other_metros_losing_territory"] = sorted(
+            {parent_metro[c] for c in v["by_2020_municipality"] if c in parent_metro} - {v["metro_id"]})
+    with open(SUCCESSORS, "w", encoding="utf-8") as fh:
+        json.dump({"method": "ITER 2020 localities (coordinates, POBTOT) placed in MG 2024 municipal polygons; "
+                             "parent = 2020 municipality with most of the 2020 population inside; joins the "
+                             f"parent's metro when the parent's share is >= {SUCCESSOR_MIN_SHARE}",
+                   "sources": ["INEGI, Censo de Población y Vivienda 2020, ITER", "INEGI, Marco Geoestadístico 2024"],
+                   "successors": succ}, fh, ensure_ascii=False, indent=1)
     metro_feats, missing = [], []
     for m in xw["metros"]:
         absent = [c for c in m["members"] if c not in mun_proj]
         if absent:
             missing.append((m["metro_id"], absent))
             continue
-        geom = unary_union([mun_proj[c] for c in m["members"]])
+        extra = sorted(k for k, v in succ.items() if v["metro_id"] == m["metro_id"])
+        geom = unary_union([mun_proj[c] for c in m["members"] + extra])
         metro_feats.append(feature({
             "metro_id": m["metro_id"], "name": m["name"], "type": m["type"], "state_ids": m["state_ids"],
-            "members": m["members"], "has_capital": any(c in CAPITALS or c.startswith("09") for c in m["members"]),
+            "members": m["members"], "successors": extra, "has_capital": any(c in CAPITALS or c.startswith("09") for c in m["members"]),
             "area_km2": round(geom.area / 1e6, 3)}, to_wgs84(geom.simplify(TOLERANCE_M, preserve_topology=True), tr)))
     if missing:
         raise RuntimeError(f"metro members missing from MG 2024: {missing}")
@@ -152,7 +223,8 @@ def main() -> int:
     write("mun", mun_feats)
     write("metro", metro_feats)
     print(f"boundaries: {len(state_feats)} states, {len(mun_feats)} municipalities, {len(metro_feats)} metros "
-          f"({sum(f['properties']['has_capital'] for f in metro_feats)} with a capital); repaired {repaired}")
+          f"({sum(f['properties']['has_capital'] for f in metro_feats)} with a capital); repaired {repaired}; "
+          f"successors joined to metros: {sorted((k, v['metro_id']) for k, v in succ.items() if v['metro_id'])}")
     return 0
 
 

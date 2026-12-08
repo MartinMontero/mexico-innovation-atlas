@@ -1,0 +1,170 @@
+{
+ "successors": {
+  "02007": {
+   "name": "San Felipe",
+   "parent": "02002",
+   "parent_name": "Mexicali",
+   "share": 0.9714,
+   "pop_2020_inside": 20323,
+   "by_2020_mun": {
+    "02001": [
+     83,
+     582
+    ],
+    "02002": [
+     99,
+     19741
+    ]
+   },
+   "parent_metro": "02.2.03",
+   "joined_metro": "02.2.03",
+   "other_member_metros_in_polygon": [
+    "02.2.02"
+   ]
+  },
+  "04013": {
+   "name": "Dzitbalché",
+   "parent": "04001",
+   "parent_name": "Calkiní",
+   "share": 1.0,
+   "pop_2020_inside": 16573,
+   "by_2020_mun": {
+    "04001": [
+     28,
+     16573
+    ]
+   },
+   "parent_metro": null,
+   "joined_metro": null,
+   "other_member_metros_in_polygon": []
+  },
+  "12082": {
+   "name": "Las Vigas",
+   "parent": "12053",
+   "parent_name": "San Marcos",
+   "share": 1.0,
+   "pop_2020_inside": 9942,
+   "by_2020_mun": {
+    "12053": [
+     32,
+     9942
+    ]
+   },
+   "parent_metro": null,
+   "joined_metro": null,
+   "other_member_metros_in_polygon": []
+  },
+  "12083": {
+   "name": "Ñuu Savi",
+   "parent": "12012",
+   "parent_name": "Ayutla de los Libres",
+   "share": 1.0,
+   "pop_2020_inside": 11143,
+   "by_2020_mun": {
+    "12012": [
+     41,
+     11143
+    ]
+   },
+   "parent_metro": null,
+   "joined_metro": null,
+   "other_member_metros_in_polygon": []
+  },
+  "12084": {
+   "name": "Santa Cruz del Rincón",
+   "parent": "12041",
+   "parent_name": "Malinaltepec",
+   "share": 1.0,
+   "pop_2020_inside": 7124,
+   "by_2020_mun": {
+    "12041": [
+     16,
+     7124
+    ]
+   },
+   "parent_metro": null,
+   "joined_metro": null,
+   "other_member_metros_in_polygon": []
+  },
+  "12085": {
+   "name": "San Nicolás",
+   "parent": "12023",
+   "parent_name": "Cuajinicuilapa",
+   "share": 1.0,
+   "pop_2020_inside": 7011,
+   "by_2020_mun": {
+    "12023": [
+     18,
+     7011
+    ]
+   },
+   "parent_metro": null,
+   "joined_metro": null,
+   "other_member_metros_in_polygon": []
+  },
+  "24059": {
+   "name": "Villa de Pozos",
+   "parent": "24028",
+   "parent_name": "San Luis Potosí",
+   "share": 1.0,
+   "pop_2020_inside": 19318,
+   "by_2020_mun": {
+    "24028": [
+     22,
+     19318
+    ]
+   },
+   "parent_metro": "24.1.01",
+   "joined_metro": "24.1.01",
+   "other_member_metros_in_polygon": []
+  },
+  "25019": {
+   "name": "Eldorado",
+   "parent": "25006",
+   "parent_name": "Culiacán",
+   "share": 1.0,
+   "pop_2020_inside": 36332,
+   "by_2020_mun": {
+    "25006": [
+     69,
+     36332
+    ]
+   },
+   "parent_metro": "25.2.01",
+   "joined_metro": "25.2.01",
+   "other_member_metros_in_polygon": []
+  },
+  "25020": {
+   "name": "Juan José Ríos",
+   "parent": "25011",
+   "parent_name": "Guasave",
+   "share": 0.7741,
+   "pop_2020_inside": 38528,
+   "by_2020_mun": {
+    "25001": [
+     25,
+     6332
+    ],
+    "25010": [
+     5,
+     2135
+    ],
+    "25011": [
+     35,
+     29826
+    ],
+    "25017": [
+     2,
+     235
+    ]
+   },
+   "parent_metro": null,
+   "joined_metro": null,
+   "other_member_metros_in_polygon": [
+    "25.2.02"
+   ]
+  }
+ },
+ "differences": [],
+ "iter_missing_from_mg": []
+}

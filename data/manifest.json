@@ -1049,6 +1049,34 @@
       "notes": null
     },
     {
+      "local_path": "data/raw/inegi/endutih2024/2024_h2ed110.xlsx",
+      "source": "INEGI, Encuesta Nacional sobre Disponibilidad y Uso de Tecnologías de la Información en los Hogares (ENDUTIH) 2024",
+      "source_url": "https://www.inegi.org.mx/contenidos/programas/endutih/2024/tabulados/2024_h2ed110.xlsx",
+      "table_id": "ENDUTIH 2024, hogares con TIC por entidad federativa (tabulado h2ed110)",
+      "data_year": "2024",
+      "fetched_at": "2026-12-08T08:11:38+00:00",
+      "http_status": 200,
+      "sha256": "5c68752bcb5e5584596d0ecd42d368e55a0ec2be0b41c7660d3154ac704a7122",
+      "bytes": 120548,
+      "is_estimated": false,
+      "worker": "E",
+      "notes": null
+    },
+    {
+      "local_path": "data/raw/inegi/endutih2024/2024_h2ed220.xlsx",
+      "source": "INEGI, Encuesta Nacional sobre Disponibilidad y Uso de Tecnologías de la Información en los Hogares (ENDUTIH) 2024",
+      "source_url": "https://www.inegi.org.mx/contenidos/programas/endutih/2024/tabulados/2024_h2ed220.xlsx",
+      "table_id": "ENDUTIH 2024, hogares con internet por tipo de conexión y entidad federativa (tabulado h2ed220)",
+      "data_year": "2024",
+      "fetched_at": "2026-12-08T08:11:39+00:00",
+      "http_status": 200,
+      "sha256": "e9489b9b934cc7c96825c20cbdfe16515a126c2a0f08e9dd723a1a79e83bac4d",
+      "bytes": 109147,
+      "is_estimated": false,
+      "worker": "E",
+      "notes": null
+    },
+    {
       "local_path": "data/raw/inegi/mg2024/mg_2024_integrado.zip",
       "source": "INEGI, Marco Geoestadístico 2024 (integrado)",
       "source_url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/geografia/marcogeo/794551132173_s.zip",

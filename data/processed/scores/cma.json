@@ -119,9 +119,9 @@
      "strong": false
     },
     "startups": {
-     "score": 52.14,
+     "score": 53.57,
      "indicators": {
-      "ki_business_locations_per_1k": 52.14
+      "ki_business_locations_per_1k": 53.57
      },
      "missing": {
       "business_opening_rate": "na"
@@ -129,9 +129,9 @@
      "strong": false
     },
     "scaleup": {
-     "score": 89.29,
+     "score": 87.86,
      "indicators": {
-      "large_employer_locations_per_10k": 89.29
+      "large_employer_locations_per_10k": 87.86
      },
      "missing": {
       "vc_per_capita": "blocked"
@@ -150,7 +150,7 @@
     }
    },
    "track2": {
-    "base": 57.95,
+    "base": 58.66,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -261,9 +261,9 @@
      "strong": false
     },
     "startups": {
-     "score": 53.57,
+     "score": 52.14,
      "indicators": {
-      "ki_business_locations_per_1k": 53.57
+      "ki_business_locations_per_1k": 52.14
      },
      "missing": {
       "business_opening_rate": "na"
@@ -292,7 +292,7 @@
     }
    },
    "track2": {
-    "base": 68.94,
+    "base": 68.22,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -402,9 +402,9 @@
      "strong": false
     },
     "startups": {
-     "score": 75.0,
+     "score": 73.57,
      "indicators": {
-      "ki_business_locations_per_1k": 75.0
+      "ki_business_locations_per_1k": 73.57
      },
      "missing": {
       "business_opening_rate": "na"
@@ -434,7 +434,7 @@
     }
    },
    "track2": {
-    "base": 75.0,
+    "base": 73.57,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -1033,19 +1033,19 @@
      "strong": false
     },
     "startups": {
-     "score": 60.71,
+     "score": 59.29,
      "indicators": {
-      "ki_business_locations_per_1k": 60.71
+      "ki_business_locations_per_1k": 59.29
      },
      "missing": {
       "business_opening_rate": "na"
      },
-     "strong": true
+     "strong": false
     },
     "scaleup": {
-     "score": 86.43,
+     "score": 85.0,
      "indicators": {
-      "large_employer_locations_per_10k": 86.43
+      "large_employer_locations_per_10k": 85.0
      },
      "missing": {
       "vc_per_capita": "blocked"
@@ -1064,7 +1064,7 @@
     }
    },
    "track2": {
-    "base": 60.37,
+    "base": 59.66,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -3281,9 +3281,9 @@
      "strong": false
     },
     "startups": {
-     "score": 73.57,
+     "score": 75.0,
      "indicators": {
-      "ki_business_locations_per_1k": 73.57
+      "ki_business_locations_per_1k": 75.0
      },
      "missing": {
       "business_opening_rate": "na"
@@ -3291,9 +3291,9 @@
      "strong": true
     },
     "scaleup": {
-     "score": 82.14,
+     "score": 90.71,
      "indicators": {
-      "large_employer_locations_per_10k": 82.14
+      "large_employer_locations_per_10k": 90.71
      },
      "missing": {
       "vc_per_capita": "blocked"
@@ -3312,7 +3312,7 @@
     }
    },
    "track2": {
-    "base": 62.3,
+    "base": 63.02,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -3349,14 +3349,14 @@
      "strong": false
     },
     "startups": {
-     "score": 59.29,
+     "score": 60.71,
      "indicators": {
-      "ki_business_locations_per_1k": 59.29
+      "ki_business_locations_per_1k": 60.71
      },
      "missing": {
       "business_opening_rate": "na"
      },
-     "strong": false
+     "strong": true
     },
     "scaleup": {
      "score": 49.29,
@@ -3380,7 +3380,7 @@
     }
    },
    "track2": {
-    "base": 67.45,
+    "base": 68.17,
     "base_partial": true,
     "reach": null,
     "category": {
@@ -3562,9 +3562,9 @@
      "strong": false
     },
     "scaleup": {
-     "score": 90.71,
+     "score": 89.29,
      "indicators": {
-      "large_employer_locations_per_10k": 90.71
+      "large_employer_locations_per_10k": 89.29
      },
      "missing": {
       "vc_per_capita": "blocked"
@@ -3705,9 +3705,9 @@
      "strong": true
     },
     "scaleup": {
-     "score": 87.86,
+     "score": 86.43,
      "indicators": {
-      "large_employer_locations_per_10k": 87.86
+      "large_employer_locations_per_10k": 86.43
      },
      "missing": {
       "vc_per_capita": "blocked"
@@ -3909,9 +3909,9 @@
      "strong": false
     },
     "scaleup": {
-     "score": 83.57,
+     "score": 82.14,
      "indicators": {
-      "large_employer_locations_per_10k": 83.57
+      "large_employer_locations_per_10k": 82.14
      },
      "missing": {
       "vc_per_capita": "blocked"
@@ -4187,9 +4187,9 @@
      "strong": false
     },
     "scaleup": {
-     "score": 85.0,
+     "score": 83.57,
      "indicators": {
-      "large_employer_locations_per_10k": 85.0
+      "large_employer_locations_per_10k": 83.57
      },
      "missing": {
       "vc_per_capita": "blocked"

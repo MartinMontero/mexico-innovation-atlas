@@ -85,3 +85,13 @@ Live site, three questions, while Vectorize was still applying the re-index (4,4
   but a wrong answer (retrieval ranked metro N/A cards above the state card). Re-check when the index is complete
   (MISSING_WORK E13).
 
+## Spot check after the final deploy, 2026-12-08
+
+Live site, index at 4,771 vectors with 65 new entries pending:
+
+- "How many SNII researchers per 100,000 people does Querétaro have?" → state 47.9 (2026 / pop 2026), metro N/A
+  (2026): correct; the earlier wrong answer to this question is gone.
+- "¿Qué porcentaje de hogares de Tamaulipas tenía internet en 2024?" → 74.9 (2024), cites the ENDUTIH card: correct.
+- "How many economic units per 1,000 people does the San Luis Potosí metropolis have?" → 42.8 (2023 (CE 2024) /
+  pop 2023): correct (includes Villa de Pozos, E16).
+

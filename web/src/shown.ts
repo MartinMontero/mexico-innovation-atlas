@@ -18,7 +18,7 @@ export const CMA_SECTIONS = {
 // carries the business and digital measures that a sub-state economic region would otherwise carry.
 export const ER_SECTIONS = {
   economy: ["population", "gdp_per_capita", "vacb_per_worker", "business_locations_per_1k", "ki_business_locations_per_1k",
-    "large_employer_locations_per_10k", "household_internet_pct"],
+    "large_employer_locations_per_10k", "household_internet_pct", "household_internet_pct_2024"],
   science: ["science_works_2021_2025", "science_works_per_100k", "science_top10_share_pct", "research_funding_per_capita",
     "research_chairs_per_100k", "ai_works_share_pct"],
   patentsFunding: ["patents_per_100k", "pct_patents_per_100k", "epo_patents_per_100k", "federal_reach",
@@ -39,7 +39,8 @@ export const METRIC_LAYER: Record<string, string> = {
   patents_per_100k: "patents_ip", pct_patents_per_100k: "intl_patents", epo_patents_per_100k: "intl_patents",
   federal_reach: "federal_reach", tech_funding_per_capita: "tech_funding",
   stem_share_pct: "stem_workforce", gdp_per_capita: "economy_gdp", business_locations_per_1k: "business_density",
-  household_internet_pct: "digital_access", vc_per_capita: "venture_capital",
+  household_internet_pct: "digital_access", household_internet_pct_2024: "digital_access",
+  vc_per_capita: "venture_capital",
 };
 
 // Measures each lens colours the map by (lens.ts), used to add the selected region's cards.

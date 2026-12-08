@@ -37,11 +37,13 @@ BIOME_ORDER = ["tropical_forest", "temperate_forest", "shrubland", "grassland", 
 NEW_LAYER = "new in this build: checked by the pipeline tests; independent re-audit pending"
 # Independent re-audit of the rebuilt bundle, 2026-12-08 (qa/VERIFICATION_REPORT_2.md, per-layer verdicts).
 AUDIT_2 = "qa/VERIFICATION_REPORT_2.md (2026-12-08)"
+AUDIT_3 = "qa/VERIFICATION_REPORT_3.md (2026-12-08: ENDUTIH 2024, post-2020 municipalities, hex labels)"
 AUDITED = "independently audited: re-derived from the raw files (" + AUDIT_2 + ")"
 AUDIT_VERDICTS = {
-    "economy_gdp": AUDIT_2, "business_density": AUDIT_2, "digital_access": AUDIT_2, "terrain": AUDIT_2,
+    "economy_gdp": AUDIT_2 + "; " + AUDIT_3, "business_density": AUDIT_2 + "; " + AUDIT_3,
+    "digital_access": AUDIT_2 + "; " + AUDIT_3, "terrain": AUDIT_2 + "; " + AUDIT_3,
     # may display with the government-rule caveat kept visible while the owner ruling (MISSING_WORK O11) is open
-    "science": AUDIT_2 + "; government-rule caveat required", "ai_talent": AUDIT_2 + "; government-rule caveat required",
+    "science": AUDIT_2 + "; " + AUDIT_3 + "; government-rule caveat required", "ai_talent": AUDIT_2 + "; government-rule caveat required",
     # by state only; displays after MJ1 (3-decimal display) was fixed
     "intl_patents": AUDIT_2 + "; by state only", "research_chairs": AUDIT_2 + "; by state only",
 }
@@ -125,11 +127,16 @@ LAYERS = {
                               "needs >= 500 works", NEW_LAYER]},
     "digital_access": {"display": True, "conditions": [],
                        "caveats": ["share of inhabited private dwellings with internet, 2020 Census (ITER)",
+                                   "states also show ENDUTIH 2024, a survey estimate with its precision (CV and 90% "
+                                   "interval in each value); a different instrument, so the change from 2020 is not "
+                                   "a measured trend; metros have no 2024 value (the survey is representative by state)",
                                    "digital access, not AI", NEW_LAYER]},
 }
 for _name, _verdict in AUDIT_VERDICTS.items():  # SPEC §5.8: the independent verdict lets a layer display
     LAYERS[_name]["audit"] = _verdict
-    LAYERS[_name]["caveats"] = [AUDITED if c == NEW_LAYER else c for c in LAYERS[_name].get("caveats", [])]
+    _reports = " and ".join(r.split(" (")[0] for r in (AUDIT_2, AUDIT_3) if r in _verdict)
+    LAYERS[_name]["caveats"] = ["independently audited: re-derived from the raw files (" + _reports + ")"
+                                if c == NEW_LAYER else c for c in LAYERS[_name].get("caveats", [])]
 
 
 def load(path):
@@ -292,7 +299,7 @@ def raw_inputs():
              "data/raw/cec/nalcms2020/MEX_NALCMS_landcover_2020v2_30m.tif.ovr",
              "data/raw/cec/nalcms2020/NALCMS_Class_Definitions_en.doc",
              "data/raw/conapo/ConDem50a19_ProyPob20a70.zip", "data/raw/inegi/censo2020/iter_00_cpv2020_csv.zip",
-             "data/raw/inegi/pibe/conjunto_de_datos_pibe_csv.zip",
+             "data/raw/inegi/pibe/conjunto_de_datos_pibe_csv.zip", "data/raw/inegi/endutih2024/2024_h2ed110.xlsx",
              "data/raw/openalex/institutions_mx.json", "data/raw/openalex/metro_distinct_works_2021_2025.json",
              "data/raw/openalex/state_distinct_works_2021_2025.json"]
     ce = [f"data/raw/inegi/ce2024/conjunto_de_datos_ce_{a}_2024_csv.zip" for a in CE_ABBR]

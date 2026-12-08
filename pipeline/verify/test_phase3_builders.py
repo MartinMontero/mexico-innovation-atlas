@@ -100,7 +100,10 @@ def test_every_hex_has_state_and_municipality_and_valid_biome(national):
 
 def test_hex_metro_labels_follow_the_crosswalk(national, crosswalk):
     """A hex labelled with a metro sits in one of that metro's member municipalities."""
-    bad = [h for h in national["hexes"] if h["cma"] and h["cd"] not in crosswalk[h["cma"]]["members"]]
+    succ = {f["properties"]["metro_id"]: f["properties"].get("successors", [])
+            for f in load(os.path.join(PROC, "boundaries", "metro.geojson"))["features"]}
+    bad = [h for h in national["hexes"]
+           if h["cma"] and h["cd"] not in crosswalk[h["cma"]]["members"] + succ[h["cma"]]]
     assert not bad, bad[:5]
 
 
@@ -208,7 +211,9 @@ def test_state_gdp_uses_same_year_population(er):
     for sid, r in er.items():
         g, gdp = r["metrics"]["gdp_per_capita"], r["metrics"]["gdp_mmxn"]
         assert g["status"] == "ok" and gdp["status"] == "ok", r["name"]
-        year = int(g["year"])
+        year, _, pop_year = g["year"].partition(" / pop ")
+        year = int(year)
+        assert int(pop_year) == year, r["name"]
         assert str(gdp["year"]).startswith(str(year)), r["name"]
         assert g["value"] == round(1e6 * gdp["value"] / pop[sid][year]), r["name"]
 
@@ -292,7 +297,8 @@ def test_metro_science_per_100k_uses_municipal_projections(cma, crosswalk):
         w, s = r["metrics"].get("science_works_2021_2025"), r["metrics"]["science_works_per_100k"]
         if s["status"] != "ok":
             continue
-        pm = sum(sum(mun[c][str(y)] for c in crosswalk[uid]["members"]) for y in range(2021, 2026)) / 5
+        keys = crosswalk[uid]["members"] + [c for c in r.get("successors", []) if c in mun]
+        pm = sum(sum(mun[c][str(y)] for c in keys) for y in range(2021, 2026)) / 5
         assert s["value"] == round(1e5 * w["value"] / pm, 2), r["name"]
 
 
@@ -438,3 +444,58 @@ def test_hidden_point_layers_ship_no_points():
 def test_provenance_inputs_are_hashed_in_manifest():
     prov = load(os.path.join(WEB, "provenance.json"))
     assert prov["inputs"] and all(p["in_manifest"] and p["sha256"] for p in prov["inputs"])
+
+
+def test_crosswalk_matches_sedatu_published_csvs():
+    """E14: the crosswalk read from the PDF annex equals the publication's own CSVs (92 metros, every member)."""
+    base = os.path.join(RAW, "sedatu", "metropolis2020")
+    tip = os.path.join(base, "municipios_tipologia.csv")
+    if not os.path.exists(tip):
+        pytest.skip("SEDATU Metrópolis 2020 CSVs not registered")
+    published = {}
+    with open(tip, encoding="utf-8-sig", newline="") as fh:
+        for row in csv.DictReader(fh):
+            published.setdefault(row["clave_metropoli"], set()).add(f"{int(row['clave_compuesta_municipio']):05d}")
+    with open(os.path.join(base, "metropolis_caracteristicas.csv"), encoding="utf-8-sig", newline="") as fh:
+        metro_ids = {row["clave_metropoli"] for row in csv.DictReader(fh)}
+    cw = load(os.path.join(PROC, "metro", "crosswalk.json"))
+    ours = {m["metro_id"]: set(m["members"]) for m in cw["metros"]}
+    assert len(ours) == 92 and set(ours) == set(published) == metro_ids
+    diff = {k: (sorted(ours[k] - published[k]), sorted(published[k] - ours[k])) for k in ours if ours[k] != published[k]}
+    assert diff == {}
+
+
+def test_successor_municipalities_join_their_parent_metro():
+    """E16: municipalities created after 2020 join the metro of their 2020 parent for 2023-2026 sums."""
+    succ = load(os.path.join(PROC, "metro", "successors.json"))["successors"]
+    joined = {k: v["metro_id"] for k, v in succ.items() if v["metro_id"]}
+    assert joined == {"02007": "02.2.03", "24059": "24.1.01", "25019": "25.2.01"}
+    assert succ["02007"]["parent"] == "02002" and succ["25020"]["parent"] == "25011"
+    cma = {r["id"]: r for r in load(os.path.join(PROC, "metrics", "cma.json"))}
+    for k, mid in joined.items():
+        assert k in cma[mid]["successors"] and k not in cma[mid]["members"]
+
+
+def test_endutih_2024_matches_the_published_state_table(er, cma):
+    """E5: the 2024 survey share equals the main sheet's 'Internet / Por ciento' column for all 32 states;
+    metros are N/A (the survey is representative by state)."""
+    path = os.path.join(RAW, "inegi", "endutih2024", "2024_h2ed110.xlsx")
+    if not os.path.exists(path):
+        pytest.skip("ENDUTIH 2024 table not downloaded")
+    import openpyxl
+    import unicodedata
+
+    def fold(s):
+        return "".join(c for c in unicodedata.normalize("NFKD", s) if not unicodedata.combining(c)).lower().strip()
+
+    ws = openpyxl.load_workbook(path, read_only=True, data_only=True).worksheets[0]
+    rows = list(ws.iter_rows(values_only=True))
+    col = rows[1].index("Internet") + 1  # (Absolutos, Por ciento) pairs: the percentage follows the count
+    pct = {fold(r[0]): r[col] for r in rows[4:36]}
+    assert len(pct) == 32
+    for sid, r in er.items():
+        v = r["metrics"]["household_internet_pct_2024"]
+        assert v["status"] == "ok" and v["year"] == "2024", r["name"]
+        assert v["value"] == round(pct[fold(r["name"])], 1), r["name"]
+        assert "CV" in v["note"] and "90% interval" in v["note"]
+    assert all(r["metrics"]["household_internet_pct_2024"]["status"] == "na" for r in cma.values())

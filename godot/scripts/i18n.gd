@@ -162,6 +162,7 @@ const METRIC_LABELS := {
 	"ai_works_2021_2025": {"es": "Trabajos de investigación en IA (2021–25)", "en": "AI research works (2021–25)"},
 	"ai_works_share_pct": {"es": "Investigación en IA (% de los trabajos)", "en": "AI research (% of works)"},
 	"household_internet_pct": {"es": "Viviendas con internet (%)", "en": "Homes with internet (%)"},
+	"household_internet_pct_2024": {"es": "Hogares con internet, encuesta 2024 (%)", "en": "Households with internet, 2024 survey (%)"},
 	"patents_per_100k": {"es": "Solicitudes de patente por 100 mil hab. al año (media anual)", "en": "Patent applications per 100k per year (annual mean)"},
 	"pct_patents_per_100k": {"es": "Solicitudes PCT por 100 mil hab. al año (media anual)", "en": "PCT applications per 100k per year (annual mean)"},
 	"epo_patents_per_100k": {"es": "Solicitudes ante la OEP por 100 mil hab. al año (media anual)", "en": "EPO applications per 100k per year (annual mean)"},
@@ -260,7 +261,7 @@ static func decimals_for(metric: String) -> int:
 	if metric in ["vc_per_capita", "ai_works_share_pct"]:
 		return 2
 	if metric in ["stem_share_pct", "business_opening_rate", "large_employer_locations_per_10k", "research_chairs_per_100k",
-			"patents_per_100k", "household_internet_pct", "mining_share_vab_pct"]:
+			"patents_per_100k", "household_internet_pct", "household_internet_pct_2024", "mining_share_vab_pct"]:
 		return 1
 	return 0
 
@@ -377,3 +378,32 @@ static func compact_population(m: Variant, lang: String) -> String:
 	else:
 		s = num(x, lang)
 	return "≈" + s if status == "estimated" or bool(m.get("is_estimated", false)) else s
+
+
+## Survey precision (ENDUTIH) from a value's note: coefficient of variation and 90% interval (i18n.ts valueNote).
+static func value_note(note: String, lang: String) -> String:
+	var sre := RegEx.new()
+	sre.compile("^plus (.+), created after 2020 from a member; counted in every figure after 2020$")
+	var sm := sre.search(note)
+	if sm != null:
+		if lang == "es":
+			return "más %s, creado después de 2020 a partir de un municipio miembro; se cuenta en toda cifra posterior a 2020" % sm.get_string(1)
+		return "plus %s, created after 2020 from a member; counted in every figure after 2020" % sm.get_string(1)
+	var lre := RegEx.new()
+	lre.compile("^part of (.+) after 2020; outside this metro's figures after 2020$")
+	var lm := lre.search(note)
+	if lm != null:
+		if lang == "es":
+			return "parte de %s después de 2020; fuera de las cifras posteriores a 2020 de esta metrópoli" % lm.get_string(1).replace(" people in 2020, became part of ", " habitantes en 2020, pasó a ")
+		return "part of %s after 2020; outside this metro's figures after 2020" % lm.get_string(1)
+	var re := RegEx.new()
+	re.compile("CV ([\\d.]+)%, 90% interval ([\\d.]+)-([\\d.]+)%")
+	var mt := re.search(note)
+	if mt == null:
+		return ""
+	var a := num(float(mt.get_string(1)), lang, 1)
+	var b := num(float(mt.get_string(2)), lang, 1)
+	var c := num(float(mt.get_string(3)), lang, 1)
+	if lang == "es":
+		return "encuesta: CV %s %%, intervalo al 90 %%: %s–%s %%" % [a, b, c]
+	return "survey: CV %s%%, 90%% interval %s–%s%%" % [a, b, c]

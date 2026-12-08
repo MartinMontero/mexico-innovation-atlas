@@ -209,7 +209,7 @@ every INEGI download is checked for the ZIP signature.
 | 2 Adversarial QA | `qa/VERIFICATION_REPORT.md` by a fresh reviewer | 0 critical; canary metros; 10 metros hand-audited | **not run** |
 | 3 Hex & pipeline compiler | `web/public/data/*.json`, `provenance.json`, `preservation.json` | payload < 15 MB (1.8 MB); no NaN; 100% hex keys | passes |
 | 4 Web app, globe, Godot, Worker | `web/`, `godot/`, `web/worker/` | `npm run build` clean | see HANDOFF |
-| 5 Browser audit | `qa/screenshots/` | 0 console errors, 0 JSON 404s | not run |
+| 5 Browser audit | `qa/screenshots/` | 0 console errors, 0 JSON 404s | passes (2026-12-08, Playwright on the production build and the live site; MISSING_WORK E8) |
 
 `docs/PHASE.txt` is 4. The port was built in Phase order 0, 1, 3, 4 with Phase 2 left open: every displayed layer
 says "independent re-audit pending" until a reviewer who did not write the builders records a verdict. That is a

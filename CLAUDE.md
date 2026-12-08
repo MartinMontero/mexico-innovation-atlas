@@ -47,6 +47,7 @@ python -m venv .venv; .venv\Scripts\python -m pip install -r requirements-dev.tx
 .venv\Scripts\python -m pipeline.sources.mx_economy     # Worker C: PIBE, Censos Económicos 2024, DENUE (network)
 .venv\Scripts\python -m pipeline.sources.mx_openalex    # Worker D: OpenAlex distinct works per metropolis and state (network + key)
 .venv\Scripts\python -m pipeline.sources.worldbank      # national context series (network; never a subnational substitute)
+.venv\Scripts\python -m pipeline.sources.mx_endutih     # ENDUTIH 2024 state tables, households with internet (network)
 .venv\Scripts\python -m pipeline.sources.owner_files <file> ...   # register owner-downloaded datos.gob.mx files: SNII, SECIHTI F002/F003, CONAPO municipal (no network)
 .venv\Scripts\python -m pipeline.sources.oecd_files <7z> <7z>   # OECD patent archives the owner downloaded in a browser (server answers 403 to scripts; no network)
 .venv\Scripts\python -m pipeline.builders.run_phase3    # Phase 3: boundaries, metro crosswalk, hex grids, metrics, scores, findings, web bundle, preservation, chat corpus (no network)

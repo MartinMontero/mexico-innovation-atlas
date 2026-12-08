@@ -1,0 +1,766 @@
+{
+ "states": {
+  "01": {
+   "name": "Aguascalientes",
+   "estimate": 82.3754726247741,
+   "se": 1.24180060747283,
+   "cv": 1.50748829463998,
+   "lo": 80.3327106254813,
+   "hi": 84.4182346240669,
+   "value": 82.4,
+   "note_expected": "survey estimate of households with internet; CV 1.5%, 90% interval 80.3-84.4%; a different instrument from the 2020 census share",
+   "published": {
+    "value": 82.4,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 1.5%, 90% interval 80.3-84.4%; a different instrument from the 2020 census share"
+   },
+   "match": true,
+   "web_match": true,
+   "interval_is_est_pm_1645se": true,
+   "pr_has_metric": false
+  },
+  "02": {
+   "name": "Baja California",
+   "estimate": 81.5789495118318,
+   "se": 1.07644464116597,
+   "cv": 1.31951275127642,
+   "lo": 79.8081980771138,
+   "hi": 83.3497009465498,
+   "value": 81.6,
+   "note_expected": "survey estimate of households with internet; CV 1.3%, 90% interval 79.8-83.3%; a different instrument from the 2020 census share",
+   "published": {
+    "value": 81.6,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 1.3%, 90% interval 79.8-83.3%; a different instrument from the 2020 census share"
+   },
+   "match": true,
+   "web_match": true,
+   "interval_is_est_pm_1645se": true,
+   "pr_has_metric": false
+  },
+  "03": {
+   "name": "Baja California Sur",
+   "estimate": 80.3996764557716,
+   "se": 1.25761216324147,
+   "cv": 1.56420052751492,
+   "lo": 78.3309044472394,
+   "hi": 82.4684484643039,
+   "value": 80.4,
+   "note_expected": "survey estimate of households with internet; CV 1.6%, 90% interval 78.3-82.5%; a different instrument from the 2020 census share",
+   "published": {
+    "value": 80.4,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 1.6%, 90% interval 78.3-82.5%; a different instrument from the 2020 census share"
+   },
+   "match": true,
+   "web_match": true,
+   "interval_is_est_pm_1645se": true,
+   "pr_has_metric": false
+  },
+  "04": {
+   "name": "Campeche",
+   "estimate": 71.479383042534,
+   "se": 1.38243558532696,
+   "cv": 1.9340340199975399,
+   "lo": 69.2052765046712,
+   "hi": 73.7534895803969,
+   "value": 71.5,
+   "note_expected": "survey estimate of households with internet; CV 1.9%, 90% interval 69.2-73.8%; a different instrument from the 2020 census share",
+   "published": {
+    "value": 71.5,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 1.9%, 90% interval 69.2-73.8%; a different instrument from the 2020 census share"
+   },
+   "match": true,
+   "web_match": true,
+   "interval_is_est_pm_1645se": true,
+   "pr_has_metric": false
+  },
+  "05": {
+   "name": "Coahuila de Zaragoza",
+   "estimate": 83.1262456851903,
+   "se": 0.969899478907185,
+   "cv": 1.16677888062011,
+   "lo": 81.530761042388,
+   "hi": 84.72173032799259,
+   "value": 83.1,
+   "note_expected": "survey estimate of households with internet; CV 1.2%, 90% interval 81.5-84.7%; a different instrument from the 2020 census share",
+   "published": {
+    "value": 83.1,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 1.2%, 90% interval 81.5-84.7%; a different instrument from the 2020 census share"
+   },
+   "match": true,
+   "web_match": true,
+   "interval_is_est_pm_1645se": true,
+   "pr_has_metric": false
+  },
+  "06": {
+   "name": "Colima",
+   "estimate": 77.1205755323212,
+   "se": 1.9537154011359001,
+   "cv": 2.53332575340688,
+   "lo": 73.9067136974527,
+   "hi": 80.3344373671898,
+   "value": 77.1,
+   "note_expected": "survey estimate of households with internet; CV 2.5%, 90% interval 73.9-80.3%; a different instrument from the 2020 census share",
+   "published": {
+    "value": 77.1,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 2.5%, 90% interval 73.9-80.3%; a different instrument from the 2020 census share"
+   },
+   "match": true,
+   "web_match": true,
+   "interval_is_est_pm_1645se": true,
+   "pr_has_metric": false
+  },
+  "07": {
+   "name": "Chiapas",
+   "estimate": 50.706481929469405,
+   "se": 2.12226484350502,
+   "cv": 4.185391616119221,
+   "lo": 47.2153562619036,
+   "hi": 54.1976075970351,
+   "value": 50.7,
+   "note_expected": "survey estimate of households with internet; CV 4.2%, 90% interval 47.2-54.2%; a different instrument from the 2020 census share",
+   "published": {
+    "value": 50.7,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 4.2%, 90% interval 47.2-54.2%; a different instrument from the 2020 census share"
+   },
+   "match": true,
+   "web_match": true,
+   "interval_is_est_pm_1645se": true,
+   "pr_has_metric": false
+  },
+  "08": {
+   "name": "Chihuahua",
+   "estimate": 77.6092648922792,
+   "se": 1.14932074631711,
+   "cv": 1.48090662617711,
+   "lo": 75.7186322645875,
+   "hi": 79.4998975199708,
+   "value": 77.6,
+   "note_expected": "survey estimate of households with internet; CV 1.5%, 90% interval 75.7-79.5%; a different instrument from the 2020 census share",
+   "published": {
+    "value": 77.6,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 1.5%, 90% interval 75.7-79.5%; a different instrument from the 2020 census share"
+   },
+   "match": true,
+   "web_match": true,
+   "interval_is_est_pm_1645se": true,
+   "pr_has_metric": false
+  },
+  "09": {
+   "name": "Ciudad de México",
+   "estimate": 84.4219086814757,
+   "se": 0.8967444339979411,
+   "cv": 1.06221767311772,
+   "lo": 82.9467640875491,
+   "hi": 85.8970532754023,
+   "value": 84.4,
+   "note_expected": "survey estimate of households with internet; CV 1.1%, 90% interval 82.9-85.9%; a different instrument from the 2020 census share",
+   "published": {
+    "value": 84.4,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 1.1%, 90% interval 82.9-85.9%; a different instrument from the 2020 census share"
+   },
+   "match": true,
+   "web_match": true,
+   "interval_is_est_pm_1645se": true,
+   "pr_has_metric": false
+  },
+  "10": {
+   "name": "Durango",
+   "estimate": 63.868364570793204,
+   "se": 1.50673133072121,
+   "cv": 2.35911995061516,
+   "lo": 61.3897915317569,
+   "hi": 66.34693760982961,
+   "value": 63.9,
+   "note_expected": "survey estimate of households with internet; CV 2.4%, 90% interval 61.4-66.3%; a different instrument from the 2020 census share",
+   "published": {
+    "value": 63.9,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 2.4%, 90% interval 61.4-66.3%; a different instrument from the 2020 census share"
+   },
+   "match": true,
+   "web_match": true,
+   "interval_is_est_pm_1645se": true,
+   "pr_has_metric": false
+  },
+  "11": {
+   "name": "Guanajuato",
+   "estimate": 75.2868713614395,
+   "se": 1.29291775624066,
+   "cv": 1.71732166958245,
+   "lo": 73.1600216524236,
+   "hi": 77.4137210704554,
+   "value": 75.3,
+   "note_expected": "survey estimate of households with internet; CV 1.7%, 90% interval 73.2-77.4%; a different instrument from the 2020 census share",
+   "published": {
+    "value": 75.3,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 1.7%, 90% interval 73.2-77.4%; a different instrument from the 2020 census share"
+   },
+   "match": true,
+   "web_match": true,
+   "interval_is_est_pm_1645se": true,
+   "pr_has_metric": false
+  },
+  "12": {
+   "name": "Guerrero",
+   "estimate": 58.863556695692395,
+   "se": 2.07267876067925,
+   "cv": 3.52115787259408,
+   "lo": 55.454000134375,
+   "hi": 62.273113257009705,
+   "value": 58.9,
+   "note_expected": "survey estimate of households with internet; CV 3.5%, 90% interval 55.5-62.3%; a different instrument from the 2020 census share",
+   "published": {
+    "value": 58.9,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 3.5%, 90% interval 55.5-62.3%; a different instrument from the 2020 census share"
+   },
+   "match": true,
+   "web_match": true,
+   "interval_is_est_pm_1645se": true,
+   "pr_has_metric": false
+  },
+  "13": {
+   "name": "Hidalgo",
+   "estimate": 70.1953569738302,
+   "se": 1.6630747971145499,
+   "cv": 2.36920911697132,
+   "lo": 67.4595989325768,
+   "hi": 72.9311150150837,
+   "value": 70.2,
+   "note_expected": "survey estimate of households with internet; CV 2.4%, 90% interval 67.5-72.9%; a different instrument from the 2020 census share",
+   "published": {
+    "value": 70.2,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 2.4%, 90% interval 67.5-72.9%; a different instrument from the 2020 census share"
+   },
+   "match": true,
+   "web_match": true,
+   "interval_is_est_pm_1645se": true,
+   "pr_has_metric": false
+  },
+  "14": {
+   "name": "Jalisco",
+   "estimate": 80.89634671873081,
+   "se": 1.17338085742416,
+   "cv": 1.45047447136754,
+   "lo": 78.966135208268,
+   "hi": 82.82655822919351,
+   "value": 80.9,
+   "note_expected": "survey estimate of households with internet; CV 1.5%, 90% interval 79.0-82.8%; a different instrument from the 2020 census share",
+   "published": {
+    "value": 80.9,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 1.5%, 90% interval 79.0-82.8%; a different instrument from the 2020 census share"
+   },
+   "match": true,
+   "web_match": true,
+   "interval_is_est_pm_1645se": true,
+   "pr_has_metric": false
+  },
+  "15": {
+   "name": "México",
+   "estimate": 76.6996529309628,
+   "se": 1.46132257426724,
+   "cv": 1.90525317706792,
+   "lo": 74.2957772962932,
+   "hi": 79.1035285656324,
+   "value": 76.7,
+   "note_expected": "survey estimate of households with internet; CV 1.9%, 90% interval 74.3-79.1%; a different instrument from the 2020 census share",
+   "published": {
+    "value": 76.7,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 1.9%, 90% interval 74.3-79.1%; a different instrument from the 2020 census share"
+   },
+   "match": true,
+   "web_match": true,
+   "interval_is_est_pm_1645se": true,
+   "pr_has_metric": false
+  },
+  "16": {
+   "name": "Michoacán de Ocampo",
+   "estimate": 67.6852112756567,
+   "se": 1.57559529212712,
+   "cv": 2.32782798846606,
+   "lo": 65.0933570201076,
+   "hi": 70.27706553120579,
+   "value": 67.7,
+   "note_expected": "survey estimate of households with internet; CV 2.3%, 90% interval 65.1-70.3%; a different instrument from the 2020 census share",
+   "published": {
+    "value": 67.7,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 2.3%, 90% interval 65.1-70.3%; a different instrument from the 2020 census share"
+   },
+   "match": true,
+   "web_match": true,
+   "interval_is_est_pm_1645se": true,
+   "pr_has_metric": false
+  },
+  "17": {
+   "name": "Morelos",
+   "estimate": 74.4228073214011,
+   "se": 1.2867529642592,
+   "cv": 1.7289766545653802,
+   "lo": 72.3060986951948,
+   "hi": 76.5395159476075,
+   "value": 74.4,
+   "note_expected": "survey estimate of households with internet; CV 1.7%, 90% interval 72.3-76.5%; a different instrument from the 2020 census share",
+   "published": {
+    "value": 74.4,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 1.7%, 90% interval 72.3-76.5%; a different instrument from the 2020 census share"
+   },
+   "match": true,
+   "web_match": true,
+   "interval_is_est_pm_1645se": true,
+   "pr_has_metric": false
+  },
+  "18": {
+   "name": "Nayarit",
+   "estimate": 66.8810208744548,
+   "se": 1.82018459322929,
+   "cv": 2.72152633053558,
+   "lo": 63.8868172185926,
+   "hi": 69.875224530317,
+   "value": 66.9,
+   "note_expected": "survey estimate of households with internet; CV 2.7%, 90% interval 63.9-69.9%; a different instrument from the 2020 census share",
+   "published": {
+    "value": 66.9,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 2.7%, 90% interval 63.9-69.9%; a different instrument from the 2020 census share"
+   },
+   "match": true,
+   "web_match": true,
+   "interval_is_est_pm_1645se": true,
+   "pr_has_metric": false
+  },
+  "19": {
+   "name": "Nuevo León",
+   "estimate": 83.691983655056,
+   "se": 1.11983031789606,
+   "cv": 1.3380377295292,
+   "lo": 81.849862782117,
+   "hi": 85.5341045279951,
+   "value": 83.7,
+   "note_expected": "survey estimate of households with internet; CV 1.3%, 90% interval 81.8-85.5%; a different instrument from the 2020 census share",
+   "published": {
+    "value": 83.7,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 1.3%, 90% interval 81.8-85.5%; a different instrument from the 2020 census share"
+   },
+   "match": true,
+   "web_match": true,
+   "interval_is_est_pm_1645se": true,
+   "pr_has_metric": false
+  },
+  "20": {
+   "name": "Oaxaca",
+   "estimate": 55.5292528353821,
+   "se": 1.68021298034654,
+   "cv": 3.02581593404033,
+   "lo": 52.765302482712094,
+   "hi": 58.2932031880522,
+   "value": 55.5,
+   "note_expected": "survey estimate of households with internet; CV 3.0%, 90% interval 52.8-58.3%; a different instrument from the 2020 census share",
+   "published": {
+    "value": 55.5,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 3.0%, 90% interval 52.8-58.3%; a different instrument from the 2020 census share"
+   },
+   "match": true,
+   "web_match": true,
+   "interval_is_est_pm_1645se": true,
+   "pr_has_metric": false
+  },
+  "21": {
+   "name": "Puebla",
+   "estimate": 61.7805586463015,
+   "se": 1.7799784825299598,
+   "cv": 2.88113044221643,
+   "lo": 58.8524940425397,
+   "hi": 64.7086232500633,
+   "value": 61.8,
+   "note_expected": "survey estimate of households with internet; CV 2.9%, 90% interval 58.9-64.7%; a different instrument from the 2020 census share",
+   "published": {
+    "value": 61.8,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 2.9%, 90% interval 58.9-64.7%; a different instrument from the 2020 census share"
+   },
+   "match": true,
+   "web_match": true,
+   "interval_is_est_pm_1645se": true,
+   "pr_has_metric": false
+  },
+  "22": {
+   "name": "Querétaro",
+   "estimate": 79.5345505516648,
+   "se": 1.5583380737285,
+   "cv": 1.95932215989103,
+   "lo": 76.9710844203814,
+   "hi": 82.0980166829482,
+   "value": 79.5,
+   "note_expected": "survey estimate of households with internet; CV 2.0%, 90% interval 77.0-82.1%; a different instrument from the 2020 census share",
+   "published": {
+    "value": 79.5,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 2.0%, 90% interval 77.0-82.1%; a different instrument from the 2020 census share"
+   },
+   "match": true,
+   "web_match": true,
+   "interval_is_est_pm_1645se": true,
+   "pr_has_metric": false
+  },
+  "23": {
+   "name": "Quintana Roo",
+   "estimate": 82.30090455343,
+   "se": 1.14537915949537,
+   "cv": 1.39169692691748,
+   "lo": 80.4167558360601,
+   "hi": 84.1850532707999,
+   "value": 82.3,
+   "note_expected": "survey estimate of households with internet; CV 1.4%, 90% interval 80.4-84.2%; a different instrument from the 2020 census share",
+   "published": {
+    "value": 82.3,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 1.4%, 90% interval 80.4-84.2%; a different instrument from the 2020 census share"
+   },
+   "match": true,
+   "web_match": true,
+   "interval_is_est_pm_1645se": true,
+   "pr_has_metric": false
+  },
+  "24": {
+   "name": "San Luis Potosí",
+   "estimate": 65.531082011746,
+   "se": 1.76215931546966,
+   "cv": 2.6890435215975903,
+   "lo": 62.6323299377984,
+   "hi": 68.4298340856936,
+   "value": 65.5,
+   "note_expected": "survey estimate of households with internet; CV 2.7%, 90% interval 62.6-68.4%; a different instrument from the 2020 census share",
+   "published": {
+    "value": 65.5,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 2.7%, 90% interval 62.6-68.4%; a different instrument from the 2020 census share"
+   },
+   "match": true,
+   "web_match": true,
+   "interval_is_est_pm_1645se": true,
+   "pr_has_metric": false
+  },
+  "25": {
+   "name": "Sinaloa",
+   "estimate": 78.8608777454042,
+   "se": 1.33407591577682,
+   "cv": 1.6916828139851199,
+   "lo": 76.6663228639513,
+   "hi": 81.055432626857,
+   "value": 78.9,
+   "note_expected": "survey estimate of households with internet; CV 1.7%, 90% interval 76.7-81.1%; a different instrument from the 2020 census share",
+   "published": {
+    "value": 78.9,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 1.7%, 90% interval 76.7-81.1%; a different instrument from the 2020 census share"
+   },
+   "match": true,
+   "web_match": true,
+   "interval_is_est_pm_1645se": true,
+   "pr_has_metric": false
+  },
+  "26": {
+   "name": "Sonora",
+   "estimate": 84.3712945247847,
+   "se": 0.938423546983781,
+   "cv": 1.11225453191086,
+   "lo": 82.8275877899964,
+   "hi": 85.915001259573,
+   "value": 84.4,
+   "note_expected": "survey estimate of households with internet; CV 1.1%, 90% interval 82.8-85.9%; a different instrument from the 2020 census share",
+   "published": {
+    "value": 84.4,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 1.1%, 90% interval 82.8-85.9%; a different instrument from the 2020 census share"
+   },
+   "match": true,
+   "web_match": true,
+   "interval_is_est_pm_1645se": true,
+   "pr_has_metric": false
+  },
+  "27": {
+   "name": "Tabasco",
+   "estimate": 71.7448962659973,
+   "se": 1.5741352126578698,
+   "cv": 2.19407274187378,
+   "lo": 69.1554438411751,
+   "hi": 74.3343486908195,
+   "value": 71.7,
+   "note_expected": "survey estimate of households with internet; CV 2.2%, 90% interval 69.2-74.3%; a different instrument from the 2020 census share",
+   "published": {
+    "value": 71.7,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 2.2%, 90% interval 69.2-74.3%; a different instrument from the 2020 census share"
+   },
+   "match": true,
+   "web_match": true,
+   "interval_is_est_pm_1645se": true,
+   "pr_has_metric": false
+  },
+  "28": {
+   "name": "Tamaulipas",
+   "estimate": 74.872606594751,
+   "se": 1.46564194321019,
+   "cv": 1.9575142496948101,
+   "lo": 72.4616255981702,
+   "hi": 77.28358759133171,
+   "value": 74.9,
+   "note_expected": "survey estimate of households with internet; CV 2.0%, 90% interval 72.5-77.3%; a different instrument from the 2020 census share",
+   "published": {
+    "value": 74.9,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 2.0%, 90% interval 72.5-77.3%; a different instrument from the 2020 census share"
+   },
+   "match": true,
+   "web_match": true,
+   "interval_is_est_pm_1645se": true,
+   "pr_has_metric": false
+  },
+  "29": {
+   "name": "Tlaxcala",
+   "estimate": 61.4631576367958,
+   "se": 1.48875083112763,
+   "cv": 2.42218409917223,
+   "lo": 59.0141625195909,
+   "hi": 63.91215275400079,
+   "value": 61.5,
+   "note_expected": "survey estimate of households with internet; CV 2.4%, 90% interval 59.0-63.9%; a different instrument from the 2020 census share",
+   "published": {
+    "value": 61.5,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 2.4%, 90% interval 59.0-63.9%; a different instrument from the 2020 census share"
+   },
+   "match": true,
+   "web_match": true,
+   "interval_is_est_pm_1645se": true,
+   "pr_has_metric": false
+  },
+  "30": {
+   "name": "Veracruz de Ignacio de la Llave",
+   "estimate": 64.0334483624482,
+   "se": 1.8766813949310401,
+   "cv": 2.93078296253619,
+   "lo": 60.946307467786696,
+   "hi": 67.1205892571098,
+   "value": 64.0,
+   "note_expected": "survey estimate of households with internet; CV 2.9%, 90% interval 60.9-67.1%; a different instrument from the 2020 census share",
+   "published": {
+    "value": 64.0,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 2.9%, 90% interval 60.9-67.1%; a different instrument from the 2020 census share"
+   },
+   "match": true,
+   "web_match": true,
+   "interval_is_est_pm_1645se": true,
+   "pr_has_metric": false
+  },
+  "31": {
+   "name": "Yucatán",
+   "estimate": 73.8767206554268,
+   "se": 1.7291068606473,
+   "cv": 2.34053006861544,
+   "lo": 71.032339869662,
+   "hi": 76.72110144119159,
+   "value": 73.9,
+   "note_expected": "survey estimate of households with internet; CV 2.3%, 90% interval 71.0-76.7%; a different instrument from the 2020 census share",
+   "published": {
+    "value": 73.9,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 2.3%, 90% interval 71.0-76.7%; a different instrument from the 2020 census share"
+   },
+   "match": true,
+   "web_match": true,
+   "interval_is_est_pm_1645se": true,
+   "pr_has_metric": false
+  },
+  "32": {
+   "name": "Zacatecas",
+   "estimate": 78.1803644670578,
+   "se": 1.27973257982223,
+   "cv": 1.6368976897792102,
+   "lo": 76.0752043732502,
+   "hi": 80.2855245608654,
+   "value": 78.2,
+   "note_expected": "survey estimate of households with internet; CV 1.6%, 90% interval 76.1-80.3%; a different instrument from the 2020 census share",
+   "published": {
+    "value": 78.2,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, ENDUTIH 2024 (tabulado h2ed110, indicadores de precisión)",
+    "is_estimated": false,
+    "note": "survey estimate of households with internet; CV 1.6%, 90% interval 76.1-80.3%; a different instrument from the 2020 census share"
+   },
+   "match": true,
+   "web_match": true,
+   "interval_is_est_pm_1645se": true,
+   "pr_has_metric": false
+  }
+ },
+ "mismatches": [],
+ "name_diffs_mg_vs_endutih": {},
+ "metros_na": [
+  [
+   "na",
+   null,
+   "ENDUTIH is representative by state, not by metropolis"
+  ]
+ ],
+ "manifest": {
+  "2024_h2ed110.xlsx": {
+   "sha256_file": "5c68752bcb5e5584596d0ecd42d368e55a0ec2be0b41c7660d3154ac704a7122",
+   "bytes": 120548,
+   "entries": [
+    {
+     "source_url": "https://www.inegi.org.mx/contenidos/programas/endutih/2024/tabulados/2024_h2ed110.xlsx",
+     "sha256": "5c68752bcb5e5584596d0ecd42d368e55a0ec2be0b41c7660d3154ac704a7122",
+     "bytes": 120548,
+     "data_year": "2024",
+     "fetched_at": "2026-12-08T08:11:38+00:00",
+     "is_estimated": false,
+     "table_id": "ENDUTIH 2024, hogares con TIC por entidad federativa (tabulado h2ed110)",
+     "http_status": 200
+    }
+   ],
+   "sha_match": true,
+   "bytes_match": true
+  },
+  "2024_h2ed220.xlsx": {
+   "sha256_file": "e9489b9b934cc7c96825c20cbdfe16515a126c2a0f08e9dd723a1a79e83bac4d",
+   "bytes": 109147,
+   "entries": [
+    {
+     "source_url": "https://www.inegi.org.mx/contenidos/programas/endutih/2024/tabulados/2024_h2ed220.xlsx",
+     "sha256": "e9489b9b934cc7c96825c20cbdfe16515a126c2a0f08e9dd723a1a79e83bac4d",
+     "bytes": 109147,
+     "data_year": "2024",
+     "fetched_at": "2026-12-08T08:11:39+00:00",
+     "is_estimated": false,
+     "table_id": "ENDUTIH 2024, hogares con internet por tipo de conexión y entidad federativa (tabulado h2ed220)",
+     "http_status": 200
+    }
+   ],
+   "sha_match": true,
+   "bytes_match": true
+  }
+ },
+ "layer": {
+  "display": true,
+  "conditions": [],
+  "caveats": [
+   "share of inhabited private dwellings with internet, 2020 Census (ITER)",
+   "states also show ENDUTIH 2024, a survey estimate with its precision (CV and 90% interval in each value); a different instrument, so the change from 2020 is not a measured trend; metros have no 2024 value (the survey is representative by state)",
+   "digital access, not AI",
+   "independently audited: re-derived from the raw files (qa/VERIFICATION_REPORT_2.md (2026-12-08))"
+  ],
+  "audit": "qa/VERIFICATION_REPORT_2.md (2026-12-08); qa/VERIFICATION_REPORT_3.md (2026-12-08: ENDUTIH 2024, post-2020 municipalities, hex labels)"
+ }
+}

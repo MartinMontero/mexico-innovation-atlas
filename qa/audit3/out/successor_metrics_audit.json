@@ -1,0 +1,432 @@
+{
+ "metros": {
+  "02.2.03": {
+   "members": [
+    "02002"
+   ],
+   "successors": [
+    "02007"
+   ],
+   "conapo_keys_used": [
+    "02002",
+    "02007"
+   ],
+   "ce": {
+    "02002": {
+     "ue": 33449,
+     "ki": 1175,
+     "ki_parts": {
+      "334": 38,
+      "51": 54,
+      "54": 1083
+     },
+     "ki_blank": []
+    },
+    "02007": {
+     "ue": 1056,
+     "ki": 18,
+     "ki_parts": {
+      "51": 3,
+      "54": 15
+     },
+     "ki_blank": []
+    }
+   },
+   "denue_large": {
+    "02002": 340,
+    "02007": 4
+   },
+   "denue_all_rows": {
+    "02002": 38494,
+    "02007": 1221
+   },
+   "conapo": {
+    "02002": {
+     "2020": 1046999,
+     "2021": 1054582,
+     "2023": 1073930,
+     "2025": 1092460,
+     "2026": 1100596
+    },
+    "02007": {
+     "2020": 20391,
+     "2021": 20428,
+     "2023": 20570,
+     "2025": 20689,
+     "2026": 20724
+    }
+   },
+   "iter2020_pop": {
+    "02002": 1049792
+   },
+   "openalex_works": 6521,
+   "check": {
+    "business_locations": {
+     "mine": 34505,
+     "published": 34505,
+     "match": true
+    },
+    "business_locations_per_1k": {
+     "mine": 31.53,
+     "published": 31.53,
+     "match": true
+    },
+    "ki_business_locations_per_1k": {
+     "mine": 1.09,
+     "published": 1.09,
+     "match": true
+    },
+    "large_employer_locations_per_10k": {
+     "mine": 3.068,
+     "published": 3.068,
+     "match": true
+    },
+    "large_n": {
+     "mine": 344,
+     "published": 344,
+     "match": true
+    },
+    "science_works_per_100k": {
+     "mine": 595.94,
+     "published": 595.94,
+     "match": true
+    },
+    "population_mean_2021_2025": {
+     "mine": 1094229.2,
+     "published": 1094229.2,
+     "match": true
+    },
+    "population_2025": {
+     "mine": 1113149,
+     "published": 1113149,
+     "match": true
+    },
+    "population": {
+     "mine": 1049792,
+     "published": 1049792,
+     "match": true
+    },
+    "household_internet_pct": {
+     "mine": 68.59,
+     "published": 68.59,
+     "match": true
+    }
+   },
+   "members_only_values": {
+    "business_locations_per_1k": 31.15,
+    "ki_business_locations_per_1k": 1.094,
+    "large_employer_locations_per_10k": 3.089,
+    "science_works_per_100k": 607.36
+   }
+  },
+  "24.1.01": {
+   "members": [
+    "24028",
+    "24035"
+   ],
+   "successors": [
+    "24059"
+   ],
+   "conapo_keys_used": [
+    "24028",
+    "24035"
+   ],
+   "ce": {
+    "24028": {
+     "ue": 40774,
+     "ki": 1421,
+     "ki_parts": {
+      "334": 7,
+      "51": 69,
+      "54": 1345
+     },
+     "ki_blank": []
+    },
+    "24035": {
+     "ue": 11110,
+     "ki": 139,
+     "ki_parts": {
+      "334": 2,
+      "51": 8,
+      "54": 129
+     },
+     "ki_blank": []
+    },
+    "24059": {
+     "ue": 4413,
+     "ki": 44,
+     "ki_parts": {
+      "334": 1,
+      "51": 6,
+      "54": 37
+     },
+     "ki_blank": []
+    }
+   },
+   "denue_large": {
+    "24028": 417,
+    "24035": 37,
+    "24059": 41
+   },
+   "denue_all_rows": {
+    "24028": 45667,
+    "24035": 12759,
+    "24059": 5058
+   },
+   "conapo": {
+    "24028": {
+     "2020": 931276,
+     "2021": 939219,
+     "2023": 960788,
+     "2025": 983736,
+     "2026": 994804
+    },
+    "24035": {
+     "2020": 338515,
+     "2021": 343162,
+     "2023": 354584,
+     "2025": 366644,
+     "2026": 372561
+    }
+   },
+   "iter2020_pop": {
+    "24028": 911908,
+    "24035": 332072
+   },
+   "openalex_works": 7418,
+   "check": {
+    "business_locations": {
+     "mine": 56297,
+     "published": 56297,
+     "match": true
+    },
+    "business_locations_per_1k": {
+     "mine": 42.8,
+     "published": 42.8,
+     "match": true
+    },
+    "ki_business_locations_per_1k": {
+     "mine": 1.219,
+     "published": 1.219,
+     "match": true
+    },
+    "large_employer_locations_per_10k": {
+     "mine": 3.62,
+     "published": 3.62,
+     "match": true
+    },
+    "large_n": {
+     "mine": 495,
+     "published": 495,
+     "match": true
+    },
+    "science_works_per_100k": {
+     "mine": 563.78,
+     "published": 563.78,
+     "match": true
+    },
+    "population_mean_2021_2025": {
+     "mine": 1315756.4,
+     "published": 1315756.4,
+     "match": true
+    },
+    "population_2025": {
+     "mine": 1350380,
+     "published": 1350380,
+     "match": true
+    },
+    "population": {
+     "mine": 1243980,
+     "published": 1243980,
+     "match": true
+    },
+    "household_internet_pct": {
+     "mine": 66.89,
+     "published": 66.89,
+     "match": true
+    }
+   },
+   "members_only_values": {
+    "business_locations_per_1k": 39.44,
+    "ki_business_locations_per_1k": 1.186,
+    "large_employer_locations_per_10k": 3.32,
+    "science_works_per_100k": 563.78
+   }
+  },
+  "25.2.01": {
+   "members": [
+    "25006"
+   ],
+   "successors": [
+    "25019"
+   ],
+   "conapo_keys_used": [
+    "25006"
+   ],
+   "ce": {
+    "25006": {
+     "ue": 41132,
+     "ki": 1198,
+     "ki_parts": {
+      "334": 2,
+      "51": 73,
+      "54": 1123
+     },
+     "ki_blank": []
+    },
+    "25019": {
+     "ue": 1786,
+     "ki": 20,
+     "ki_parts": {
+      "51": 4,
+      "54": 16
+     },
+     "ki_blank": []
+    }
+   },
+   "denue_large": {
+    "25006": 241,
+    "25019": 2
+   },
+   "denue_all_rows": {
+    "25006": 46713,
+    "25019": 1945
+   },
+   "conapo": {
+    "25006": {
+     "2020": 1025957,
+     "2021": 1036946,
+     "2023": 1063178,
+     "2025": 1089600,
+     "2026": 1102405
+    }
+   },
+   "iter2020_pop": {
+    "25006": 1003530
+   },
+   "openalex_works": 4673,
+   "check": {
+    "business_locations": {
+     "mine": 42918,
+     "published": 42918,
+     "match": true
+    },
+    "business_locations_per_1k": {
+     "mine": 40.37,
+     "published": 40.37,
+     "match": true
+    },
+    "ki_business_locations_per_1k": {
+     "mine": 1.146,
+     "published": 1.146,
+     "match": true
+    },
+    "large_employer_locations_per_10k": {
+     "mine": 2.204,
+     "published": 2.204,
+     "match": true
+    },
+    "large_n": {
+     "mine": 243,
+     "published": 243,
+     "match": true
+    },
+    "science_works_per_100k": {
+     "mine": 439.54,
+     "published": 439.54,
+     "match": true
+    },
+    "population_mean_2021_2025": {
+     "mine": 1063159.2,
+     "published": 1063159.2,
+     "match": true
+    },
+    "population_2025": {
+     "mine": 1089600,
+     "published": 1089600,
+     "match": true
+    },
+    "population": {
+     "mine": 1003530,
+     "published": 1003530,
+     "match": true
+    },
+    "household_internet_pct": {
+     "mine": 62.46,
+     "published": 62.46,
+     "match": true
+    }
+   },
+   "members_only_values": {
+    "business_locations_per_1k": 38.69,
+    "ki_business_locations_per_1k": 1.127,
+    "large_employer_locations_per_10k": 2.186,
+    "science_works_per_100k": 439.54
+   }
+  }
+ },
+ "conapo_partition": {
+  "02-2020": {
+   "municipal_sum": 3838619,
+   "state": 3838619.0,
+   "diff": 0.0
+  },
+  "02-2023": {
+   "municipal_sum": 4010510,
+   "state": 4010510.0,
+   "diff": 0.0
+  },
+  "02-2025": {
+   "municipal_sum": 4131619,
+   "state": 4131619.0,
+   "diff": 0.0
+  },
+  "02-2026": {
+   "municipal_sum": 4189285,
+   "state": 4189285.0,
+   "diff": 0.0
+  },
+  "24-2020": {
+   "municipal_sum": 2871697,
+   "state": 2871697.0,
+   "diff": 0.0
+  },
+  "24-2023": {
+   "municipal_sum": 2931052,
+   "state": 2931052.0,
+   "diff": 0.0
+  },
+  "24-2025": {
+   "municipal_sum": 2979775,
+   "state": 2979775.0,
+   "diff": 0.0
+  },
+  "24-2026": {
+   "municipal_sum": 3002651,
+   "state": 3002651.0,
+   "diff": 0.0
+  },
+  "25-2020": {
+   "municipal_sum": 3079773,
+   "state": 3079773.0,
+   "diff": 0.0
+  },
+  "25-2023": {
+   "municipal_sum": 3142699,
+   "state": 3142699.0,
+   "diff": 0.0
+  },
+  "25-2025": {
+   "municipal_sum": 3187466,
+   "state": 3187466.0,
+   "diff": 0.0
+  },
+  "25-2026": {
+   "municipal_sum": 3208039,
+   "state": 3208039.0,
+   "diff": 0.0
+  }
+ },
+ "mismatches": [],
+ "openalex_in_successors": []
+}
