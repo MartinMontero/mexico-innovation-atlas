@@ -97,9 +97,11 @@ export interface SuggestDeps {
   fetch: typeof fetch; now: () => Date; randomId: () => string;
 }
 
-export type SuggestResult = { status: number; body: { ok: true; number: number; url: string } | { ok: false; error: string } };
+export type SuggestResult = { status: number; body: { ok: true; number: number; url: string } | { ok: false; error: string; codes?: string[] } };
 
 const GH = "https://api.github.com";
+const TS_CODES = new Set(["missing-input-secret", "invalid-input-secret", "missing-input-response", "invalid-input-response",
+  "bad-request", "timeout-or-duplicate", "internal-error"]);
 
 export async function handleSuggest(body: unknown, d: SuggestDeps): Promise<SuggestResult> {
   const fail = (status: number, error: string): SuggestResult => ({ status, body: { ok: false, error } });
@@ -111,7 +113,14 @@ export async function handleSuggest(body: unknown, d: SuggestDeps): Promise<Sugg
     method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" },
     body: new URLSearchParams({ secret: d.turnstileSecret, response: v.token }).toString(),
   });
-  if (!ts.ok || !((await ts.json()) as { success?: boolean }).success) return fail(403, "turnstile");
+  // siteverify answers 400 with a JSON body for a bad secret or token, so read the body whatever the status.
+  const tv = (await ts.json().catch(() => ({}))) as { success?: boolean; "error-codes"?: string[] };
+  if (!tv.success) {
+    // Cloudflare's documented siteverify codes only (no secret or token in them), so a failure can be told apart:
+    // a wrong Worker secret ("invalid-input-secret") from an expired or reused token.
+    const codes = (tv["error-codes"] ?? [`http-${ts.status}`]).filter((c) => TS_CODES.has(c) || /^http-\d{3}$/.test(c));
+    return { status: 403, body: { ok: false, error: "turnstile", codes } };
+  }
 
   const headers = {
     Authorization: `Bearer ${d.token}`, Accept: "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28",

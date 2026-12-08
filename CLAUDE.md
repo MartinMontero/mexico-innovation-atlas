@@ -55,6 +55,8 @@ python -m venv .venv; .venv\Scripts\python -m pip install -r requirements-dev.tx
 .venv\Scripts\python -m pipeline.sources.oecd_files <7z> <7z>   # OECD patent archives the owner downloaded in a browser (server answers 403 to scripts; no network)
 .venv\Scripts\python -m pipeline.builders.run_phase3    # Phase 3: boundaries, metro crosswalk, hex grids, metrics, scores, findings, web bundle, preservation, chat corpus (no network)
 .venv\Scripts\python -m pipeline.builders.preservation --check   # re-verify fixity of data/raw and the published bundle (docs/PRESERVATION.md)
+.venv\Scripts\python -m pipeline.r2_backup push        # copy new/changed data/raw files to the private R2 bucket atlas-mx-raw and re-check each SHA-256 (ruling O10)
+.venv\Scripts\python -m pipeline.r2_backup restore     # fresh clone: download data/raw from R2, every file checked against its SHA-256
 .venv\Scripts\python -m pipeline.sources.policy_docs          # Ask: fetch approved policy documents (network)
 .venv\Scripts\python -m pipeline.builders.chat_corpus         # Ask: policy passages + corpus (no network; runs in run_phase3)
 node godot/tools/gen_i18n.mjs                                  # 4X view: regenerate godot/scripts/i18n.gd from web/src/i18n.ts
