@@ -1,0 +1,32 @@
+data/raw/
+.venv/
+.env
+.env.*
+.claude/state/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+web/dist/
+qa/audit/__pycache__/
+# 132 MB, derived from data/raw by pipeline.sources.normalize_boundaries
+data/processed/boundaries/
+# 3.8 MB of full-precision grids; the compact copies the site uses are in web/public/data/
+data/processed/hex/
+# Canadian inventor rows extracted from the OECD REGPAT archives (data/raw), a cache for pipeline/builders/regpat.py
+data/processed/regpat/
+.playwright-mcp/
+web/.playwright-mcp/
+
+
+# cf CLI build output and local state (web/: cf deploy ./dist)
+web/.cloudflare/
+
+# Cesium static files, copied from node_modules by web/scripts/copy-cesium-assets.mjs
+web/public/cesium/
+
+# Ask worker local state
+web/worker/.wrangler/
+web/worker/.dev.vars
+.wrangler/
+.dev.vars

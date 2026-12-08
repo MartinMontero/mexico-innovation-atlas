@@ -1,0 +1,1762 @@
+[
+ {
+  "id": "01",
+  "level": "pr",
+  "name": "Aguascalientes",
+  "metrics": {
+   "population": {
+    "value": 1549118,
+    "status": "ok",
+    "year": "2025",
+    "source": "CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "mid-year projection"
+   },
+   "gdp_mmxn": {
+    "value": 329586.7,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "GDP at market prices, millions of constant 2018 pesos"
+   },
+   "gdp_per_capita": {
+    "value": 215390,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "constant 2018 pesos per person, same-year population (F12)"
+   },
+   "mining_share_vab_pct": {
+    "value": 1.1,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "mining (SCIAN 21, incl. oil and gas extraction) share of gross value added, constant 2018 pesos"
+   },
+   "gerd_pct_gdp": {
+    "value": null,
+    "status": "na",
+    "year": null,
+    "source": "INEGI ESIDET",
+    "is_estimated": false,
+    "note": "R&D expenditure is published for Mexico as a whole (World Bank GB.XPD.RSDV.GD.ZS in the national context)"
+   },
+   "vc_per_capita": {
+    "value": null,
+    "status": "blocked",
+    "year": null,
+    "source": null,
+    "is_estimated": false,
+    "note": "no public venture-capital series by state or metropolis (AMEXCAP publishes national totals)"
+   }
+  }
+ },
+ {
+  "id": "02",
+  "level": "pr",
+  "name": "Baja California",
+  "metrics": {
+   "population": {
+    "value": 4131619,
+    "status": "ok",
+    "year": "2025",
+    "source": "CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "mid-year projection"
+   },
+   "gdp_mmxn": {
+    "value": 952560.0,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "GDP at market prices, millions of constant 2018 pesos"
+   },
+   "gdp_per_capita": {
+    "value": 233937,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "constant 2018 pesos per person, same-year population (F12)"
+   },
+   "mining_share_vab_pct": {
+    "value": 0.2,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "mining (SCIAN 21, incl. oil and gas extraction) share of gross value added, constant 2018 pesos"
+   },
+   "gerd_pct_gdp": {
+    "value": null,
+    "status": "na",
+    "year": null,
+    "source": "INEGI ESIDET",
+    "is_estimated": false,
+    "note": "R&D expenditure is published for Mexico as a whole (World Bank GB.XPD.RSDV.GD.ZS in the national context)"
+   },
+   "vc_per_capita": {
+    "value": null,
+    "status": "blocked",
+    "year": null,
+    "source": null,
+    "is_estimated": false,
+    "note": "no public venture-capital series by state or metropolis (AMEXCAP publishes national totals)"
+   }
+  }
+ },
+ {
+  "id": "03",
+  "level": "pr",
+  "name": "Baja California Sur",
+  "metrics": {
+   "population": {
+    "value": 904052,
+    "status": "ok",
+    "year": "2025",
+    "source": "CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "mid-year projection"
+   },
+   "gdp_mmxn": {
+    "value": 187114.0,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "GDP at market prices, millions of constant 2018 pesos"
+   },
+   "gdp_per_capita": {
+    "value": 211178,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "constant 2018 pesos per person, same-year population (F12)"
+   },
+   "mining_share_vab_pct": {
+    "value": 3.0,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "mining (SCIAN 21, incl. oil and gas extraction) share of gross value added, constant 2018 pesos"
+   },
+   "gerd_pct_gdp": {
+    "value": null,
+    "status": "na",
+    "year": null,
+    "source": "INEGI ESIDET",
+    "is_estimated": false,
+    "note": "R&D expenditure is published for Mexico as a whole (World Bank GB.XPD.RSDV.GD.ZS in the national context)"
+   },
+   "vc_per_capita": {
+    "value": null,
+    "status": "blocked",
+    "year": null,
+    "source": null,
+    "is_estimated": false,
+    "note": "no public venture-capital series by state or metropolis (AMEXCAP publishes national totals)"
+   }
+  }
+ },
+ {
+  "id": "04",
+  "level": "pr",
+  "name": "Campeche",
+  "metrics": {
+   "population": {
+    "value": 958567,
+    "status": "ok",
+    "year": "2025",
+    "source": "CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "mid-year projection"
+   },
+   "gdp_mmxn": {
+    "value": 474653.2,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "GDP at market prices, millions of constant 2018 pesos"
+   },
+   "gdp_per_capita": {
+    "value": 497197,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "constant 2018 pesos per person, same-year population (F12)"
+   },
+   "mining_share_vab_pct": {
+    "value": 61.3,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "mining (SCIAN 21, incl. oil and gas extraction) share of gross value added, constant 2018 pesos"
+   },
+   "gerd_pct_gdp": {
+    "value": null,
+    "status": "na",
+    "year": null,
+    "source": "INEGI ESIDET",
+    "is_estimated": false,
+    "note": "R&D expenditure is published for Mexico as a whole (World Bank GB.XPD.RSDV.GD.ZS in the national context)"
+   },
+   "vc_per_capita": {
+    "value": null,
+    "status": "blocked",
+    "year": null,
+    "source": null,
+    "is_estimated": false,
+    "note": "no public venture-capital series by state or metropolis (AMEXCAP publishes national totals)"
+   }
+  }
+ },
+ {
+  "id": "05",
+  "level": "pr",
+  "name": "Coahuila de Zaragoza",
+  "metrics": {
+   "population": {
+    "value": 3400257,
+    "status": "ok",
+    "year": "2025",
+    "source": "CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "mid-year projection"
+   },
+   "gdp_mmxn": {
+    "value": 925736.3,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "GDP at market prices, millions of constant 2018 pesos"
+   },
+   "gdp_per_capita": {
+    "value": 275600,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "constant 2018 pesos per person, same-year population (F12)"
+   },
+   "mining_share_vab_pct": {
+    "value": 1.4,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "mining (SCIAN 21, incl. oil and gas extraction) share of gross value added, constant 2018 pesos"
+   },
+   "gerd_pct_gdp": {
+    "value": null,
+    "status": "na",
+    "year": null,
+    "source": "INEGI ESIDET",
+    "is_estimated": false,
+    "note": "R&D expenditure is published for Mexico as a whole (World Bank GB.XPD.RSDV.GD.ZS in the national context)"
+   },
+   "vc_per_capita": {
+    "value": null,
+    "status": "blocked",
+    "year": null,
+    "source": null,
+    "is_estimated": false,
+    "note": "no public venture-capital series by state or metropolis (AMEXCAP publishes national totals)"
+   }
+  }
+ },
+ {
+  "id": "06",
+  "level": "pr",
+  "name": "Colima",
+  "metrics": {
+   "population": {
+    "value": 767105,
+    "status": "ok",
+    "year": "2025",
+    "source": "CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "mid-year projection"
+   },
+   "gdp_mmxn": {
+    "value": 157850.6,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "GDP at market prices, millions of constant 2018 pesos"
+   },
+   "gdp_per_capita": {
+    "value": 207048,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "constant 2018 pesos per person, same-year population (F12)"
+   },
+   "mining_share_vab_pct": {
+    "value": 2.4,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "mining (SCIAN 21, incl. oil and gas extraction) share of gross value added, constant 2018 pesos"
+   },
+   "gerd_pct_gdp": {
+    "value": null,
+    "status": "na",
+    "year": null,
+    "source": "INEGI ESIDET",
+    "is_estimated": false,
+    "note": "R&D expenditure is published for Mexico as a whole (World Bank GB.XPD.RSDV.GD.ZS in the national context)"
+   },
+   "vc_per_capita": {
+    "value": null,
+    "status": "blocked",
+    "year": null,
+    "source": null,
+    "is_estimated": false,
+    "note": "no public venture-capital series by state or metropolis (AMEXCAP publishes national totals)"
+   }
+  }
+ },
+ {
+  "id": "07",
+  "level": "pr",
+  "name": "Chiapas",
+  "metrics": {
+   "population": {
+    "value": 6107903,
+    "status": "ok",
+    "year": "2025",
+    "source": "CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "mid-year projection"
+   },
+   "gdp_mmxn": {
+    "value": 387476.2,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "GDP at market prices, millions of constant 2018 pesos"
+   },
+   "gdp_per_capita": {
+    "value": 64278,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "constant 2018 pesos per person, same-year population (F12)"
+   },
+   "mining_share_vab_pct": {
+    "value": 2.4,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "mining (SCIAN 21, incl. oil and gas extraction) share of gross value added, constant 2018 pesos"
+   },
+   "gerd_pct_gdp": {
+    "value": null,
+    "status": "na",
+    "year": null,
+    "source": "INEGI ESIDET",
+    "is_estimated": false,
+    "note": "R&D expenditure is published for Mexico as a whole (World Bank GB.XPD.RSDV.GD.ZS in the national context)"
+   },
+   "vc_per_capita": {
+    "value": null,
+    "status": "blocked",
+    "year": null,
+    "source": null,
+    "is_estimated": false,
+    "note": "no public venture-capital series by state or metropolis (AMEXCAP publishes national totals)"
+   }
+  }
+ },
+ {
+  "id": "08",
+  "level": "pr",
+  "name": "Chihuahua",
+  "metrics": {
+   "population": {
+    "value": 4043130,
+    "status": "ok",
+    "year": "2025",
+    "source": "CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "mid-year projection"
+   },
+   "gdp_mmxn": {
+    "value": 936294.2,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "GDP at market prices, millions of constant 2018 pesos"
+   },
+   "gdp_per_capita": {
+    "value": 234278,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "constant 2018 pesos per person, same-year population (F12)"
+   },
+   "mining_share_vab_pct": {
+    "value": 1.4,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "mining (SCIAN 21, incl. oil and gas extraction) share of gross value added, constant 2018 pesos"
+   },
+   "gerd_pct_gdp": {
+    "value": null,
+    "status": "na",
+    "year": null,
+    "source": "INEGI ESIDET",
+    "is_estimated": false,
+    "note": "R&D expenditure is published for Mexico as a whole (World Bank GB.XPD.RSDV.GD.ZS in the national context)"
+   },
+   "vc_per_capita": {
+    "value": null,
+    "status": "blocked",
+    "year": null,
+    "source": null,
+    "is_estimated": false,
+    "note": "no public venture-capital series by state or metropolis (AMEXCAP publishes national totals)"
+   }
+  }
+ },
+ {
+  "id": "09",
+  "level": "pr",
+  "name": "Ciudad de México",
+  "metrics": {
+   "population": {
+    "value": 9183658,
+    "status": "ok",
+    "year": "2025",
+    "source": "CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "mid-year projection"
+   },
+   "gdp_mmxn": {
+    "value": 3899324.3,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "GDP at market prices, millions of constant 2018 pesos"
+   },
+   "gdp_per_capita": {
+    "value": 423655,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "constant 2018 pesos per person, same-year population (F12)"
+   },
+   "mining_share_vab_pct": {
+    "value": 0.0,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "mining (SCIAN 21, incl. oil and gas extraction) share of gross value added, constant 2018 pesos"
+   },
+   "gerd_pct_gdp": {
+    "value": null,
+    "status": "na",
+    "year": null,
+    "source": "INEGI ESIDET",
+    "is_estimated": false,
+    "note": "R&D expenditure is published for Mexico as a whole (World Bank GB.XPD.RSDV.GD.ZS in the national context)"
+   },
+   "vc_per_capita": {
+    "value": null,
+    "status": "blocked",
+    "year": null,
+    "source": null,
+    "is_estimated": false,
+    "note": "no public venture-capital series by state or metropolis (AMEXCAP publishes national totals)"
+   }
+  }
+ },
+ {
+  "id": "10",
+  "level": "pr",
+  "name": "Durango",
+  "metrics": {
+   "population": {
+    "value": 1927128,
+    "status": "ok",
+    "year": "2025",
+    "source": "CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "mid-year projection"
+   },
+   "gdp_mmxn": {
+    "value": 327045.1,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "GDP at market prices, millions of constant 2018 pesos"
+   },
+   "gdp_per_capita": {
+    "value": 170890,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "constant 2018 pesos per person, same-year population (F12)"
+   },
+   "mining_share_vab_pct": {
+    "value": 6.4,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "mining (SCIAN 21, incl. oil and gas extraction) share of gross value added, constant 2018 pesos"
+   },
+   "gerd_pct_gdp": {
+    "value": null,
+    "status": "na",
+    "year": null,
+    "source": "INEGI ESIDET",
+    "is_estimated": false,
+    "note": "R&D expenditure is published for Mexico as a whole (World Bank GB.XPD.RSDV.GD.ZS in the national context)"
+   },
+   "vc_per_capita": {
+    "value": null,
+    "status": "blocked",
+    "year": null,
+    "source": null,
+    "is_estimated": false,
+    "note": "no public venture-capital series by state or metropolis (AMEXCAP publishes national totals)"
+   }
+  }
+ },
+ {
+  "id": "11",
+  "level": "pr",
+  "name": "Guanajuato",
+  "metrics": {
+   "population": {
+    "value": 6537669,
+    "status": "ok",
+    "year": "2025",
+    "source": "CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "mid-year projection"
+   },
+   "gdp_mmxn": {
+    "value": 1176526.9,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "GDP at market prices, millions of constant 2018 pesos"
+   },
+   "gdp_per_capita": {
+    "value": 181520,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "constant 2018 pesos per person, same-year population (F12)"
+   },
+   "mining_share_vab_pct": {
+    "value": 0.2,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "mining (SCIAN 21, incl. oil and gas extraction) share of gross value added, constant 2018 pesos"
+   },
+   "gerd_pct_gdp": {
+    "value": null,
+    "status": "na",
+    "year": null,
+    "source": "INEGI ESIDET",
+    "is_estimated": false,
+    "note": "R&D expenditure is published for Mexico as a whole (World Bank GB.XPD.RSDV.GD.ZS in the national context)"
+   },
+   "vc_per_capita": {
+    "value": null,
+    "status": "blocked",
+    "year": null,
+    "source": null,
+    "is_estimated": false,
+    "note": "no public venture-capital series by state or metropolis (AMEXCAP publishes national totals)"
+   }
+  }
+ },
+ {
+  "id": "12",
+  "level": "pr",
+  "name": "Guerrero",
+  "metrics": {
+   "population": {
+    "value": 3607434,
+    "status": "ok",
+    "year": "2025",
+    "source": "CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "mid-year projection"
+   },
+   "gdp_mmxn": {
+    "value": 316161.3,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "GDP at market prices, millions of constant 2018 pesos"
+   },
+   "gdp_per_capita": {
+    "value": 87659,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "constant 2018 pesos per person, same-year population (F12)"
+   },
+   "mining_share_vab_pct": {
+    "value": 2.0,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "mining (SCIAN 21, incl. oil and gas extraction) share of gross value added, constant 2018 pesos"
+   },
+   "gerd_pct_gdp": {
+    "value": null,
+    "status": "na",
+    "year": null,
+    "source": "INEGI ESIDET",
+    "is_estimated": false,
+    "note": "R&D expenditure is published for Mexico as a whole (World Bank GB.XPD.RSDV.GD.ZS in the national context)"
+   },
+   "vc_per_capita": {
+    "value": null,
+    "status": "blocked",
+    "year": null,
+    "source": null,
+    "is_estimated": false,
+    "note": "no public venture-capital series by state or metropolis (AMEXCAP publishes national totals)"
+   }
+  }
+ },
+ {
+  "id": "13",
+  "level": "pr",
+  "name": "Hidalgo",
+  "metrics": {
+   "population": {
+    "value": 3299857,
+    "status": "ok",
+    "year": "2025",
+    "source": "CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "mid-year projection"
+   },
+   "gdp_mmxn": {
+    "value": 456745.8,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "GDP at market prices, millions of constant 2018 pesos"
+   },
+   "gdp_per_capita": {
+    "value": 139917,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "constant 2018 pesos per person, same-year population (F12)"
+   },
+   "mining_share_vab_pct": {
+    "value": 1.4,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "mining (SCIAN 21, incl. oil and gas extraction) share of gross value added, constant 2018 pesos"
+   },
+   "gerd_pct_gdp": {
+    "value": null,
+    "status": "na",
+    "year": null,
+    "source": "INEGI ESIDET",
+    "is_estimated": false,
+    "note": "R&D expenditure is published for Mexico as a whole (World Bank GB.XPD.RSDV.GD.ZS in the national context)"
+   },
+   "vc_per_capita": {
+    "value": null,
+    "status": "blocked",
+    "year": null,
+    "source": null,
+    "is_estimated": false,
+    "note": "no public venture-capital series by state or metropolis (AMEXCAP publishes national totals)"
+   }
+  }
+ },
+ {
+  "id": "14",
+  "level": "pr",
+  "name": "Jalisco",
+  "metrics": {
+   "population": {
+    "value": 8903326,
+    "status": "ok",
+    "year": "2025",
+    "source": "CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "mid-year projection"
+   },
+   "gdp_mmxn": {
+    "value": 1872839.3,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "GDP at market prices, millions of constant 2018 pesos"
+   },
+   "gdp_per_capita": {
+    "value": 212318,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "constant 2018 pesos per person, same-year population (F12)"
+   },
+   "mining_share_vab_pct": {
+    "value": 0.4,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "mining (SCIAN 21, incl. oil and gas extraction) share of gross value added, constant 2018 pesos"
+   },
+   "gerd_pct_gdp": {
+    "value": null,
+    "status": "na",
+    "year": null,
+    "source": "INEGI ESIDET",
+    "is_estimated": false,
+    "note": "R&D expenditure is published for Mexico as a whole (World Bank GB.XPD.RSDV.GD.ZS in the national context)"
+   },
+   "vc_per_capita": {
+    "value": null,
+    "status": "blocked",
+    "year": null,
+    "source": null,
+    "is_estimated": false,
+    "note": "no public venture-capital series by state or metropolis (AMEXCAP publishes national totals)"
+   }
+  }
+ },
+ {
+  "id": "15",
+  "level": "pr",
+  "name": "México",
+  "metrics": {
+   "population": {
+    "value": 17723173,
+    "status": "ok",
+    "year": "2025",
+    "source": "CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "mid-year projection"
+   },
+   "gdp_mmxn": {
+    "value": 2332154.4,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "GDP at market prices, millions of constant 2018 pesos"
+   },
+   "gdp_per_capita": {
+    "value": 132388,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "constant 2018 pesos per person, same-year population (F12)"
+   },
+   "mining_share_vab_pct": {
+    "value": 0.2,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "mining (SCIAN 21, incl. oil and gas extraction) share of gross value added, constant 2018 pesos"
+   },
+   "gerd_pct_gdp": {
+    "value": null,
+    "status": "na",
+    "year": null,
+    "source": "INEGI ESIDET",
+    "is_estimated": false,
+    "note": "R&D expenditure is published for Mexico as a whole (World Bank GB.XPD.RSDV.GD.ZS in the national context)"
+   },
+   "vc_per_capita": {
+    "value": null,
+    "status": "blocked",
+    "year": null,
+    "source": null,
+    "is_estimated": false,
+    "note": "no public venture-capital series by state or metropolis (AMEXCAP publishes national totals)"
+   }
+  }
+ },
+ {
+  "id": "16",
+  "level": "pr",
+  "name": "Michoacán de Ocampo",
+  "metrics": {
+   "population": {
+    "value": 5045030,
+    "status": "ok",
+    "year": "2025",
+    "source": "CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "mid-year projection"
+   },
+   "gdp_mmxn": {
+    "value": 685547.7,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "GDP at market prices, millions of constant 2018 pesos"
+   },
+   "gdp_per_capita": {
+    "value": 137146,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "constant 2018 pesos per person, same-year population (F12)"
+   },
+   "mining_share_vab_pct": {
+    "value": 1.0,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "mining (SCIAN 21, incl. oil and gas extraction) share of gross value added, constant 2018 pesos"
+   },
+   "gerd_pct_gdp": {
+    "value": null,
+    "status": "na",
+    "year": null,
+    "source": "INEGI ESIDET",
+    "is_estimated": false,
+    "note": "R&D expenditure is published for Mexico as a whole (World Bank GB.XPD.RSDV.GD.ZS in the national context)"
+   },
+   "vc_per_capita": {
+    "value": null,
+    "status": "blocked",
+    "year": null,
+    "source": null,
+    "is_estimated": false,
+    "note": "no public venture-capital series by state or metropolis (AMEXCAP publishes national totals)"
+   }
+  }
+ },
+ {
+  "id": "17",
+  "level": "pr",
+  "name": "Morelos",
+  "metrics": {
+   "population": {
+    "value": 2056103,
+    "status": "ok",
+    "year": "2025",
+    "source": "CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "mid-year projection"
+   },
+   "gdp_mmxn": {
+    "value": 270554.3,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "GDP at market prices, millions of constant 2018 pesos"
+   },
+   "gdp_per_capita": {
+    "value": 132373,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "constant 2018 pesos per person, same-year population (F12)"
+   },
+   "mining_share_vab_pct": {
+    "value": 0.2,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "mining (SCIAN 21, incl. oil and gas extraction) share of gross value added, constant 2018 pesos"
+   },
+   "gerd_pct_gdp": {
+    "value": null,
+    "status": "na",
+    "year": null,
+    "source": "INEGI ESIDET",
+    "is_estimated": false,
+    "note": "R&D expenditure is published for Mexico as a whole (World Bank GB.XPD.RSDV.GD.ZS in the national context)"
+   },
+   "vc_per_capita": {
+    "value": null,
+    "status": "blocked",
+    "year": null,
+    "source": null,
+    "is_estimated": false,
+    "note": "no public venture-capital series by state or metropolis (AMEXCAP publishes national totals)"
+   }
+  }
+ },
+ {
+  "id": "18",
+  "level": "pr",
+  "name": "Nayarit",
+  "metrics": {
+   "population": {
+    "value": 1324282,
+    "status": "ok",
+    "year": "2025",
+    "source": "CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "mid-year projection"
+   },
+   "gdp_mmxn": {
+    "value": 158318.7,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "GDP at market prices, millions of constant 2018 pesos"
+   },
+   "gdp_per_capita": {
+    "value": 120906,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "constant 2018 pesos per person, same-year population (F12)"
+   },
+   "mining_share_vab_pct": {
+    "value": 1.1,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "mining (SCIAN 21, incl. oil and gas extraction) share of gross value added, constant 2018 pesos"
+   },
+   "gerd_pct_gdp": {
+    "value": null,
+    "status": "na",
+    "year": null,
+    "source": "INEGI ESIDET",
+    "is_estimated": false,
+    "note": "R&D expenditure is published for Mexico as a whole (World Bank GB.XPD.RSDV.GD.ZS in the national context)"
+   },
+   "vc_per_capita": {
+    "value": null,
+    "status": "blocked",
+    "year": null,
+    "source": null,
+    "is_estimated": false,
+    "note": "no public venture-capital series by state or metropolis (AMEXCAP publishes national totals)"
+   }
+  }
+ },
+ {
+  "id": "19",
+  "level": "pr",
+  "name": "Nuevo León",
+  "metrics": {
+   "population": {
+    "value": 6413123,
+    "status": "ok",
+    "year": "2025",
+    "source": "CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "mid-year projection"
+   },
+   "gdp_mmxn": {
+    "value": 2067809.2,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "GDP at market prices, millions of constant 2018 pesos"
+   },
+   "gdp_per_capita": {
+    "value": 327797,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "constant 2018 pesos per person, same-year population (F12)"
+   },
+   "mining_share_vab_pct": {
+    "value": 0.7,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "mining (SCIAN 21, incl. oil and gas extraction) share of gross value added, constant 2018 pesos"
+   },
+   "gerd_pct_gdp": {
+    "value": null,
+    "status": "na",
+    "year": null,
+    "source": "INEGI ESIDET",
+    "is_estimated": false,
+    "note": "R&D expenditure is published for Mexico as a whole (World Bank GB.XPD.RSDV.GD.ZS in the national context)"
+   },
+   "vc_per_capita": {
+    "value": null,
+    "status": "blocked",
+    "year": null,
+    "source": null,
+    "is_estimated": false,
+    "note": "no public venture-capital series by state or metropolis (AMEXCAP publishes national totals)"
+   }
+  }
+ },
+ {
+  "id": "20",
+  "level": "pr",
+  "name": "Oaxaca",
+  "metrics": {
+   "population": {
+    "value": 4339377,
+    "status": "ok",
+    "year": "2025",
+    "source": "CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "mid-year projection"
+   },
+   "gdp_mmxn": {
+    "value": 469581.9,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "GDP at market prices, millions of constant 2018 pesos"
+   },
+   "gdp_per_capita": {
+    "value": 108989,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "constant 2018 pesos per person, same-year population (F12)"
+   },
+   "mining_share_vab_pct": {
+    "value": 0.3,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "mining (SCIAN 21, incl. oil and gas extraction) share of gross value added, constant 2018 pesos"
+   },
+   "gerd_pct_gdp": {
+    "value": null,
+    "status": "na",
+    "year": null,
+    "source": "INEGI ESIDET",
+    "is_estimated": false,
+    "note": "R&D expenditure is published for Mexico as a whole (World Bank GB.XPD.RSDV.GD.ZS in the national context)"
+   },
+   "vc_per_capita": {
+    "value": null,
+    "status": "blocked",
+    "year": null,
+    "source": null,
+    "is_estimated": false,
+    "note": "no public venture-capital series by state or metropolis (AMEXCAP publishes national totals)"
+   }
+  }
+ },
+ {
+  "id": "21",
+  "level": "pr",
+  "name": "Puebla",
+  "metrics": {
+   "population": {
+    "value": 7070124,
+    "status": "ok",
+    "year": "2025",
+    "source": "CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "mid-year projection"
+   },
+   "gdp_mmxn": {
+    "value": 889372.6,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "GDP at market prices, millions of constant 2018 pesos"
+   },
+   "gdp_per_capita": {
+    "value": 127246,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "constant 2018 pesos per person, same-year population (F12)"
+   },
+   "mining_share_vab_pct": {
+    "value": 0.6,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "mining (SCIAN 21, incl. oil and gas extraction) share of gross value added, constant 2018 pesos"
+   },
+   "gerd_pct_gdp": {
+    "value": null,
+    "status": "na",
+    "year": null,
+    "source": "INEGI ESIDET",
+    "is_estimated": false,
+    "note": "R&D expenditure is published for Mexico as a whole (World Bank GB.XPD.RSDV.GD.ZS in the national context)"
+   },
+   "vc_per_capita": {
+    "value": null,
+    "status": "blocked",
+    "year": null,
+    "source": null,
+    "is_estimated": false,
+    "note": "no public venture-capital series by state or metropolis (AMEXCAP publishes national totals)"
+   }
+  }
+ },
+ {
+  "id": "22",
+  "level": "pr",
+  "name": "Querétaro",
+  "metrics": {
+   "population": {
+    "value": 2654421,
+    "status": "ok",
+    "year": "2025",
+    "source": "CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "mid-year projection"
+   },
+   "gdp_mmxn": {
+    "value": 624473.9,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "GDP at market prices, millions of constant 2018 pesos"
+   },
+   "gdp_per_capita": {
+    "value": 239565,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "constant 2018 pesos per person, same-year population (F12)"
+   },
+   "mining_share_vab_pct": {
+    "value": 0.7,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "mining (SCIAN 21, incl. oil and gas extraction) share of gross value added, constant 2018 pesos"
+   },
+   "gerd_pct_gdp": {
+    "value": null,
+    "status": "na",
+    "year": null,
+    "source": "INEGI ESIDET",
+    "is_estimated": false,
+    "note": "R&D expenditure is published for Mexico as a whole (World Bank GB.XPD.RSDV.GD.ZS in the national context)"
+   },
+   "vc_per_capita": {
+    "value": null,
+    "status": "blocked",
+    "year": null,
+    "source": null,
+    "is_estimated": false,
+    "note": "no public venture-capital series by state or metropolis (AMEXCAP publishes national totals)"
+   }
+  }
+ },
+ {
+  "id": "23",
+  "level": "pr",
+  "name": "Quintana Roo",
+  "metrics": {
+   "population": {
+    "value": 2101638,
+    "status": "ok",
+    "year": "2025",
+    "source": "CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "mid-year projection"
+   },
+   "gdp_mmxn": {
+    "value": 385832.3,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "GDP at market prices, millions of constant 2018 pesos"
+   },
+   "gdp_per_capita": {
+    "value": 187194,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "constant 2018 pesos per person, same-year population (F12)"
+   },
+   "mining_share_vab_pct": {
+    "value": 0.0,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "mining (SCIAN 21, incl. oil and gas extraction) share of gross value added, constant 2018 pesos"
+   },
+   "gerd_pct_gdp": {
+    "value": null,
+    "status": "na",
+    "year": null,
+    "source": "INEGI ESIDET",
+    "is_estimated": false,
+    "note": "R&D expenditure is published for Mexico as a whole (World Bank GB.XPD.RSDV.GD.ZS in the national context)"
+   },
+   "vc_per_capita": {
+    "value": null,
+    "status": "blocked",
+    "year": null,
+    "source": null,
+    "is_estimated": false,
+    "note": "no public venture-capital series by state or metropolis (AMEXCAP publishes national totals)"
+   }
+  }
+ },
+ {
+  "id": "24",
+  "level": "pr",
+  "name": "San Luis Potosí",
+  "metrics": {
+   "population": {
+    "value": 2979775,
+    "status": "ok",
+    "year": "2025",
+    "source": "CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "mid-year projection"
+   },
+   "gdp_mmxn": {
+    "value": 579111.3,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "GDP at market prices, millions of constant 2018 pesos"
+   },
+   "gdp_per_capita": {
+    "value": 195921,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "constant 2018 pesos per person, same-year population (F12)"
+   },
+   "mining_share_vab_pct": {
+    "value": 2.5,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "mining (SCIAN 21, incl. oil and gas extraction) share of gross value added, constant 2018 pesos"
+   },
+   "gerd_pct_gdp": {
+    "value": null,
+    "status": "na",
+    "year": null,
+    "source": "INEGI ESIDET",
+    "is_estimated": false,
+    "note": "R&D expenditure is published for Mexico as a whole (World Bank GB.XPD.RSDV.GD.ZS in the national context)"
+   },
+   "vc_per_capita": {
+    "value": null,
+    "status": "blocked",
+    "year": null,
+    "source": null,
+    "is_estimated": false,
+    "note": "no public venture-capital series by state or metropolis (AMEXCAP publishes national totals)"
+   }
+  }
+ },
+ {
+  "id": "25",
+  "level": "pr",
+  "name": "Sinaloa",
+  "metrics": {
+   "population": {
+    "value": 3187466,
+    "status": "ok",
+    "year": "2025",
+    "source": "CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "mid-year projection"
+   },
+   "gdp_mmxn": {
+    "value": 516931.9,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "GDP at market prices, millions of constant 2018 pesos"
+   },
+   "gdp_per_capita": {
+    "value": 163292,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "constant 2018 pesos per person, same-year population (F12)"
+   },
+   "mining_share_vab_pct": {
+    "value": 0.6,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "mining (SCIAN 21, incl. oil and gas extraction) share of gross value added, constant 2018 pesos"
+   },
+   "gerd_pct_gdp": {
+    "value": null,
+    "status": "na",
+    "year": null,
+    "source": "INEGI ESIDET",
+    "is_estimated": false,
+    "note": "R&D expenditure is published for Mexico as a whole (World Bank GB.XPD.RSDV.GD.ZS in the national context)"
+   },
+   "vc_per_capita": {
+    "value": null,
+    "status": "blocked",
+    "year": null,
+    "source": null,
+    "is_estimated": false,
+    "note": "no public venture-capital series by state or metropolis (AMEXCAP publishes national totals)"
+   }
+  }
+ },
+ {
+  "id": "26",
+  "level": "pr",
+  "name": "Sonora",
+  "metrics": {
+   "population": {
+    "value": 3140762,
+    "status": "ok",
+    "year": "2025",
+    "source": "CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "mid-year projection"
+   },
+   "gdp_mmxn": {
+    "value": 827638.0,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "GDP at market prices, millions of constant 2018 pesos"
+   },
+   "gdp_per_capita": {
+    "value": 265976,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "constant 2018 pesos per person, same-year population (F12)"
+   },
+   "mining_share_vab_pct": {
+    "value": 8.8,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "mining (SCIAN 21, incl. oil and gas extraction) share of gross value added, constant 2018 pesos"
+   },
+   "gerd_pct_gdp": {
+    "value": null,
+    "status": "na",
+    "year": null,
+    "source": "INEGI ESIDET",
+    "is_estimated": false,
+    "note": "R&D expenditure is published for Mexico as a whole (World Bank GB.XPD.RSDV.GD.ZS in the national context)"
+   },
+   "vc_per_capita": {
+    "value": null,
+    "status": "blocked",
+    "year": null,
+    "source": null,
+    "is_estimated": false,
+    "note": "no public venture-capital series by state or metropolis (AMEXCAP publishes national totals)"
+   }
+  }
+ },
+ {
+  "id": "27",
+  "level": "pr",
+  "name": "Tabasco",
+  "metrics": {
+   "population": {
+    "value": 2467519,
+    "status": "ok",
+    "year": "2025",
+    "source": "CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "mid-year projection"
+   },
+   "gdp_mmxn": {
+    "value": 605232.6,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "GDP at market prices, millions of constant 2018 pesos"
+   },
+   "gdp_per_capita": {
+    "value": 245874,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "constant 2018 pesos per person, same-year population (F12)"
+   },
+   "mining_share_vab_pct": {
+    "value": 48.2,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "mining (SCIAN 21, incl. oil and gas extraction) share of gross value added, constant 2018 pesos"
+   },
+   "gerd_pct_gdp": {
+    "value": null,
+    "status": "na",
+    "year": null,
+    "source": "INEGI ESIDET",
+    "is_estimated": false,
+    "note": "R&D expenditure is published for Mexico as a whole (World Bank GB.XPD.RSDV.GD.ZS in the national context)"
+   },
+   "vc_per_capita": {
+    "value": null,
+    "status": "blocked",
+    "year": null,
+    "source": null,
+    "is_estimated": false,
+    "note": "no public venture-capital series by state or metropolis (AMEXCAP publishes national totals)"
+   }
+  }
+ },
+ {
+  "id": "28",
+  "level": "pr",
+  "name": "Tamaulipas",
+  "metrics": {
+   "population": {
+    "value": 3748419,
+    "status": "ok",
+    "year": "2025",
+    "source": "CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "mid-year projection"
+   },
+   "gdp_mmxn": {
+    "value": 770015.1,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "GDP at market prices, millions of constant 2018 pesos"
+   },
+   "gdp_per_capita": {
+    "value": 207126,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "constant 2018 pesos per person, same-year population (F12)"
+   },
+   "mining_share_vab_pct": {
+    "value": 2.9,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "mining (SCIAN 21, incl. oil and gas extraction) share of gross value added, constant 2018 pesos"
+   },
+   "gerd_pct_gdp": {
+    "value": null,
+    "status": "na",
+    "year": null,
+    "source": "INEGI ESIDET",
+    "is_estimated": false,
+    "note": "R&D expenditure is published for Mexico as a whole (World Bank GB.XPD.RSDV.GD.ZS in the national context)"
+   },
+   "vc_per_capita": {
+    "value": null,
+    "status": "blocked",
+    "year": null,
+    "source": null,
+    "is_estimated": false,
+    "note": "no public venture-capital series by state or metropolis (AMEXCAP publishes national totals)"
+   }
+  }
+ },
+ {
+  "id": "29",
+  "level": "pr",
+  "name": "Tlaxcala",
+  "metrics": {
+   "population": {
+    "value": 1447721,
+    "status": "ok",
+    "year": "2025",
+    "source": "CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "mid-year projection"
+   },
+   "gdp_mmxn": {
+    "value": 151450.8,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "GDP at market prices, millions of constant 2018 pesos"
+   },
+   "gdp_per_capita": {
+    "value": 105873,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "constant 2018 pesos per person, same-year population (F12)"
+   },
+   "mining_share_vab_pct": {
+    "value": 0.4,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "mining (SCIAN 21, incl. oil and gas extraction) share of gross value added, constant 2018 pesos"
+   },
+   "gerd_pct_gdp": {
+    "value": null,
+    "status": "na",
+    "year": null,
+    "source": "INEGI ESIDET",
+    "is_estimated": false,
+    "note": "R&D expenditure is published for Mexico as a whole (World Bank GB.XPD.RSDV.GD.ZS in the national context)"
+   },
+   "vc_per_capita": {
+    "value": null,
+    "status": "blocked",
+    "year": null,
+    "source": null,
+    "is_estimated": false,
+    "note": "no public venture-capital series by state or metropolis (AMEXCAP publishes national totals)"
+   }
+  }
+ },
+ {
+  "id": "30",
+  "level": "pr",
+  "name": "Veracruz de Ignacio de la Llave",
+  "metrics": {
+   "population": {
+    "value": 8121275,
+    "status": "ok",
+    "year": "2025",
+    "source": "CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "mid-year projection"
+   },
+   "gdp_mmxn": {
+    "value": 1103273.6,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "GDP at market prices, millions of constant 2018 pesos"
+   },
+   "gdp_per_capita": {
+    "value": 135742,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "constant 2018 pesos per person, same-year population (F12)"
+   },
+   "mining_share_vab_pct": {
+    "value": 5.0,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "mining (SCIAN 21, incl. oil and gas extraction) share of gross value added, constant 2018 pesos"
+   },
+   "gerd_pct_gdp": {
+    "value": null,
+    "status": "na",
+    "year": null,
+    "source": "INEGI ESIDET",
+    "is_estimated": false,
+    "note": "R&D expenditure is published for Mexico as a whole (World Bank GB.XPD.RSDV.GD.ZS in the national context)"
+   },
+   "vc_per_capita": {
+    "value": null,
+    "status": "blocked",
+    "year": null,
+    "source": null,
+    "is_estimated": false,
+    "note": "no public venture-capital series by state or metropolis (AMEXCAP publishes national totals)"
+   }
+  }
+ },
+ {
+  "id": "31",
+  "level": "pr",
+  "name": "Yucatán",
+  "metrics": {
+   "population": {
+    "value": 2513461,
+    "status": "ok",
+    "year": "2025",
+    "source": "CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "mid-year projection"
+   },
+   "gdp_mmxn": {
+    "value": 404951.7,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "GDP at market prices, millions of constant 2018 pesos"
+   },
+   "gdp_per_capita": {
+    "value": 163063,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "constant 2018 pesos per person, same-year population (F12)"
+   },
+   "mining_share_vab_pct": {
+    "value": 1.4,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "mining (SCIAN 21, incl. oil and gas extraction) share of gross value added, constant 2018 pesos"
+   },
+   "gerd_pct_gdp": {
+    "value": null,
+    "status": "na",
+    "year": null,
+    "source": "INEGI ESIDET",
+    "is_estimated": false,
+    "note": "R&D expenditure is published for Mexico as a whole (World Bank GB.XPD.RSDV.GD.ZS in the national context)"
+   },
+   "vc_per_capita": {
+    "value": null,
+    "status": "blocked",
+    "year": null,
+    "source": null,
+    "is_estimated": false,
+    "note": "no public venture-capital series by state or metropolis (AMEXCAP publishes national totals)"
+   }
+  }
+ },
+ {
+  "id": "32",
+  "level": "pr",
+  "name": "Zacatecas",
+  "metrics": {
+   "population": {
+    "value": 1712936,
+    "status": "ok",
+    "year": "2025",
+    "source": "CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "mid-year projection"
+   },
+   "gdp_mmxn": {
+    "value": 240466.8,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "GDP at market prices, millions of constant 2018 pesos"
+   },
+   "gdp_per_capita": {
+    "value": 141597,
+    "status": "ok",
+    "year": "2024",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018) / CONAPO, Proyecciones de la Población de México 2020-2070",
+    "is_estimated": false,
+    "note": "constant 2018 pesos per person, same-year population (F12)"
+   },
+   "mining_share_vab_pct": {
+    "value": 14.1,
+    "status": "ok",
+    "year": "2024 (revised)",
+    "source": "INEGI, PIB por Entidad Federativa (base 2018)",
+    "is_estimated": false,
+    "note": "mining (SCIAN 21, incl. oil and gas extraction) share of gross value added, constant 2018 pesos"
+   },
+   "gerd_pct_gdp": {
+    "value": null,
+    "status": "na",
+    "year": null,
+    "source": "INEGI ESIDET",
+    "is_estimated": false,
+    "note": "R&D expenditure is published for Mexico as a whole (World Bank GB.XPD.RSDV.GD.ZS in the national context)"
+   },
+   "vc_per_capita": {
+    "value": null,
+    "status": "blocked",
+    "year": null,
+    "source": null,
+    "is_estimated": false,
+    "note": "no public venture-capital series by state or metropolis (AMEXCAP publishes national totals)"
+   }
+  }
+ }
+]

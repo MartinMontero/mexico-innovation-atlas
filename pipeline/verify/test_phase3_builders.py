@@ -1,0 +1,388 @@
+"""Phase 3 (Mexico): hex grid, metrics, scoring engine and web bundle.
+
+Grid/metrics/bundle tests read data/processed/, data/raw/ and web/public/data/ (rebuild with the commands in
+CLAUDE.md). Scoring-rule tests use synthetic fixtures only; they test the rules, not data, so they never feed a
+displayed number.
+"""
+import csv
+import io
+import json
+import math
+import os
+import random
+import zipfile
+
+import pytest
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+PROC = os.path.join(ROOT, "data", "processed")
+RAW = os.path.join(ROOT, "data", "raw")
+WEB = os.path.join(ROOT, "web", "public", "data")
+GOLDEN = json.load(open(os.path.join(os.path.dirname(__file__), "golden_benchmarks.json"), encoding="utf-8"))
+STATES = {f"{i:02d}" for i in range(1, 33)}
+MEXICO_ALBERS = "+proj=aea +lat_0=12 +lat_1=17.5 +lat_2=29.5 +lon_0=-102 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs"
+INSETS = ["centro", "bajio", "noreste", "occidente"]
+
+
+def need(path):
+    if not os.path.exists(path):
+        pytest.fail(f"missing build output: {path} (run the Phase 3 builders)")
+    return path
+
+
+def load(path):
+    return json.load(open(need(path), encoding="utf-8"))
+
+
+@pytest.fixture(scope="module")
+def national():
+    return load(os.path.join(PROC, "hex", "hex_national.json"))
+
+
+@pytest.fixture(scope="module")
+def crosswalk():
+    return {m["metro_id"]: m for m in load(os.path.join(PROC, "metro", "crosswalk.json"))["metros"]}
+
+
+# ---------------------------------------------------------------- grid
+
+def test_hex_geometry_is_equal_area_by_independent_geodesic_check(national):
+    """Recompute the ellipsoidal area of random hexes with our own vertex math (not the builder's)."""
+    from pyproj import Geod, Transformer
+
+    assert national["meta"]["crs"] == MEXICO_ALBERS
+    d = national["meta"]["spacing_m"]
+    assert d == GOLDEN["national_bounds"]["hex_grid"]["national_spacing_m"]
+    s = d / math.sqrt(3)
+    inv = Transformer.from_crs(MEXICO_ALBERS, "EPSG:4326", always_xy=True)
+    geod = Geod(ellps="WGS84")
+    target = math.sqrt(3) / 2 * d * d
+    random.seed(11)
+    devs = []
+    for h in random.sample(national["hexes"], 300):
+        vx = [h["x"] + s * math.sin(math.radians(60 * k)) for k in range(6)]
+        vy = [h["y"] + s * math.cos(math.radians(60 * k)) for k in range(6)]
+        lon, lat = inv.transform(vx, vy)
+        a, _ = geod.polygon_area_perimeter(lon, lat)
+        devs.append(abs(abs(a) - target) / target * 100)
+    assert max(devs) < GOLDEN["national_bounds"]["hex_grid"]["area_variance_max_pct"]
+    assert national["meta"]["area_check"]["max_rel_dev_pct"] < 0.5
+    assert abs(national["meta"]["hex_area_km2"] - 86.6025) < 1e-3
+
+
+def test_hex_count_matches_state_polygon_area(national):
+    """Grid sampling: hex count x hex area must equal the area of the state polygons (within 1%)."""
+    from pipeline.builders.hexgrid import load_layer
+
+    _, geoms, _ = load_layer("state", "state_id")
+    poly_km2 = sum(g.area for g in geoms) / 1e6
+    grid_km2 = national["meta"]["count"] * national["meta"]["hex_area_km2"]
+    assert abs(grid_km2 - poly_km2) / poly_km2 < 0.01
+
+
+def test_every_hex_has_state_and_municipality_and_valid_biome(national):
+    from pipeline.builders.hexgrid import BIOMES
+
+    biomes = set(BIOMES.values())
+    unsampled = 0
+    for h in national["hexes"]:
+        assert h["pr"] and h["er"] and h["cd"], h
+        assert h["er"] == h["pr"] and h["cd"][:2] == h["pr"], f"region outside its state: {h}"
+        if h["lc"] is None:
+            # Every sample fell on NALCMS no-data (coastal edges): no class is guessed; the hex renders as no data.
+            assert h["biome"] is None, h
+            unsampled += 1
+        else:
+            assert h["biome"] in biomes, h
+    assert unsampled / len(national["hexes"]) < 0.005, unsampled
+    assert {h["pr"] for h in national["hexes"]} == STATES
+
+
+def test_hex_metro_labels_follow_the_crosswalk(national, crosswalk):
+    """A hex labelled with a metro sits in one of that metro's member municipalities."""
+    bad = [h for h in national["hexes"] if h["cma"] and h["cd"] not in crosswalk[h["cma"]]["members"]]
+    assert not bad, bad[:5]
+
+
+@pytest.mark.parametrize("city", GOLDEN["canary_metros"], ids=lambda c: c["name"])
+def test_canary_metro_city_hex(national, crosswalk, city):
+    uid = next(k for k, m in crosswalk.items() if m["name"] == city["name"])
+    c = national["cities"][uid]
+    h = next(h for h in national["hexes"] if (h["q"], h["r"]) == (c["q"], c["r"]))
+    assert h["pr"] in city["state_ids"], f"{city['name']} hex in state {h['pr']}"
+    assert sorted(c["pruids"]) == sorted(city["state_ids"])
+
+
+def test_every_metro_has_a_city_hex(national):
+    cities = national["cities"]
+    geo = GOLDEN["geographic_completeness"]
+    assert len(cities) == geo["metros_total"]["expected"]
+    assert sum(1 for c in cities.values() if c["cmatype"] == "B") == geo["scored_metros"]["expected"]
+    land = {(h["q"], h["r"]) for h in national["hexes"]}
+    by_q = {(h["q"], h["r"]): h for h in national["hexes"]}
+    owners = {h["cma"] for h in national["hexes"] if h["cma"]}
+    for uid, c in cities.items():
+        assert (c["q"], c["r"]) in land, uid
+        assert c["dist_km"] <= national["meta"]["spacing_m"] / 1000, uid
+        if uid in owners:  # a metro that owns hexes must put its marker on one of them
+            assert by_q[(c["q"], c["r"])]["cma"] == uid, f"{uid}: city marker outside its own area"
+
+
+@pytest.mark.parametrize("name", INSETS)
+def test_corridor_insets(name):
+    d = load(os.path.join(PROC, "hex", f"hex_inset_{name}.json"))
+    assert d["meta"]["spacing_m"] == GOLDEN["national_bounds"]["hex_grid"]["inset_spacing_m"]
+    assert d["meta"]["count"] == len(d["hexes"]) > 100
+    assert d["meta"]["area_check"]["max_rel_dev_pct"] < 0.5
+    assert all(h["pr"] and h["er"] and h["cd"] for h in d["hexes"])
+
+
+# ---------------------------------------------------------------- metrics
+
+@pytest.fixture(scope="module")
+def cma():
+    return {r["id"]: r for r in load(os.path.join(PROC, "metrics", "cma.json"))}
+
+
+@pytest.fixture(scope="module")
+def er():
+    return {r["id"]: r for r in load(os.path.join(PROC, "metrics", "er.json"))}
+
+
+def _all_records():
+    for level in ("cma", "er", "pr"):
+        for r in load(os.path.join(PROC, "metrics", f"{level}.json")):
+            for k, m in r["metrics"].items():
+                if isinstance(m, dict) and "status" in m:
+                    yield level, r, k, m
+
+
+def test_region_counts(cma, er):
+    geo = GOLDEN["geographic_completeness"]
+    assert len(cma) == geo["metros_total"]["expected"]
+    assert set(er) == STATES
+    assert {r["id"] for r in load(os.path.join(PROC, "metrics", "pr.json"))} == STATES
+
+
+def test_missing_values_are_never_zero_filled():
+    """Rule 3: any status other than ok/estimated carries no number."""
+    for level, r, k, m in _all_records():
+        assert m["status"] in ("ok", "estimated", "na", "blocked"), (level, r["id"], k)
+        if m["status"] not in ("ok", "estimated"):
+            assert m["value"] is None, (level, r["id"], k)
+        if m["status"] == "ok":
+            assert isinstance(m["value"], (int, float)) and math.isfinite(m["value"]), (level, r["id"], k)
+            assert m["source"] and m["year"], (level, r["id"], k)
+
+
+def test_nothing_is_imputed_in_this_build():
+    """GOLDEN imputation_rules: metro value added and state GDP are observed; no value carries is_estimated."""
+    for level, r, k, m in _all_records():
+        assert m["status"] != "estimated" and m.get("is_estimated") is False, (level, r["id"], k)
+
+
+def test_city_vc_is_blocked(cma):
+    for r in cma.values():
+        vc = r["metrics"]["vc_per_capita"]
+        assert vc["status"] == "blocked" and vc["value"] is None
+
+
+def test_metro_population_is_the_sum_of_its_municipalities(cma, crosswalk):
+    """Re-derived from the raw ITER file: municipal totals are LOC 0000 rows (exact match, never a prefix)."""
+    z = zipfile.ZipFile(os.path.join(RAW, "inegi", "censo2020", "iter_00_cpv2020_csv.zip"))
+    name = next(n for n in z.namelist() if "/conjunto_de_datos/" in n and n.lower().endswith(".csv"))
+    pop = {}
+    with z.open(name) as fh:
+        for row in csv.DictReader(io.TextIOWrapper(fh, encoding="utf-8-sig")):
+            if row["LOC"] == "0000" and row["MUN"] != "000" and row["ENTIDAD"] != "00":
+                pop[row["ENTIDAD"] + row["MUN"]] = int(row["POBTOT"])
+    for uid, r in cma.items():
+        assert r["metrics"]["population"]["value"] == sum(pop[m] for m in crosswalk[uid]["members"]), r["name"]
+
+
+def test_state_gdp_uses_same_year_population(er):
+    """F12: GDP per person = PIBE GDP / CONAPO population of the GDP's own year."""
+    from pipeline.builders.metrics import conapo_states
+
+    pop = conapo_states()
+    for sid, r in er.items():
+        g, gdp = r["metrics"]["gdp_per_capita"], r["metrics"]["gdp_mmxn"]
+        assert g["status"] == "ok" and gdp["status"] == "ok", r["name"]
+        year = int(g["year"])
+        assert str(gdp["year"]).startswith(str(year)), r["name"]
+        assert g["value"] == round(1e6 * gdp["value"] / pop[sid][year]), r["name"]
+
+
+def test_metros_without_research_institutions_are_na_not_zero(cma):
+    sci = load(os.path.join(RAW, "openalex", "metro_distinct_works_2021_2025.json"))
+    with_rows = {r["metro_id"] for r in sci["metros"]}
+    for uid, r in cma.items():
+        if uid not in with_rows:
+            # N3: "no research institutions located here", never 0 and never a percentile.
+            for k in ("science_works_per_100k", "science_top10_share_pct", "ai_works_share_pct"):
+                w = r["metrics"][k]
+                assert w["status"] == "na" and w["value"] is None, (r["name"], k)
+                assert "no research institutions" in w["note"], (r["name"], k)
+
+
+def test_government_rule_is_applied_uniformly():
+    """N1: government bodies excluded as government totals are never queried for a place."""
+    for fn, key in (("metro_distinct_works_2021_2025.json", "metros"), ("state_distinct_works_2021_2025.json", "states")):
+        d = load(os.path.join(RAW, "openalex", fn))
+        gov = d["government_excluded"]
+        assert gov and all(v["reason"] for v in gov.values())
+        queried = {i for r in d[key] for i in r["queried_ids"]}
+        assert not queried & set(gov), fn
+        assert d["government_excluded_total_works_2021_2025"] == sum(v["own_works_2021_2025"] for v in gov.values())
+
+
+def test_top10_share_needs_minimum_works():
+    """Re-audit M2: no top-10% or AI share is shown on fewer than MIN_WORKS_FOR_SHARE works."""
+    from pipeline.builders.metrics import MIN_WORKS_FOR_SHARE
+
+    for level in ("cma", "er"):
+        for r in load(os.path.join(PROC, "metrics", f"{level}.json")):
+            works = r["metrics"].get("science_works_2021_2025")
+            for k in ("science_top10_share_pct", "ai_works_share_pct"):
+                share = r["metrics"].get(k)
+                if share and share["status"] == "ok":
+                    assert works and works["value"] >= MIN_WORKS_FOR_SHARE, (level, r["name"], k)
+
+
+def test_unlocated_institutions_are_never_placed():
+    """Re-audit M3: institutions located only to a state or country centroid are not attributed."""
+    for fn, key in (("metro_distinct_works_2021_2025.json", "metros"), ("state_distinct_works_2021_2025.json", "states")):
+        d = load(os.path.join(RAW, "openalex", fn))
+        unloc = set(d["unlocated_excluded"])
+        assert not unloc & {i for r in d[key] for i in r["queried_ids"]}, fn
+
+
+def test_science_disclosures_are_in_the_bundle():
+    """Re-audit M1: government totals, exclusions and the top-100 cap ship with the site."""
+    ctx = load(os.path.join(WEB, "science_context.json"))
+    raw = load(os.path.join(RAW, "openalex", "metro_distinct_works_2021_2025.json"))
+    assert ctx["government"]["records"] == len(raw["government_excluded"])
+    assert ctx["government"]["own_works_2021_2025"] == raw["government_excluded_total_works_2021_2025"]
+    assert ctx["unlocated"]["records"] == len(raw["unlocated_excluded"])
+    assert ctx["by_cma"]["09.1.01"]["government_records"] > 0, "Ciudad de México HQ note missing"
+    assert ctx["top_n_cap"] == 100
+
+
+def test_state_science_per_100k_for_every_state(er):
+    ok = sum(1 for r in er.values() if r["metrics"]["science_works_per_100k"]["status"] == "ok")
+    assert ok == 32
+
+
+def test_metro_science_per_100k_waits_on_municipal_projections(cma):
+    """N6: a 2021-2025 flow needs a 2021-2025 population; the 2020 Census is not substituted."""
+    registered = os.path.exists(os.path.join(PROC, "inputs", "conapo_municipal.json"))
+    for r in cma.values():
+        m = r["metrics"]["science_works_per_100k"]
+        if not registered:
+            assert m["status"] in ("blocked", "na") and m["value"] is None, r["name"]
+
+
+def test_large_employers_exclude_education_health_and_government():
+    from pipeline.builders.metrics import LARGE_EXCLUDED
+
+    assert set(LARGE_EXCLUDED) == {"61", "62", "93"}
+
+
+# ---------------------------------------------------------------- scoring rules (synthetic fixtures)
+
+from pipeline.builders import emit  # noqa: E402
+from pipeline.builders.score_pipeline import percentiles, track1, track2  # noqa: E402
+
+
+def test_percentiles_median_is_50_and_ties_share_rank():
+    p = percentiles({"a": 1, "b": 2, "c": 3, "d": 4, "e": 5})
+    assert p["c"] == 50.0
+    t = percentiles({"a": 1, "b": 1, "c": 3})
+    assert t["a"] == t["b"]
+
+
+def test_break_rule_needs_prior_stage_above_50_and_drop_of_20():
+    r = track1({"science": 80, "patents": 59.9, "startups": 70, "scaleup": 75})
+    assert r["breaks"] == [{"from": "science", "to": "patents", "drop": 20.1}]
+    assert r["outcome"]["label"] == "Science ahead of startups"
+    assert track1({"science": 50, "patents": 20, "startups": 30, "scaleup": 30})["breaks"] == []  # prior not > 50
+
+
+def test_ip_leakage_and_outcomes(monkeypatch):
+    from pipeline.builders import score_pipeline
+    # Audit M3: with no ownership source, the leakage warning is never raised.
+    r = track1({"science": 70, "patents": 65, "startups": 70, "scaleup": 70}, ip_retention_pct=35)
+    assert r["outcome"]["label"] == "Chain works" and r["ip_leakage_warning"] is False
+    # The rule itself, for when a source with foreign filings and assignments makes it assessable.
+    monkeypatch.setattr(score_pipeline, "IP_LEAKAGE_ASSESSABLE", True)
+    assert track1({"science": 70, "patents": 65, "startups": 70, "scaleup": 70}, ip_retention_pct=35)["outcome"]["label"] == "Patents leaking abroad"
+    monkeypatch.setattr(score_pipeline, "IP_LEAKAGE_ASSESSABLE", False)
+    assert track1({"science": 70, "patents": 65, "startups": 70, "scaleup": 70}, ip_retention_pct=45)["outcome"]["label"] == "Chain works"
+    assert track1({"science": 70, "patents": 70, "startups": 75, "scaleup": 50})["outcome"]["label"] == "Startups ahead of scaleups"
+    assert track1({"science": 30, "patents": 40, "startups": 45, "scaleup": 60})["outcome"]["label"] == "Growth ahead of research"
+    assert track1({"science": 40, "patents": 40, "startups": 40, "scaleup": 40})["outcome"]["label"] == "Low across stages / No clear break"
+
+
+def test_missing_stages_make_outcome_not_computable():
+    r = track1({"science": 80, "patents": None, "startups": 40, "scaleup": None})
+    assert r["outcome"] == {"label": "not computable", "missing_stages": ["patents", "scaleup"]}
+    assert r["breaks"] == []  # science and startups are not adjacent
+
+
+def test_track2_categories():
+    assert track2({"science": 70, "patents": 70, "startups": 70}, 70)["category"]["label"] == "Strong base, strong reach"
+    assert track2({"science": 80, "patents": 70, "startups": 60}, 40)["category"]["label"] == "Base ahead of reach"
+    assert track2({"science": 35, "patents": 35, "startups": 35}, 70)["category"]["label"] == "Small base"  # < 3 projects
+    assert track2({"science": 40, "patents": 40, "startups": 40}, 50)["category"]["label"] == "In line"  # 40 is not < 40
+    assert track2({"science": 50, "patents": 50, "startups": 50}, 80, active_projects=3)["category"]["label"] == "Reach ahead of base"
+    assert track2({"science": 50, "patents": None, "startups": 50}, None)["category"]["label"] == "not computable"
+    assert track2({"science": 50, "patents": None, "startups": 70}, 55)["base_partial"] is True
+
+
+def test_chain_is_not_computable_while_patents_are_blocked():
+    """No Mexican Patents stage yet, so no place gets a diagnosis (never a 50 or a 0 in its place)."""
+    scores = load(os.path.join(WEB, "scores.json"))
+    if "IMPI" not in emit.closed_conditions():
+        for level in ("cma", "er"):
+            for r in scores[level]["regions"]:
+                assert r["track1"]["outcome"]["label"] == "not computable", r["id"]
+                assert "patents" in r["track1"]["outcome"]["missing_stages"], r["id"]
+
+
+# ---------------------------------------------------------------- bundle
+
+def test_bundle_validates_and_fits_payload_budget():
+    from pipeline.builders.emit import MAX_INITIAL_BYTES, validate
+
+    need(os.path.join(WEB, "hex_national.json"))
+    report = validate()
+    assert report["ok"], report["problems"]
+    assert report["initial_payload_bytes"] < MAX_INITIAL_BYTES <= GOLDEN["national_bounds"]["payload_max_bytes"]
+
+
+def test_layer_gating_follows_spec():
+    """SPEC §5.8: a layer displays only when every condition is closed; a hidden layer always states why."""
+    layers = load(os.path.join(WEB, "layers.json"))
+    closed = emit.closed_conditions()
+    assert set(layers) >= set(emit.LAYERS)
+    for name, spec in emit.LAYERS.items():
+        if not set(spec["conditions"]) <= closed:
+            assert layers[name]["display"] is False, name
+        if not layers[name]["display"]:
+            assert layers[name]["reason"], name
+    for shown in ("economy_gdp", "business_density", "science", "terrain", "digital_access"):
+        assert layers[shown]["display"] is True, shown
+
+
+def test_hidden_point_layers_ship_no_points():
+    feats = load(os.path.join(WEB, "map_features.json"))
+    layers = load(os.path.join(WEB, "layers.json"))
+    for k in ("beacons", "ai_compute"):
+        layer = "cluster_beacons" if k == "beacons" else "ai_compute"
+        if not layers[layer]["display"]:
+            assert feats[k]["status"] == "not_covered" and not feats[k].get("items"), k
+
+
+def test_provenance_inputs_are_hashed_in_manifest():
+    prov = load(os.path.join(WEB, "provenance.json"))
+    assert prov["inputs"] and all(p["in_manifest"] and p["sha256"] for p in prov["inputs"])

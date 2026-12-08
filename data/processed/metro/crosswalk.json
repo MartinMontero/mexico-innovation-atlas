@@ -1,0 +1,1652 @@
+{
+ "source": "SEDATU, CONAPO, INEGI (2024). Metrópolis de México 2020.",
+ "source_file": "data/raw/sedatu/MM2020_06022024.pdf",
+ "source_sha256": "1d8e7b90dbbbfcb609914ec89d53580c54cdf9e27f16de3d8adfb00c16e6ee84",
+ "geo_vintage": "Metrópolis 2020 (municipal keys of the Marco Geoestadístico 2020)",
+ "assignment_method": "whole municipalities, by INEGI key (EEMMM); a key printed in two annex tables belongs to the first (later copies come from a hidden text layer)",
+ "stray_rows_ignored": [
+  {
+   "municipality": "26043",
+   "kept_in": "26.2.04",
+   "also_printed_in": "28.2.03"
+  },
+  {
+   "municipality": "26043",
+   "kept_in": "26.2.04",
+   "also_printed_in": "28.2.04"
+  },
+  {
+   "municipality": "26043",
+   "kept_in": "26.2.04",
+   "also_printed_in": "28.2.05"
+  }
+ ],
+ "metros": [
+  {
+   "metro_id": "01.1.01",
+   "type": "ZM",
+   "type_label": "Zona metropolitana",
+   "name": "Aguascalientes",
+   "title_name": "Aguascalientes",
+   "state_key": "01",
+   "members": [
+    "01001",
+    "01005",
+    "01011"
+   ],
+   "state_ids": [
+    "01"
+   ]
+  },
+  {
+   "metro_id": "02.1.01",
+   "type": "ZM",
+   "type_label": "Zona metropolitana",
+   "name": "Tijuana",
+   "title_name": "Tijuana",
+   "state_key": "02",
+   "members": [
+    "02004",
+    "02005"
+   ],
+   "state_ids": [
+    "02"
+   ]
+  },
+  {
+   "metro_id": "02.2.02",
+   "type": "MM",
+   "type_label": "Metrópoli municipal",
+   "name": "Ensenada",
+   "title_name": "Ensenada",
+   "state_key": "02",
+   "members": [
+    "02001"
+   ],
+   "state_ids": [
+    "02"
+   ]
+  },
+  {
+   "metro_id": "02.2.03",
+   "type": "MM",
+   "type_label": "Metrópoli municipal",
+   "name": "Mexicali",
+   "title_name": "Mexicali",
+   "state_key": "02",
+   "members": [
+    "02002"
+   ],
+   "state_ids": [
+    "02"
+   ]
+  },
+  {
+   "metro_id": "03.2.01",
+   "type": "MM",
+   "type_label": "Metrópoli municipal",
+   "name": "La Paz",
+   "title_name": "La Paz",
+   "state_key": "03",
+   "members": [
+    "03003"
+   ],
+   "state_ids": [
+    "03"
+   ]
+  },
+  {
+   "metro_id": "03.2.02",
+   "type": "MM",
+   "type_label": "Metrópoli municipal",
+   "name": "Los Cabos",
+   "state_key": "03",
+   "member_source": "section map page (annex table not extractable)",
+   "members": [
+    "03008"
+   ],
+   "state_ids": [
+    "03"
+   ]
+  },
+  {
+   "metro_id": "04.2.01",
+   "type": "MM",
+   "type_label": "Metrópoli municipal",
+   "name": "Campeche",
+   "title_name": "Campeche",
+   "state_key": "04",
+   "members": [
+    "04002"
+   ],
+   "state_ids": [
+    "04"
+   ]
+  },
+  {
+   "metro_id": "05.1.01",
+   "type": "ZM",
+   "type_label": "Zona metropolitana",
+   "name": "La Laguna",
+   "title_name": "La Laguna",
+   "state_key": "05",
+   "members": [
+    "05017",
+    "05035",
+    "10007",
+    "10012"
+   ],
+   "state_ids": [
+    "05",
+    "10"
+   ]
+  },
+  {
+   "metro_id": "05.1.02",
+   "type": "ZM",
+   "type_label": "Zona metropolitana",
+   "name": "Monclova-Frontera",
+   "title_name": "Monclova-Frontera",
+   "state_key": "05",
+   "members": [
+    "05006",
+    "05010",
+    "05018",
+    "05031"
+   ],
+   "state_ids": [
+    "05"
+   ]
+  },
+  {
+   "metro_id": "05.1.03",
+   "type": "ZM",
+   "type_label": "Zona metropolitana",
+   "name": "Piedras Negras",
+   "title_name": "Piedras Negras",
+   "state_key": "05",
+   "members": [
+    "05022",
+    "05025"
+   ],
+   "state_ids": [
+    "05"
+   ]
+  },
+  {
+   "metro_id": "05.1.04",
+   "type": "ZM",
+   "type_label": "Zona metropolitana",
+   "name": "Saltillo",
+   "title_name": "Saltillo",
+   "state_key": "05",
+   "members": [
+    "05004",
+    "05027",
+    "05030"
+   ],
+   "state_ids": [
+    "05"
+   ]
+  },
+  {
+   "metro_id": "05.3.05",
+   "type": "ZC",
+   "type_label": "Zona conurbada",
+   "name": "Sabinas",
+   "title_name": "Sabinas",
+   "state_key": "05",
+   "members": [
+    "05028",
+    "05032"
+   ],
+   "state_ids": [
+    "05"
+   ]
+  },
+  {
+   "metro_id": "06.1.01",
+   "type": "ZM",
+   "type_label": "Zona metropolitana",
+   "name": "Colima-Villa de Álvarez",
+   "title_name": "Colima-Villa de Álvarez",
+   "state_key": "06",
+   "members": [
+    "06002",
+    "06003",
+    "06010"
+   ],
+   "state_ids": [
+    "06"
+   ]
+  },
+  {
+   "metro_id": "06.3.02",
+   "type": "ZC",
+   "type_label": "Zona conurbada",
+   "name": "Tecomán",
+   "title_name": "Tecomán",
+   "state_key": "06",
+   "members": [
+    "06001",
+    "06009"
+   ],
+   "state_ids": [
+    "06"
+   ]
+  },
+  {
+   "metro_id": "07.1.01",
+   "type": "ZM",
+   "type_label": "Zona metropolitana",
+   "name": "Tapachula",
+   "title_name": "Tapachula",
+   "state_key": "07",
+   "members": [
+    "07055",
+    "07089",
+    "07102"
+   ],
+   "state_ids": [
+    "07"
+   ]
+  },
+  {
+   "metro_id": "07.1.02",
+   "type": "ZM",
+   "type_label": "Zona metropolitana",
+   "name": "Tuxtla Gutiérrez",
+   "title_name": "Tuxtla Gutiérrez",
+   "state_key": "07",
+   "members": [
+    "07012",
+    "07027",
+    "07079",
+    "07086",
+    "07101"
+   ],
+   "state_ids": [
+    "07"
+   ]
+  },
+  {
+   "metro_id": "08.1.01",
+   "type": "ZM",
+   "type_label": "Zona metropolitana",
+   "name": "Chihuahua",
+   "title_name": "Chihuahua",
+   "state_key": "08",
+   "members": [
+    "08002",
+    "08004",
+    "08019"
+   ],
+   "state_ids": [
+    "08"
+   ]
+  },
+  {
+   "metro_id": "08.1.02",
+   "type": "ZM",
+   "type_label": "Zona metropolitana",
+   "name": "Delicias",
+   "title_name": "Delicias",
+   "state_key": "08",
+   "members": [
+    "08021",
+    "08045",
+    "08055"
+   ],
+   "state_ids": [
+    "08"
+   ]
+  },
+  {
+   "metro_id": "08.2.03",
+   "type": "MM",
+   "type_label": "Metrópoli municipal",
+   "name": "Juárez",
+   "title_name": "Juárez",
+   "state_key": "08",
+   "members": [
+    "08037"
+   ],
+   "state_ids": [
+    "08"
+   ]
+  },
+  {
+   "metro_id": "08.3.04",
+   "type": "ZC",
+   "type_label": "Zona conurbada",
+   "name": "Hidalgo del Parral",
+   "title_name": "Hidalgo del Parral",
+   "state_key": "08",
+   "members": [
+    "08032",
+    "08059"
+   ],
+   "state_ids": [
+    "08"
+   ]
+  },
+  {
+   "metro_id": "09.1.01",
+   "type": "ZM",
+   "type_label": "Zona metropolitana",
+   "name": "Ciudad de México",
+   "title_name": "la Ciudad de México",
+   "state_key": "09",
+   "members": [
+    "09002",
+    "09003",
+    "09004",
+    "09005",
+    "09006",
+    "09007",
+    "09008",
+    "09009",
+    "09010",
+    "09011",
+    "09012",
+    "09013",
+    "09014",
+    "09015",
+    "09016",
+    "09017",
+    "13013",
+    "13069",
+    "15002",
+    "15011",
+    "15013",
+    "15020",
+    "15022",
+    "15023",
+    "15024",
+    "15025",
+    "15028",
+    "15029",
+    "15030",
+    "15031",
+    "15033",
+    "15035",
+    "15037",
+    "15038",
+    "15039",
+    "15044",
+    "15046",
+    "15053",
+    "15057",
+    "15058",
+    "15059",
+    "15060",
+    "15069",
+    "15070",
+    "15075",
+    "15081",
+    "15083",
+    "15084",
+    "15089",
+    "15091",
+    "15092",
+    "15093",
+    "15095",
+    "15099",
+    "15100",
+    "15103",
+    "15104",
+    "15108",
+    "15109",
+    "15120",
+    "15121",
+    "15122",
+    "15125"
+   ],
+   "state_ids": [
+    "09",
+    "13",
+    "15"
+   ]
+  },
+  {
+   "metro_id": "10.2.01",
+   "type": "MM",
+   "type_label": "Metrópoli municipal",
+   "name": "Durango",
+   "title_name": "Durango",
+   "state_key": "10",
+   "members": [
+    "10005"
+   ],
+   "state_ids": [
+    "10"
+   ]
+  },
+  {
+   "metro_id": "11.1.01",
+   "type": "ZM",
+   "type_label": "Zona metropolitana",
+   "name": "Celaya",
+   "title_name": "Celaya",
+   "state_key": "11",
+   "members": [
+    "11007",
+    "11011",
+    "11044"
+   ],
+   "state_ids": [
+    "11"
+   ]
+  },
+  {
+   "metro_id": "11.1.02",
+   "type": "ZM",
+   "type_label": "Zona metropolitana",
+   "name": "León",
+   "title_name": "León",
+   "state_key": "11",
+   "members": [
+    "11020",
+    "11025",
+    "11031"
+   ],
+   "state_ids": [
+    "11"
+   ]
+  },
+  {
+   "metro_id": "11.2.03",
+   "type": "MM",
+   "type_label": "Metrópoli municipal",
+   "name": "Guanajuato",
+   "title_name": "Guanajuato",
+   "state_key": "11",
+   "members": [
+    "11015"
+   ],
+   "state_ids": [
+    "11"
+   ]
+  },
+  {
+   "metro_id": "11.2.04",
+   "type": "MM",
+   "type_label": "Metrópoli municipal",
+   "name": "Irapuato",
+   "title_name": "Irapuato",
+   "state_key": "11",
+   "members": [
+    "11017"
+   ],
+   "state_ids": [
+    "11"
+   ]
+  },
+  {
+   "metro_id": "11.3.05",
+   "type": "ZC",
+   "type_label": "Zona conurbada",
+   "name": "Moroleón-Uriangato",
+   "title_name": "Moroleón-Uriangato",
+   "state_key": "11",
+   "members": [
+    "11021",
+    "11041",
+    "16020"
+   ],
+   "state_ids": [
+    "11",
+    "16"
+   ]
+  },
+  {
+   "metro_id": "11.3.06",
+   "type": "ZC",
+   "type_label": "Zona conurbada",
+   "name": "Silao",
+   "title_name": "Silao",
+   "state_key": "11",
+   "members": [
+    "11026",
+    "11037"
+   ],
+   "state_ids": [
+    "11"
+   ]
+  },
+  {
+   "metro_id": "12.1.01",
+   "type": "ZM",
+   "type_label": "Zona metropolitana",
+   "name": "Chilpancingo",
+   "title_name": "Chilpancingo",
+   "state_key": "12",
+   "members": [
+    "12029",
+    "12075"
+   ],
+   "state_ids": [
+    "12"
+   ]
+  },
+  {
+   "metro_id": "12.2.02",
+   "type": "MM",
+   "type_label": "Metrópoli municipal",
+   "name": "Acapulco",
+   "title_name": "Acapulco",
+   "state_key": "12",
+   "members": [
+    "12001"
+   ],
+   "state_ids": [
+    "12"
+   ]
+  },
+  {
+   "metro_id": "13.1.01",
+   "type": "ZM",
+   "type_label": "Zona metropolitana",
+   "name": "Pachuca",
+   "title_name": "Pachuca",
+   "state_key": "13",
+   "members": [
+    "13039",
+    "13048",
+    "13051",
+    "13082",
+    "13083"
+   ],
+   "state_ids": [
+    "13"
+   ]
+  },
+  {
+   "metro_id": "13.1.02",
+   "type": "ZM",
+   "type_label": "Zona metropolitana",
+   "name": "Tulancingo",
+   "title_name": "Tulancingo",
+   "state_key": "13",
+   "members": [
+    "13016",
+    "13056",
+    "13077"
+   ],
+   "state_ids": [
+    "13"
+   ]
+  },
+  {
+   "metro_id": "13.3.03",
+   "type": "ZC",
+   "type_label": "Zona conurbada",
+   "name": "Atitalaquia",
+   "title_name": "Atitalaquia",
+   "state_key": "13",
+   "members": [
+    "13010",
+    "13074"
+   ],
+   "state_ids": [
+    "13"
+   ]
+  },
+  {
+   "metro_id": "14.1.01",
+   "type": "ZM",
+   "type_label": "Zona metropolitana",
+   "name": "Guadalajara",
+   "title_name": "Guadalajara",
+   "state_key": "14",
+   "members": [
+    "14039",
+    "14051",
+    "14070",
+    "14097",
+    "14098",
+    "14101",
+    "14120"
+   ],
+   "state_ids": [
+    "14"
+   ]
+  },
+  {
+   "metro_id": "14.1.02",
+   "type": "ZM",
+   "type_label": "Zona metropolitana",
+   "name": "Puerto Vallarta",
+   "title_name": "Puerto Vallarta",
+   "state_key": "14",
+   "members": [
+    "14067",
+    "18020"
+   ],
+   "state_ids": [
+    "14",
+    "18"
+   ]
+  },
+  {
+   "metro_id": "14.3.03",
+   "type": "ZC",
+   "type_label": "Zona conurbada",
+   "name": "Ocotlán",
+   "title_name": "Ocotlán",
+   "state_key": "14",
+   "members": [
+    "14047",
+    "14063",
+    "14066"
+   ],
+   "state_ids": [
+    "14"
+   ]
+  },
+  {
+   "metro_id": "15.1.01",
+   "type": "ZM",
+   "type_label": "Zona metropolitana",
+   "name": "Toluca",
+   "title_name": "Toluca",
+   "state_key": "15",
+   "members": [
+    "15005",
+    "15018",
+    "15027",
+    "15051",
+    "15054",
+    "15055",
+    "15062",
+    "15067",
+    "15072",
+    "15073",
+    "15076",
+    "15087",
+    "15090",
+    "15106",
+    "15115",
+    "15118"
+   ],
+   "state_ids": [
+    "15"
+   ]
+  },
+  {
+   "metro_id": "15.3.02",
+   "type": "ZC",
+   "type_label": "Zona conurbada",
+   "name": "Ozumba",
+   "title_name": "Ozumba",
+   "state_key": "15",
+   "members": [
+    "15015",
+    "15068",
+    "15094"
+   ],
+   "state_ids": [
+    "15"
+   ]
+  },
+  {
+   "metro_id": "15.3.03",
+   "type": "ZC",
+   "type_label": "Zona conurbada",
+   "name": "Tianguistenco",
+   "title_name": "Tianguistenco",
+   "state_key": "15",
+   "members": [
+    "15006",
+    "15012",
+    "15019",
+    "15043",
+    "15098",
+    "15101"
+   ],
+   "state_ids": [
+    "15"
+   ]
+  },
+  {
+   "metro_id": "16.1.01",
+   "type": "ZM",
+   "type_label": "Zona metropolitana",
+   "name": "La Piedad-Pénjamo",
+   "title_name": "La Piedad-Pénjamo",
+   "state_key": "16",
+   "members": [
+    "11023",
+    "16069"
+   ],
+   "state_ids": [
+    "11",
+    "16"
+   ]
+  },
+  {
+   "metro_id": "16.1.02",
+   "type": "ZM",
+   "type_label": "Zona metropolitana",
+   "name": "Morelia",
+   "title_name": "Morelia",
+   "state_key": "16",
+   "members": [
+    "16022",
+    "16053",
+    "16088"
+   ],
+   "state_ids": [
+    "16"
+   ]
+  },
+  {
+   "metro_id": "16.1.03",
+   "type": "ZM",
+   "type_label": "Zona metropolitana",
+   "name": "Zamora",
+   "title_name": "Zamora",
+   "state_key": "16",
+   "members": [
+    "16043",
+    "16108"
+   ],
+   "state_ids": [
+    "16"
+   ]
+  },
+  {
+   "metro_id": "16.2.04",
+   "type": "MM",
+   "type_label": "Metrópoli municipal",
+   "name": "Uruapan",
+   "title_name": "Uruapan",
+   "state_key": "16",
+   "members": [
+    "16102"
+   ],
+   "state_ids": [
+    "16"
+   ]
+  },
+  {
+   "metro_id": "16.3.05",
+   "type": "ZC",
+   "type_label": "Zona conurbada",
+   "name": "Lázaro Cárdenas",
+   "title_name": "Lázaro Cárdenas",
+   "state_key": "16",
+   "members": [
+    "12068",
+    "16052"
+   ],
+   "state_ids": [
+    "12",
+    "16"
+   ]
+  },
+  {
+   "metro_id": "16.3.06",
+   "type": "ZC",
+   "type_label": "Zona conurbada",
+   "name": "Sahuayo",
+   "title_name": "Sahuayo",
+   "state_key": "16",
+   "members": [
+    "16045",
+    "16076"
+   ],
+   "state_ids": [
+    "16"
+   ]
+  },
+  {
+   "metro_id": "17.1.01",
+   "type": "ZM",
+   "type_label": "Zona metropolitana",
+   "name": "Cuautla",
+   "title_name": "Cuautla",
+   "state_key": "17",
+   "members": [
+    "17002",
+    "17004",
+    "17006",
+    "17030"
+   ],
+   "state_ids": [
+    "17"
+   ]
+  },
+  {
+   "metro_id": "17.1.02",
+   "type": "ZM",
+   "type_label": "Zona metropolitana",
+   "name": "Cuernavaca",
+   "title_name": "Cuernavaca",
+   "state_key": "17",
+   "members": [
+    "17007",
+    "17008",
+    "17009",
+    "17011",
+    "17018",
+    "17020",
+    "17028",
+    "17029",
+    "17034",
+    "17035"
+   ],
+   "state_ids": [
+    "17"
+   ]
+  },
+  {
+   "metro_id": "18.1.01",
+   "type": "ZM",
+   "type_label": "Zona metropolitana",
+   "name": "Tepic",
+   "title_name": "Tepic",
+   "state_key": "18",
+   "members": [
+    "18008",
+    "18017"
+   ],
+   "state_ids": [
+    "18"
+   ]
+  },
+  {
+   "metro_id": "19.1.01",
+   "type": "ZM",
+   "type_label": "Zona metropolitana",
+   "name": "Monterrey",
+   "title_name": "Monterrey",
+   "state_key": "19",
+   "members": [
+    "19006",
+    "19009",
+    "19010",
+    "19012",
+    "19018",
+    "19019",
+    "19021",
+    "19025",
+    "19026",
+    "19031",
+    "19039",
+    "19041",
+    "19045",
+    "19046",
+    "19048",
+    "19049"
+   ],
+   "state_ids": [
+    "19"
+   ]
+  },
+  {
+   "metro_id": "20.1.01",
+   "type": "ZM",
+   "type_label": "Zona metropolitana",
+   "name": "Oaxaca",
+   "title_name": "Oaxaca",
+   "state_key": "20",
+   "members": [
+    "20023",
+    "20045",
+    "20063",
+    "20067",
+    "20083",
+    "20087",
+    "20091",
+    "20107",
+    "20115",
+    "20157",
+    "20174",
+    "20227",
+    "20293",
+    "20338",
+    "20342",
+    "20350",
+    "20375",
+    "20385",
+    "20390",
+    "20399",
+    "20403",
+    "20409",
+    "20519",
+    "20539",
+    "20553",
+    "20565"
+   ],
+   "state_ids": [
+    "20"
+   ]
+  },
+  {
+   "metro_id": "20.3.02",
+   "type": "ZC",
+   "type_label": "Zona conurbada",
+   "name": "Juchitán",
+   "title_name": "Juchitán",
+   "state_key": "20",
+   "members": [
+    "20030",
+    "20043",
+    "20441"
+   ],
+   "state_ids": [
+    "20"
+   ]
+  },
+  {
+   "metro_id": "20.3.03",
+   "type": "ZC",
+   "type_label": "Zona conurbada",
+   "name": "Salina Cruz",
+   "title_name": "Salina Cruz",
+   "state_key": "20",
+   "members": [
+    "20079",
+    "20308"
+   ],
+   "state_ids": [
+    "20"
+   ]
+  },
+  {
+   "metro_id": "20.3.04",
+   "type": "ZC",
+   "type_label": "Zona conurbada",
+   "name": "Tehuantepec",
+   "title_name": "Tehuantepec",
+   "state_key": "20",
+   "members": [
+    "20124",
+    "20515"
+   ],
+   "state_ids": [
+    "20"
+   ]
+  },
+  {
+   "metro_id": "21.1.01",
+   "type": "ZM",
+   "type_label": "Zona metropolitana",
+   "name": "Puebla-Tlaxcala",
+   "title_name": "Puebla-Tlaxcala",
+   "state_key": "21",
+   "members": [
+    "21001",
+    "21015",
+    "21034",
+    "21041",
+    "21090",
+    "21106",
+    "21114",
+    "21119",
+    "21125",
+    "21136",
+    "21140",
+    "21163",
+    "21181",
+    "29017",
+    "29022",
+    "29025",
+    "29027",
+    "29028",
+    "29029",
+    "29032",
+    "29041",
+    "29042",
+    "29044",
+    "29051",
+    "29053",
+    "29054",
+    "29058",
+    "29059"
+   ],
+   "state_ids": [
+    "21",
+    "29"
+   ]
+  },
+  {
+   "metro_id": "21.1.02",
+   "type": "ZM",
+   "type_label": "Zona metropolitana",
+   "name": "San Martín Texmelucan",
+   "title_name": "San Martín Texmelucan",
+   "state_key": "21",
+   "members": [
+    "21048",
+    "21074",
+    "21122",
+    "21132",
+    "21143"
+   ],
+   "state_ids": [
+    "21"
+   ]
+  },
+  {
+   "metro_id": "21.1.03",
+   "type": "ZM",
+   "type_label": "Zona metropolitana",
+   "name": "Tehuacán",
+   "title_name": "Tehuacán",
+   "state_key": "21",
+   "members": [
+    "21149",
+    "21156"
+   ],
+   "state_ids": [
+    "21"
+   ]
+  },
+  {
+   "metro_id": "21.3.04",
+   "type": "ZC",
+   "type_label": "Zona conurbada",
+   "name": "Huauchinango",
+   "title_name": "Huauchinango",
+   "state_key": "21",
+   "members": [
+    "21071",
+    "21091"
+   ],
+   "state_ids": [
+    "21"
+   ]
+  },
+  {
+   "metro_id": "21.3.05",
+   "type": "ZC",
+   "type_label": "Zona conurbada",
+   "name": "Teziutlán",
+   "title_name": "Teziutlán",
+   "state_key": "21",
+   "members": [
+    "21054",
+    "21174"
+   ],
+   "state_ids": [
+    "21"
+   ]
+  },
+  {
+   "metro_id": "22.1.01",
+   "type": "ZM",
+   "type_label": "Zona metropolitana",
+   "name": "Querétaro",
+   "title_name": "Querétaro",
+   "state_key": "22",
+   "members": [
+    "22006",
+    "22008",
+    "22011",
+    "22014"
+   ],
+   "state_ids": [
+    "22"
+   ]
+  },
+  {
+   "metro_id": "23.1.01",
+   "type": "ZM",
+   "type_label": "Zona metropolitana",
+   "name": "Cancún",
+   "title_name": "Cancún",
+   "state_key": "23",
+   "members": [
+    "23003",
+    "23005"
+   ],
+   "state_ids": [
+    "23"
+   ]
+  },
+  {
+   "metro_id": "23.2.02",
+   "type": "MM",
+   "type_label": "Metrópoli municipal",
+   "name": "Chetumal",
+   "title_name": "Chetumal",
+   "state_key": "23",
+   "members": [
+    "23004"
+   ],
+   "state_ids": [
+    "23"
+   ]
+  },
+  {
+   "metro_id": "23.2.03",
+   "type": "MM",
+   "type_label": "Metrópoli municipal",
+   "name": "Playa del Carmen",
+   "title_name": "Playa del Carmen",
+   "state_key": "23",
+   "members": [
+    "23008"
+   ],
+   "state_ids": [
+    "23"
+   ]
+  },
+  {
+   "metro_id": "24.1.01",
+   "type": "ZM",
+   "type_label": "Zona metropolitana",
+   "name": "San Luis Potosí",
+   "title_name": "San Luis Potosí",
+   "state_key": "24",
+   "members": [
+    "24028",
+    "24035"
+   ],
+   "state_ids": [
+    "24"
+   ]
+  },
+  {
+   "metro_id": "24.3.02",
+   "type": "ZC",
+   "type_label": "Zona conurbada",
+   "name": "Matehuala",
+   "title_name": "Matehuala",
+   "state_key": "24",
+   "members": [
+    "24020",
+    "24048"
+   ],
+   "state_ids": [
+    "24"
+   ]
+  },
+  {
+   "metro_id": "24.3.03",
+   "type": "ZC",
+   "type_label": "Zona conurbada",
+   "name": "Rioverde",
+   "title_name": "Rioverde",
+   "state_key": "24",
+   "members": [
+    "24011",
+    "24024"
+   ],
+   "state_ids": [
+    "24"
+   ]
+  },
+  {
+   "metro_id": "25.2.01",
+   "type": "MM",
+   "type_label": "Metrópoli municipal",
+   "name": "Culiacán",
+   "title_name": "Culiacán",
+   "state_key": "25",
+   "members": [
+    "25006"
+   ],
+   "state_ids": [
+    "25"
+   ]
+  },
+  {
+   "metro_id": "25.2.02",
+   "type": "MM",
+   "type_label": "Metrópoli municipal",
+   "name": "Los Mochis",
+   "title_name": "Los Mochis",
+   "state_key": "25",
+   "members": [
+    "25001"
+   ],
+   "state_ids": [
+    "25"
+   ]
+  },
+  {
+   "metro_id": "25.2.03",
+   "type": "MM",
+   "type_label": "Metrópoli municipal",
+   "name": "Mazatlán",
+   "title_name": "Mazatlán",
+   "state_key": "25",
+   "members": [
+    "25012"
+   ],
+   "state_ids": [
+    "25"
+   ]
+  },
+  {
+   "metro_id": "26.1.01",
+   "type": "ZM",
+   "type_label": "Zona metropolitana",
+   "name": "Guaymas",
+   "title_name": "Guaymas",
+   "state_key": "26",
+   "members": [
+    "26025",
+    "26029"
+   ],
+   "state_ids": [
+    "26"
+   ]
+  },
+  {
+   "metro_id": "26.2.02",
+   "type": "MM",
+   "type_label": "Metrópoli municipal",
+   "name": "Ciudad Obregón",
+   "title_name": "Ciudad Obregón",
+   "state_key": "26",
+   "members": [
+    "26018"
+   ],
+   "state_ids": [
+    "26"
+   ]
+  },
+  {
+   "metro_id": "26.2.03",
+   "type": "MM",
+   "type_label": "Metrópoli municipal",
+   "name": "Hermosillo",
+   "title_name": "Hermosillo",
+   "state_key": "26",
+   "members": [
+    "26030"
+   ],
+   "state_ids": [
+    "26"
+   ]
+  },
+  {
+   "metro_id": "26.2.04",
+   "type": "MM",
+   "type_label": "Metrópoli municipal",
+   "name": "Nogales",
+   "title_name": "Nogales",
+   "state_key": "26",
+   "members": [
+    "26043"
+   ],
+   "state_ids": [
+    "26"
+   ]
+  },
+  {
+   "metro_id": "26.3.05",
+   "type": "ZC",
+   "type_label": "Zona conurbada",
+   "name": "Caborca",
+   "title_name": "Caborca",
+   "state_key": "26",
+   "members": [
+    "26017",
+    "26047"
+   ],
+   "state_ids": [
+    "26"
+   ]
+  },
+  {
+   "metro_id": "27.1.01",
+   "type": "ZM",
+   "type_label": "Zona metropolitana",
+   "name": "Villahermosa",
+   "title_name": "Villahermosa",
+   "state_key": "27",
+   "members": [
+    "27004",
+    "27013"
+   ],
+   "state_ids": [
+    "27"
+   ]
+  },
+  {
+   "metro_id": "28.1.01",
+   "type": "ZM",
+   "type_label": "Zona metropolitana",
+   "name": "Reynosa",
+   "title_name": "Reynosa",
+   "state_key": "28",
+   "members": [
+    "28032",
+    "28033"
+   ],
+   "state_ids": [
+    "28"
+   ]
+  },
+  {
+   "metro_id": "28.1.02",
+   "type": "ZM",
+   "type_label": "Zona metropolitana",
+   "name": "Tampico",
+   "title_name": "Tampico",
+   "state_key": "28",
+   "members": [
+    "28003",
+    "28009",
+    "28038",
+    "30123",
+    "30133"
+   ],
+   "state_ids": [
+    "28",
+    "30"
+   ]
+  },
+  {
+   "metro_id": "28.2.03",
+   "type": "MM",
+   "type_label": "Metrópoli municipal",
+   "name": "Ciudad Victoria",
+   "title_name": "Ciudad Victoria",
+   "state_key": "28",
+   "members": [
+    "28041"
+   ],
+   "state_ids": [
+    "28"
+   ]
+  },
+  {
+   "metro_id": "28.2.04",
+   "type": "MM",
+   "type_label": "Metrópoli municipal",
+   "name": "Matamoros",
+   "title_name": "Matamoros",
+   "state_key": "28",
+   "members": [
+    "28022"
+   ],
+   "state_ids": [
+    "28"
+   ]
+  },
+  {
+   "metro_id": "28.2.05",
+   "type": "MM",
+   "type_label": "Metrópoli municipal",
+   "name": "Nuevo Laredo",
+   "title_name": "Nuevo Laredo",
+   "state_key": "28",
+   "members": [
+    "28027"
+   ],
+   "state_ids": [
+    "28"
+   ]
+  },
+  {
+   "metro_id": "29.1.01",
+   "type": "ZM",
+   "type_label": "Zona metropolitana",
+   "name": "Tlaxcala-Apizaco",
+   "title_name": "Tlaxcala-Apizaco",
+   "state_key": "29",
+   "members": [
+    "29001",
+    "29002",
+    "29003",
+    "29005",
+    "29009",
+    "29010",
+    "29011",
+    "29015",
+    "29018",
+    "29024",
+    "29026",
+    "29031",
+    "29033",
+    "29034",
+    "29035",
+    "29036",
+    "29038",
+    "29039",
+    "29043",
+    "29048",
+    "29049",
+    "29050",
+    "29056",
+    "29060"
+   ],
+   "state_ids": [
+    "29"
+   ]
+  },
+  {
+   "metro_id": "29.3.02",
+   "type": "ZC",
+   "type_label": "Zona conurbada",
+   "name": "Huamantla",
+   "title_name": "Huamantla",
+   "state_key": "29",
+   "members": [
+    "29013",
+    "29016"
+   ],
+   "state_ids": [
+    "29"
+   ]
+  },
+  {
+   "metro_id": "30.1.01",
+   "type": "ZM",
+   "type_label": "Zona metropolitana",
+   "name": "Coatzacoalcos",
+   "title_name": "Coatzacoalcos",
+   "state_key": "30",
+   "members": [
+    "30039",
+    "30082",
+    "30206"
+   ],
+   "state_ids": [
+    "30"
+   ]
+  },
+  {
+   "metro_id": "30.1.02",
+   "type": "ZM",
+   "type_label": "Zona metropolitana",
+   "name": "Córdoba",
+   "title_name": "Córdoba",
+   "state_key": "30",
+   "members": [
+    "30014",
+    "30044",
+    "30068",
+    "30113",
+    "30196"
+   ],
+   "state_ids": [
+    "30"
+   ]
+  },
+  {
+   "metro_id": "30.1.03",
+   "type": "ZM",
+   "type_label": "Zona metropolitana",
+   "name": "Minatitlán",
+   "title_name": "Minatitlán",
+   "state_key": "30",
+   "members": [
+    "30048",
+    "30059",
+    "30108",
+    "30120",
+    "30199"
+   ],
+   "state_ids": [
+    "30"
+   ]
+  },
+  {
+   "metro_id": "30.1.04",
+   "type": "ZM",
+   "type_label": "Zona metropolitana",
+   "name": "Orizaba",
+   "title_name": "Orizaba",
+   "state_key": "30",
+   "members": [
+    "30006",
+    "30030",
+    "30074",
+    "30081",
+    "30085",
+    "30098",
+    "30099",
+    "30101",
+    "30115",
+    "30118",
+    "30135",
+    "30138",
+    "30140",
+    "30185"
+   ],
+   "state_ids": [
+    "30"
+   ]
+  },
+  {
+   "metro_id": "30.1.05",
+   "type": "ZM",
+   "type_label": "Zona metropolitana",
+   "name": "Poza Rica",
+   "title_name": "Poza Rica",
+   "state_key": "30",
+   "members": [
+    "30040",
+    "30131",
+    "30175"
+   ],
+   "state_ids": [
+    "30"
+   ]
+  },
+  {
+   "metro_id": "30.1.06",
+   "type": "ZM",
+   "type_label": "Zona metropolitana",
+   "name": "Veracruz",
+   "title_name": "Veracruz",
+   "state_key": "30",
+   "members": [
+    "30028",
+    "30090",
+    "30100",
+    "30105",
+    "30193"
+   ],
+   "state_ids": [
+    "30"
+   ]
+  },
+  {
+   "metro_id": "30.1.07",
+   "type": "ZM",
+   "type_label": "Zona metropolitana",
+   "name": "Xalapa",
+   "title_name": "Xalapa",
+   "state_key": "30",
+   "members": [
+    "30001",
+    "30026",
+    "30036",
+    "30038",
+    "30065",
+    "30087",
+    "30092",
+    "30093",
+    "30136",
+    "30182"
+   ],
+   "state_ids": [
+    "30"
+   ]
+  },
+  {
+   "metro_id": "30.3.08",
+   "type": "ZC",
+   "type_label": "Zona conurbada",
+   "name": "Acayucan",
+   "title_name": "Acayucan",
+   "state_key": "30",
+   "members": [
+    "30003",
+    "30116",
+    "30145"
+   ],
+   "state_ids": [
+    "30"
+   ]
+  },
+  {
+   "metro_id": "31.1.01",
+   "type": "ZM",
+   "type_label": "Zona metropolitana",
+   "name": "Mérida",
+   "title_name": "Mérida",
+   "state_key": "31",
+   "members": [
+    "31002",
+    "31013",
+    "31020",
+    "31038",
+    "31039",
+    "31041",
+    "31050",
+    "31063",
+    "31090",
+    "31093",
+    "31095",
+    "31100",
+    "31101"
+   ],
+   "state_ids": [
+    "31"
+   ]
+  },
+  {
+   "metro_id": "31.3.02",
+   "type": "ZC",
+   "type_label": "Zona conurbada",
+   "name": "Valladolid",
+   "title_name": "Valladolid",
+   "state_key": "31",
+   "members": [
+    "31021",
+    "31099",
+    "31102"
+   ],
+   "state_ids": [
+    "31"
+   ]
+  },
+  {
+   "metro_id": "32.1.01",
+   "type": "ZM",
+   "type_label": "Zona metropolitana",
+   "name": "Zacatecas-Guadalupe",
+   "title_name": "Zacatecas-Guadalupe",
+   "state_key": "32",
+   "members": [
+    "32017",
+    "32032",
+    "32050",
+    "32056",
+    "32057"
+   ],
+   "state_ids": [
+    "32"
+   ]
+  }
+ ]
+}

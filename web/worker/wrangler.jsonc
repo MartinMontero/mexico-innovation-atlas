@@ -1,0 +1,19 @@
+{
+  "$schema": "../node_modules/wrangler/config-schema.json",
+  // The Mexican atlas has its own Cloudflare resources; it never shares the Canadian atlas's index, database or KV.
+  // Owner action before the first deploy (docs/CHAT.md): create them and paste their ids here.
+  //   npx wrangler vectorize create atlas-mx-ask --dimensions=1024 --metric=cosine
+  //   npx wrangler d1 create atlas-mx-ask        (then: npx wrangler d1 execute atlas-mx-ask --remote --file worker/schema.sql)
+  //   npx wrangler kv namespace create atlas-mx-ask
+  "name": "mexico-innovation-atlas",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "observability": { "enabled": false },
+  "assets": { "directory": "../dist", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
+  "ai": { "binding": "AI", "remote": true },
+  "vectorize": [{ "binding": "VEC", "index_name": "atlas-mx-ask", "remote": true }],
+  "d1_databases": [{ "binding": "DB", "database_name": "atlas-mx-ask", "database_id": "", "remote": true }],
+  "kv_namespaces": [{ "binding": "KV", "id": "", "remote": true }],
+  "ratelimits": [{ "name": "ASK_LIMITER", "namespace_id": "4202", "simple": { "limit": 6, "period": 60 } }],
+  "vars": { "ASK_ENABLED": "false", "GEN_MODEL": "@cf/google/gemma-4-26b-a4b-it", "MIN_SCORE": "0.45" }
+}

@@ -1,0 +1,207 @@
+{
+  "_about": "Targets to check against primary files, not truths (CLAUDE.md). An entry is \"verified\": true only with an \"evidence\" path in data/raw/ and a test in pipeline/verify that re-derives it from that file.",
+  "geographic_completeness": {
+    "states": {
+      "expected": 32,
+      "verified": true,
+      "evidence": "data/raw/inegi/mg2024/mg_2024_integrado.zip",
+      "note": "INEGI Marco Geoestadístico 2024, 00ent layer"
+    },
+    "municipalities": {
+      "expected": 2478,
+      "verified": true,
+      "evidence": "data/raw/inegi/mg2024/mg_2024_integrado.zip",
+      "note": "INEGI Marco Geoestadístico 2024, 00mun layer (municipios and demarcaciones territoriales)"
+    },
+    "zonas_metropolitanas": {
+      "expected": 48,
+      "verified": true,
+      "evidence": "data/raw/sedatu/MM2020_06022024.pdf"
+    },
+    "metropolis_municipales": {
+      "expected": 22,
+      "verified": true,
+      "evidence": "data/raw/sedatu/MM2020_06022024.pdf"
+    },
+    "zonas_conurbadas": {
+      "expected": 22,
+      "verified": true,
+      "evidence": "data/raw/sedatu/MM2020_06022024.pdf"
+    },
+    "metros_total": {
+      "expected": 92,
+      "verified": true,
+      "evidence": "data/raw/sedatu/MM2020_06022024.pdf"
+    },
+    "scored_metros": {
+      "expected": 70,
+      "verified": true,
+      "evidence": "data/raw/sedatu/MM2020_06022024.pdf",
+      "note": "zonas metropolitanas + metrópolis municipales; zonas conurbadas are shown, not ranked"
+    },
+    "metro_member_municipalities": {
+      "expected": 421,
+      "verified": true,
+      "evidence": "data/raw/sedatu/MM2020_06022024.pdf"
+    },
+    "interstate_metros": {
+      "expected": 8,
+      "verified": true,
+      "evidence": "data/raw/sedatu/MM2020_06022024.pdf",
+      "note": "the research pack says seven; the publication and the crosswalk say eight (data/ISSUES.md)"
+    }
+  },
+  "census_2020_population": {
+    "expected": 126014024,
+    "verified": true,
+    "evidence": "data/raw/inegi/censo2020/iter_00_cpv2020_csv.zip",
+    "note": "ITER 2020, national row (ENTIDAD 00, LOC 0000), POBTOT"
+  },
+  "canary_metros": [
+    {
+      "name": "Monterrey",
+      "type": "ZM",
+      "state_ids": [
+        "19"
+      ]
+    },
+    {
+      "name": "Guadalajara",
+      "type": "ZM",
+      "state_ids": [
+        "14"
+      ]
+    },
+    {
+      "name": "Ciudad de México",
+      "type": "ZM",
+      "state_ids": [
+        "09",
+        "13",
+        "15"
+      ]
+    },
+    {
+      "name": "Tijuana",
+      "type": "ZM",
+      "state_ids": [
+        "02"
+      ]
+    },
+    {
+      "name": "Mérida",
+      "type": "ZM",
+      "state_ids": [
+        "31"
+      ]
+    },
+    {
+      "name": "León",
+      "type": "ZM",
+      "state_ids": [
+        "11"
+      ]
+    },
+    {
+      "name": "Puebla-Tlaxcala",
+      "type": "ZM",
+      "state_ids": [
+        "21",
+        "29"
+      ]
+    },
+    {
+      "name": "Querétaro",
+      "type": "ZM",
+      "state_ids": [
+        "22"
+      ]
+    },
+    {
+      "name": "Hermosillo",
+      "type": "MM",
+      "state_ids": [
+        "26"
+      ]
+    },
+    {
+      "name": "Juárez",
+      "type": "MM",
+      "state_ids": [
+        "08"
+      ]
+    },
+    {
+      "name": "Cancún",
+      "type": "ZM",
+      "state_ids": [
+        "23"
+      ]
+    },
+    {
+      "name": "Oaxaca",
+      "type": "ZM",
+      "state_ids": [
+        "20"
+      ]
+    },
+    {
+      "name": "Tuxtla Gutiérrez",
+      "type": "ZM",
+      "state_ids": [
+        "07"
+      ]
+    },
+    {
+      "name": "La Paz",
+      "type": "MM",
+      "state_ids": [
+        "03"
+      ]
+    },
+    {
+      "name": "La Laguna",
+      "type": "ZM",
+      "state_ids": [
+        "05",
+        "10"
+      ]
+    },
+    {
+      "name": "Tampico",
+      "type": "ZM",
+      "state_ids": [
+        "28",
+        "30"
+      ]
+    }
+  ],
+  "canary_metros_verified": true,
+  "canary_metros_evidence": "data/raw/sedatu/MM2020_06022024.pdf",
+  "national_bounds": {
+    "hex_grid": {
+      "crs": "+proj=aea +lat_0=12 +lat_1=17.5 +lat_2=29.5 +lon_0=-102",
+      "national_spacing_m": 10000,
+      "inset_spacing_m": 5000,
+      "area_variance_max_pct": 0.5
+    },
+    "payload_max_bytes": 15728640
+  },
+  "imputation_rules": {
+    "metro_value_added_is_estimated": false,
+    "state_gdp_is_estimated": false,
+    "note": "metro census value added and state PIBE are both observed; nothing is apportioned"
+  },
+  "context_only_series": {
+    "source": "World Bank WDI, data/raw/worldbank/*.json",
+    "series": [
+      "SP.POP.TOTL",
+      "NY.GDP.MKTP.CD",
+      "GB.XPD.RSDV.GD.ZS",
+      "SP.POP.SCIE.RD.P6",
+      "IT.NET.USER.ZS",
+      "TX.VAL.TECH.MF.ZS"
+    ],
+    "rule": "national context only; never a subnational substitute"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "../node_modules/wrangler/config-schema.json",
+  // Same resources as wrangler.jsonc; the owner fills in the D1 id after creating it (docs/CHAT.md).
+  "name": "atlas-mx-ask-indexer",
+  "main": "src/indexer.ts",
+  "compatibility_date": "2026-12-01",
+  "observability": { "enabled": false },
+  "workers_dev": false,
+  "ai": { "binding": "AI", "remote": true },
+  "vectorize": [{ "binding": "VEC", "index_name": "atlas-mx-ask", "remote": true }],
+  "d1_databases": [{ "binding": "DB", "database_name": "atlas-mx-ask", "database_id": "", "remote": true }]
+}

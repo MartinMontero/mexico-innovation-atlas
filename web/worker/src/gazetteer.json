@@ -1,0 +1,203 @@
+{
+ "places": [
+  "Acapulco",
+  "Acayucan",
+  "Aguascalientes",
+  "Atitalaquia",
+  "Baja California",
+  "Baja California Sur",
+  "Caborca",
+  "Campeche",
+  "Cancún",
+  "Celaya",
+  "Chetumal",
+  "Chiapas",
+  "Chihuahua",
+  "Chilpancingo",
+  "Ciudad Obregón",
+  "Ciudad Victoria",
+  "Ciudad de México",
+  "Ciudad de México / Hidalgo / México",
+  "Coahuila de Zaragoza",
+  "Coahuila de Zaragoza / Durango",
+  "Coatzacoalcos",
+  "Colima",
+  "Colima-Villa de Álvarez",
+  "Cuautla",
+  "Cuernavaca",
+  "Culiacán",
+  "Córdoba",
+  "Delicias",
+  "Durango",
+  "Ensenada",
+  "Guadalajara",
+  "Guanajuato",
+  "Guanajuato / Michoacán de Ocampo",
+  "Guaymas",
+  "Guerrero",
+  "Guerrero / Michoacán de Ocampo",
+  "Hermosillo",
+  "Hidalgo",
+  "Hidalgo del Parral",
+  "Huamantla",
+  "Huauchinango",
+  "Irapuato",
+  "Jalisco",
+  "Jalisco / Nayarit",
+  "Juchitán",
+  "Juárez",
+  "La Laguna",
+  "La Paz",
+  "La Piedad-Pénjamo",
+  "León",
+  "Los Cabos",
+  "Los Mochis",
+  "Lázaro Cárdenas",
+  "Matamoros",
+  "Matehuala",
+  "Mazatlán",
+  "Mexicali",
+  "Michoacán de Ocampo",
+  "Minatitlán",
+  "Monclova-Frontera",
+  "Monterrey",
+  "Morelia",
+  "Morelos",
+  "Moroleón-Uriangato",
+  "Mérida",
+  "México",
+  "Nayarit",
+  "Nogales",
+  "Nuevo Laredo",
+  "Nuevo León",
+  "Oaxaca",
+  "Ocotlán",
+  "Orizaba",
+  "Ozumba",
+  "Pachuca",
+  "Piedras Negras",
+  "Playa del Carmen",
+  "Poza Rica",
+  "Puebla",
+  "Puebla / Tlaxcala",
+  "Puebla-Tlaxcala",
+  "Puerto Vallarta",
+  "Querétaro",
+  "Quintana Roo",
+  "Reynosa",
+  "Rioverde",
+  "Sabinas",
+  "Sahuayo",
+  "Salina Cruz",
+  "Saltillo",
+  "San Luis Potosí",
+  "San Martín Texmelucan",
+  "Silao",
+  "Sinaloa",
+  "Sonora",
+  "Tabasco",
+  "Tamaulipas",
+  "Tamaulipas / Veracruz de Ignacio de la Llave",
+  "Tampico",
+  "Tapachula",
+  "Tecomán",
+  "Tehuacán",
+  "Tehuantepec",
+  "Tepic",
+  "Teziutlán",
+  "Tianguistenco",
+  "Tijuana",
+  "Tlaxcala",
+  "Tlaxcala-Apizaco",
+  "Toluca",
+  "Tulancingo",
+  "Tuxtla Gutiérrez",
+  "Uruapan",
+  "Valladolid",
+  "Veracruz",
+  "Veracruz de Ignacio de la Llave",
+  "Villahermosa",
+  "Xalapa",
+  "Yucatán",
+  "Zacatecas",
+  "Zacatecas-Guadalupe",
+  "Zamora"
+ ],
+ "measures": [
+  [
+   "AI research works",
+   "Trabajos de investigación en IA"
+  ],
+  [
+   "AI research",
+   "Investigación en IA"
+  ],
+  [
+   "Business births",
+   "Nacimientos de negocios por 100 activos"
+  ],
+  [
+   "Census value added",
+   "Valor agregado censal"
+  ],
+  [
+   "Census value added",
+   "Valor agregado censal por persona ocupada"
+  ],
+  [
+   "Distinct research works",
+   "Trabajos de investigación distintos"
+  ],
+  [
+   "Economic units",
+   "Unidades económicas por 1,000 hab."
+  ],
+  [
+   "Establecimientos con 101+ personas por 10 mil hab.",
+   "Establishments with 101+ people"
+  ],
+  [
+   "Financiamiento de proyectos SECIHTI por persona",
+   "SECIHTI project funding"
+  ],
+  [
+   "GDP",
+   "PIB"
+  ],
+  [
+   "GDP",
+   "PIB por persona"
+  ],
+  [
+   "Gasto en I+D",
+   "R&D spending"
+  ],
+  [
+   "Homes with internet",
+   "Viviendas con internet"
+  ],
+  [
+   "Knowledge-intensive economic units",
+   "Unidades intensivas en conocimiento por 1,000 hab."
+  ],
+  [
+   "Minería, incl. petróleo",
+   "Mining incl. oil"
+  ],
+  [
+   "Municipalities",
+   "Municipios"
+  ],
+  [
+   "Parte en el 10 % más citado del mundo",
+   "Share in global top 10% cited"
+  ],
+  [
+   "Población"
+  ],
+  [
+   "Research works",
+   "Trabajos por 100 mil hab."
+  ]
+ ]
+}
