@@ -42,8 +42,8 @@ function initialLang(): Lang {
   } catch {
     /* storage unavailable: fall through */
   }
-  // Spanish by default; English only for a browser that asks for English first.
-  return navigator.language?.toLowerCase().startsWith("en") ? "en" : "es";
+  // Spanish is the site's language; English only after the reader picks it with the toggle (owner, 2026-12-08).
+  return "es";
 }
 
 export function App() {

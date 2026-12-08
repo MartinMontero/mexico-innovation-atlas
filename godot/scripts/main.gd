@@ -648,7 +648,7 @@ func _sync_page_lang() -> void:
 
 func _initial_lang() -> String:
 	if OS.has_feature("web"):
-		var q: Variant = JavaScriptBridge.eval("new URLSearchParams(window.location.search).get('lang') || (function(){try{return localStorage.getItem('atlas-lang')}catch(e){return null}})() || ((navigator.language||'').toLowerCase().startsWith('en') ? 'en' : 'es')", true)
+		var q: Variant = JavaScriptBridge.eval("new URLSearchParams(window.location.search).get('lang') || (function(){try{return localStorage.getItem('atlas-lang')}catch(e){return null}})() || 'es'", true)
 		return "en" if str(q) == "en" else "es"
 	for a in OS.get_cmdline_user_args():
 		if a == "--lang=es":
