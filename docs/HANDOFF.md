@@ -11,7 +11,8 @@ bilingual (ES/EN, Spanish first) map of where Mexican ideas become companies and
 open data. It is a port of the Canada Innovation Atlas (`MartinMontero/canada-innovation-atlas`) with the same
 features.
 
-- Repo: not created yet (MISSING_WORK A1.1). Live: not deployed yet (A1.3).
+- Repo: https://github.com/MartinMontero/mexico-innovation-atlas (default branch `main`)
+- Live: https://mexico-innovation-atlas.these3remain.workers.dev (Cloudflare Worker `mexico-innovation-atlas`)
 - Owner: the repository owner. Only the owner merges pull requests, signs in to accounts, sends e-mail and accepts terms.
 
 ## 1. Read first, in this order
@@ -65,8 +66,8 @@ docs/               spec, system design, stages, chat, preservation, this hand-o
   México 2020* (70 ranked, 22 conurbations shown not ranked). Ids: state `19`, municipality `19039`, metro `19.1.01`.
 - **Ask** (`web/worker/src/`): retrieval (Vectorize and D1 full-text, fused by RRF), generation on Workers AI, then
   `check.ts`/`claims.ts`, which verify every number, place, measure and vintage against the retrieved cards in Spanish
-  and English. Any failure shows **sources only**. Resources are named `atlas-mx-ask`; their ids are empty until the
-  owner creates them. Nothing logs questions or answers.
+  and English. Any failure shows **sources only**. Resources are named `atlas-mx-ask` (created 2026-12-07; ids in
+  `web/worker/wrangler*.jsonc`); they are not shared with the Canadian atlas. Nothing logs questions or answers.
 - Phase: `docs/PHASE.txt` = 4. Phase 2 (independent audit) is open; see SPEC §8.
 
 ## 4. Commands (Windows PowerShell; POSIX works with `/` paths and `.venv/bin/python`)
@@ -88,7 +89,7 @@ Godot 4.7.1 (with export templates) re-exports the 4X view after any change in `
 `Godot_v4.7.1_console --headless --path godot --export-release "Web" ../web/public/godot/index.html`, then run
 `godot/tests/run_checks.gd` headless.
 
-**Deploy (owner's Cloudflare login; do only when the owner asks; after MISSING_WORK A1.2).** Use a clean checkout:
+**Deploy (owner's Cloudflare login; do only when the owner asks).** Use a clean checkout:
 
 ```powershell
 git worktree add --detach ..\deploy-main origin/main
@@ -137,7 +138,7 @@ After any data rebuild that changes the bundle, refresh Ask's index before deplo
 
 ## 8. What to do first
 
-Owner items in `docs/MISSING_WORK.md` A1 and A2 come first (repository, Cloudflare resources, browser downloads).
-The first engineering item is **A3.1, the independent Phase 2 audit**, by someone who did not write the builders.
+Owner items in `docs/MISSING_WORK.md` §1 come first (Cesium token, feedback target, browser downloads, rulings).
+The first engineering item is **E1, the independent Phase 2 audit**, by someone who did not write the builders.
 When you finish an item, update `docs/MISSING_WORK.md` in the same change, and say what you verified and what you did
 not.

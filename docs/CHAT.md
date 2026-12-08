@@ -1,6 +1,6 @@
 # Ask the atlas
 
-Status: built and tested, **not released and not deployed**. Public release is blocked until every item in the [Release gate](#release-gate) table passes. The open items include the owner's Cloudflare setup, the policy-document approval, the live evaluation and the independent audit.
+Status: **live since 2026-12-07** at https://mexico-innovation-atlas.these3remain.workers.dev (`ASK_ENABLED=true`), deployed at the owner's request for parity with the Canadian atlas. **Several [Release gate](#release-gate) checks are still open** (policy documents, live evaluation, independent audit, account plan, budget counter); the owner's decision to keep Ask on before they pass is MISSING_WORK O14.
 
 Design: [docs/superpowers/specs/2026-12-03-ask-the-atlas-design.md](superpowers/specs/2026-12-03-ask-the-atlas-design.md) (written for the Canadian atlas; the Mexican build keeps its architecture). Authority: the second owner-approved exception in `CLAUDE.md`.
 
@@ -67,9 +67,9 @@ To fetch or refresh the policy documents (network):
 
 Only the owner does this, with their own Cloudflare login. It is never run in CI.
 
-Run everything from `web/`, in this order. None of it has been done for the Mexican atlas: both configs carry empty
-`database_id` and KV `id` strings on purpose (the Canadian atlas's resource ids were removed). Repeat only step 7
-after the corpus changes.
+Run everything from `web/`, in this order. Steps 1–7 were done on 2026-12-07 with the owner's login: D1
+`bf3df9a9-5032-4a96-b528-9caeee8b6906`, KV `6db69b88edd3475b97bfffbc753864bd`, Vectorize `atlas-mx-ask` (1024,
+cosine), corpus loaded (3,838 entries after the 2026-12-07 report update). Repeat only step 7 after the corpus changes.
 
 1. `npx wrangler login`.
 2. Create the resources:
@@ -170,8 +170,8 @@ The panel stays off any public site until every check below passes and the owner
 
 | Check | State |
 | --- | --- |
-| Owner's Cloudflare setup done (login, D1, KV, Vectorize, remote schema, index loaded) | Not done |
-| No empty `database_id` or KV `id` remains in `web/worker/wrangler*.jsonc` | Fails (empty on purpose until the owner creates the resources) |
+| Owner's Cloudflare setup done (login, D1, KV, Vectorize, remote schema, index loaded) | Done 2026-12-07 (Vectorize was still processing at deploy: MISSING_WORK E7) |
+| No empty `database_id` or KV `id` remains in `web/worker/wrangler*.jsonc` | Passes |
 | Policy documents approved by the owner and fetched | Not done (list empty) |
 | Zero data retention confirmed | Recheck before release |
 | Live evaluation run, results in `qa/ask_eval_*`, wrong-figure count zero | Not run |
@@ -179,7 +179,7 @@ The panel stays off any public site until every check below passes and the owner
 | Independent audit recorded in `qa/VERIFICATION_REPORT.md` | Not run |
 | Account plan confirmed (Workers Free or Paid) | Not done |
 | Budget counter limits accepted, or counter moved to D1 (see [Limits of the budget counter](#limits-of-the-budget-counter)) | Not done |
-| Corpus rebuilt against the bundle being deployed and `npm run chat:index` run (index matches that corpus) | Not done |
+| Corpus rebuilt against the bundle being deployed and `npm run chat:index` run (index matches that corpus) | Done 2026-12-07 (second run: 0 changed) |
 | Panel–Worker contract test passes (`web/src/ask.test.ts`) | Passes |
 | `pytest pipeline/verify -q` and `cd web; npm run build` pass | See the latest gate run in `docs/HANDOFF.md` |
 

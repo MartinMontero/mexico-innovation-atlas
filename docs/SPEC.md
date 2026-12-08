@@ -142,7 +142,7 @@ no value carries ≈. If a future layer imputes, it must carry `is_estimated: tr
 | # | Ruling in Mexico |
 |---|---|
 | F1, F2 | Metro and state science counts come only from `openalex/*_distinct_works_2021_2025.json` (distinct works with an author affiliated in the place). Never sum per-institution counts. |
-| N1 | Government bodies that are a jurisdiction root or are located in a metro with a state capital are reported as government totals, not credited to a place. In this build: 67 records, 57,354 own works. National institutes based in capitals are covered by this rule; the owner is asked to confirm it (MISSING_WORK A4.1). |
+| N1 | Government bodies that are a jurisdiction root or are located in a metro with a state capital are reported as government totals, not credited to a place. In this build: 67 records, 57,354 own works. National institutes based in capitals are covered by this rule; the owner is asked to confirm it (MISSING_WORK O11). |
 | N3 | A metro with no located research institution shows "no research institutions located here" (N/A), never 0. |
 | N6 | 5-year flows divide by the mean 2021–2025 population. CONAPO publishes it by state; metro per-100k values stay blocked until the CONAPO municipal projections are registered, rather than using a 2020 base. |
 | M2 | No top-10% or AI share on fewer than 500 works. |

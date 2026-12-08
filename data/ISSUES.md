@@ -31,8 +31,33 @@ Nothing is ever substituted. Workers append entries automatically through `pipel
   URL: `https://www.inegi.org.mx/programas/endutih/2024/`
 
 - **2026-12-07 · C · INEGI EDN (business births and deaths)**: not fetched yet; business_opening_rate stays
-  blocked.
-  URL: `https://www.inegi.org.mx/programas/edn/`
+  blocked. Correction (re-check the same day): `/programas/edn/` answers HTTP 403 and is the wrong path; the
+  programme is at `/programas/dn/` (HTTP 200), latest edition EDN 2019-2023. Its table links are drawn by the
+  page's script and were not extracted yet (MISSING_WORK E2).
+  URL: `https://www.inegi.org.mx/programas/dn/2023/#tabulados`
+
+- **2026-12-07 · re-check · datos.gob.mx direct file links**: the catalog API
+  (`https://www.datos.gob.mx/api/3/action/package_search`) answers 200 and lists the exact files (MISSING_WORK
+  O3–O6, O9). Every file link, including `www.datos.gob.mx/dataset/.../download/...`, redirects to
+  repodatos.atdt.gob.mx and gets HTTP 403 "Access Denied" with the project's own User-Agent. Still an owner
+  download.
+
+- **2026-12-07 · re-check · OECD REGPAT**: HTTP 403 with a bot-challenge page ("Just a moment..."). Still an owner
+  download.
+
+- **2026-12-07 · D · SECIHTI F002/F003**: no F002 or F003 dataset in the datos.gob.mx catalog (searches "F002",
+  "F003"). SECIHTI publishes F003 project lists as PDFs on secihti.mx; whether they are an acceptable source is
+  an owner ruling (MISSING_WORK O7).
+
+- **2026-12-07 · B · CONAPO municipal projections**: the catalog's `proyecciones-de-poblacion` dataset lists
+  `pobproy_quinq1.csv`, `pobproy_ggrupos.csv`, `pobproy_inddemo.csv` and national files; which file (if any)
+  holds the municipal 1990-2040 series is not confirmed (MISSING_WORK O5, E11).
+  URL: `https://www.datos.gob.mx/dataset/proyecciones-de-poblacion`
+
+- **2026-12-07 · D · IMPI statistics page**: `IMPI en cifras` answers 200 but holds one PDF (an IP Key impact
+  study), no table by state. Government indicator sheets cite an IMPI series of invention applications by state
+  to the second quarter of 2021; its current file is not located (MISSING_WORK E3).
+  URL: `https://www.gob.mx/impi/documentos/instituto-mexicano-de-la-propiedad-industrial-en-cifras-impi-en-cifras`
 
 ## Notes on sources that work
 

@@ -8,5 +8,5 @@
   "workers_dev": false,
   "ai": { "binding": "AI", "remote": true },
   "vectorize": [{ "binding": "VEC", "index_name": "atlas-mx-ask", "remote": true }],
-  "d1_databases": [{ "binding": "DB", "database_name": "atlas-mx-ask", "database_id": "", "remote": true }]
+  "d1_databases": [{ "binding": "DB", "database_name": "atlas-mx-ask", "database_id": "bf3df9a9-5032-4a96-b528-9caeee8b6906", "remote": true }]
 }
